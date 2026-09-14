@@ -18,6 +18,9 @@ export interface Props {
   availableLocales?: readonly Locale[];
   /** Drop the default max-width wrapper, for pages that manage their own. */
   bare?: boolean;
+  /** Error pages exist once, with no locale variants, so offering a switcher
+      there would only produce links to pages that are not built. */
+  hideLanguageSwitcher?: boolean;
 }
 
 const {
@@ -29,6 +32,7 @@ const {
   noindex,
   availableLocales,
   bare = false,
+  hideLanguageSwitcher = false,
 } = Astro.props;
 
 const locale = localeProp ?? toLocale(Astro.currentLocale);
@@ -56,12 +60,20 @@ const locale = localeProp ?? toLocale(Astro.currentLocale);
       {t(locale, 'nav.skipToContent')}
     </a>
 
-    <Header locale={locale} availableLocales={availableLocales} />
+    <Header
+      locale={locale}
+      availableLocales={availableLocales}
+      hideLanguageSwitcher={hideLanguageSwitcher}
+    />
 
     <main id="main" class:list={['flex-1', !bare && 'mx-auto w-full max-w-6xl px-4 py-12']}>
       <slot />
     </main>
 
-    <Footer locale={locale} />
+    <Footer
+      locale={locale}
+      availableLocales={availableLocales}
+      hideLanguageSwitcher={hideLanguageSwitcher}
+    />
   </body>
 </html>

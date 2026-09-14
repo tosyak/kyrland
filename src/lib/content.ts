@@ -417,18 +417,21 @@ export async function getDestinationsByRegion(
 export async function getRelatedTours(
   tour: TourEntry,
   locale: Locale,
-  limit = 3,
+  options: { limit?: number; includeDrafts?: boolean } = {},
 ): Promise<TourEntry[]> {
-  const tours = await getTours(locale);
+  const { limit = 3, includeDrafts = false } = options;
+  const tours = await getTours(locale, { includeDrafts });
   const shared = new Set(tour.data.destinations);
 
   return tours
     .filter((candidate) => candidate.data.slug !== tour.data.slug)
     .map((candidate) => {
       const overlap = candidate.data.destinations.filter((slug) => shared.has(slug)).length;
+      /* Shared destinations rank above a shared category: two tours that visit
+         the same valley are a closer match than two that merely share a label. */
       const score =
+        overlap * 20 +
         (candidate.data.category === tour.data.category ? 10 : 0) +
-        overlap * 3 +
         (candidate.data.difficulty === tour.data.difficulty ? 1 : 0);
       return { candidate, score };
     })

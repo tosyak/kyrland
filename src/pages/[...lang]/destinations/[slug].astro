@@ -7,8 +7,9 @@ import Picture from '../../../components/Picture.astro';
 import StatPair from '../../../components/StatPair.astro';
 import { locales, t, localeTags } from '../../../i18n';
 import { langParam, localizePath } from '../../../i18n/routing';
-import { destinations, tourCategories, toursInDestination } from '../../../data/catalog';
-import { destinationImages, tourImages } from '../../../data/images';
+import { destinations } from '../../../data/catalog';
+import { getCategories, getToursByDestination } from '../../../lib/content';
+import { destinationImages } from '../../../data/images';
 
 export function getStaticPaths() {
   return locales.flatMap((locale) =>
@@ -23,9 +24,13 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale, destination } = Astro.props;
 const nf = new Intl.NumberFormat(localeTags[locale]);
-const relatedTours = toursInDestination(destination.slug);
+/* Tours come from the content collections. Migrated tours carry no
+   `destinations` yet — see docs/content-todo.md — so this is empty for now and
+   the section renders its empty state rather than linking to retired URLs. */
+const relatedTours = await getToursByDestination(destination.slug, locale);
+const allCategories = await getCategories(locale);
 const categoryName = (slug: string) =>
-  tourCategories.find((entry) => entry.slug === slug)?.name[locale] ?? slug;
+  allCategories.find((entry) => entry.data.slug === slug)?.data.name ?? slug;
 ---
 
 <BaseLayout
@@ -91,15 +96,14 @@ const categoryName = (slug: string) =>
           <li class="contents">
             <TourCard
               locale={locale}
-              href={localizePath(`/tours/${tour.category}/${tour.slug}/`, locale)}
-              title={tour.title[locale]}
-              summary={tour.summary[locale]}
-              category={categoryName(tour.category)}
-              days={tour.days}
-              maxAltitudeM={tour.maxAltitudeM}
-              priceFrom={tour.priceFrom}
-              difficulty={tour.difficulty}
-              image={tourImages[tour.slug]}
+              href={localizePath(`/tours/${tour.data.category}/${tour.data.slug}/`, locale)}
+              title={tour.data.title}
+              summary={tour.data.summary}
+              category={categoryName(tour.data.category)}
+              days={tour.data.durationDays ?? 0}
+              maxAltitudeM={tour.data.maxElevationM ?? 0}
+              priceFrom={tour.data.priceFrom ?? 0}
+              difficulty={tour.data.difficulty ?? 3}
             />
           </li>
         ))}

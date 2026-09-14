@@ -259,6 +259,44 @@ const ru: UIStrings = {
 
   // Language availability
   'lang.notAvailable': 'Нет перевода на этот язык',
+
+  // Tour detail page
+  'tour.keyFacts': 'Ключевые факты',
+  'tour.overview': 'Обзор',
+  'tour.departures': 'Даты выездов',
+  'tour.nextDepartures': 'Ближайшие выезды',
+  'tour.noDepartures': 'Фиксированных дат нет — программа собирается по запросу.',
+  'tour.excluded': 'Не входит в стоимость',
+  'tour.equipment': 'Что взять с собой',
+  'tour.guides': 'Ваши гиды',
+  'tour.related': 'Похожие туры',
+  'tour.priceTiers': 'Цена с человека по размеру группы',
+  'tour.people': 'чел.',
+  'tour.route': 'Маршрут',
+  'tour.startEnd': 'Старт / финиш',
+  'tour.vehicles': 'Транспорт',
+  'tour.roadSurface': 'Покрытие',
+  'tour.driving': 'За рулём',
+  'tour.hiking': 'Пешком',
+  'tour.meals': 'Питание',
+  'tour.draftNotice': 'Программа пока не продаётся. Цены уточняются.',
+  'tour.catalogueEmpty':
+    'Каталог обновляется. Смотрите по категориям ниже или напишите нам — пришлём актуальные программы.',
+  'status.open': 'Есть места',
+  'status.limited': 'Мало мест',
+  'status.full': 'Мест нет',
+  'meals.breakfast': 'завтрак',
+  'meals.lunch': 'обед',
+  'meals.dinner': 'ужин',
+  'stay.hotel': 'Отель',
+  'stay.guesthouse': 'Гостевой дом',
+  'stay.yurt': 'Юрта',
+  'stay.tent': 'Палатка',
+  'stay.mountain-hut': 'Горная хижина',
+  'surface.asphalt': 'Асфальт',
+  'surface.gravel': 'Гравий',
+  'surface.dirt-track': 'Грунт',
+  'surface.4wd-track': 'Внедорожная колея',
 };
 
 export default ru;

@@ -263,6 +263,45 @@ const fr: UIStrings = {
 
   // Language availability
   'lang.notAvailable': 'Non disponible dans cette langue',
+
+  // Tour detail page
+  'tour.keyFacts': 'En bref',
+  'tour.overview': 'Présentation',
+  'tour.departures': 'Dates de départ',
+  'tour.nextDepartures': 'Prochains départs',
+  'tour.noDepartures': 'Pas de dates fixes — ce programme est organisé sur demande.',
+  'tour.excluded': 'Non compris',
+  'tour.equipment': 'À emporter',
+  'tour.guides': 'Vos guides',
+  'tour.related': 'Voyages similaires',
+  'tour.priceTiers': 'Prix par personne selon la taille du groupe',
+  'tour.people': 'pers.',
+  'tour.route': 'Itinéraire',
+  'tour.startEnd': 'Départ / arrivée',
+  'tour.vehicles': 'Véhicules',
+  'tour.roadSurface': 'Route',
+  'tour.driving': 'Conduite',
+  'tour.hiking': 'À pied',
+  'tour.meals': 'Repas',
+  'tour.draftNotice':
+    'Ce programme n’est pas encore en vente. Les tarifs sont en cours de confirmation.',
+  'tour.catalogueEmpty':
+    'Notre catalogue est en cours de mise à jour. Parcourez les catégories ci-dessous ou écrivez-nous.',
+  'status.open': 'Places disponibles',
+  'status.limited': 'Dernières places',
+  'status.full': 'Complet',
+  'meals.breakfast': 'petit-déjeuner',
+  'meals.lunch': 'déjeuner',
+  'meals.dinner': 'dîner',
+  'stay.hotel': 'Hôtel',
+  'stay.guesthouse': 'Maison d’hôtes',
+  'stay.yurt': 'Yourte',
+  'stay.tent': 'Tente',
+  'stay.mountain-hut': 'Refuge',
+  'surface.asphalt': 'Asphalte',
+  'surface.gravel': 'Gravier',
+  'surface.dirt-track': 'Piste',
+  'surface.4wd-track': 'Piste 4x4',
 };
 
 export default fr;

@@ -1,0 +1,152 @@
+---
+import Icon from './Icon.astro';
+import { t, localeTags, type Locale, type UIKey } from '../i18n';
+import type { TourEntry } from '../lib/content';
+
+/**
+ * The day-by-day itinerary.
+ *
+ * Built on native <details>, and rendered **open**. That ordering matters: with
+ * JavaScript off, or before it runs, every day is readable, which is the state
+ * we want to fail into. A small script then collapses them below 1024px, so a
+ * phone gets a scannable list of days rather than four screens of prose.
+ *
+ * Each day shows only the figures its source actually states. The verbatim
+ * altitude and distance lines carried over from the migration are kept in a
+ * mono block, because the ranges in them ("10-12 km, 5-6 hours") are the real
+ * figures and rounding them to a single number would be inventing data.
+ */
+export interface Props {
+  tour: TourEntry;
+  locale: Locale;
+  class?: string;
+}
+
+const { tour, locale, class: className } = Astro.props;
+const nf = new Intl.NumberFormat(localeTags[locale]);
+const days = tour.data.itinerary;
+---
+
+<div class:list={['border-rule divide-rule divide-y border-y', className]} data-itinerary>
+  {days.map((day) => (
+    <details open class="group">
+      <summary class="hover:bg-sunk flex cursor-pointer list-none items-baseline gap-4 px-2 py-4 transition-colors [&::-webkit-details-marker]:hidden">
+        <span class="shrink-0 text-right">
+          <span class="caps text-ink-faint block leading-none">
+            {t(locale, 'itinerary.day')}
+          </span>
+          <span class="text-ink font-mono text-xl leading-none font-semibold tabular-nums">
+            {day.dayLabel ?? String(day.day).padStart(2, '0')}
+          </span>
+        </span>
+        <span class="min-w-0 flex-1">
+          <span class="font-display text-ink block text-base font-semibold">{day.title}</span>
+        </span>
+        <Icon
+          name="chevron-down"
+          size={18}
+          class="text-ink-faint mt-1 shrink-0 transition-transform group-open:rotate-180"
+        />
+      </summary>
+
+      <div class="px-2 pb-5 pl-2 sm:pl-20">
+        <p class="text-ink-muted measure text-sm leading-relaxed">{day.description}</p>
+
+        <dl class="border-rule mt-4 flex flex-wrap gap-x-6 gap-y-2 border-t pt-3">
+          {day.overnight && (
+            <div class="flex items-baseline gap-2">
+              <dt class="caps text-ink-faint">{t(locale, 'itinerary.overnight')}</dt>
+              <dd class="text-ink m-0 text-sm">
+                {day.overnightName ?? t(locale, `stay.${day.overnight}` as UIKey)}
+              </dd>
+            </div>
+          )}
+          {day.meals.length > 0 && (
+            <div class="flex items-baseline gap-2">
+              <dt class="caps text-ink-faint">{t(locale, 'tour.meals')}</dt>
+              <dd class="text-ink m-0 text-sm">
+                {day.meals.map((meal) => t(locale, `meals.${meal}` as UIKey)).join(', ')}
+              </dd>
+            </div>
+          )}
+          {day.elevationM !== undefined && (
+            <div class="flex items-baseline gap-2">
+              <dt class="caps text-ink-faint">{t(locale, 'stat.altitude')}</dt>
+              <dd class="text-accent-text m-0 font-mono text-sm font-semibold tabular-nums">
+                {nf.format(day.elevationM)}&nbsp;{t(locale, 'units.m')}
+              </dd>
+            </div>
+          )}
+          {day.distanceKm !== undefined && (
+            <div class="flex items-baseline gap-2">
+              <dt class="caps text-ink-faint">{t(locale, 'stat.distance')}</dt>
+              <dd class="text-ink m-0 font-mono text-sm tabular-nums">
+                {nf.format(day.distanceKm)}&nbsp;{t(locale, 'units.km')}
+              </dd>
+            </div>
+          )}
+          {day.drivingHours !== undefined && (
+            <div class="flex items-baseline gap-2">
+              <dt class="caps text-ink-faint">{t(locale, 'tour.driving')}</dt>
+              <dd class="text-ink m-0 font-mono text-sm tabular-nums">
+                {nf.format(day.drivingHours)}&nbsp;{t(locale, 'units.hours')}
+              </dd>
+            </div>
+          )}
+          {day.hikingHours !== undefined && (
+            <div class="flex items-baseline gap-2">
+              <dt class="caps text-ink-faint">{t(locale, 'tour.hiking')}</dt>
+              <dd class="text-ink m-0 font-mono text-sm tabular-nums">
+                {nf.format(day.hikingHours)}&nbsp;{t(locale, 'units.hours')}
+              </dd>
+            </div>
+          )}
+          {day.roadSurface && (
+            <div class="flex items-baseline gap-2">
+              <dt class="caps text-ink-faint">{t(locale, 'tour.roadSurface')}</dt>
+              <dd class="text-ink m-0 text-sm">
+                {t(locale, `surface.${day.roadSurface}` as UIKey)}
+              </dd>
+            </div>
+          )}
+        </dl>
+
+        {day.roadNote && (
+          <p class="text-ink-muted measure mt-3 text-sm italic">{day.roadNote}</p>
+        )}
+
+        {day.notes.length > 0 && (
+          <ul role="list" class="text-ink-faint mt-3 space-y-1 font-mono text-xs">
+            {day.notes.map((note) => (
+              <li>{note}</li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </details>
+  ))}
+</div>
+
+<script>
+  /**
+   * Collapse the itinerary on narrow screens.
+   *
+   * The markup ships open so the page is complete without JavaScript; this only
+   * ever *removes* the open state, and only below the breakpoint. Runs before
+   * paint is not guaranteed, so the first day is left open to avoid the whole
+   * list flickering shut.
+   */
+  function collapse(): void {
+    const narrow = window.matchMedia('(max-width: 63.999rem)').matches;
+    if (!narrow) return;
+    for (const list of document.querySelectorAll('[data-itinerary]')) {
+      const days = list.querySelectorAll<HTMLDetailsElement>('details');
+      days.forEach((day, index) => {
+        if (index > 0) day.open = false;
+      });
+    }
+  }
+
+  collapse();
+  document.addEventListener('astro:after-swap', collapse);
+</script>

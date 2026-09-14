@@ -197,6 +197,26 @@ standard winter offer is a ski transfer. Before it can be sold we need confirmed
 
 ---
 
+## Gaps the new tour template makes visible
+
+The detail template at `/tours/[category]/[slug]` renders every section it has
+data for and omits the rest. What is currently omitted, and why:
+
+| Section           | State                                          | Needs                                                                                                                          |
+| ----------------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Elevation profile | Renders on 7 of 30 tours                       | The other 23 state elevation gain but no absolute altitudes. Adding a sleeping altitude per day would light this up.           |
+| Your guides       | Renders on **no** tour                         | Every tour has `guides: []`, and the guides collection is still scaffold data. Assign real guides to tours.                    |
+| Reviews           | Renders on **no** tour                         | The `reviews` collection is empty.                                                                                             |
+| Hero image        | Falls back to the category photo on **all 30** | No tour images were migrated. Alt text is generated from the itinerary, so it stays meaningful, but the photograph is generic. |
+| Meals per day     | Renders on **no** tour                         | The source pages state board only in the inclusions, not per day.                                                              |
+| Group size        | Renders on the 26 migrated tours only if added | Not stated on any source page.                                                                                                 |
+
+Listings show nothing while every tour is a draft, which is correct. The tour
+index and category pages fall back to the category grid and an explanatory line
+rather than rendering an empty page.
+
+---
+
 ## Per tour
 
 ### classic

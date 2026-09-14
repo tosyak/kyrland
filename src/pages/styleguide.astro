@@ -178,6 +178,7 @@ const contents = [
   title="Styleguide"
   description="Design tokens and component states for the Ala-Too Guides design system."
   noindex
+  availableLocales={['en']}
 >
   <header class="mb-16">
     <p class="caps text-accent-text mb-2">Internal reference</p>
@@ -1165,7 +1166,7 @@ const contents = [
       label="LanguageSwitcher"
       note="Four locales shown inline rather than behind a dropdown; at four options a disclosure costs a click and buys nothing. Each option carries lang and hreflang, so a screen reader pronounces Русский in Russian instead of reading it as mangled English. The current locale is marked with aria-current AND a filled surface AND a rule beneath."
     >
-      <LanguageSwitcher locale={locale} />
+      <LanguageSwitcher locale={locale} availableLocales={['en']} />
     </Specimen>
 
     <Specimen

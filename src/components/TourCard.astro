@@ -26,7 +26,8 @@ export interface Props {
   days: number;
   maxAltitudeM: number;
   priceFrom: number;
-  difficulty: 1 | 2 | 3 | 4 | 5;
+  /** 1-5; a plain number because collection data arrives untyped. */
+  difficulty: number;
   image?: ImageMetadata;
   class?: string;
 }

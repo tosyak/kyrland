@@ -1,0 +1,97 @@
+---
+import Price from './Price.astro';
+import Button from './Button.astro';
+import DepartureTable from './DepartureTable.astro';
+import Badge from './Badge.astro';
+import { t, localeTags, type Locale } from '../i18n';
+import { localizePath } from '../i18n/routing';
+import type { TourEntry } from '../lib/content';
+
+/**
+ * The enquiry card: price, the full tier table, the next departures and one
+ * primary action.
+ *
+ * Sticky on wide screens through `position: sticky` alone — no scroll handler,
+ * no JavaScript, and therefore nothing to go wrong when a page is long or a
+ * reader has scripting off. Below 1024px it renders in the normal flow and the
+ * fixed bottom bar takes over.
+ */
+export interface Props {
+  tour: TourEntry;
+  locale: Locale;
+  class?: string;
+}
+
+const { tour, locale, class: className } = Astro.props;
+const d = tour.data;
+const money = new Intl.NumberFormat(localeTags[locale], {
+  style: 'currency',
+  currency: d.currency,
+  maximumFractionDigits: 0,
+});
+---
+
+<aside
+  class:list={['border-rule bg-surface horn border p-4', className]}
+  aria-labelledby="enquiry-heading"
+>
+  <h2 id="enquiry-heading" class="sr-only">
+    {t(locale, 'action.enquire')}
+  </h2>
+
+  {d.priceFrom !== undefined ? (
+    <Price amount={d.priceFrom} locale={locale} currency={d.currency} size="lg" perPerson />
+  ) : (
+    <p class="text-ink-muted text-sm">{t(locale, 'tour.draftNotice')}</p>
+  )}
+
+  {d.draft && (
+    <Badge tone="neutral" class="mt-2">
+      {t(locale, 'tour.draftNotice')}
+    </Badge>
+  )}
+
+  {d.priceTiers.length > 0 && (
+    <div class="mt-4">
+      <p class="caps text-ink-faint mb-2">{t(locale, 'tour.priceTiers')}</p>
+      <table class="w-full border-collapse text-sm">
+        <tbody>
+          {d.priceTiers.map((tier) => (
+            <tr class="border-rule border-b last:border-b-0">
+              <th scope="row" class="py-1 pr-3 text-left font-normal">
+                <span class="font-mono tabular-nums">
+                  {tier.minPeople === tier.maxPeople
+                    ? tier.minPeople
+                    : `${tier.minPeople}–${tier.maxPeople}`}
+                </span>{' '}
+                <span class="text-ink-faint">{t(locale, 'tour.people')}</span>
+              </th>
+              <td class="py-1 text-right font-mono tabular-nums font-semibold">
+                {money.format(tier.pricePerPerson)}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )}
+
+  {d.departures.length > 0 && (
+    <div class="border-rule mt-4 border-t pt-4">
+      <p class="caps text-ink-faint mb-2">{t(locale, 'tour.nextDepartures')}</p>
+      <DepartureTable tour={tour} locale={locale} limit={3} compact />
+    </div>
+  )}
+
+  <Button
+    variant="primary"
+    href={`${localizePath('/contact/', locale)}?tour=${tour.data.slug}`}
+    iconEnd="arrow-right"
+    block
+    class="mt-4"
+  >
+    {t(locale, 'action.enquire')}
+  </Button>
+
+  {d.priceNote && <p class="text-ink-faint mt-3 text-xs leading-relaxed">{d.priceNote}</p>}
+</aside>

@@ -1,0 +1,106 @@
+import type { ImageMetadata } from 'astro';
+import type { ElevationDay } from '../components/ElevationProfile.astro';
+import type { CategoryEntry, TourEntry } from './content';
+
+/**
+ * Presentation helpers for a tour entry.
+ *
+ * These exist because the migrated catalogue is uneven: some tours state an
+ * altitude for every night, most state none, and a few state distances only as
+ * ranges. Nothing here invents a figure — each helper returns undefined when
+ * the source is silent, and the template omits that piece rather than filling
+ * it with a guess.
+ */
+
+type Itinerary = TourEntry['data']['itinerary'];
+
+/**
+ * Convert an itinerary into points the elevation chart can plot.
+ *
+ * Only days that actually state an altitude are plotted, and the x-axis step is
+ * the gap in day numbers, so a tour that states altitudes on days 1, 4 and 8
+ * draws them three and four apart rather than evenly. Returns undefined when
+ * fewer than two days carry an altitude, which is the case for most of the
+ * migrated catalogue — the template then omits the chart entirely.
+ */
+export function elevationDays(itinerary: Itinerary): ElevationDay[] | undefined {
+  const stated = itinerary.filter(
+    (day): day is (typeof itinerary)[number] & { elevationM: number } =>
+      day.elevationM !== undefined,
+  );
+  if (stated.length < 2) return undefined;
+
+  return stated.map((day, index) => {
+    const previous = stated[index - 1];
+    return {
+      day: day.day,
+      label: day.title,
+      startM: previous?.elevationM ?? day.elevationM,
+      endM: day.elevationM,
+      /* Spacing by day number keeps the horizontal axis honest when a tour
+         states altitude for only some of its days. */
+      km: previous ? Math.max(1, day.day - previous.day) : 1,
+    };
+  });
+}
+
+/** Totals, but only when every day states the figure. A partial sum is a lie. */
+export function statedTotals(itinerary: Itinerary): {
+  distanceKm?: number;
+  hikingHours?: number;
+  drivingHours?: number;
+} {
+  const sumIfComplete = (pick: (day: Itinerary[number]) => number | undefined) => {
+    const values = itinerary.map(pick);
+    if (values.length === 0 || values.some((value) => value === undefined)) return undefined;
+    return (values as number[]).reduce((total, value) => total + value, 0);
+  };
+
+  return {
+    distanceKm: sumIfComplete((day) => day.distanceKm),
+    hikingHours: sumIfComplete((day) => day.hikingHours),
+    drivingHours: sumIfComplete((day) => day.drivingHours),
+  };
+}
+
+/**
+ * Alt text built from the route rather than the file name.
+ *
+ * A hero image labelled "pass.jpg" tells a screen-reader user nothing. This
+ * describes where the picture was taken from the itinerary's own place names,
+ * which is the closest honest description available without a human captioning
+ * each photograph.
+ */
+export function heroAlt(tour: TourEntry): string {
+  const days = tour.data.itinerary;
+  const first = days[0]?.title;
+  const last = days.at(-1)?.title;
+
+  if (first && last && first !== last) {
+    return `${tour.data.title}: ${first} to ${last}`;
+  }
+  if (tour.data.routeNote) {
+    return `${tour.data.title}: ${tour.data.routeNote}`;
+  }
+  return tour.data.tagline ?? tour.data.title;
+}
+
+/**
+ * The tour's own photograph, falling back to its category's.
+ *
+ * No images were migrated, so every tour currently falls back. Flagged in
+ * docs/content-todo.md; the fallback keeps the layout stable meanwhile.
+ */
+export function heroImage(
+  tour: TourEntry,
+  category: CategoryEntry | undefined,
+): ImageMetadata | undefined {
+  return tour.data.heroImage ?? category?.data.heroImage;
+}
+
+/** Departures still ahead of `from`, soonest first. Sold-out dates are kept. */
+export function upcomingDepartures(tour: TourEntry, from: Date = new Date()) {
+  return [...tour.data.departures]
+    .filter((departure) => departure.startDate >= from)
+    .sort((a, b) => a.startDate.getTime() - b.startDate.getTime());
+}

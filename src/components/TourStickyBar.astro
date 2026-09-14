@@ -1,0 +1,56 @@
+---
+import Button from './Button.astro';
+import { t, localeTags, type Locale } from '../i18n';
+import { localizePath } from '../i18n/routing';
+import type { TourEntry } from '../lib/content';
+
+/**
+ * The narrow-screen counterpart to the enquiry card: price and one action,
+ * fixed to the bottom of the viewport below 1024px and absent above it.
+ *
+ * Pure CSS — `position: fixed` plus a breakpoint. The page reserves space for
+ * it with bottom padding so it never covers the last paragraph, which is why
+ * it causes no layout shift when it appears.
+ */
+export interface Props {
+  tour: TourEntry;
+  locale: Locale;
+}
+
+const { tour, locale } = Astro.props;
+const d = tour.data;
+const money = new Intl.NumberFormat(localeTags[locale], {
+  style: 'currency',
+  currency: d.currency,
+  maximumFractionDigits: 0,
+});
+---
+
+<div
+  class="border-rule bg-surface fixed inset-x-0 bottom-0 z-40 border-t lg:hidden"
+  data-tour-bar
+>
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2">
+    <p class="min-w-0">
+      {d.priceFrom !== undefined ? (
+        <>
+          <span class="caps text-ink-faint block leading-none">{t(locale, 'price.from')}</span>
+          <span class="text-accent-text font-mono text-lg font-semibold tabular-nums">
+            {money.format(d.priceFrom)}
+          </span>
+          <span class="text-ink-faint text-xs"> {t(locale, 'price.perPerson')}</span>
+        </>
+      ) : (
+        <span class="text-ink-muted text-sm">{t(locale, 'tour.draftNotice')}</span>
+      )}
+    </p>
+    <Button
+      variant="primary"
+      size="sm"
+      href={`${localizePath('/contact/', locale)}?tour=${tour.data.slug}`}
+      class="shrink-0"
+    >
+      {t(locale, 'action.enquire')}
+    </Button>
+  </div>
+</div>

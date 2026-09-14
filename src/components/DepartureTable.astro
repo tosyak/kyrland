@@ -1,0 +1,111 @@
+---
+import Badge from './Badge.astro';
+import { t, localeTags, type Locale, type UIKey } from '../i18n';
+import type { TourEntry } from '../lib/content';
+
+/**
+ * Departure dates with their status.
+ *
+ * Sold-out dates stay in the table, struck through. Hiding them would make a
+ * busy season look like an empty one, and a date that has filled is the best
+ * evidence a programme actually runs.
+ *
+ * A real <table> rather than a grid of divs, so it is navigable by row and
+ * column in a screen reader and readable with no CSS at all.
+ */
+export interface Props {
+  tour: TourEntry;
+  locale: Locale;
+  /** Show only the first n, for the sidebar card. */
+  limit?: number;
+  compact?: boolean;
+  class?: string;
+}
+
+const { tour, locale, limit, compact = false, class: className } = Astro.props;
+
+const tag = localeTags[locale];
+const dateFormat = new Intl.DateTimeFormat(tag, { day: 'numeric', month: 'short' });
+const longFormat = new Intl.DateTimeFormat(tag, { dateStyle: 'medium' });
+const money = new Intl.NumberFormat(tag, {
+  style: 'currency',
+  currency: tour.data.currency,
+  maximumFractionDigits: 0,
+});
+
+const all = [...tour.data.departures].sort(
+  (a, b) => a.startDate.getTime() - b.startDate.getTime(),
+);
+const rows = limit === undefined ? all : all.slice(0, limit);
+
+const tone = { open: 'success', limited: 'accent', full: 'neutral' } as const;
+---
+
+{rows.length === 0 ? (
+  <p class="text-ink-muted text-sm">{t(locale, 'tour.noDepartures')}</p>
+) : (
+  <table class:list={['w-full border-collapse text-left', className]}>
+    <caption class="sr-only">{t(locale, 'tour.departures')}</caption>
+    <thead>
+      <tr class="border-rule border-b">
+        <th scope="col" class="caps text-ink-faint py-2 pr-4 font-semibold">
+          {t(locale, 'tour.departures')}
+        </th>
+        {!compact && (
+          <th scope="col" class="caps text-ink-faint py-2 pr-4 font-semibold">
+            {t(locale, 'price.from')}
+          </th>
+        )}
+        <th scope="col" class="caps text-ink-faint py-2 font-semibold">
+          {t(locale, 'season.label')}
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map((departure) => {
+        const sold = departure.status === 'full';
+        return (
+          <tr class="border-rule border-b last:border-b-0">
+            <th scope="row" class="py-2 pr-4 font-normal">
+              <span
+                class:list={[
+                  'font-mono text-sm tabular-nums',
+                  sold && 'text-ink-faint line-through',
+                ]}
+              >
+                <time datetime={departure.startDate.toISOString().slice(0, 10)}>
+                  {dateFormat.format(departure.startDate)}
+                </time>
+                {' – '}
+                <time datetime={departure.endDate.toISOString().slice(0, 10)}>
+                  {dateFormat.format(departure.endDate)}
+                </time>
+              </span>
+              <span class="sr-only">
+                {longFormat.format(departure.startDate)} –{' '}
+                {longFormat.format(departure.endDate)}
+              </span>
+            </th>
+            {!compact && (
+              <td class="py-2 pr-4">
+                <span
+                  class:list={[
+                    'font-mono text-sm tabular-nums',
+                    sold ? 'text-ink-faint line-through' : 'text-accent-text font-semibold',
+                  ]}
+                >
+                  {money.format(departure.priceFrom)}
+                </span>
+              </td>
+            )}
+            <td class="py-2">
+              <Badge tone={tone[departure.status]}>
+                {t(locale, `status.${departure.status}` as UIKey)}
+              </Badge>
+            </td>
+          </tr>
+        );
+      })}
+    </tbody>
+  </table>
+)}

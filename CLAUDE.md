@@ -164,6 +164,31 @@ non-clickable rather than linking to a 404. **Omit the prop on pages generated
 from `localePaths()`** — those exist in all four locales by construction, and the
 default is all four.
 
+### The tour detail template
+
+`src/pages/[...lang]/tours/[category]/[slug].astro` is the largest template in
+the project. Three things about it are load-bearing:
+
+- **Paths come from `getAllTours`, drafts included.** An unpriced tour still
+  needs a URL so it can be checked before sale; it is _listings_ that exclude
+  drafts, not the page itself. The page sets `noindex` while a tour is draft.
+- **The page must work with JavaScript off.** The itinerary ships as
+  `<details open>` and a script only ever _closes_ days, and only below 1024px.
+  Fail into readable, never into blank.
+- **The sticky enquiry card is `position: sticky` and nothing else.** No scroll
+  handler. Below 1024px it falls into normal flow and a fixed bottom bar takes
+  over, purely by media query; the page reserves bottom padding for it so its
+  appearance costs no layout shift.
+
+Verified on every change: CLS 0 at 1440px and 390px, with and without
+JavaScript; no horizontal overflow at 360px; every image carries route-derived
+alt text and explicit width/height.
+
+Helpers live in `src/lib/tour.ts`. They return `undefined` rather than a guess —
+`elevationDays()` yields nothing unless at least two days state an altitude
+(true for only 7 of 30 tours), and `statedTotals()` refuses to sum a column
+unless every day states it, because a partial total is a wrong total.
+
 ### Two layers of validation
 
 1. **Zod, per entry** — runs on every build via content sync. Required `seo.title`

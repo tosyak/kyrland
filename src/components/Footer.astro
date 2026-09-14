@@ -10,11 +10,21 @@ import { localizePath } from '../i18n/routing';
  */
 export interface Props {
   locale: Locale;
+  /** Locales this page exists in; forwarded to the language switcher. */
+  availableLocales?: readonly Locale[];
+  /** Omit the switcher entirely, for pages with no locale variants. */
+  hideLanguageSwitcher?: boolean;
   coordinates?: string;
   establishedYear?: number;
 }
 
-const { locale, coordinates = '42.4907° N 78.3956° E', establishedYear = 1997 } = Astro.props;
+const {
+  locale,
+  availableLocales,
+  hideLanguageSwitcher = false,
+  coordinates = '42.4907° N 78.3956° E',
+  establishedYear = 1997,
+} = Astro.props;
 
 const columns: { heading: UIKey; links: { path: string; key: UIKey }[] }[] = [
   {
@@ -88,7 +98,9 @@ const year = new Date().getFullYear();
         <p class="text-ink-faint font-mono text-xs">
           © {year} {t(locale, 'site.name')}. {t(locale, 'footer.rights')}
         </p>
-        <LanguageSwitcher locale={locale} />
+        {!hideLanguageSwitcher && (
+          <LanguageSwitcher locale={locale} availableLocales={availableLocales} />
+        )}
       </div>
     </div>
   </div>

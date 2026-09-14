@@ -10,7 +10,9 @@ import { t, type Locale, type UIKey } from '../i18n';
  * from the silhouette and the label.
  */
 export interface Props {
-  level: 1 | 2 | 3 | 4 | 5;
+  /** 1-5. Clamped rather than typed as a union, because content-collection
+      data arrives as a plain number. */
+  level: number;
   locale: Locale;
   /** Hide the word, e.g. inside a dense card footer. The bars keep their
       accessible name either way. */
@@ -19,8 +21,15 @@ export interface Props {
   class?: string;
 }
 
-const { level, locale, showLabel = true, size = 'md', class: className } = Astro.props;
+const {
+  level: rawLevel,
+  locale,
+  showLabel = true,
+  size = 'md',
+  class: className,
+} = Astro.props;
 
+const level = Math.min(5, Math.max(1, Math.round(rawLevel)));
 const word = t(locale, `difficulty.${level}` as UIKey);
 const accessibleName = `${t(locale, 'difficulty.label')}: ${word}, ${level} ${t(locale, 'difficulty.outOf')}`;
 

@@ -21,6 +21,8 @@ export interface Props {
   locale: Locale;
   /** Locales this page exists in; forwarded to the language switcher. */
   availableLocales?: readonly Locale[];
+  /** Omit the switcher entirely, for pages with no locale variants. */
+  hideLanguageSwitcher?: boolean;
   /** Base coordinates shown in the top strip. */
   coordinates?: string;
   basecampAltitudeM?: number;
@@ -30,6 +32,7 @@ export interface Props {
 const {
   locale,
   availableLocales,
+  hideLanguageSwitcher = false,
   coordinates = '42.4907° N 78.3956° E',
   basecampAltitudeM = 1745,
   establishedYear = 1997,
@@ -102,11 +105,13 @@ const linkClass = (path: string) =>
     </nav>
 
     <div class="ms-auto flex items-center gap-2 lg:ms-0">
-      <LanguageSwitcher
-        locale={locale}
-        availableLocales={availableLocales}
-        class="hidden sm:block"
-      />
+      {!hideLanguageSwitcher && (
+        <LanguageSwitcher
+          locale={locale}
+          availableLocales={availableLocales}
+          class="hidden sm:block"
+        />
+      )}
       <ThemeToggle locale={locale} />
 
       <button
@@ -145,11 +150,13 @@ const linkClass = (path: string) =>
           </li>
         ))}
       </ul>
-      <LanguageSwitcher
-        locale={locale}
-        availableLocales={availableLocales}
-        class="mt-4 sm:hidden"
-      />
+      {!hideLanguageSwitcher && (
+        <LanguageSwitcher
+          locale={locale}
+          availableLocales={availableLocales}
+          class="mt-4 sm:hidden"
+        />
+      )}
     </nav>
   </div>
 </header>

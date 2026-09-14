@@ -6,16 +6,31 @@ import TourCard from '../../../components/TourCard.astro';
 import FilterBar from '../../../components/FilterBar.astro';
 import { t } from '../../../i18n';
 import { localePaths, localizePath } from '../../../i18n/routing';
-import { tourCategories, tours } from '../../../data/catalog';
-import { tourImages } from '../../../data/images';
+import { getCategories, getTours } from '../../../lib/content';
 
-export const getStaticPaths = localePaths;
+/**
+ * Tour catalogue.
+ *
+ * Built for all four locales even though the content is English and Russian
+ * only, because the header links here from every locale and a nav item that
+ * 404s is worse than a page that explains itself. In German and French the
+ * category grid and the tour grid are both empty, so the page renders its
+ * empty state.
+ *
+ * `getTours` excludes drafts, so an unpriced tour cannot appear here even
+ * though its own page exists.
+ */
+export async function getStaticPaths() {
+  return localePaths();
+}
+
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
-
+const tours = await getTours(locale);
+const categories = await getCategories(locale);
 const categoryName = (slug: string) =>
-  tourCategories.find((entry) => entry.slug === slug)?.name[locale] ?? slug;
+  categories.find((entry) => entry.data.slug === slug)?.data.name ?? slug;
 ---
 
 <BaseLayout
@@ -33,43 +48,75 @@ const categoryName = (slug: string) =>
     ]}
   />
 
-  <FilterBar
-    locale={locale}
-    categories={tourCategories.map((category) => ({
-      value: category.slug,
-      label: category.name[locale],
-    }))}
-    targetId="tour-results"
-    resultCount={tours.length}
-    class="mb-8"
-  />
+  {categories.length > 0 && (
+    <section aria-labelledby="categories" class="mb-12">
+      <h2 id="categories" class="text-2xl mb-6">
+        {t(locale, 'tours.categories')}
+      </h2>
+      <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {categories.map((category) => (
+          <li class="group border-rule bg-surface horn hover:border-rule-strong hover:shadow-raised focus-within:border-rule-strong relative border p-5 transition-[box-shadow,border-color]">
+            <h3 class="text-lg">
+              <a
+                href={localizePath(`/tours/${category.data.slug}/`, locale)}
+                class="hover:text-accent-text no-underline transition-colors after:absolute after:inset-0 after:content-['']"
+              >
+                {category.data.name}
+              </a>
+            </h3>
+            <p class="text-ink-muted mt-2 text-sm leading-relaxed">{category.data.intro}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
 
-  <ul role="list" id="tour-results" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-    {tours.map((tour) => (
-      <li
-        class="contents"
-        data-tour
-        data-tour-category={tour.category}
-        data-tour-difficulty={tour.difficulty}
-        data-tour-months={tour.months.join(',')}
-        data-tour-price={tour.priceFrom}
-        data-tour-days={tour.days}
-        data-tour-altitude={tour.maxAltitudeM}
-      >
-        <TourCard
-          locale={locale}
-          href={localizePath(`/tours/${tour.category}/${tour.slug}/`, locale)}
-          categoryHref={localizePath(`/tours/${tour.category}/`, locale)}
-          title={tour.title[locale]}
-          summary={tour.summary[locale]}
-          category={categoryName(tour.category)}
-          days={tour.days}
-          maxAltitudeM={tour.maxAltitudeM}
-          priceFrom={tour.priceFrom}
-          difficulty={tour.difficulty}
-          image={tourImages[tour.slug]}
-        />
-      </li>
-    ))}
-  </ul>
+  {tours.length === 0 ? (
+    <p class="border-rule bg-sunk text-ink-muted measure border p-6 text-sm">
+      {t(locale, 'tour.catalogueEmpty')}
+    </p>
+  ) : (
+    <section aria-labelledby="all-tours">
+      <h2 id="all-tours" class="text-2xl mb-6">
+        {t(locale, 'action.viewAll')}
+      </h2>
+      <FilterBar
+        locale={locale}
+        categories={categories.map((category) => ({
+          value: category.data.slug,
+          label: category.data.name,
+        }))}
+        targetId="tour-results"
+        resultCount={tours.length}
+        class="mb-8"
+      />
+      <ul role="list" id="tour-results" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {tours.map((tour) => (
+          <li
+            class="contents"
+            data-tour
+            data-tour-category={tour.data.category}
+            data-tour-difficulty={tour.data.difficulty}
+            data-tour-months={tour.data.seasonMonths.join(',')}
+            data-tour-price={tour.data.priceFrom}
+            data-tour-days={tour.data.durationDays}
+            data-tour-altitude={tour.data.maxElevationM}
+          >
+            <TourCard
+              locale={locale}
+              href={localizePath(`/tours/${tour.data.category}/${tour.data.slug}/`, locale)}
+              categoryHref={localizePath(`/tours/${tour.data.category}/`, locale)}
+              title={tour.data.title}
+              summary={tour.data.summary}
+              category={categoryName(tour.data.category)}
+              days={tour.data.durationDays ?? 0}
+              maxAltitudeM={tour.data.maxElevationM ?? 0}
+              priceFrom={tour.data.priceFrom ?? 0}
+              difficulty={tour.data.difficulty ?? 3}
+            />
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
 </BaseLayout>

@@ -261,6 +261,44 @@ const de: UIStrings = {
 
   // Language availability
   'lang.notAvailable': 'In dieser Sprache nicht verfügbar',
+
+  // Tour detail page
+  'tour.keyFacts': 'Eckdaten',
+  'tour.overview': 'Überblick',
+  'tour.departures': 'Termine',
+  'tour.nextDepartures': 'Nächste Termine',
+  'tour.noDepartures': 'Keine festen Termine — dieses Programm wird auf Anfrage organisiert.',
+  'tour.excluded': 'Nicht inbegriffen',
+  'tour.equipment': 'Was mitzubringen ist',
+  'tour.guides': 'Ihre Guides',
+  'tour.related': 'Ähnliche Reisen',
+  'tour.priceTiers': 'Preis pro Person nach Gruppengröße',
+  'tour.people': 'Pers.',
+  'tour.route': 'Route',
+  'tour.startEnd': 'Start / Ende',
+  'tour.vehicles': 'Fahrzeuge',
+  'tour.roadSurface': 'Straße',
+  'tour.driving': 'Fahrzeit',
+  'tour.hiking': 'Zu Fuß',
+  'tour.meals': 'Mahlzeiten',
+  'tour.draftNotice': 'Dieses Programm ist noch nicht buchbar. Die Preise werden bestätigt.',
+  'tour.catalogueEmpty':
+    'Unser Katalog wird gerade aktualisiert. Wählen Sie unten eine Kategorie oder schreiben Sie uns.',
+  'status.open': 'Plätze frei',
+  'status.limited': 'Wenige Plätze',
+  'status.full': 'Ausgebucht',
+  'meals.breakfast': 'Frühstück',
+  'meals.lunch': 'Mittagessen',
+  'meals.dinner': 'Abendessen',
+  'stay.hotel': 'Hotel',
+  'stay.guesthouse': 'Gästehaus',
+  'stay.yurt': 'Jurte',
+  'stay.tent': 'Zelt',
+  'stay.mountain-hut': 'Berghütte',
+  'surface.asphalt': 'Asphalt',
+  'surface.gravel': 'Schotter',
+  'surface.dirt-track': 'Feldweg',
+  'surface.4wd-track': '4WD-Piste',
 };
 
 export default de;

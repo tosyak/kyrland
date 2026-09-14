@@ -1,0 +1,110 @@
+---
+import StatPair from './StatPair.astro';
+import DifficultyMeter from './DifficultyMeter.astro';
+import SeasonBar from './SeasonBar.astro';
+import Price from './Price.astro';
+import { t, localeTags, type Locale } from '../i18n';
+import type { TourEntry } from '../lib/content';
+
+/**
+ * The key-facts strip. This is the page's contract with the reader: everything
+ * in it is visible without scrolling and nothing in it requires a click.
+ *
+ * Figures are mono and tabular so the row aligns, and each fact is omitted
+ * rather than shown blank when the source does not state it — an empty "Max
+ * elevation" cell reads as a broken page, whereas its absence reads as a tour
+ * that happens not to climb.
+ */
+export interface Props {
+  tour: TourEntry;
+  locale: Locale;
+  class?: string;
+}
+
+const { tour, locale, class: className } = Astro.props;
+const d = tour.data;
+const nf = new Intl.NumberFormat(localeTags[locale]);
+
+const duration = d.durationDays ? `${nf.format(d.durationDays)}` : undefined;
+const groupSize =
+  d.groupSizeMin && d.groupSizeMax ? `${d.groupSizeMin}–${d.groupSizeMax}` : undefined;
+const startEnd =
+  d.startCity && d.endCity
+    ? d.startCity === d.endCity
+      ? d.startCity
+      : `${d.startCity} → ${d.endCity}`
+    : (d.startCity ?? d.endCity);
+---
+
+<section
+  aria-label={t(locale, 'tour.keyFacts')}
+  class:list={['border-rule bg-sunk border-y', className]}
+>
+  <dl class="grid grid-cols-2 gap-x-6 gap-y-4 px-4 py-4 sm:grid-cols-3 lg:grid-cols-4">
+    {duration && (
+      <StatPair
+        label={t(locale, 'stat.duration')}
+        value={duration}
+        unit={t(locale, 'units.days')}
+        icon="clock"
+        size="sm"
+      />
+    )}
+
+    {d.priceFrom !== undefined && (
+      <div class="flex flex-col gap-1">
+        <dt class="caps text-ink-faint">{t(locale, 'price.from')}</dt>
+        <dd class="m-0">
+          <Price
+            amount={d.priceFrom}
+            locale={locale}
+            currency={d.currency}
+            from={false}
+            perPerson
+            size="sm"
+          />
+        </dd>
+      </div>
+    )}
+
+    {d.maxElevationM !== undefined && (
+      <StatPair
+        label={t(locale, 'stat.maxAltitude')}
+        value={nf.format(d.maxElevationM)}
+        unit={t(locale, 'units.m')}
+        icon="peak"
+        tone="accent"
+        size="sm"
+      />
+    )}
+
+    {d.difficulty !== undefined && (
+      <div class="flex flex-col gap-1">
+        <dt class="caps text-ink-faint">{t(locale, 'difficulty.label')}</dt>
+        <dd class="m-0">
+          <DifficultyMeter level={d.difficulty} locale={locale} size="sm" />
+        </dd>
+      </div>
+    )}
+
+    {groupSize && (
+      <StatPair
+        label={t(locale, 'stat.groupSize')}
+        value={groupSize}
+        unit={t(locale, 'tour.people')}
+        icon="route"
+        size="sm"
+      />
+    )}
+
+    {startEnd && (
+      <StatPair label={t(locale, 'tour.startEnd')} value={startEnd} icon="pin" size="sm" />
+    )}
+
+    {d.seasonMonths.length > 0 && (
+      <div class="col-span-2 sm:col-span-3 lg:col-span-2">
+        <SeasonBar months={d.seasonMonths} locale={locale} />
+      </div>
+    )}
+  </dl>
+</section>

@@ -10,15 +10,9 @@ import TrustStrip from '../../components/TrustStrip.astro';
 import ShyrdakRule from '../../components/ShyrdakRule.astro';
 import { t, localeTags } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
-import {
-  destinations,
-  guides,
-  posts,
-  tours,
-  toursInDestination,
-  tourCategories,
-} from '../../data/catalog';
-import { tourImages, destinationImages, postImages, pass } from '../../data/images';
+import { getCategories, getTours } from '../../lib/content';
+import { destinations, guides, posts, toursInDestination } from '../../data/catalog';
+import { destinationImages, postImages, pass } from '../../data/images';
 
 export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
@@ -26,11 +20,16 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 const { locale } = Astro.props;
 const nf = new Intl.NumberFormat(localeTags[locale]);
 
-const featuredTours = tours.slice(0, 3);
+/* Tours come from the content collections now. Drafts are excluded, so while
+   pricing is being confirmed this returns nothing and the section falls back to
+   the categories, which are real published content. */
+const featuredTours = (await getTours(locale)).slice(0, 3);
+const allCategories = await getCategories(locale);
+const featuredCategories = allCategories.slice(0, 3);
 const featuredDestinations = destinations.slice(0, 3);
 const latestPosts = posts.slice(0, 3);
 const categoryName = (slug: string) =>
-  tourCategories.find((entry) => entry.slug === slug)?.name[locale] ?? slug;
+  allCategories.find((entry) => entry.data.slug === slug)?.data.name ?? slug;
 
 const trust = [
   {
@@ -93,26 +92,47 @@ const trust = [
   <TrustStrip locale={locale} label={t(locale, 'trust.label')} items={trust} />
 
   <section class="mx-auto max-w-6xl px-4 py-12">
-    <h2 class="text-2xl mb-6">{t(locale, 'home.featuredTours')}</h2>
-    <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      {featuredTours.map((tour) => (
-        <li class="contents">
-          <TourCard
-            locale={locale}
-            href={localizePath(`/tours/${tour.category}/${tour.slug}/`, locale)}
-            categoryHref={localizePath(`/tours/${tour.category}/`, locale)}
-            title={tour.title[locale]}
-            summary={tour.summary[locale]}
-            category={categoryName(tour.category)}
-            days={tour.days}
-            maxAltitudeM={tour.maxAltitudeM}
-            priceFrom={tour.priceFrom}
-            difficulty={tour.difficulty}
-            image={tourImages[tour.slug]}
-          />
-        </li>
-      ))}
-    </ul>
+    <h2 class="text-2xl mb-6">
+      {featuredTours.length > 0
+        ? t(locale, 'home.featuredTours')
+        : t(locale, 'tours.categories')}
+    </h2>
+    {featuredTours.length > 0 ? (
+      <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {featuredTours.map((tour) => (
+          <li class="contents">
+            <TourCard
+              locale={locale}
+              href={localizePath(`/tours/${tour.data.category}/${tour.data.slug}/`, locale)}
+              categoryHref={localizePath(`/tours/${tour.data.category}/`, locale)}
+              title={tour.data.title}
+              summary={tour.data.summary}
+              category={categoryName(tour.data.category)}
+              days={tour.data.durationDays ?? 0}
+              maxAltitudeM={tour.data.maxElevationM ?? 0}
+              priceFrom={tour.data.priceFrom ?? 0}
+              difficulty={tour.data.difficulty ?? 3}
+            />
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {featuredCategories.map((category) => (
+          <li class="group border-rule bg-surface horn hover:border-rule-strong hover:shadow-raised focus-within:border-rule-strong relative border p-5 transition-[box-shadow,border-color]">
+            <h3 class="text-lg">
+              <a
+                href={localizePath(`/tours/${category.data.slug}/`, locale)}
+                class="hover:text-accent-text no-underline transition-colors after:absolute after:inset-0 after:content-['']"
+              >
+                {category.data.name}
+              </a>
+            </h3>
+            <p class="text-ink-muted mt-2 text-sm leading-relaxed">{category.data.intro}</p>
+          </li>
+        ))}
+      </ul>
+    )}
   </section>
 
   <ShyrdakRule variant="contour" />

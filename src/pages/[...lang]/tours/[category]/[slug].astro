@@ -1,184 +1,383 @@
 ---
 import type { InferGetStaticPropsType } from 'astro';
-import BaseLayout from '../../../../layouts/BaseLayout.astro';
-import PageHeader from '../../../../components/PageHeader.astro';
-import Picture from '../../../../components/Picture.astro';
-import Price from '../../../../components/Price.astro';
-import Button from '../../../../components/Button.astro';
-import StatPair from '../../../../components/StatPair.astro';
-import DifficultyMeter from '../../../../components/DifficultyMeter.astro';
-import SeasonBar from '../../../../components/SeasonBar.astro';
-import ElevationProfile from '../../../../components/ElevationProfile.astro';
-import ItineraryDay from '../../../../components/ItineraryDay.astro';
-import GuideBadge from '../../../../components/GuideBadge.astro';
-import ShyrdakRule from '../../../../components/ShyrdakRule.astro';
-import { locales, t, localeTags } from '../../../../i18n';
-import { langParam, localizePath } from '../../../../i18n/routing';
-import { destinations, guides, tourCategories, tours } from '../../../../data/catalog';
-import { tourImages, guidePortraits } from '../../../../data/images';
+import { render } from 'astro:content';
 
-export function getStaticPaths() {
-  return locales.flatMap((locale) =>
-    tours.map((tour) => ({
-      params: { lang: langParam(locale), category: tour.category, slug: tour.slug },
-      props: {
-        locale,
-        tour,
-        category: tourCategories.find((entry) => entry.slug === tour.category),
-        destination: destinations.find((entry) => entry.slug === tour.destination),
-      },
-    })),
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../../../components/Breadcrumb.astro';
+import Picture from '../../../../components/Picture.astro';
+import TourFacts from '../../../../components/TourFacts.astro';
+import TourEnquiryCard from '../../../../components/TourEnquiryCard.astro';
+import TourStickyBar from '../../../../components/TourStickyBar.astro';
+import ItineraryAccordion from '../../../../components/ItineraryAccordion.astro';
+import DepartureTable from '../../../../components/DepartureTable.astro';
+import ElevationProfile from '../../../../components/ElevationProfile.astro';
+import GuideBadge from '../../../../components/GuideBadge.astro';
+import Accordion from '../../../../components/Accordion.astro';
+import AccordionItem from '../../../../components/AccordionItem.astro';
+import TourCard from '../../../../components/TourCard.astro';
+import Icon from '../../../../components/Icon.astro';
+import ShyrdakRule from '../../../../components/ShyrdakRule.astro';
+import Badge from '../../../../components/Badge.astro';
+
+import { t, localeTags } from '../../../../i18n';
+import { langParam, localizePath } from '../../../../i18n/routing';
+import {
+  getAllTours,
+  getAvailableLocales,
+  getCategory,
+  getGuide,
+  getRelatedTours,
+  getReviews,
+} from '../../../../lib/content';
+import { elevationDays, heroAlt, heroImage } from '../../../../lib/tour';
+import { guidePortraits } from '../../../../data/images';
+
+/**
+ * Tour detail page.
+ *
+ * Paths come from `getAllTours`, drafts included: an unpriced tour still needs
+ * a URL so it can be checked before it goes on sale. Listings exclude drafts;
+ * this page does not.
+ *
+ * Locales are taken from the content rather than assumed. Tours exist in
+ * English and Russian only, so German and French pages are simply not built,
+ * and `availableLocales` keeps them out of the hreflang cluster and shows them
+ * struck through in the language switcher instead of linking to a 404.
+ */
+export async function getStaticPaths() {
+  const entries = await Promise.all(
+    (['en', 'ru'] as const).map(async (locale) => {
+      const tours = await getAllTours(locale);
+      return Promise.all(
+        tours.map(async (tour) => ({
+          params: {
+            lang: langParam(locale),
+            category: tour.data.category,
+            slug: tour.data.slug,
+          },
+          props: {
+            locale,
+            tour,
+            available: await getAvailableLocales('tours', tour.data.slug),
+          },
+        })),
+      );
+    }),
   );
+  return entries.flat();
 }
 
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
-const { locale, tour, category, destination } = Astro.props;
+const { locale, tour, available } = Astro.props;
+const d = tour.data;
 const nf = new Intl.NumberFormat(localeTags[locale]);
 
-const totalKm = tour.itinerary.reduce((sum, day) => sum + day.km, 0);
-const totalAscent = tour.itinerary.reduce(
-  (sum, day) => sum + Math.max(0, day.endM - day.startM),
-  0,
+const category = await getCategory(d.category, locale);
+const { Content } = await render(tour);
+
+const profile = elevationDays(d.itinerary);
+const image = heroImage(tour, category);
+const alt = heroAlt(tour);
+
+const guides = (await Promise.all(d.guides.map((slug) => getGuide(slug)))).filter(
+  (guide): guide is NonNullable<typeof guide> => guide !== undefined,
 );
-const lead = guides[0];
+const reviews = await getReviews(d.slug);
+const related = await getRelatedTours(tour, locale, { limit: 3, includeDrafts: d.draft });
+
+const reviewDate = new Intl.DateTimeFormat(localeTags[locale], { dateStyle: 'medium' });
+const regionNames = new Intl.DisplayNames([localeTags[locale]], { type: 'region' });
 ---
 
 <BaseLayout
   locale={locale}
-  title={tour.title[locale]}
-  description={tour.summary[locale]}
-  ogImage={tourImages[tour.slug]}
+  availableLocales={available}
+  title={d.seo.title}
+  description={d.seo.description}
+  ogImage={image}
+  noindex={d.draft}
+  bare
 >
-  <PageHeader
-    locale={locale}
-    eyebrow={category?.name[locale]}
-    heading={tour.title[locale]}
-    lead={tour.summary[locale]}
-    breadcrumb={[
-      { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
-      { label: t(locale, 'nav.tours'), href: localizePath('/tours/', locale) },
-      ...(category
-        ? [
-            {
-              label: category.name[locale],
-              href: localizePath(`/tours/${category.slug}/`, locale),
-            },
-          ]
-        : []),
-      { label: tour.title[locale] },
-    ]}
-  />
+  {/* 1 — Breadcrumb, title, tagline */}
+  <div class="mx-auto max-w-6xl px-4 pt-6 pb-5">
+    <Breadcrumb
+      locale={locale}
+      items={[
+        { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
+        { label: t(locale, 'nav.tours'), href: localizePath('/tours/', locale) },
+        ...(category
+          ? [
+              {
+                label: category.data.name,
+                href: localizePath(`/tours/${d.category}/`, locale),
+              },
+            ]
+          : []),
+        { label: d.title },
+      ]}
+      class="mb-4"
+    />
 
-  <div class="grid gap-8 lg:grid-cols-[1.6fr_1fr] lg:items-start">
-    <div class="min-w-0">
+    <h1 class="text-4xl">{d.title}</h1>
+    {d.tagline && <p class="text-ink-muted measure mt-2 text-lg">{d.tagline}</p>}
+    {d.draft && (
+      <Badge tone="neutral" class="mt-3">
+        {t(locale, 'tour.draftNotice')}
+      </Badge>
+    )}
+  </div>
+
+  {/* 2 — Key facts. Above the hero deliberately, so it is on screen without scrolling. */}
+  <TourFacts tour={tour} locale={locale} />
+
+  {/* 3 — Hero, sized to its own aspect ratio rather than the viewport. */}
+  {image && (
+    <div class="mx-auto max-w-6xl px-4 pt-8">
       <Picture
-        src={tourImages[tour.slug]!}
-        alt={tour.title[locale]}
-        widths={[560, 860, 1160]}
-        sizes="(min-width: 64rem) 44rem, 92vw"
-        class="horn border-rule w-full border object-cover"
+        src={image}
+        alt={alt}
+        priority
+        widths={[640, 960, 1280, 1600]}
+        sizes="(min-width: 64rem) 64rem, 100vw"
+        class="horn border-rule aspect-[16/9] w-full border object-cover"
         pictureClass="block"
       />
+    </div>
+  )}
 
-      <ElevationProfile days={tour.itinerary} locale={locale} class="mt-8" />
+  {/* 4 — Two columns above 1024px; the card is sticky by CSS alone. */}
+  <div class="mx-auto grid max-w-6xl gap-10 px-4 py-10 pb-28 lg:grid-cols-[minmax(0,1fr)_21rem] lg:items-start lg:pb-10">
+    <div class="min-w-0">
+      {/* 5 — Overview */}
+      <section aria-labelledby="overview">
+        <h2 id="overview" class="text-2xl">
+          {t(locale, 'tour.overview')}
+        </h2>
+        <div class="prose-body text-ink-muted measure mt-4 space-y-4 leading-relaxed">
+          <p class="text-ink text-lg">{d.summary}</p>
+          <Content />
+        </div>
 
-      <ShyrdakRule variant="horn" class="my-12" />
+        {d.routeNote && (
+          <p class="border-rule text-ink-faint mt-6 border-l-2 pl-4 font-mono text-xs leading-relaxed">
+            <span class="caps block">{t(locale, 'tour.route')}</span>
+            {d.routeNote}
+          </p>
+        )}
 
-      <section>
-        <h2 class="text-2xl mb-6">{t(locale, 'itinerary.label')}</h2>
-        <ol role="list" class="m-0 list-none p-0">
-          {tour.itinerary.map((day, index) => (
-            <ItineraryDay
-              locale={locale}
-              day={day.day}
-              title={day.label}
-              altitudeM={day.endM}
-              distanceKm={day.km}
-              ascentM={Math.max(0, day.endM - day.startM)}
-              last={index === tour.itinerary.length - 1}
-            />
-          ))}
-        </ol>
+        {d.vehicles.length > 0 && (
+          <div class="mt-6">
+            <p class="caps text-ink-faint mb-2">{t(locale, 'tour.vehicles')}</p>
+            <ul role="list" class="text-ink-muted space-y-1 text-sm">
+              {d.vehicles.map((vehicle) => (
+                <li class="flex items-baseline gap-2">
+                  <Icon name="route" size={14} class="translate-y-0.5" />
+                  {vehicle}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {d.difficultyNote && (
+          <p class="text-ink-muted measure mt-6 text-sm leading-relaxed">{d.difficultyNote}</p>
+        )}
+        {d.seasonNote && (
+          <p class="text-ink-muted measure mt-3 text-sm leading-relaxed">{d.seasonNote}</p>
+        )}
       </section>
+
+      <ShyrdakRule variant="contour" class="my-10" />
+
+      {/* 6 — Elevation profile, then the day-by-day accordion */}
+      {d.itinerary.length > 0 && (
+        <section aria-labelledby="itinerary">
+          <h2 id="itinerary" class="text-2xl">
+            {t(locale, 'itinerary.label')}
+          </h2>
+          {profile && <ElevationProfile days={profile} locale={locale} class="mt-6" />}
+          <ItineraryAccordion tour={tour} locale={locale} class="mt-6" />
+        </section>
+      )}
+
+      {/* 7 — Departures */}
+      <section aria-labelledby="departures" class="mt-12">
+        <h2 id="departures" class="text-2xl mb-4">
+          {t(locale, 'tour.departures')}
+        </h2>
+        <DepartureTable tour={tour} locale={locale} />
+      </section>
+
+      {/* 8 — Included and not included, side by side and never merged */}
+      {(d.included.length > 0 || d.excluded.length > 0) && (
+        <section aria-labelledby="whats-included" class="mt-12">
+          <h2 id="whats-included" class="text-2xl mb-4">
+            {t(locale, 'tours.included')}
+          </h2>
+          <div class="grid gap-8 sm:grid-cols-2">
+            <div>
+              <p class="caps text-success mb-3">{t(locale, 'tours.included')}</p>
+              <ul role="list" class="space-y-2 text-sm">
+                {d.included.map((item) => (
+                  <li class="flex items-baseline gap-2">
+                    <Icon
+                      name="check"
+                      size={15}
+                      class="text-success shrink-0 translate-y-0.5"
+                    />
+                    <span class="text-ink-muted">{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <p class="caps text-ink-faint mb-3">{t(locale, 'tour.excluded')}</p>
+              <ul role="list" class="space-y-2 text-sm">
+                {d.excluded.map((item) => (
+                  <li class="flex items-baseline gap-2">
+                    <Icon
+                      name="close"
+                      size={15}
+                      class="text-ink-faint shrink-0 translate-y-0.5"
+                    />
+                    <span class="text-ink-muted">{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* 9 — Equipment, collapsible */}
+      {d.equipment.length > 0 && (
+        <section aria-labelledby="equipment" class="mt-12">
+          <h2 id="equipment" class="text-2xl mb-4">
+            {t(locale, 'tour.equipment')}
+          </h2>
+          <Accordion>
+            <AccordionItem
+              summary={`${t(locale, 'tour.equipment')} (${nf.format(d.equipment.length)})`}
+            >
+              <ul role="list" class="grid gap-x-8 gap-y-2 sm:grid-cols-2">
+                {d.equipment.map((item) => (
+                  <li class="flex items-baseline gap-2">
+                    <Icon
+                      name="check"
+                      size={14}
+                      class="text-ink-faint shrink-0 translate-y-0.5"
+                    />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </AccordionItem>
+          </Accordion>
+        </section>
+      )}
+
+      {/* 10 — Guides */}
+      {guides.length > 0 && (
+        <section aria-labelledby="guides" class="mt-12">
+          <h2 id="guides" class="text-2xl mb-4">
+            {t(locale, 'tour.guides')}
+          </h2>
+          <ul role="list" class="grid gap-4 sm:grid-cols-2">
+            {guides.map((guide) => (
+              <li class="contents">
+                <GuideBadge
+                  locale={locale}
+                  name={guide.data.name}
+                  role={guide.data.role}
+                  since={guide.data.yearsActive.from}
+                  languages={guide.data.languages}
+                  certifications={guide.data.certifications}
+                  portrait={guidePortraits[guide.data.slug]}
+                />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {/* 11 — Tour-specific FAQ */}
+      {d.faq.length > 0 && (
+        <section aria-labelledby="faq" class="mt-12">
+          <h2 id="faq" class="text-2xl mb-4">
+            {t(locale, 'faq.heading')}
+          </h2>
+          <Accordion class="measure">
+            {d.faq.map((entry, index) => (
+              <AccordionItem summary={entry.question} open={index === 0}>
+                {entry.answer}
+              </AccordionItem>
+            ))}
+          </Accordion>
+        </section>
+      )}
+
+      {/* 12 — Reviews for this tour only */}
+      {reviews.length > 0 && (
+        <section aria-labelledby="reviews" class="mt-12">
+          <h2 id="reviews" class="text-2xl mb-4">
+            {t(locale, 'reviews.heading')}
+          </h2>
+          <ul role="list" class="grid gap-4 sm:grid-cols-2">
+            {reviews.map((review) => (
+              <li class="border-rule bg-surface horn border p-4">
+                <figure class="m-0">
+                  <blockquote
+                    lang={localeTags[review.data.language]}
+                    class="text-ink text-sm leading-relaxed"
+                  >
+                    {review.data.text}
+                  </blockquote>
+                  <figcaption class="text-ink-faint mt-3 font-mono text-xs">
+                    {review.data.author} ·{' '}
+                    {regionNames.of(review.data.country) ?? review.data.country} ·{' '}
+                    <span aria-label={`${review.data.rating} / 5`}>{review.data.rating}/5</span>{' '}
+                    · {reviewDate.format(review.data.date)}
+                  </figcaption>
+                </figure>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {/* 13 — Related: shared destinations rank above shared category */}
+      {related.length > 0 && (
+        <section aria-labelledby="related" class="mt-12">
+          <h2 id="related" class="text-2xl mb-4">
+            {t(locale, 'tour.related')}
+          </h2>
+          <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {related.map((other) => (
+              <li class="contents">
+                <TourCard
+                  locale={locale}
+                  href={localizePath(
+                    `/tours/${other.data.category}/${other.data.slug}/`,
+                    locale,
+                  )}
+                  title={other.data.title}
+                  summary={other.data.summary}
+                  category={category?.data.name ?? other.data.category}
+                  days={other.data.durationDays ?? 0}
+                  maxAltitudeM={other.data.maxElevationM ?? 0}
+                  priceFrom={other.data.priceFrom ?? 0}
+                  difficulty={other.data.difficulty ?? 3}
+                />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </div>
 
-    {/* Booking rail */}
-    <aside class="border-rule bg-surface horn border p-6 lg:sticky lg:top-32">
-      <Price amount={tour.priceFrom} locale={locale} size="lg" perPerson />
-
-      <dl class="border-rule mt-6 grid grid-cols-2 gap-6 border-t pt-6">
-        <StatPair
-          label={t(locale, 'stat.duration')}
-          value={nf.format(tour.days)}
-          unit={t(locale, 'units.days')}
-          icon="clock"
-        />
-        <StatPair
-          label={t(locale, 'stat.maxAltitude')}
-          value={nf.format(tour.maxAltitudeM)}
-          unit={t(locale, 'units.m')}
-          icon="peak"
-          tone="accent"
-        />
-        <StatPair
-          label={t(locale, 'stat.distance')}
-          value={nf.format(Math.round(totalKm))}
-          unit={t(locale, 'units.km')}
-          icon="route"
-        />
-        <StatPair
-          label={t(locale, 'stat.ascent')}
-          value={`+${nf.format(totalAscent)}`}
-          unit={t(locale, 'units.m')}
-        />
-      </dl>
-
-      <div class="border-rule mt-6 border-t pt-6">
-        <p class="caps text-ink-faint mb-2">{t(locale, 'difficulty.label')}</p>
-        <DifficultyMeter level={tour.difficulty} locale={locale} />
-      </div>
-
-      <SeasonBar months={tour.months} locale={locale} class="mt-6" />
-
-      <Button
-        variant="primary"
-        href={localizePath('/contact/', locale)}
-        iconEnd="arrow-right"
-        block
-        class="mt-6"
-      >
-        {t(locale, 'action.enquire')}
-      </Button>
-
-      {destination && (
-        <p class="border-rule mt-6 border-t pt-6 text-sm">
-          <span class="caps text-ink-faint block">{t(locale, 'destinations.heading')}</span>
-          <a
-            href={localizePath(`/destinations/${destination.slug}/`, locale)}
-            class="text-ink hover:text-accent-text underline decoration-from-font underline-offset-2 transition-colors"
-          >
-            {destination.name[locale]}
-          </a>
-          <span class="text-ink-faint mt-1 block font-mono text-xs">
-            {destination.coordinates}
-          </span>
-        </p>
-      )}
-
-      {lead && (
-        <div class="border-rule mt-6 border-t pt-6">
-          <p class="caps text-ink-faint mb-2">{t(locale, 'guide.label')}</p>
-          <GuideBadge
-            locale={locale}
-            name={lead.name}
-            role={lead.role[locale]}
-            since={lead.since}
-            portrait={guidePortraits[lead.slug]}
-            compact
-          />
-        </div>
-      )}
-    </aside>
+    <TourEnquiryCard tour={tour} locale={locale} class="lg:sticky lg:top-28" />
   </div>
+
+  <TourStickyBar tour={tour} locale={locale} />
 </BaseLayout>

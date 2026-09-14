@@ -267,6 +267,44 @@ const en = {
 
   // Language availability
   'lang.notAvailable': 'Not available in this language',
+
+  // Tour detail page
+  'tour.keyFacts': 'Key facts',
+  'tour.overview': 'Overview',
+  'tour.departures': 'Departure dates',
+  'tour.nextDepartures': 'Next departures',
+  'tour.noDepartures': 'No scheduled dates — this programme is arranged on request.',
+  'tour.excluded': 'Not included',
+  'tour.equipment': 'What to bring',
+  'tour.guides': 'Your guides',
+  'tour.related': 'Related tours',
+  'tour.priceTiers': 'Price per person by group size',
+  'tour.people': 'people',
+  'tour.route': 'Route',
+  'tour.startEnd': 'Start / end',
+  'tour.vehicles': 'Vehicles',
+  'tour.roadSurface': 'Road',
+  'tour.driving': 'Driving',
+  'tour.hiking': 'On foot',
+  'tour.meals': 'Meals',
+  'tour.draftNotice': 'This programme is not yet on sale. Pricing is being confirmed.',
+  'tour.catalogueEmpty':
+    'Our catalogue is being updated. Browse by category below, or write to us and we will send the current programmes.',
+  'status.open': 'Places available',
+  'status.limited': 'Few places left',
+  'status.full': 'Sold out',
+  'meals.breakfast': 'breakfast',
+  'meals.lunch': 'lunch',
+  'meals.dinner': 'dinner',
+  'stay.hotel': 'Hotel',
+  'stay.guesthouse': 'Guesthouse',
+  'stay.yurt': 'Yurt',
+  'stay.tent': 'Tent',
+  'stay.mountain-hut': 'Mountain hut',
+  'surface.asphalt': 'Asphalt',
+  'surface.gravel': 'Gravel',
+  'surface.dirt-track': 'Dirt track',
+  'surface.4wd-track': '4WD track',
 } as const;
 
 export default en;

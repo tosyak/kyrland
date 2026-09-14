@@ -20,6 +20,12 @@ export interface Props {
   noindex?: boolean;
   /** Locale of the current page. Falls back to Astro's inferred locale. */
   locale?: Locale;
+  /**
+   * Locales this page actually exists in. Content-driven pages should pass
+   * `getAvailableLocales(collection, slug)`; static pages can omit it and get
+   * all four, which is correct because they are generated for every locale.
+   */
+  availableLocales?: readonly Locale[];
 }
 
 const {
@@ -29,6 +35,7 @@ const {
   ogImage,
   noindex = false,
   locale: localeProp,
+  availableLocales,
 } = Astro.props;
 
 const locale = localeProp ?? toLocale(Astro.currentLocale);
@@ -45,7 +52,7 @@ const canonicalUrl = canonical
  * x-default. Astro's i18n `fallbackType: 'redirect'` keeps these honest even
  * for routes a locale has not been built for.
  */
-const alternates = getAlternates(Astro.url.pathname, site);
+const alternates = getAlternates(Astro.url.pathname, site, availableLocales);
 
 const siteName = t(locale, 'site.name');
 const fullTitle = title === siteName ? title : `${title} · ${siteName}`;

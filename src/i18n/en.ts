@@ -264,6 +264,9 @@ const en = {
   'trust.years': 'Years guiding',
   'trust.guides': 'Family guides',
   'trust.highest': 'Highest pass',
+
+  // Language availability
+  'lang.notAvailable': 'Not available in this language',
 } as const;
 
 export default en;

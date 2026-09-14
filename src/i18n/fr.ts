@@ -260,6 +260,9 @@ const fr: UIStrings = {
   'trust.years': 'Ans de guidage',
   'trust.guides': 'Guides dans la famille',
   'trust.highest': 'Col le plus haut',
+
+  // Language availability
+  'lang.notAvailable': 'Non disponible dans cette langue',
 };
 
 export default fr;

@@ -256,6 +256,9 @@ const ru: UIStrings = {
   'trust.years': 'Лет в горах',
   'trust.guides': 'Гидов в семье',
   'trust.highest': 'Высшая точка',
+
+  // Language availability
+  'lang.notAvailable': 'Нет перевода на этот язык',
 };
 
 export default ru;

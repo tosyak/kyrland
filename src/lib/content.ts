@@ -1,0 +1,501 @@
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { locales as uiLocales, type Locale } from '../i18n';
+import {
+  CONTENT_LOCALES,
+  type Category,
+  type ContentLocale,
+  type Region,
+} from '../content/_schemas';
+
+/**
+ * Typed access to the content collections.
+ *
+ * Everything goes through `load()`, which reads every collection once per build
+ * and runs the integrity checks below before handing anything back. Zod can only
+ * see one entry at a time, so the rules that span entries — a tour pointing at a
+ * destination that does not exist, a translation missing in one locale — have to
+ * live here. They throw, which fails the build, which is the point.
+ */
+
+export type TourEntry = CollectionEntry<'tours'>;
+export type CategoryEntry = CollectionEntry<'categories'>;
+export type DestinationEntry = CollectionEntry<'destinations'>;
+export type FilmEntry = CollectionEntry<'films'>;
+export type GuideEntry = CollectionEntry<'guides'>;
+export type ArticleEntry = CollectionEntry<'articles'>;
+export type PracticalEntry = CollectionEntry<'practical'>;
+export type ReviewEntry = CollectionEntry<'reviews'>;
+
+export type Departure = TourEntry['data']['departures'][number];
+
+/** A departure with the tour it belongs to, which is how they are always shown. */
+export interface UpcomingDeparture {
+  tour: TourEntry;
+  departure: Departure;
+}
+
+interface ContentStore {
+  tours: TourEntry[];
+  categories: CategoryEntry[];
+  destinations: DestinationEntry[];
+  films: FilmEntry[];
+  guides: GuideEntry[];
+  articles: ArticleEntry[];
+  practical: PracticalEntry[];
+  reviews: ReviewEntry[];
+}
+
+/* ------------------------------------------------------------ integrity */
+
+/**
+ * The content config duplicates the locale list rather than importing it from
+ * src/i18n, so that it stays loadable on its own. This is the guard that stops
+ * the two drifting.
+ */
+function assertLocalesInSync(): void {
+  const ui = [...uiLocales].sort().join(',');
+  const content = [...CONTENT_LOCALES].sort().join(',');
+  if (ui !== content) {
+    throw new Error(
+      `content: locale lists have drifted — src/i18n has [${ui}] but ` +
+        `src/content/_schemas.ts has [${content}]. Make them match.`,
+    );
+  }
+}
+
+function assertReferentialIntegrity(store: ContentStore): void {
+  const problems: string[] = [];
+
+  const guideSlugs = new Set(store.guides.map((guide) => guide.data.slug));
+  const tourSlugs = new Set(store.tours.map((tour) => tour.data.slug));
+  const destinationSlugs = new Set(store.destinations.map((place) => place.data.slug));
+
+  /** Slugs that exist in a specific locale, for the localised collections. */
+  const inLocale = <T extends { data: { slug: string; locale: ContentLocale } }>(
+    entries: T[],
+  ) => {
+    const map = new Map<string, Set<string>>();
+    for (const entry of entries) {
+      const set = map.get(entry.data.locale) ?? new Set<string>();
+      set.add(entry.data.slug);
+      map.set(entry.data.locale, set);
+    }
+    return map;
+  };
+
+  const destinationsByLocale = inLocale(store.destinations);
+  const categoriesByLocale = inLocale(store.categories);
+
+  for (const tour of store.tours) {
+    const where = `tours/${tour.data.locale}/${tour.data.slug}`;
+
+    if (!categoriesByLocale.get(tour.data.locale)?.has(tour.data.category)) {
+      problems.push(`${where}: category "${tour.data.category}" has no entry in this locale`);
+    }
+    for (const slug of tour.data.destinations) {
+      if (!destinationsByLocale.get(tour.data.locale)?.has(slug)) {
+        problems.push(`${where}: destination "${slug}" has no entry in this locale`);
+      }
+    }
+    for (const slug of tour.data.guides) {
+      if (!guideSlugs.has(slug)) problems.push(`${where}: guide "${slug}" does not exist`);
+    }
+    for (const image of tour.data.gallery) {
+      if (image.tourSlug && !tourSlugs.has(image.tourSlug)) {
+        problems.push(`${where}: gallery tourSlug "${image.tourSlug}" does not exist`);
+      }
+    }
+  }
+
+  for (const place of store.destinations) {
+    const where = `destinations/${place.data.locale}/${place.data.slug}`;
+    for (const slug of place.data.nearbyDestinations) {
+      if (!destinationsByLocale.get(place.data.locale)?.has(slug)) {
+        problems.push(`${where}: nearbyDestination "${slug}" has no entry in this locale`);
+      }
+    }
+  }
+
+  for (const article of store.articles) {
+    if (!guideSlugs.has(article.data.author)) {
+      problems.push(
+        `articles/${article.data.locale}/${article.data.slug}: author "${article.data.author}" is not a guide`,
+      );
+    }
+  }
+
+  for (const film of store.films) {
+    for (const slug of film.data.people) {
+      if (!guideSlugs.has(slug))
+        problems.push(`films/${film.data.slug}: person "${slug}" is not a guide`);
+    }
+    for (const slug of film.data.destinations) {
+      if (!destinationSlugs.has(slug)) {
+        problems.push(`films/${film.data.slug}: destination "${slug}" does not exist`);
+      }
+    }
+  }
+
+  for (const review of store.reviews) {
+    if (!tourSlugs.has(review.data.tourSlug)) {
+      problems.push(
+        `reviews/${review.data.slug}: tourSlug "${review.data.tourSlug}" does not exist`,
+      );
+    }
+  }
+
+  if (problems.length > 0) {
+    throw new Error(
+      `content: ${problems.length} broken reference(s).\n  ${problems.join('\n  ')}`,
+    );
+  }
+}
+
+/**
+ * Ids are built from frontmatter, so a file filed under the wrong locale folder
+ * would still load — it would just be wrong. This catches that.
+ */
+function assertFilesMatchFrontmatter(store: ContentStore): void {
+  const problems: string[] = [];
+  const localized: [string, { filePath?: string; data: { slug: string; locale: string } }[]][] =
+    [
+      ['tours', store.tours],
+      ['categories', store.categories],
+      ['destinations', store.destinations],
+      ['articles', store.articles],
+      ['practical', store.practical],
+    ];
+
+  for (const [name, entries] of localized) {
+    for (const entry of entries) {
+      const path = entry.filePath;
+      if (!path) continue;
+      const expected = `${name}/${entry.data.locale}/${entry.data.slug}.md`;
+      if (!path.endsWith(expected)) {
+        problems.push(
+          `${path} declares ${entry.data.locale}/${entry.data.slug} — expected ${expected}`,
+        );
+      }
+    }
+  }
+
+  if (problems.length > 0) {
+    throw new Error(
+      `content: ${problems.length} file(s) whose path disagrees with their frontmatter.\n  ` +
+        problems.join('\n  '),
+    );
+  }
+}
+
+/* ---------------------------------------------------------------- loader */
+
+let cached: Promise<ContentStore> | undefined;
+
+/** Reads every collection once per build, then validates across entries. */
+export function load(): Promise<ContentStore> {
+  cached ??= (async () => {
+    assertLocalesInSync();
+
+    const [tours, categories, destinations, films, guides, articles, practical, reviews] =
+      await Promise.all([
+        getCollection('tours'),
+        getCollection('categories'),
+        getCollection('destinations'),
+        getCollection('films'),
+        getCollection('guides'),
+        getCollection('articles'),
+        getCollection('practical'),
+        getCollection('reviews'),
+      ]);
+
+    const store: ContentStore = {
+      tours,
+      categories,
+      destinations,
+      films,
+      guides,
+      articles,
+      practical,
+      reviews,
+    };
+
+    assertFilesMatchFrontmatter(store);
+    assertReferentialIntegrity(store);
+    return store;
+  })();
+
+  return cached;
+}
+
+const byOrderThenTitle = <T extends { data: { order: number } }>(a: T, b: T) =>
+  a.data.order - b.data.order;
+
+/* ----------------------------------------------------- cross-locale resolve */
+
+type LocalizedCollection = 'tours' | 'categories' | 'destinations' | 'articles' | 'practical';
+
+type LocalizedEntry<C extends LocalizedCollection> = C extends 'tours'
+  ? TourEntry
+  : C extends 'categories'
+    ? CategoryEntry
+    : C extends 'destinations'
+      ? DestinationEntry
+      : C extends 'articles'
+        ? ArticleEntry
+        : PracticalEntry;
+
+/**
+ * Every translation of one thing, keyed by locale.
+ *
+ * This is the helper the whole locale story rests on. Because translations share
+ * a slug, resolving an entry across locales is a lookup rather than a mapping
+ * table someone has to maintain — which is what lets `getAvailableLocales()`
+ * feed both the hreflang cluster and the language switcher automatically. A
+ * locale that has not been translated yet simply does not appear, so we never
+ * advertise an alternate that would 404.
+ */
+export async function getTranslations<C extends LocalizedCollection>(
+  collection: C,
+  slug: string,
+): Promise<Partial<Record<Locale, LocalizedEntry<C>>>> {
+  const store = await load();
+  const entries = store[collection] as unknown as LocalizedEntry<C>[];
+  const found: Partial<Record<Locale, LocalizedEntry<C>>> = {};
+
+  for (const entry of entries) {
+    const data = entry.data as { slug: string; locale: Locale };
+    if (data.slug === slug) found[data.locale] = entry;
+  }
+  return found;
+}
+
+/** The locales an entry actually exists in, in the site's canonical order. */
+export async function getAvailableLocales(
+  collection: LocalizedCollection,
+  slug: string,
+): Promise<Locale[]> {
+  const translations = await getTranslations(collection, slug);
+  return uiLocales.filter((locale) => translations[locale] !== undefined);
+}
+
+/* ------------------------------------------------------------ collections */
+
+export async function getTours(locale: Locale): Promise<TourEntry[]> {
+  const { tours } = await load();
+  return tours.filter((tour) => tour.data.locale === locale).sort(byOrderThenTitle);
+}
+
+export async function getTour(slug: string, locale: Locale): Promise<TourEntry | undefined> {
+  const { tours } = await load();
+  return tours.find((tour) => tour.data.slug === slug && tour.data.locale === locale);
+}
+
+export async function getCategories(locale: Locale): Promise<CategoryEntry[]> {
+  const { categories } = await load();
+  return categories.filter((entry) => entry.data.locale === locale).sort(byOrderThenTitle);
+}
+
+export async function getCategory(
+  slug: Category,
+  locale: Locale,
+): Promise<CategoryEntry | undefined> {
+  const { categories } = await load();
+  return categories.find((entry) => entry.data.slug === slug && entry.data.locale === locale);
+}
+
+export async function getDestinations(locale: Locale): Promise<DestinationEntry[]> {
+  const { destinations } = await load();
+  return destinations.filter((entry) => entry.data.locale === locale).sort(byOrderThenTitle);
+}
+
+export async function getDestination(
+  slug: string,
+  locale: Locale,
+): Promise<DestinationEntry | undefined> {
+  const { destinations } = await load();
+  return destinations.find((entry) => entry.data.slug === slug && entry.data.locale === locale);
+}
+
+export async function getGuides(): Promise<GuideEntry[]> {
+  const { guides } = await load();
+  return [...guides].sort(byOrderThenTitle);
+}
+
+export async function getGuide(slug: string): Promise<GuideEntry | undefined> {
+  const { guides } = await load();
+  return guides.find((guide) => guide.data.slug === slug);
+}
+
+export async function getFilms(): Promise<FilmEntry[]> {
+  const { films } = await load();
+  return [...films].sort((a, b) => b.data.year - a.data.year);
+}
+
+export async function getArticles(locale: Locale): Promise<ArticleEntry[]> {
+  const { articles } = await load();
+  return articles
+    .filter((entry) => entry.data.locale === locale)
+    .sort((a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime());
+}
+
+export async function getPractical(locale: Locale): Promise<PracticalEntry[]> {
+  const { practical } = await load();
+  return practical.filter((entry) => entry.data.locale === locale).sort(byOrderThenTitle);
+}
+
+export async function getReviews(tourSlug?: string): Promise<ReviewEntry[]> {
+  const { reviews } = await load();
+  return reviews
+    .filter((review) => tourSlug === undefined || review.data.tourSlug === tourSlug)
+    .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+}
+
+/* --------------------------------------------------------------- queries */
+
+export async function getToursByCategory(
+  category: Category,
+  locale: Locale,
+): Promise<TourEntry[]> {
+  const tours = await getTours(locale);
+  return tours.filter((tour) => tour.data.category === category);
+}
+
+export async function getToursByDestination(
+  destinationSlug: string,
+  locale: Locale,
+): Promise<TourEntry[]> {
+  const tours = await getTours(locale);
+  return tours.filter((tour) => tour.data.destinations.includes(destinationSlug));
+}
+
+/** Tours that depart in a given month, 1 = January. */
+export async function getToursByMonth(month: number, locale: Locale): Promise<TourEntry[]> {
+  const tours = await getTours(locale);
+  return tours.filter((tour) => tour.data.seasonMonths.includes(month));
+}
+
+export async function getDestinationsByRegion(
+  region: Region,
+  locale: Locale,
+): Promise<DestinationEntry[]> {
+  const destinations = await getDestinations(locale);
+  return destinations.filter((entry) => entry.data.region === region);
+}
+
+/**
+ * Tours a reader looking at this one would plausibly want next.
+ *
+ * Ranked rather than filtered: same category counts for more than a shared
+ * destination, and a shared destination for more than nothing, so a small
+ * catalogue still returns something sensible instead of an empty rail.
+ */
+export async function getRelatedTours(
+  tour: TourEntry,
+  locale: Locale,
+  limit = 3,
+): Promise<TourEntry[]> {
+  const tours = await getTours(locale);
+  const shared = new Set(tour.data.destinations);
+
+  return tours
+    .filter((candidate) => candidate.data.slug !== tour.data.slug)
+    .map((candidate) => {
+      const overlap = candidate.data.destinations.filter((slug) => shared.has(slug)).length;
+      const score =
+        (candidate.data.category === tour.data.category ? 10 : 0) +
+        overlap * 3 +
+        (candidate.data.difficulty === tour.data.difficulty ? 1 : 0);
+      return { candidate, score };
+    })
+    .filter((entry) => entry.score > 0)
+    .sort((a, b) => b.score - a.score || a.candidate.data.order - b.candidate.data.order)
+    .slice(0, limit)
+    .map((entry) => entry.candidate);
+}
+
+/**
+ * Every departure still in the future, soonest first, paired with its tour.
+ * `full` departures are included — a sold-out date is information, and the
+ * status is rendered rather than hidden.
+ */
+export async function getUpcomingDepartures(
+  locale: Locale,
+  options: { from?: Date; limit?: number } = {},
+): Promise<UpcomingDeparture[]> {
+  const { from = new Date(), limit } = options;
+  const tours = await getTours(locale);
+
+  const upcoming = tours
+    .flatMap((tour) => tour.data.departures.map((departure) => ({ tour, departure })))
+    .filter((entry) => entry.departure.startDate >= from)
+    .sort((a, b) => a.departure.startDate.getTime() - b.departure.startDate.getTime());
+
+  return limit === undefined ? upcoming : upcoming.slice(0, limit);
+}
+
+/** Archive films shot at a given place. Films carry no locale. */
+export async function getFilmsByDestination(destinationSlug: string): Promise<FilmEntry[]> {
+  const films = await getFilms();
+  return films.filter((film) => film.data.destinations.includes(destinationSlug));
+}
+
+/* -------------------------------------------------------------- coverage */
+
+export interface CoverageRow {
+  slug: string;
+  present: Locale[];
+  missing: Locale[];
+}
+
+export interface CoverageReport {
+  counts: Record<string, number>;
+  localized: Record<LocalizedCollection, CoverageRow[]>;
+}
+
+/**
+ * Which translations exist and which do not, per localized collection.
+ *
+ * Deliberately a report rather than an error: a half-translated catalogue is a
+ * normal working state, not a broken build. The gaps it lists are exactly the
+ * locales `getAvailableLocales()` will keep out of the hreflang cluster, so
+ * this page and the rendered markup can never disagree.
+ */
+export async function getCoverageReport(): Promise<CoverageReport> {
+  const store = await load();
+
+  const build = (entries: { data: { slug: string; locale: string } }[]): CoverageRow[] => {
+    const seen = new Map<string, Set<string>>();
+    for (const entry of entries) {
+      const set = seen.get(entry.data.slug) ?? new Set<string>();
+      set.add(entry.data.locale);
+      seen.set(entry.data.slug, set);
+    }
+    return [...seen.entries()]
+      .map(([slug, present]) => ({
+        slug,
+        present: uiLocales.filter((locale) => present.has(locale)),
+        missing: uiLocales.filter((locale) => !present.has(locale)),
+      }))
+      .sort((a, b) => a.slug.localeCompare(b.slug));
+  };
+
+  return {
+    counts: {
+      tours: store.tours.length,
+      categories: store.categories.length,
+      destinations: store.destinations.length,
+      films: store.films.length,
+      guides: store.guides.length,
+      articles: store.articles.length,
+      practical: store.practical.length,
+      reviews: store.reviews.length,
+    },
+    localized: {
+      tours: build(store.tours),
+      categories: build(store.categories),
+      destinations: build(store.destinations),
+      articles: build(store.articles),
+      practical: build(store.practical),
+    },
+  };
+}

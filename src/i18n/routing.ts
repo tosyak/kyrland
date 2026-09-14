@@ -45,22 +45,35 @@ export function localizePath(path: string, locale: Locale): string {
 }
 
 /**
- * The full hreflang cluster for a route: one absolute URL per locale plus
- * `x-default`, pointing at the default locale.
+ * The hreflang cluster for a route: one absolute URL per locale the page
+ * actually exists in, plus `x-default`.
+ *
+ * `available` defaults to every locale, which is right for the static pages —
+ * they are generated from `localePaths()` and so always exist everywhere. Pages
+ * built from content collections should pass the result of
+ * `getAvailableLocales()` instead, so a tour that has not been translated yet is
+ * never advertised as an alternate that would 404.
+ *
+ * x-default points at the default locale when it exists and at the first
+ * available locale otherwise, because an x-default that 404s is worse than none.
  */
 export function getAlternates(
   pathname: string,
   site: URL | string,
+  available: readonly Locale[] = locales,
 ): { hreflang: string; href: string }[] {
   const route = stripLocale(pathname);
-  const alternates = locales.map((locale) => ({
-    hreflang: locale,
-    href: new URL(localizePath(route, locale), site).href,
-  }));
+  const present = locales.filter((locale) => available.includes(locale));
+  if (present.length === 0) return [];
+
+  const fallback = present.includes(defaultLocale) ? defaultLocale : present[0]!;
 
   return [
-    ...alternates,
-    { hreflang: 'x-default', href: new URL(localizePath(route, defaultLocale), site).href },
+    ...present.map((locale) => ({
+      hreflang: locale,
+      href: new URL(localizePath(route, locale), site).href,
+    })),
+    { hreflang: 'x-default', href: new URL(localizePath(route, fallback), site).href },
   ];
 }
 

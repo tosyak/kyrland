@@ -98,6 +98,75 @@ hard-coding them — see `src/pages/[...lang]/contact.astro`.
 descriptions) lives in `src/data/catalog.ts` as `Record<Locale, string>`, ready to
 be swapped for a content collection or CMS without touching routing.
 
+## Content collections
+
+Content lives in `src/content/`, schemas in `src/content.config.ts` with the
+shared vocabulary in `src/content/_schemas.ts`, and all typed access in
+`src/lib/content.ts`. **`docs/content-guide.md` is the editor-facing reference** —
+send that to anyone writing Markdown, not this file.
+
+Eight collections: `tours`, `categories`, `destinations`, `films`, `guides`,
+`articles`, `practical`, `reviews`.
+
+### Layout
+
+`src/content/<collection>/<locale>/<slug>.md` for anything a reader sees in their
+own language; `src/content/<collection>/<slug>.md` for `films`, `guides` and
+`reviews`, which are deliberately locale-agnostic.
+
+**Translations share a slug and sit side by side in the locale folders.** Ids are
+generated from frontmatter rather than the file path, so two files claiming the
+same locale and slug collide into a duplicate-id build error instead of one
+silently shadowing the other.
+
+### Reading content
+
+Never call `getCollection` directly. Go through `src/lib/content.ts`, which reads
+every collection once per build and runs the cross-entry checks first:
+
+```ts
+import { getToursByCategory, getAvailableLocales } from '../lib/content';
+
+const tours = await getToursByCategory('high-passes', locale);
+const available = await getAvailableLocales('tours', slug);
+```
+
+Query helpers: `getToursByCategory`, `getToursByDestination`, `getToursByMonth`,
+`getDestinationsByRegion`, `getRelatedTours`, `getUpcomingDepartures`,
+`getFilmsByDestination`, plus per-collection getters and `getCoverageReport`.
+
+### hreflang comes from the content
+
+`getTranslations(collection, slug)` resolves an entry across locales by its
+shared slug, and `getAvailableLocales()` narrows that to a list. Pass it into
+`BaseLayout`:
+
+```astro
+<BaseLayout locale={locale} availableLocales={available} ...>
+```
+
+That flows to `Head` (hreflang cluster and `og:locale:alternate`) and to
+`LanguageSwitcher`, which renders an untranslated locale struck through and
+non-clickable rather than linking to a 404. **Omit the prop on pages generated
+from `localePaths()`** — those exist in all four locales by construction, and the
+default is all four.
+
+### Two layers of validation
+
+1. **Zod, per entry** — runs on every build via content sync. Required `seo.title`
+   and `seo.description`, required `alt` _and_ `caption` on every gallery image,
+   length caps, closed enums, and cross-field refinements (itinerary length must
+   equal `durationDays`, `bestMonths` must be a subset of `seasonMonths`, every
+   itinerary `overnight` must appear in `accommodation`, and so on).
+2. **Cross-entry, in `load()`** — broken references and files whose path
+   disagrees with their frontmatter. These can only run when something calls the
+   helpers, which is why **`src/pages/content-check.astro` exists and must not be
+   deleted**: it is the page that keeps those checks part of the build. It is also
+   a genuinely useful editorial view of translation coverage.
+
+Prefer a closed enum over a free string. A typo in `category` should fail the
+build, not render an empty page.
+
 ## Head and SEO
 
 `BaseLayout` takes `title`, `description` and optionally `locale`, `canonical`,

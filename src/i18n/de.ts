@@ -258,6 +258,9 @@ const de: UIStrings = {
   'trust.years': 'Jahre als Guides',
   'trust.guides': 'Guides in der Familie',
   'trust.highest': 'Höchster Pass',
+
+  // Language availability
+  'lang.notAvailable': 'In dieser Sprache nicht verfügbar',
 };
 
 export default de;

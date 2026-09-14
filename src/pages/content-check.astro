@@ -1,0 +1,110 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Badge from '../components/Badge.astro';
+import StatPair from '../components/StatPair.astro';
+import { getCoverageReport } from '../lib/content';
+import { defaultLocale, locales } from '../i18n';
+
+/**
+ * Editorial diagnostic for the content collections. Internal, so noindex, and
+ * filtered out of the sitemap alongside /styleguide.
+ *
+ * It also has a structural job. Zod validates one entry at a time and runs on
+ * every build automatically, but the cross-entry rules — a tour pointing at a
+ * destination that does not exist, a file filed under the wrong locale — live
+ * in `load()` and only run when something calls it. This page calls it, which
+ * is what keeps those checks part of the build rather than dead code.
+ *
+ * If this page renders at all, every one of those checks passed.
+ */
+const locale = defaultLocale;
+const report = await getCoverageReport();
+
+const collections = Object.entries(report.counts);
+const localized = Object.entries(report.localized) as [
+  keyof typeof report.localized,
+  (typeof report.localized)['tours'],
+][];
+
+/** Collection keys are lowercase identifiers; these are headings. */
+const heading = (name: string) => name.charAt(0).toUpperCase() + name.slice(1);
+
+const gaps = localized.reduce(
+  (total, [, rows]) => total + rows.filter((row) => row.missing.length > 0).length,
+  0,
+);
+---
+
+<BaseLayout
+  locale={locale}
+  title="Content check"
+  description="Collection counts and translation coverage for the content collections, with every cross-entry integrity check run."
+  noindex
+>
+  <header class="mb-12">
+    <p class="caps text-accent-text mb-2">Internal reference</p>
+    <h1 class="text-4xl">Content check</h1>
+    <p class="text-ink-muted measure mt-4 text-lg">
+      Counts and translation coverage for every collection. This page runs the cross-entry
+      integrity checks — broken references, files filed under the wrong locale — so if it
+      rendered, they all passed.
+    </p>
+    <p class="mt-4">
+      <Badge tone="success">All integrity checks passed</Badge>
+      {gaps > 0 && <Badge tone="info">{`${gaps} entries not yet translated everywhere`}</Badge>}
+    </p>
+  </header>
+
+  <section class="mb-12">
+    <h2 class="text-2xl mb-6">Entries per collection</h2>
+    <dl class="border-rule grid grid-cols-2 gap-6 border-y py-6 sm:grid-cols-4">
+      {collections.map(([name, count]) => (
+        <StatPair label={name} value={String(count)} size="sm" />
+      ))}
+    </dl>
+  </section>
+
+  {localized.map(([name, rows]) => (
+    <section class="mb-12">
+      <h2 class="text-2xl mb-6">{heading(name)}</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full border-collapse text-sm">
+          <thead>
+            <tr class="border-rule border-b">
+              <th scope="col" class="caps text-ink-faint py-2 pr-6 text-left">
+                Slug
+              </th>
+              {locales.map((each) => (
+                <th scope="col" class="caps text-ink-faint py-2 pr-4 text-left">
+                  {each}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((row) => (
+              <tr class="border-rule border-b">
+                <th scope="row" class="py-2 pr-6 text-left font-mono text-xs font-normal">
+                  {row.slug}
+                </th>
+                {locales.map((each) => (
+                  <td class="py-2 pr-4">
+                    {row.present.includes(each) ? (
+                      <span class="text-success font-mono" title="translated">
+                        ●<span class="sr-only"> translated</span>
+                      </span>
+                    ) : (
+                      <span class="text-ink-faint font-mono" title="not translated">
+                        —<span class="sr-only"> not translated</span>
+                      </span>
+                    )}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  ))}
+</BaseLayout>

@@ -19,6 +19,8 @@ import { localizePath, stripLocale } from '../i18n/routing';
  */
 export interface Props {
   locale: Locale;
+  /** Locales this page exists in; forwarded to the language switcher. */
+  availableLocales?: readonly Locale[];
   /** Base coordinates shown in the top strip. */
   coordinates?: string;
   basecampAltitudeM?: number;
@@ -27,6 +29,7 @@ export interface Props {
 
 const {
   locale,
+  availableLocales,
   coordinates = '42.4907° N 78.3956° E',
   basecampAltitudeM = 1745,
   establishedYear = 1997,
@@ -99,7 +102,11 @@ const linkClass = (path: string) =>
     </nav>
 
     <div class="ms-auto flex items-center gap-2 lg:ms-0">
-      <LanguageSwitcher locale={locale} class="hidden sm:block" />
+      <LanguageSwitcher
+        locale={locale}
+        availableLocales={availableLocales}
+        class="hidden sm:block"
+      />
       <ThemeToggle locale={locale} />
 
       <button
@@ -138,7 +145,11 @@ const linkClass = (path: string) =>
           </li>
         ))}
       </ul>
-      <LanguageSwitcher locale={locale} class="mt-4 sm:hidden" />
+      <LanguageSwitcher
+        locale={locale}
+        availableLocales={availableLocales}
+        class="mt-4 sm:hidden"
+      />
     </nav>
   </div>
 </header>

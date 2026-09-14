@@ -16,10 +16,20 @@ import { localizePath, stripLocale } from '../i18n/routing';
  */
 export interface Props {
   locale: Locale;
+  /**
+   * Locales this page exists in. Content-driven pages pass
+   * `getAvailableLocales(collection, slug)`; omitting it means all four, which
+   * is correct for pages generated from `localePaths()`.
+   *
+   * A locale that is not available is rendered as text rather than as a link —
+   * the language is still shown, because hiding it would suggest the site has
+   * no Russian at all, but it is not clickable, because it would 404.
+   */
+  availableLocales?: readonly Locale[];
   class?: string;
 }
 
-const { locale, class: className } = Astro.props;
+const { locale, availableLocales, class: className } = Astro.props;
 const route = stripLocale(Astro.url.pathname);
 ---
 
@@ -27,6 +37,31 @@ const route = stripLocale(Astro.url.pathname);
   <ul role="list" class="border-rule flex items-center border">
     {locales.map((candidate) => {
       const current = candidate === locale;
+      const available = availableLocales === undefined || availableLocales.includes(candidate);
+      const name = t(candidate, `lang.${candidate}` as UIKey);
+      const base = 'border-b-2 px-2 py-1 font-mono text-xs uppercase transition-colors';
+
+      /* An untranslated locale is shown but not linked. Hiding it would imply
+         the site has no Russian at all; linking it would 404. */
+      if (!available) {
+        return (
+          <li class="contents">
+            <span
+              lang={localeTags[candidate]}
+              aria-disabled="true"
+              title={`${name} — ${t(locale, 'lang.notAvailable')}`}
+              class:list={[base, 'text-ink-faint border-b-transparent line-through opacity-50']}
+            >
+              {candidate}
+              <span class="sr-only">
+                {' '}
+                — {name}, {t(locale, 'lang.notAvailable')}
+              </span>
+            </span>
+          </li>
+        );
+      }
+
       return (
         <li class="contents">
           <a
@@ -34,16 +69,17 @@ const route = stripLocale(Astro.url.pathname);
             lang={localeTags[candidate]}
             hreflang={localeTags[candidate]}
             aria-current={current ? 'true' : undefined}
-            title={t(candidate, `lang.${candidate}` as UIKey)}
+            title={name}
             class:list={[
-              'border-b-2 px-2 py-1 font-mono text-xs uppercase no-underline transition-colors',
+              base,
+              'no-underline',
               current
                 ? 'bg-sunk text-ink border-b-accent font-semibold'
                 : 'text-ink-faint hover:bg-sunk hover:text-ink border-b-transparent',
             ]}
           >
             {candidate}
-            <span class="sr-only"> — {t(candidate, `lang.${candidate}` as UIKey)}</span>
+            <span class="sr-only"> — {name}</span>
           </a>
         </li>
       );

@@ -108,6 +108,19 @@ send that to anyone writing Markdown, not this file.
 Eight collections: `tours`, `categories`, `destinations`, `films`, `guides`,
 `articles`, `practical`, `reviews`.
 
+The tour catalogue was migrated from kyrgyzland.com — 26 tours in English and
+Russian, all `draft: true` pending pricing. `docs/content-todo.md` lists every
+empty field and why; `docs/redirects.csv` maps every old URL to its new one. The
+seven categories (`classic`, `trekking`, `horse-riding`, `cycling`,
+`ski-touring`, `mountaineering`, `day-trips`) are the live site's own taxonomy,
+not an invented one.
+
+**Drafts.** A tour without pricing must be `draft: true` — the schema fails the
+build otherwise — and `getTours()` filters drafts out of every listing while
+leaving them reachable at their own URL. Pass `includeDrafts` only in editorial
+views. Migrated numeric fields are populated only where the source states an
+unambiguous figure; ranges stay verbatim in each day's `notes`.
+
 ### Layout
 
 `src/content/<collection>/<locale>/<slug>.md` for anything a reader sees in their

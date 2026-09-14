@@ -1,0 +1,67 @@
+old_url,new_url,locale,status,note
+,/tours/trekking/trek-sary-chelek-lake/,en,,no English page existed on the old site; nothing to redirect
+/en/tours/acquaintance-kyrgyz-horse,/tours/horse-riding/acquaintance-kyrgyz-horse/,en,301,slug unchanged
+/en/tours/aksuu-traverse,/tours/trekking/aksuu-traverse/,en,301,slug unchanged
+/en/tours/ala-archa-national-park,/tours/day-trips/ala-archa-national-park/,en,301,slug unchanged
+/en/tours/ala-kul-lake-trekking-and-ascent,/tours/mountaineering/ala-kul-lake-trekking-and-ascent/,en,301,slug unchanged
+/en/tours/altyn-kungey-trail,/tours/trekking/altyn-kungey-trail/,en,301,slug unchanged
+/en/tours/arabel-syrt-valley-ascent-it-tish,/tours/mountaineering/arabel-syrt-valley-ascent-it-tish/,en,301,slug unchanged
+/en/tours/asian-patagonia,/tours/trekking/asian-patagonia/,en,301,slug unchanged
+/en/tours/classic-program,/tours/classic/classic-program/,en,301,slug unchanged
+/en/tours/cycling-tours,/tours/cycling/,en,301,category landing page — VERIFY the old path against the live site
+/en/tours/djany-korgon-trekking-and-ascent,/tours/trekking/djany-korgon-trekking-and-ascent/,en,301,slug unchanged
+/en/tours/eagle-hunting-show,/tours/day-trips/eagle-hunting-show/,en,301,slug unchanged
+/en/tours/excursion-tours,/tours/classic/,en,301,category landing page — VERIFY the old path against the live site
+/en/tours/felt-workshop,/tours/day-trips/felt-workshop/,en,301,slug unchanged
+/en/tours/five-hundred-tien-shan-miles,/tours/cycling/five-hundred-tien-shan-miles/,en,301,slug unchanged
+/en/tours/horse-riding-son-kul-lake,/tours/horse-riding/horse-riding-son-kul-lake/,en,301,slug unchanged
+/en/tours/horse-tours,/tours/horse-riding/,en,301,category landing page — VERIFY the old path against the live site
+/en/tours/issyk-kul-area-ski-tour,/tours/ski-touring/issyk-kul-area-ski-tour/,en,301,slug unchanged
+/en/tours/issyk-kul-area-ski-tour-stay-yurt-camp,/tours/ski-touring/issyk-kul-area-ski-tour-stay-yurt-camp/,en,301,slug unchanged
+/en/tours/kuilu-range-mountaineering,/tours/mountaineering/kuilu-range-mountaineering/,en,301,slug unchanged
+/en/tours/kyrgyzstan-country-tien-shan,/tours/classic/kyrgyzstan-country-tien-shan/,en,301,slug unchanged
+/en/tours/mountaineering,/tours/mountaineering/,en,301,category landing page — VERIFY the old path against the live site
+/en/tours/mountaineering-ala-archa-national-park,/tours/mountaineering/mountaineering-ala-archa-national-park/,en,301,slug unchanged
+/en/tours/one-day-ascent-zelenkovoy-peak,/tours/day-trips/one-day-ascent-zelenkovoy-peak/,en,301,slug unchanged
+/en/tours/oriental-flavor-kyrgyzstan,/tours/classic/oriental-flavor-kyrgyzstan/,en,301,slug unchanged
+/en/tours/rock-climbing-training,/tours/day-trips/rock-climbing-training/,en,301,slug unchanged
+/en/tours/ski-tour-ala-archa-and-arabel,/tours/ski-touring/ski-tour-ala-archa-and-arabel/,en,301,slug unchanged
+/en/tours/ski-tour-suusamyr-and-arslanbob,/tours/ski-touring/ski-tour-suusamyr-and-arslanbob/,en,301,slug unchanged
+/en/tours/ski-tours-and-backcountry,/tours/ski-touring/,en,301,category landing page — VERIFY the old path against the live site
+/en/tours/snowy-mountains-and-golden-sands-issyk-kul-lake,/tours/classic/snowy-mountains-and-golden-sands-issyk-kul-lake/,en,301,slug unchanged
+/en/tours/trek-son-kul-lake,/tours/trekking/trek-son-kul-lake/,en,301,slug unchanged
+/en/tours/trekking,/tours/trekking/,en,301,category landing page — VERIFY the old path against the live site
+/en/tours/weekend-tours,/tours/day-trips/,en,301,category landing page — VERIFY the old path against the live site
+/ru/tours/altyn-kyungey,/ru/tours/trekking/altyn-kungey-trail/,ru,301,slug changed to the shared English slug
+/ru/tours/aziatskaya-patagoniya,/ru/tours/trekking/asian-patagonia/,ru,301,slug changed to the shared English slug
+/ru/tours/dzhany-korgon-trek-i-voshozhdenie,/ru/tours/trekking/djany-korgon-trekking-and-ascent/,ru,301,slug changed to the shared English slug
+/ru/tours/ekskursionnye-tury,/ru/tours/classic/,ru,301,category landing page — VERIFY the old path against the live site
+/ru/tours/klassicheskiy-tur,/ru/tours/classic/classic-program/,ru,301,slug changed to the shared English slug
+/ru/tours/konnye-tury,/ru/tours/horse-riding/,ru,301,category landing page — VERIFY the old path against the live site
+/ru/tours/konnyy-trek-k-ozeru-son-kul,/ru/tours/horse-riding/horse-riding-son-kul-lake/,ru,301,slug changed to the shared English slug
+/ru/tours/kyrgyzstan-strana-tyan-shanya,/ru/tours/classic/kyrgyzstan-country-tien-shan/,ru,301,slug changed to the shared English slug
+/ru/tours/lyzhnye-tury-i-bekkantri,/ru/tours/ski-touring/,ru,301,category landing page — VERIFY the old path against the live site
+/ru/tours/master-klass-po-valyaniyu,/ru/tours/day-trips/felt-workshop/,ru,301,slug changed to the shared English slug
+/ru/tours/ozero-ala-kul-trek-i-voshozhdenie,/ru/tours/mountaineering/ala-kul-lake-trekking-and-ascent/,ru,301,slug changed to the shared English slug
+/ru/tours/prirodnyy-park-ala-archa,/ru/tours/day-trips/ala-archa-national-park/,ru,301,slug changed to the shared English slug
+/ru/tours/pyat-soten-mil-po-tyan-shanyu,/ru/tours/cycling/five-hundred-tien-shan-miles/,ru,301,slug changed to the shared English slug
+/ru/tours/shou-sokolinoy-ohoty,/ru/tours/day-trips/eagle-hunting-show/,ru,301,slug changed to the shared English slug
+/ru/tours/skalnye-zanyatiya,/ru/tours/day-trips/rock-climbing-training/,ru,301,slug changed to the shared English slug
+/ru/tours/skitur-v-ala-arche-i-doline-arabel,/ru/tours/ski-touring/ski-tour-ala-archa-and-arabel/,ru,301,slug changed to the shared English slug
+/ru/tours/skitur-v-issyk-kulskoy-oblasti,/ru/tours/ski-touring/issyk-kul-area-ski-tour/,ru,301,slug changed to the shared English slug
+/ru/tours/skitur-v-rayone-issyk-kulya-razmeshchenie-v-yurtochnyh-lageryah,/ru/tours/ski-touring/issyk-kul-area-ski-tour-stay-yurt-camp/,ru,301,slug changed to the shared English slug
+/ru/tours/skitur-v-suusamyrskoy-doline-i-arslanbobe,/ru/tours/ski-touring/ski-tour-suusamyr-and-arslanbob/,ru,301,slug changed to the shared English slug
+/ru/tours/snezhnye-gory-i-zolotye-peski-issyk-kulya,/ru/tours/classic/snowy-mountains-and-golden-sands-issyk-kul-lake/,ru,301,slug changed to the shared English slug
+/ru/tours/travers-aksuu,/ru/tours/trekking/aksuu-traverse/,ru,301,slug changed to the shared English slug
+/ru/tours/trek-k-ozeru-sary-chelek,/ru/tours/trekking/trek-sary-chelek-lake/,ru,301,slug changed to the shared English slug
+/ru/tours/trek-k-ozeru-son-kul,/ru/tours/trekking/trek-son-kul-lake/,ru,301,slug changed to the shared English slug
+/ru/tours/trekking,/ru/tours/trekking/,ru,301,category landing page — VERIFY the old path against the live site
+/ru/tours/tury-vyhodnogo-dnya,/ru/tours/day-trips/,ru,301,category landing page — VERIFY the old path against the live site
+/ru/tours/velosipednye-tury,/ru/tours/cycling/,ru,301,category landing page — VERIFY the old path against the live site
+/ru/tours/voshozhdenie-na-pik-zelenkovoy,/ru/tours/day-trips/one-day-ascent-zelenkovoy-peak/,ru,301,slug changed to the shared English slug
+/ru/tours/voshozhdeniya,/ru/tours/mountaineering/,ru,301,category landing page — VERIFY the old path against the live site
+/ru/tours/voshozhdeniya-v-doline-arabel-voshozhdenie-na-it-tish,/ru/tours/mountaineering/arabel-syrt-valley-ascent-it-tish/,ru,301,slug changed to the shared English slug
+/ru/tours/voshozhdeniya-v-prirodnom-parke-ala-archa,/ru/tours/mountaineering/mountaineering-ala-archa-national-park/,ru,301,slug changed to the shared English slug
+/ru/tours/voshozhdeniya-v-rayone-hrebta-kuylyu,/ru/tours/mountaineering/kuilu-range-mountaineering/,ru,301,slug changed to the shared English slug
+/ru/tours/vostochnyy-kolorit-kyrgyzstana,/ru/tours/classic/oriental-flavor-kyrgyzstan/,ru,301,slug changed to the shared English slug
+/ru/tours/znakomstvo-s-kirgizskoy-loshadyu,/ru/tours/horse-riding/acquaintance-kyrgyz-horse/,ru,301,slug changed to the shared English slug

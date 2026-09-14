@@ -280,11 +280,36 @@ export async function getAvailableLocales(
 
 /* ------------------------------------------------------------ collections */
 
-export async function getTours(locale: Locale): Promise<TourEntry[]> {
+/**
+ * Tours for a locale, **drafts excluded by default**.
+ *
+ * A draft is a tour without pricing. The schema refuses to let one be marked
+ * published, and this is the other half of that guarantee: nothing that reaches
+ * a listing, a related-tours rail or a departure board can be unpriced. Pass
+ * `includeDrafts` only where showing unfinished entries is the point — the
+ * editorial views at /content-check and /styleguide.
+ */
+export async function getTours(
+  locale: Locale,
+  options: { includeDrafts?: boolean } = {},
+): Promise<TourEntry[]> {
   const { tours } = await load();
-  return tours.filter((tour) => tour.data.locale === locale).sort(byOrderThenTitle);
+  return tours
+    .filter((tour) => tour.data.locale === locale)
+    .filter((tour) => options.includeDrafts === true || tour.data.draft !== true)
+    .sort(byOrderThenTitle);
 }
 
+/** Every tour including drafts — for editorial views only. */
+export async function getAllTours(locale: Locale): Promise<TourEntry[]> {
+  return getTours(locale, { includeDrafts: true });
+}
+
+/**
+ * One tour by slug. Returns drafts too — a draft still needs to be viewable at
+ * its own URL so it can be checked before pricing goes in; it is listings that
+ * must exclude it.
+ */
 export async function getTour(slug: string, locale: Locale): Promise<TourEntry | undefined> {
   const { tours } = await load();
   return tours.find((tour) => tour.data.slug === slug && tour.data.locale === locale);

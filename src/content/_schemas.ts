@@ -27,15 +27,19 @@ export const localeSchema = z.enum(CONTENT_LOCALES);
 
 /* ------------------------------------------------------------ closed sets */
 
-/** The seven tour categories. A tour must belong to exactly one. */
+/**
+ * The seven tour categories, taken from the live kyrgyzland.com catalogue
+ * rather than invented — these are the groupings the business actually sells
+ * under, and the migrated tours map onto them one to one.
+ */
 export const CATEGORIES = [
-  'high-passes',
-  'lakes-and-jailoo',
-  'felt-and-craft',
-  'horseback',
+  'classic',
+  'trekking',
+  'horse-riding',
+  'cycling',
   'ski-touring',
-  'archive-journeys',
-  'family-journeys',
+  'mountaineering',
+  'day-trips',
 ] as const;
 export type Category = (typeof CATEGORIES)[number];
 
@@ -64,6 +68,9 @@ export const ACTIVITIES = [
   'hot-springs',
   'yurt-stay',
   'archive-screening',
+  'mountaineering',
+  'rock-climbing',
+  'eagle-hunting',
 ] as const;
 
 export const ACCOMMODATION = ['hotel', 'guesthouse', 'yurt', 'tent', 'mountain-hut'] as const;
@@ -109,11 +116,16 @@ export const slugSchema = z
 
 export const monthSchema = z.number().int().min(1).max(12);
 
-/** A non-empty, duplicate-free list of months. */
-export const monthListSchema = z
+/** A duplicate-free list of months, which may be empty. */
+export const monthListOrEmptySchema = z
   .array(monthSchema)
-  .min(1)
   .refine((months) => new Set(months).size === months.length, 'Months must not repeat');
+
+/** A non-empty, duplicate-free list of months. */
+export const monthListSchema = monthListOrEmptySchema.refine(
+  (months) => months.length > 0,
+  'At least one month is required',
+);
 
 export const yearSchema = z.number().int().min(1990).max(2100);
 

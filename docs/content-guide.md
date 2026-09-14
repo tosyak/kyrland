@@ -120,8 +120,12 @@ the matching translation.
 
 ## `tours`
 
-The fullest schema. `src/content/tours/en/ala-kul-traverse.md` is the reference
-file — it uses every field, and it exists in all four languages.
+The fullest schema. `src/content/tours/en/aksuu-traverse.md` is the reference
+file — a real migrated tour with a full day-by-day programme in English and
+Russian.
+
+**All 26 tours are currently `draft: true`** because they have no pricing yet.
+See `docs/content-todo.md` for exactly which fields are empty and why.
 
 ### Identity
 
@@ -134,8 +138,8 @@ file — it uses every field, and it exists in all four languages.
 | `category` | one of the seven, below                      |
 | `summary`  | **max 200** — see below                      |
 
-The seven categories: `high-passes`, `lakes-and-jailoo`, `felt-and-craft`,
-`horseback`, `ski-touring`, `archive-journeys`, `family-journeys`.
+The seven categories: `classic`, `trekking`, `horse-riding`, `cycling`,
+`ski-touring`, `mountaineering`, `day-trips`.
 
 **`summary` is lifted verbatim into listing cards and search results.** Write it
 to stand alone: no "this tour", no sentence that depends on the title above it,
@@ -144,9 +148,15 @@ title, rewrite it.
 
 ### Duration, price and group
 
+`durationDays` is optional, because the catalogue contains add-ons measured in
+minutes and expeditions whose length depends on the peak chosen. Anything that is
+not a whole number of days goes in `durationNote`, **verbatim**, rather than being
+rounded into a lie.
+
 ```yaml
 durationDays: 5
 durationNights: 4
+durationNote: 40 minutes # instead of durationDays, for short add-ons
 
 priceFrom: 690
 currency: EUR # EUR, USD or KGS
@@ -169,7 +179,12 @@ groupSizeMax: 12
 ```
 
 `maxPeople` must not be below `minPeople`, and `groupSizeMax` must not be below
-`groupSizeMin`. At least one price tier is required.
+`groupSizeMin`.
+
+**Pricing is the publish gate.** A tour with no `priceFrom` or no price tiers must
+be `draft: true`; clearing the draft flag without adding pricing fails the build
+rather than shipping a blank price. Drafts are filtered out of every listing by
+`getTours()`, but stay reachable at their own URL so they can be checked.
 
 ### Difficulty and season
 
@@ -214,8 +229,10 @@ usually _higher_, because a pass crossed in the middle of a day is not slept at.
 
 ### Itinerary
 
-One entry per day, numbered `1..n` with no gaps, and **exactly `durationDays`
-entries**. Both are build errors if wrong.
+One entry per day. Day numbers must not go backwards and must not exceed
+`durationDays`, but they **need not be consecutive** — the source catalogue has
+programmes where one block covers several days. Where a block covers a range, put
+the source's own heading in `dayLabel` and the first day of the range in `day`.
 
 ```yaml
 itinerary:

@@ -17,6 +17,7 @@ import {
   coordinatesSchema,
   gallerySchema,
   localeSchema,
+  monthListOrEmptySchema,
   monthListSchema,
   monthSchema,
   seoSchema,
@@ -57,21 +58,29 @@ const tours = defineCollection({
         slug: slugSchema,
         locale: localeSchema,
 
-        title: z.string().min(1).max(80),
-        tagline: z.string().min(1).max(120),
+        title: z.string().min(1).max(120),
+        tagline: z.string().min(1).max(160).optional(),
         category: z.enum(CATEGORIES),
 
         /**
          * Written to stand alone as a search snippet — it is lifted verbatim
-         * into listing cards and result pages, so it must make sense with no
-         * surrounding context and no trailing ellipsis.
+         * into listing cards, search results and assistant answers, so it must
+         * make sense with no surrounding context and no trailing ellipsis.
          */
-        summary: z.string().min(1).max(200),
+        summary: z.string().min(120).max(200),
 
-        durationDays: z.number().int().min(1).max(30),
-        durationNights: z.number().int().min(0).max(30),
+        /**
+         * Optional because the catalogue contains add-ons measured in minutes
+         * ("40 минут") and expedition programmes whose length depends on the
+         * peak chosen. Anything not a whole number of days goes in
+         * `durationNote`, verbatim, rather than being rounded into a lie.
+         */
+        durationDays: z.number().int().min(1).max(40).optional(),
+        durationNights: z.number().int().min(0).max(40).optional(),
+        durationNote: z.string().min(1).optional(),
 
-        priceFrom: z.number().nonnegative(),
+        /* Pricing is filled in separately; see the publish gate at the bottom. */
+        priceFrom: z.number().nonnegative().optional(),
         currency: z.enum(['EUR', 'USD', 'KGS']).default('EUR'),
         priceNote: z.string().min(1).optional(),
         priceTiers: z
@@ -87,45 +96,59 @@ const tours = defineCollection({
                 path: ['maxPeople'],
               }),
           )
-          .min(1),
+          .default([]),
 
-        groupSizeMin: z.number().int().min(1),
-        groupSizeMax: z.number().int().min(1),
+        groupSizeMin: z.number().int().min(1).optional(),
+        groupSizeMax: z.number().int().min(1).optional(),
 
-        difficulty: z.number().int().min(1).max(5),
+        /** 1–5. The source states difficulty in prose only, so the number is
+            optional and `difficultyNote` carries the original wording. */
+        difficulty: z.number().int().min(1).max(5).optional(),
         difficultyNote: z.string().min(1).optional(),
 
-        seasonMonths: monthListSchema,
-        bestMonths: monthListSchema,
+        seasonMonths: monthListOrEmptySchema.default([]),
+        bestMonths: monthListOrEmptySchema.default([]),
+        seasonNote: z.string().min(1).optional(),
 
-        maxElevationM: z.number().int().min(0).max(9000),
-        totalAscentM: z.number().int().min(0),
-        totalDistanceKm: z.number().nonnegative(),
+        maxElevationM: z.number().int().min(0).max(9000).optional(),
+        totalAscentM: z.number().int().min(0).optional(),
+        totalDistanceKm: z.number().nonnegative().optional(),
 
-        activities: z.array(z.enum(ACTIVITIES)).min(1),
-        destinations: z.array(slugSchema).min(1),
-        startCity: z.string().min(1),
-        endCity: z.string().min(1),
-        accommodation: z.array(z.enum(ACCOMMODATION)).min(1),
+        activities: z.array(z.enum(ACTIVITIES)).default([]),
+        destinations: z.array(slugSchema).default([]),
+        startCity: z.string().min(1).optional(),
+        endCity: z.string().min(1).optional(),
+        /** The route line as the source states it, place by place. */
+        routeNote: z.string().min(1).optional(),
+        accommodation: z.array(z.enum(ACCOMMODATION)).default([]),
 
         itinerary: z
           .array(
             z.object({
+              /** First day of the block. Source day numbers are not always
+                  consecutive — some blocks cover a range. */
               day: z.number().int().min(1),
+              /** The source's own label when the block covers a range, e.g.
+                  "Дни 2-3-4". Rendered instead of a bare day number. */
+              dayLabel: z.string().min(1).optional(),
               title: z.string().min(1),
               description: z.string().min(1),
-              overnight: z.enum(ACCOMMODATION),
+              overnight: z.enum(ACCOMMODATION).optional(),
               meals: z.array(z.enum(MEALS)).default([]),
+              /** Set only when the source states one unambiguous number.
+                  Ranges such as "10-12 km" stay verbatim in `notes`. */
               distanceKm: z.number().nonnegative().optional(),
               drivingHours: z.number().nonnegative().optional(),
               hikingHours: z.number().nonnegative().optional(),
-              /** Altitude slept at, in metres. */
-              elevationM: z.number().int().min(0).max(9000),
+              elevationM: z.number().int().min(0).max(9000).optional(),
+              /** Verbatim altitude, ascent and distance lines from the source,
+                  kept because the ranges they contain are the real figures. */
+              notes: z.array(z.string().min(1)).default([]),
             }),
           )
-          .min(1),
+          .default([]),
 
-        included: z.array(z.string().min(1)).min(1),
+        included: z.array(z.string().min(1)).default([]),
         excluded: z.array(z.string().min(1)).default([]),
         equipment: z.array(z.string().min(1)).default([]),
 
@@ -147,9 +170,18 @@ const tours = defineCollection({
 
         guides: z.array(slugSchema).default([]),
         gallery: gallerySchema(context).default([]),
-        heroImage: context.image(),
+        heroImage: context.image().optional(),
         featured: z.boolean().default(false),
         order: z.number().int().default(0),
+
+        /**
+         * Keeps an unfinished tour out of every listing. Migrated tours land
+         * here with no price, so they are all drafts until pricing is added.
+         */
+        draft: z.boolean().default(false),
+
+        /** Provenance: the page this entry was migrated from. */
+        sourceUrl: z.string().url().optional(),
 
         faq: z
           .array(z.object({ question: z.string().min(1), answer: z.string().min(1) }))
@@ -157,37 +189,70 @@ const tours = defineCollection({
 
         seo: seoSchema,
       })
-      /* Cross-field rules. Each of these is a mistake we would otherwise only
-         notice by reading the rendered page. */
-      .refine((tour) => tour.groupSizeMax >= tour.groupSizeMin, {
-        message: 'groupSizeMax must be greater than or equal to groupSizeMin',
-        path: ['groupSizeMax'],
-      })
-      .refine((tour) => tour.itinerary.length === tour.durationDays, {
-        message: 'itinerary must have exactly durationDays entries',
-        path: ['itinerary'],
-      })
-      .refine((tour) => tour.itinerary.every((day, index) => day.day === index + 1), {
-        message: 'itinerary days must be numbered 1..n with no gaps',
-        path: ['itinerary'],
-      })
+      /* Cross-field rules. Each is a mistake we would otherwise only notice by
+         reading the rendered page. */
+      .refine(
+        (tour) =>
+          tour.groupSizeMin === undefined ||
+          tour.groupSizeMax === undefined ||
+          tour.groupSizeMax >= tour.groupSizeMin,
+        { message: 'groupSizeMax must be at least groupSizeMin', path: ['groupSizeMax'] },
+      )
+      .refine(
+        (tour) =>
+          tour.itinerary.every(
+            (day, index) => index === 0 || day.day >= (tour.itinerary[index - 1]?.day ?? 0),
+          ),
+        { message: 'itinerary days must not go backwards', path: ['itinerary'] },
+      )
+      .refine(
+        (tour) =>
+          tour.durationDays === undefined ||
+          tour.itinerary.every((day) => day.day <= tour.durationDays!),
+        { message: 'an itinerary day number exceeds durationDays', path: ['itinerary'] },
+      )
       .refine((tour) => tour.bestMonths.every((month) => tour.seasonMonths.includes(month)), {
         message: 'every bestMonths value must also appear in seasonMonths',
         path: ['bestMonths'],
       })
       .refine(
-        (tour) => tour.itinerary.every((day) => tour.accommodation.includes(day.overnight)),
+        (tour) =>
+          tour.accommodation.length === 0 ||
+          tour.itinerary.every(
+            (day) => day.overnight === undefined || tour.accommodation.includes(day.overnight),
+          ),
         {
           message: 'every itinerary overnight must be listed in accommodation',
           path: ['accommodation'],
         },
       )
       .refine(
-        (tour) =>
-          Math.max(...tour.itinerary.map((day) => day.elevationM)) <= tour.maxElevationM,
+        (tour) => {
+          const stated = tour.itinerary
+            .map((day) => day.elevationM)
+            .filter((value): value is number => value !== undefined);
+          return (
+            tour.maxElevationM === undefined ||
+            stated.length === 0 ||
+            Math.max(...stated) <= tour.maxElevationM
+          );
+        },
         {
           message: 'maxElevationM must be at least the highest itinerary elevationM',
           path: ['maxElevationM'],
+        },
+      )
+      /**
+       * The publish gate. A tour without a price must never reach a listing, so
+       * it has to be marked draft; conversely, clearing the draft flag without
+       * adding pricing fails the build rather than shipping a blank price.
+       */
+      .refine(
+        (tour) => tour.draft || (tour.priceFrom !== undefined && tour.priceTiers.length > 0),
+        {
+          message:
+            'A published tour needs priceFrom and at least one price tier. Set draft: true until pricing is filled in.',
+          path: ['priceFrom'],
         },
       ),
 });

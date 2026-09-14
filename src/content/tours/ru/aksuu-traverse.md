@@ -155,6 +155,55 @@ equipment:
   - Трекинговые ботинки
   - Обувь для лагеря (кроссовки или сандалии)
   - Также участникам желательно иметь медицинскую страховку
+priceFrom: 920
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека заметно падает с ростом группы: вьючные лошади, коневод и гид — фиксированные
+  затраты. На неё влияют: итоговый размер группы, доплата за одноместную палатку или номер,
+  сборная группа или индивидуальный трек, число вьючных лошадей на маршруте и входные сборы в
+  природные парки.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 2300
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1610
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 1240
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1030
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 920
+departures:
+  - startDate: 2026-06-07
+    endDate: 2026-06-14
+    priceFrom: 920
+    status: limited
+  - startDate: 2026-06-22
+    endDate: 2026-06-29
+    priceFrom: 920
+    status: limited
+  - startDate: 2026-07-08
+    endDate: 2026-07-15
+    priceFrom: 995
+    status: full
+  - startDate: 2026-07-21
+    endDate: 2026-07-28
+    priceFrom: 995
+    status: open
+  - startDate: 2026-08-06
+    endDate: 2026-08-13
+    priceFrom: 995
+    status: open
+  - startDate: 2026-08-22
+    endDate: 2026-08-29
+    priceFrom: 995
+    status: open
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/travers-aksuu
 seo:

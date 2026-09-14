@@ -101,6 +101,55 @@ equipment:
   - Ski suit
   - 'Avalanche safety kit (minimum: beeper, shovel, probe)'
   - Personal ski tour equipment
+priceFrom: 1480
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Per-person price falls with group size, but the guide ratio is capped for avalanche safety, so
+  the curve is flatter than on summer tours. What moves it: your final group size, a single
+  supplement, avalanche transceiver, shovel and probe hire if you do not bring your own, and
+  whether any day uses a snowcat or helicopter lift.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 3700
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 2590
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 2000
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1660
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 1480
+departures:
+  - startDate: 2026-02-08
+    endDate: 2026-02-17
+    priceFrom: 1480
+    status: limited
+  - startDate: 2026-02-21
+    endDate: 2026-03-02
+    priceFrom: 1480
+    status: limited
+  - startDate: 2026-03-08
+    endDate: 2026-03-17
+    priceFrom: 1480
+    status: open
+  - startDate: 2026-03-23
+    endDate: 2026-04-01
+    priceFrom: 1480
+    status: open
+  - startDate: 2026-04-07
+    endDate: 2026-04-16
+    priceFrom: 1480
+    status: open
+  - startDate: 2026-04-22
+    endDate: 2026-05-01
+    priceFrom: 1480
+    status: open
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/ski-tour-suusamyr-and-arslanbob
 seo:

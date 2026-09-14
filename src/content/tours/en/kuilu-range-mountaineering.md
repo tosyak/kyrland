@@ -96,6 +96,46 @@ equipment:
   - Feather clothes
   - If required, possible to rent alpine equipment
   - Health insuranse is needed as well
+priceFrom: 2375
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Per-person price falls with group size, but the guide-to-climber ratio is capped, so it falls
+  less steeply than on a trek. What moves it: your final group size, the peak chosen and its
+  grade, technical equipment hire, a single supplement, and park and rescue-service fees.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 5940
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 4160
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 3210
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 2660
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 2375
+departures:
+  - startDate: 2026-07-07
+    endDate: 2026-07-24
+    priceFrom: 2565
+    status: open
+  - startDate: 2026-07-20
+    endDate: 2026-08-06
+    priceFrom: 2565
+    status: limited
+  - startDate: 2026-08-09
+    endDate: 2026-08-26
+    priceFrom: 2565
+    status: full
+  - startDate: 2026-08-23
+    endDate: 2026-09-09
+    priceFrom: 2565
+    status: limited
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/kuilu-range-mountaineering
 seo:

@@ -122,6 +122,55 @@ equipment:
   - Warm fleece hat or light balaclava
   - Trekking/Hiking boots with spare laces
   - Footwear for around camp or sandals
+priceFrom: 945
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Per-person price falls sharply as the group grows, because the vehicle and the guide cost the
+  same whether two people travel or ten. What moves it: which tier your final group size lands
+  in, a single supplement if you want your own room, whether you join a scheduled departure or
+  book the tour privately, hotel category in Bishkek, and national park entry fees.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 2360
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1655
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 1275
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1060
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 945
+departures:
+  - startDate: 2026-04-06
+    endDate: 2026-04-14
+    priceFrom: 945
+    status: limited
+  - startDate: 2026-04-20
+    endDate: 2026-04-28
+    priceFrom: 945
+    status: open
+  - startDate: 2026-05-08
+    endDate: 2026-05-16
+    priceFrom: 945
+    status: open
+  - startDate: 2026-05-23
+    endDate: 2026-05-31
+    priceFrom: 945
+    status: limited
+  - startDate: 2026-06-06
+    endDate: 2026-06-14
+    priceFrom: 945
+    status: limited
+  - startDate: 2026-06-22
+    endDate: 2026-06-30
+    priceFrom: 945
+    status: limited
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/snowy-mountains-and-golden-sands-issyk-kul-lake
 seo:

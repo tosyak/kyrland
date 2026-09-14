@@ -95,6 +95,47 @@ equipment:
   - Репшнур, жумар
   - Обувь для лагеря (кроссовки или сандалии)
   - Также участникам необходимо иметь медицинскую страховку
+priceFrom: 2375
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека падает с ростом группы, но соотношение гид/участники ограничено, поэтому
+  падение более пологое, чем в треке. На неё влияют: итоговый размер группы, выбранная вершина и
+  её категория, аренда технического снаряжения, доплата за одноместное размещение, сборы парка и
+  спасательной службы.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 5940
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 4160
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 3210
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 2660
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 2375
+departures:
+  - startDate: 2026-07-07
+    endDate: 2026-07-24
+    priceFrom: 2565
+    status: open
+  - startDate: 2026-07-20
+    endDate: 2026-08-06
+    priceFrom: 2565
+    status: limited
+  - startDate: 2026-08-09
+    endDate: 2026-08-26
+    priceFrom: 2565
+    status: full
+  - startDate: 2026-08-23
+    endDate: 2026-09-09
+    priceFrom: 2565
+    status: limited
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/voshozhdeniya-v-rayone-hrebta-kuylyu
 seo:

@@ -95,6 +95,55 @@ equipment:
   - Горнолыжный костюм
   - Пуховка (по желанию)
   - Лыжные перчатки
+priceFrom: 1035
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека падает с ростом группы, но соотношение гид/участники ограничено по лавинной
+  безопасности, поэтому кривая более пологая, чем в летних турах. На неё влияют: итоговый размер
+  группы, доплата за одноместное размещение, аренда бипера, лопаты и щупа, если вы едете не со
+  своим, и используется ли в какой-то день ратрак или заброска вертолётом.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 2590
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1815
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 1400
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1160
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 1035
+departures:
+  - startDate: 2026-01-08
+    endDate: 2026-01-14
+    priceFrom: 1035
+    status: open
+  - startDate: 2026-01-23
+    endDate: 2026-01-29
+    priceFrom: 1035
+    status: limited
+  - startDate: 2026-02-07
+    endDate: 2026-02-13
+    priceFrom: 1035
+    status: limited
+  - startDate: 2026-02-22
+    endDate: 2026-02-28
+    priceFrom: 1035
+    status: limited
+  - startDate: 2026-03-06
+    endDate: 2026-03-12
+    priceFrom: 1035
+    status: limited
+  - startDate: 2026-03-20
+    endDate: 2026-03-26
+    priceFrom: 1035
+    status: limited
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/skitur-v-issyk-kulskoy-oblasti
 seo:

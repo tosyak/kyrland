@@ -6,8 +6,8 @@ category: classic
 summary: >-
   Ten days across the Chui, Issyk-Kul and Naryn regions, taking in both of the country's great
   lakes, the summer pastures of herding families, and the Tien Shan ranges that enclose them.
-durationDays: 15
-durationNights: 14
+durationDays: 10
+durationNights: 9
 seasonMonths: [6, 7, 8, 9, 10]
 maxElevationM: 3016
 difficultyNote: >-
@@ -144,6 +144,55 @@ equipment:
   - Warm fleece hat or light balaclava
   - Trekking/Hiking boots with spare laces
   - Footwear for around camp
+priceFrom: 1050
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Per-person price falls sharply as the group grows, because the vehicle and the guide cost the
+  same whether two people travel or ten. What moves it: which tier your final group size lands
+  in, a single supplement if you want your own room, whether you join a scheduled departure or
+  book the tour privately, hotel category in Bishkek, and national park entry fees.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 2625
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1840
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 1420
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1175
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 1050
+departures:
+  - startDate: 2026-06-08
+    endDate: 2026-06-17
+    priceFrom: 1050
+    status: limited
+  - startDate: 2026-06-23
+    endDate: 2026-07-02
+    priceFrom: 1050
+    status: limited
+  - startDate: 2026-07-07
+    endDate: 2026-07-16
+    priceFrom: 1135
+    status: full
+  - startDate: 2026-07-20
+    endDate: 2026-07-29
+    priceFrom: 1135
+    status: open
+  - startDate: 2026-08-09
+    endDate: 2026-08-18
+    priceFrom: 1135
+    status: full
+  - startDate: 2026-08-21
+    endDate: 2026-08-30
+    priceFrom: 1135
+    status: full
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/kyrgyzstan-country-tien-shan
 seo:

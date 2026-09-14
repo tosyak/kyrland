@@ -128,6 +128,55 @@ equipment:
   - Warm fleece hat or light balaclava
   - Trekking/Hiking boots with spare laces
   - Footwear for around camp, eg running shoes and/or sandals
+priceFrom: 710
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Per-person price falls with group size, because the horses, the horseman and the guide are
+  booked per group. What moves it: your final group size, a single supplement, joining a
+  scheduled departure versus a private ride, and the number of horses required including the
+  pack animals.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 1770
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1240
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 955
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 795
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 710
+departures:
+  - startDate: 2026-06-08
+    endDate: 2026-06-13
+    priceFrom: 710
+    status: limited
+  - startDate: 2026-06-23
+    endDate: 2026-06-28
+    priceFrom: 710
+    status: limited
+  - startDate: 2026-07-06
+    endDate: 2026-07-11
+    priceFrom: 765
+    status: limited
+  - startDate: 2026-07-20
+    endDate: 2026-07-25
+    priceFrom: 765
+    status: limited
+  - startDate: 2026-08-09
+    endDate: 2026-08-14
+    priceFrom: 765
+    status: full
+  - startDate: 2026-08-23
+    endDate: 2026-08-28
+    priceFrom: 765
+    status: full
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/horse-riding-son-kul-lake
 seo:

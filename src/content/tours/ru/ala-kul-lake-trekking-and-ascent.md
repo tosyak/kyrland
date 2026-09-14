@@ -76,6 +76,55 @@ equipment:
   - Репшнур, жумар
   - Обувь для лагеря (кроссовки или сандалии)
   - Также участникам необходимо иметь медицинскую страховку
+priceFrom: 530
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека падает с ростом группы, но соотношение гид/участники ограничено, поэтому
+  падение более пологое, чем в треке. На неё влияют: итоговый размер группы, выбранная вершина и
+  её категория, аренда технического снаряжения, доплата за одноместное размещение, сборы парка и
+  спасательной службы.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 1320
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 925
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 715
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 590
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 530
+departures:
+  - startDate: 2026-06-07
+    endDate: 2026-06-10
+    priceFrom: 530
+    status: open
+  - startDate: 2026-06-20
+    endDate: 2026-06-23
+    priceFrom: 530
+    status: limited
+  - startDate: 2026-07-07
+    endDate: 2026-07-10
+    priceFrom: 570
+    status: full
+  - startDate: 2026-07-20
+    endDate: 2026-07-23
+    priceFrom: 570
+    status: full
+  - startDate: 2026-08-07
+    endDate: 2026-08-10
+    priceFrom: 570
+    status: open
+  - startDate: 2026-08-20
+    endDate: 2026-08-23
+    priceFrom: 570
+    status: limited
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/ozero-ala-kul-trek-i-voshozhdenie
 seo:

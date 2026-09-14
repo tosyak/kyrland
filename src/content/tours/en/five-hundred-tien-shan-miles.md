@@ -148,6 +148,55 @@ equipment:
   - Warm fleece hat or light balaclava
   - Hiking boots
   - Footwear for around camp
+priceFrom: 1750
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Per-person price falls with group size, because the support vehicle, driver and guide are
+  fixed costs. What moves it: your final group size, a single supplement, joining a scheduled
+  departure versus a private trip, bicycle hire if you do not bring your own, and national park
+  entry fees.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 4375
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 3060
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 2360
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1960
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 1750
+departures:
+  - startDate: 2026-06-07
+    endDate: 2026-06-20
+    priceFrom: 1750
+    status: limited
+  - startDate: 2026-06-22
+    endDate: 2026-07-05
+    priceFrom: 1750
+    status: limited
+  - startDate: 2026-07-07
+    endDate: 2026-07-20
+    priceFrom: 1890
+    status: open
+  - startDate: 2026-07-22
+    endDate: 2026-08-04
+    priceFrom: 1890
+    status: full
+  - startDate: 2026-08-06
+    endDate: 2026-08-19
+    priceFrom: 1890
+    status: open
+  - startDate: 2026-08-22
+    endDate: 2026-09-04
+    priceFrom: 1890
+    status: open
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/five-hundred-tien-shan-miles
 seo:

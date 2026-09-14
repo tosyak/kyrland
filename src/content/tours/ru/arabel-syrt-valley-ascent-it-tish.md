@@ -36,6 +36,31 @@ equipment:
   - Репшнур, жумар
   - Обувь для лагеря (кроссовки или сандалии)
   - Также участникам необходимо иметь медицинскую страховку
+priceFrom: 130
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека падает с ростом группы, но соотношение гид/участники ограничено, поэтому
+  падение более пологое, чем в треке. На неё влияют: итоговый размер группы, выбранная вершина и
+  её категория, аренда технического снаряжения, доплата за одноместное размещение, сборы парка и
+  спасательной службы. Поскольку длительность программы зависит от выбранной вершины и маршрута,
+  цифры ниже — за человека в день, а не за пакет целиком.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 330
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 230
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 180
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 150
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 130
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/voshozhdeniya-v-doline-arabel-voshozhdenie-na-it-tish
 seo:

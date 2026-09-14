@@ -14,6 +14,29 @@ itinerary: []
 included: []
 excluded: []
 equipment: []
+priceFrom: 88
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Это дополнение к программе, цена за человека и падает с ростом группы. На неё влияют: итоговый
+  размер группы, расстояние трансфера от Бишкека или от вашего отеля, аренда снаряжения там, где
+  оно нужно, и входные сборы парков.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 260
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 165
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 125
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 98
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 88
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/voshozhdenie-na-pik-zelenkovoy
 seo:

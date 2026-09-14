@@ -61,6 +61,142 @@ the one that would benefit from being brought up to the English.
 
 ---
 
+## PRICING — every figure below is a placeholder
+
+**Nothing in `priceFrom`, `priceTiers` or `departures` is a quoted price.** All 30
+tours carry `priceProvisional: true`, and the schema refuses to publish a tour
+while that flag is set — clearing `draft` without confirming the prices fails the
+build. That is deliberate: it makes it impossible to ship a modelled number as a
+quote by accident.
+
+### How the figures were modelled
+
+No prices were supplied, so these were derived from the published market bands:
+
+| Anchor                       | Rate                                                   |
+| ---------------------------- | ------------------------------------------------------ |
+| Comparable local operators   | $104–140 per person per day                            |
+| Western-packaged competitors | $272–282 per person per day                            |
+| Jeep tours generally         | $127–165 per person per day                            |
+| Nur's Travel, 11-day 4x4     | $1,399 pp for 8 ($127/day); $2,150 pp for 2 ($195/day) |
+
+Day rate at the largest tier (9–12 people), per person per day: classic $105,
+trekking $115, horse-riding $118, cycling $125, mountaineering $132, jeep $127,
+ski touring $148. Add-ons are priced flat rather than per day.
+
+The group-size curve is steep because vehicle and guide are fixed costs. The jeep
+curve is deliberately flatter — a Land Cruiser carries four, so a fifth passenger
+means a second vehicle and a second driver, and per-person cost steps rather than
+slides. Our 2-vs-8 spread is 1.53x against Nur's observed 1.54x.
+
+**What the office needs to do:** replace every number, then set
+`priceProvisional: false` on each tour. Until then they stay out of listings.
+
+### The figures as they stand
+
+| Tour                                              | Category       | Days | 1 pax  | 2 pax  | 3–4    | 5–8    | 9–12 (= priceFrom) | 2026 departures |
+| ------------------------------------------------- | -------------- | ---- | ------ | ------ | ------ | ------ | ------------------ | --------------- |
+| `classic-program`                                 | classic        | 10   | $2,625 | $1,840 | $1,420 | $1,175 | **$1,050**         | 6               |
+| `kyrgyzstan-country-tien-shan`                    | classic        | 10   | $2,625 | $1,840 | $1,420 | $1,175 | **$1,050**         | 6               |
+| `oriental-flavor-kyrgyzstan`                      | classic        | 10   | $2,625 | $1,840 | $1,420 | $1,175 | **$1,050**         | 6               |
+| `snowy-mountains-and-golden-sands-issyk-kul-lake` | classic        | 9    | $2,360 | $1,655 | $1,275 | $1,060 | **$945**           | 6               |
+| `five-hundred-tien-shan-miles`                    | cycling        | 14   | $4,375 | $3,060 | $2,360 | $1,960 | **$1,750**         | 6               |
+| `ala-archa-national-park`                         | day-trips      | 2    | $180   | $115   | $85    | $68    | **$60**            | 6               |
+| `eagle-hunting-show`                              | day-trips      | —    | $120   | $70    | $45    | $32    | **$25**            | 0               |
+| `felt-workshop`                                   | day-trips      | —    | $45    | $30    | $22    | $18    | **$15**            | 0               |
+| `one-day-ascent-zelenkovoy-peak`                  | day-trips      | —    | $260   | $165   | $125   | $98    | **$88**            | 0               |
+| `rock-climbing-training`                          | day-trips      | —    | $150   | $95    | $70    | $55    | **$48**            | 0               |
+| `acquaintance-kyrgyz-horse`                       | horse-riding   | 8    | $2,360 | $1,650 | $1,275 | $1,055 | **$945**           | 6               |
+| `horse-riding-son-kul-lake`                       | horse-riding   | 6    | $1,770 | $1,240 | $955   | $795   | **$710**           | 6               |
+| `bishkek-to-osh-southern-crossing-4x4`            | jeep-tours     | 11   | $3,425 | $2,135 | $1,705 | $1,510 | **$1,395**         | 6               |
+| `issyk-kul-high-passes-4x4`                       | jeep-tours     | 6    | $1,865 | $1,165 | $930   | $825   | **$760**           | 6               |
+| `kel-suu-and-naryn-4x4`                           | jeep-tours     | 8    | $2,490 | $1,555 | $1,240 | $1,095 | **$1,015**         | 6               |
+| `winter-4x4-issyk-kul-and-chon-kemin`             | jeep-tours     | 6    | $1,865 | $1,165 | $930   | $825   | **$760**           | 6               |
+| `ala-kul-lake-trekking-and-ascent`                | mountaineering | 4    | $1,320 | $925   | $715   | $590   | **$530**           | 6               |
+| `arabel-syrt-valley-ascent-it-tish`               | mountaineering | —    | $330   | $230   | $180   | $150   | **$130** /day      | 0               |
+| `kuilu-range-mountaineering`                      | mountaineering | 18   | $5,940 | $4,160 | $3,210 | $2,660 | **$2,375**         | 4               |
+| `mountaineering-ala-archa-national-park`          | mountaineering | 6    | $1,980 | $1,385 | $1,070 | $885   | **$790**           | 6               |
+| `issyk-kul-area-ski-tour`                         | ski-touring    | 7    | $2,590 | $1,815 | $1,400 | $1,160 | **$1,035**         | 6               |
+| `issyk-kul-area-ski-tour-stay-yurt-camp`          | ski-touring    | 7    | $2,590 | $1,815 | $1,400 | $1,160 | **$1,035**         | 6               |
+| `ski-tour-ala-archa-and-arabel`                   | ski-touring    | 14   | $5,180 | $3,625 | $2,795 | $2,320 | **$2,070**         | 6               |
+| `ski-tour-suusamyr-and-arslanbob`                 | ski-touring    | 10   | $3,700 | $2,590 | $2,000 | $1,660 | **$1,480**         | 6               |
+| `aksuu-traverse`                                  | trekking       | 8    | $2,300 | $1,610 | $1,240 | $1,030 | **$920**           | 6               |
+| `altyn-kungey-trail`                              | trekking       | 4    | $1,150 | $805   | $620   | $515   | **$460**           | 6               |
+| `asian-patagonia`                                 | trekking       | 13   | $3,740 | $2,615 | $2,020 | $1,675 | **$1,495**         | 4               |
+| `djany-korgon-trekking-and-ascent`                | trekking       | 5    | $1,440 | $1,005 | $775   | $645   | **$575**           | 6               |
+| `trek-sary-chelek-lake`                           | trekking       | 13   | $3,740 | $2,615 | $2,020 | $1,675 | **$1,495**         | 6               |
+| `trek-son-kul-lake`                               | trekking       | 3    | $860   | $605   | $465   | $385   | **$345**           | 6               |
+
+Departures are modelled 2026 dates inside each tour's stated season, with a
+realistic spread of open, limited and full. **The dates are invented** and need
+replacing with the real calendar. Sold-out dates are shown rather than hidden, as
+briefed — 19 of the 146 departures are marked `full`.
+
+Add-ons with no fixed duration (`felt-workshop`, `eagle-hunting-show`,
+`rock-climbing-training`, `one-day-ascent-zelenkovoy-peak`) carry no departures,
+because they are booked against another tour rather than run to a calendar.
+`arabel-syrt-valley-ascent-it-tish` is priced **per person per day** because its
+length depends on the peak chosen.
+
+---
+
+## SOURCE CONFLICT found during pricing
+
+`kyrgyzstan-country-tien-shan` — the English page on the live site says **15 days,
+14 nights**; the Russian page says **10 days, 9 nights**. Both pages list the same
+**10-day itinerary**. The itinerary is the stronger evidence, so both locales are
+set to 10 days and priced accordingly, but the live English page is wrong one way
+or the other and should be corrected at source.
+
+Three further tours state a duration longer than their published day-by-day, which
+is expected — the source groups several days into one block — but worth confirming:
+`kuilu-range-mountaineering` (18 days, 10 blocks),
+`ski-tour-ala-archa-and-arabel` (14 days, 10 blocks),
+`ski-tour-suusamyr-and-arslanbob` (10 days, 7 blocks).
+
+---
+
+## NEW — jeep tours
+
+Four programmes written from scratch, in English and Russian, in a new
+`jeep-tours` category (the eighth; nothing migrated into it). All are `draft`.
+
+| Slug                                   | Days | Season             | Max elevation | Status                                        |
+| -------------------------------------- | ---- | ------------------ | ------------- | --------------------------------------------- |
+| `kel-suu-and-naryn-4x4`                | 8    | late Jun – mid Sep | 3 514 m       | Ready for review                              |
+| `issyk-kul-high-passes-4x4`            | 6    | Jun – Sep          | 4 020 m       | Ready for review                              |
+| `bishkek-to-osh-southern-crossing-4x4` | 11   | Jul – mid Sep      | 3 346 m       | Ready for review                              |
+| `winter-4x4-issyk-kul-and-chon-kemin`  | 6    | Dec – Mar          | 2 600 m       | **DRAFT FOR REVIEW — new product, see below** |
+
+**The winter programme is the one that needs a decision.** It is the clearest gap
+in the market: competitors take their fleets off the road in November and the
+standard winter offer is a ski transfer. Before it can be sold we need confirmed:
+
+- that the fleet stays on studded tyres through the season, and how many vehicles;
+- the turn-round rule on the Altyn-Arashan track in a bad snow year — the page
+  currently commits to the driver's call being final;
+- that the Tamga guesthouse is staffed and heated in January and February, since
+  the last two days depend on it;
+- winter pricing, which is not simply the summer rate.
+
+**Also needs confirming across all four jeep programmes:**
+
+- **The vehicle list is a placeholder.** The pages name Toyota Land Cruiser 105,
+  Land Cruiser Prado 150 and Mitsubishi Delica L400 4WD, with passenger counts.
+  Replace with the actual fleet and registration-accurate models.
+- **The Tamga guesthouse has no trading name.** It is referred to throughout as
+  "our own guesthouse in Tamga", which does the job of making it visibly ours, but
+  it should be named. It appears in `issyk-kul-high-passes-4x4` (five nights) and
+  `winter-4x4-issyk-kul-and-chon-kemin` (two nights).
+- **Driver and guide names.** The brief is to lead on who is actually driving, and
+  the pages say the drivers are family, but no one is named because the `guides`
+  collection is still scaffold placeholder data. Naming them is the single highest-
+  value edit available on these pages.
+- Kel-Suu border permit cost is stated as 1 000–3 000 KGS per person, per the
+  brief. Confirm the current figure and the processing time before publishing.
+
+---
+
 ## Per tour
 
 ### classic

@@ -147,6 +147,55 @@ equipment:
   - Головной убор от солнца и шарф
   - Удобная обувь кроссовки и сандалии
   - Треккинговая обувь
+priceFrom: 1050
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека заметно падает с ростом группы: машина и гид стоят одинаково и для двоих, и
+  для десяти. На неё влияют: в какой тариф попадает итоговый размер группы, доплата за
+  одноместное размещение, сборная группа или индивидуальный выезд, категория отеля в Бишкеке и
+  входные сборы в природные парки.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 2625
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1840
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 1420
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1175
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 1050
+departures:
+  - startDate: 2026-06-08
+    endDate: 2026-06-17
+    priceFrom: 1050
+    status: limited
+  - startDate: 2026-06-23
+    endDate: 2026-07-02
+    priceFrom: 1050
+    status: limited
+  - startDate: 2026-07-07
+    endDate: 2026-07-16
+    priceFrom: 1135
+    status: full
+  - startDate: 2026-07-20
+    endDate: 2026-07-29
+    priceFrom: 1135
+    status: open
+  - startDate: 2026-08-09
+    endDate: 2026-08-18
+    priceFrom: 1135
+    status: full
+  - startDate: 2026-08-21
+    endDate: 2026-08-30
+    priceFrom: 1135
+    status: full
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/kyrgyzstan-strana-tyan-shanya
 seo:

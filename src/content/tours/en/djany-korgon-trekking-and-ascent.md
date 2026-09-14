@@ -103,6 +103,55 @@ equipment:
   - Climbing shoes
   - Feather clothes
   - If required, possible to rent alpine equipment
+priceFrom: 575
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Per-person price falls sharply with group size, because pack horses, the horseman and the
+  guide are fixed costs. What moves it: your final group size, a single tent or single room
+  supplement, joining a scheduled departure versus a private trek, the number of pack horses the
+  route needs, and national park entry fees.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 1440
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1005
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 775
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 645
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 575
+departures:
+  - startDate: 2026-05-08
+    endDate: 2026-05-12
+    priceFrom: 575
+    status: open
+  - startDate: 2026-05-23
+    endDate: 2026-05-27
+    priceFrom: 575
+    status: open
+  - startDate: 2026-06-09
+    endDate: 2026-06-13
+    priceFrom: 575
+    status: limited
+  - startDate: 2026-06-21
+    endDate: 2026-06-25
+    priceFrom: 575
+    status: open
+  - startDate: 2026-07-07
+    endDate: 2026-07-11
+    priceFrom: 620
+    status: full
+  - startDate: 2026-07-20
+    endDate: 2026-07-24
+    priceFrom: 620
+    status: full
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/djany-korgon-trekking-and-ascent
 seo:

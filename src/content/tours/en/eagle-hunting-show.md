@@ -15,6 +15,29 @@ itinerary: []
 included: []
 excluded: []
 equipment: []
+priceFrom: 25
+currency: USD
+priceProvisional: true
+priceNote: >-
+  This is an add-on, priced per person and falling with group size. What moves it: your final
+  group size, transfer distance from Bishkek or from your hotel, equipment hire where the
+  activity needs it, and park entry fees.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 120
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 70
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 45
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 32
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 25
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/eagle-hunting-show
 seo:

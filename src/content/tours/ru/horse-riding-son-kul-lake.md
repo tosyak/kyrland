@@ -119,6 +119,54 @@ equipment:
   - Головной убор от солнца и шарф
   - Теплая шапка
   - Треккинговые ботинки
+priceFrom: 710
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека падает с ростом группы: лошади, коневод и гид заказываются на группу. На неё
+  влияют: итоговый размер группы, доплата за одноместное размещение, сборная группа или
+  индивидуальный выезд и количество лошадей, включая вьючных.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 1770
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1240
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 955
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 795
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 710
+departures:
+  - startDate: 2026-06-08
+    endDate: 2026-06-13
+    priceFrom: 710
+    status: limited
+  - startDate: 2026-06-23
+    endDate: 2026-06-28
+    priceFrom: 710
+    status: limited
+  - startDate: 2026-07-06
+    endDate: 2026-07-11
+    priceFrom: 765
+    status: limited
+  - startDate: 2026-07-20
+    endDate: 2026-07-25
+    priceFrom: 765
+    status: limited
+  - startDate: 2026-08-09
+    endDate: 2026-08-14
+    priceFrom: 765
+    status: full
+  - startDate: 2026-08-23
+    endDate: 2026-08-28
+    priceFrom: 765
+    status: full
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/konnyy-trek-k-ozeru-son-kul
 seo:

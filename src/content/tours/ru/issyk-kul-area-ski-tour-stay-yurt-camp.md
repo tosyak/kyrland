@@ -102,6 +102,55 @@ equipment:
   - Горнолыжный костюм
   - Пуховка (по желанию)
   - Лыжные перчатки
+priceFrom: 1035
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека падает с ростом группы, но соотношение гид/участники ограничено по лавинной
+  безопасности, поэтому кривая более пологая, чем в летних турах. На неё влияют: итоговый размер
+  группы, доплата за одноместное размещение, аренда бипера, лопаты и щупа, если вы едете не со
+  своим, и используется ли в какой-то день ратрак или заброска вертолётом.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 2590
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1815
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 1400
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1160
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 1035
+departures:
+  - startDate: 2026-01-08
+    endDate: 2026-01-14
+    priceFrom: 1035
+    status: open
+  - startDate: 2026-01-21
+    endDate: 2026-01-27
+    priceFrom: 1035
+    status: limited
+  - startDate: 2026-02-08
+    endDate: 2026-02-14
+    priceFrom: 1035
+    status: limited
+  - startDate: 2026-02-23
+    endDate: 2026-03-01
+    priceFrom: 1035
+    status: open
+  - startDate: 2026-03-07
+    endDate: 2026-03-13
+    priceFrom: 1035
+    status: limited
+  - startDate: 2026-03-22
+    endDate: 2026-03-28
+    priceFrom: 1035
+    status: open
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/skitur-v-rayone-issyk-kulya-razmeshchenie-v-yurtochnyh-lageryah
 seo:

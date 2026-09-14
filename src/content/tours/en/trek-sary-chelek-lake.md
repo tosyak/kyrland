@@ -198,6 +198,55 @@ equipment:
   - Trekking boots
   - Camp shoes — trainers or sandals
   - Medical insurance is strongly recommended
+priceFrom: 1495
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Per-person price falls sharply with group size, because pack horses, the horseman and the
+  guide are fixed costs. What moves it: your final group size, a single tent or single room
+  supplement, joining a scheduled departure versus a private trek, the number of pack horses the
+  route needs, and national park entry fees.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 3740
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 2615
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 2020
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1675
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 1495
+departures:
+  - startDate: 2026-06-06
+    endDate: 2026-06-18
+    priceFrom: 1495
+    status: open
+  - startDate: 2026-06-22
+    endDate: 2026-07-04
+    priceFrom: 1495
+    status: open
+  - startDate: 2026-07-07
+    endDate: 2026-07-19
+    priceFrom: 1615
+    status: open
+  - startDate: 2026-07-20
+    endDate: 2026-08-01
+    priceFrom: 1615
+    status: full
+  - startDate: 2026-08-06
+    endDate: 2026-08-18
+    priceFrom: 1615
+    status: full
+  - startDate: 2026-08-22
+    endDate: 2026-09-03
+    priceFrom: 1615
+    status: limited
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/trek-k-ozeru-sary-chelek
 seo:

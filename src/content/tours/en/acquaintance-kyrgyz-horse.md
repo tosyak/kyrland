@@ -118,6 +118,55 @@ equipment:
   - Warm fleece hat or light balaclava
   - Trekking/Hiking boots
   - Footwear for around camp
+priceFrom: 945
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Per-person price falls with group size, because the horses, the horseman and the guide are
+  booked per group. What moves it: your final group size, a single supplement, joining a
+  scheduled departure versus a private ride, and the number of horses required including the
+  pack animals.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 2360
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1650
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 1275
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1055
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 945
+departures:
+  - startDate: 2026-05-09
+    endDate: 2026-05-16
+    priceFrom: 945
+    status: limited
+  - startDate: 2026-05-21
+    endDate: 2026-05-28
+    priceFrom: 945
+    status: open
+  - startDate: 2026-06-07
+    endDate: 2026-06-14
+    priceFrom: 945
+    status: limited
+  - startDate: 2026-06-20
+    endDate: 2026-06-27
+    priceFrom: 945
+    status: limited
+  - startDate: 2026-07-08
+    endDate: 2026-07-15
+    priceFrom: 1020
+    status: limited
+  - startDate: 2026-07-21
+    endDate: 2026-07-28
+    priceFrom: 1020
+    status: full
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/acquaintance-kyrgyz-horse
 seo:

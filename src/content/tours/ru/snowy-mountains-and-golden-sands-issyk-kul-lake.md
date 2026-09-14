@@ -138,6 +138,55 @@ equipment:
   - Теплая шапка
   - Треккинговые ботинки
   - Обувь для лагеря (кроссовки или сандалии)
+priceFrom: 945
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека заметно падает с ростом группы: машина и гид стоят одинаково и для двоих, и
+  для десяти. На неё влияют: в какой тариф попадает итоговый размер группы, доплата за
+  одноместное размещение, сборная группа или индивидуальный выезд, категория отеля в Бишкеке и
+  входные сборы в природные парки.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 2360
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1655
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 1275
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1060
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 945
+departures:
+  - startDate: 2026-04-06
+    endDate: 2026-04-14
+    priceFrom: 945
+    status: limited
+  - startDate: 2026-04-20
+    endDate: 2026-04-28
+    priceFrom: 945
+    status: open
+  - startDate: 2026-05-08
+    endDate: 2026-05-16
+    priceFrom: 945
+    status: open
+  - startDate: 2026-05-23
+    endDate: 2026-05-31
+    priceFrom: 945
+    status: limited
+  - startDate: 2026-06-06
+    endDate: 2026-06-14
+    priceFrom: 945
+    status: limited
+  - startDate: 2026-06-22
+    endDate: 2026-06-30
+    priceFrom: 945
+    status: limited
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/snezhnye-gory-i-zolotye-peski-issyk-kulya
 seo:

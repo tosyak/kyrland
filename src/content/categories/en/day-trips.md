@@ -7,7 +7,7 @@ intro: >-
 longDescription: >-
   These are not stand-alone holidays. They fill a spare day at the start or end of a longer tour, or add a skill session before a mountaineering programme. Several last under an hour.
 heroImage: ../../../assets/felt.jpg
-order: 7
+order: 8
 seo:
   title: Day trips and add-ons
   description: >-

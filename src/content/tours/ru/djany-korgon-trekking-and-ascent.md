@@ -94,6 +94,55 @@ equipment:
   - Репшнур, жумар
   - Обувь для лагеря (кроссовки или сандалии)
   - Также участникам необходимо иметь медицинскую страховку
+priceFrom: 575
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека заметно падает с ростом группы: вьючные лошади, коневод и гид — фиксированные
+  затраты. На неё влияют: итоговый размер группы, доплата за одноместную палатку или номер,
+  сборная группа или индивидуальный трек, число вьючных лошадей на маршруте и входные сборы в
+  природные парки.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 1440
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1005
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 775
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 645
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 575
+departures:
+  - startDate: 2026-05-08
+    endDate: 2026-05-12
+    priceFrom: 575
+    status: open
+  - startDate: 2026-05-23
+    endDate: 2026-05-27
+    priceFrom: 575
+    status: open
+  - startDate: 2026-06-09
+    endDate: 2026-06-13
+    priceFrom: 575
+    status: limited
+  - startDate: 2026-06-21
+    endDate: 2026-06-25
+    priceFrom: 575
+    status: open
+  - startDate: 2026-07-07
+    endDate: 2026-07-11
+    priceFrom: 620
+    status: full
+  - startDate: 2026-07-20
+    endDate: 2026-07-24
+    priceFrom: 620
+    status: full
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/dzhany-korgon-trek-i-voshozhdenie
 seo:

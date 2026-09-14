@@ -120,6 +120,54 @@ equipment:
   - Головной убор от солнца и шарф
   - Теплая шапка
   - Треккинговые ботинки
+priceFrom: 945
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека падает с ростом группы: лошади, коневод и гид заказываются на группу. На неё
+  влияют: итоговый размер группы, доплата за одноместное размещение, сборная группа или
+  индивидуальный выезд и количество лошадей, включая вьючных.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 2360
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1650
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 1275
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1055
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 945
+departures:
+  - startDate: 2026-05-09
+    endDate: 2026-05-16
+    priceFrom: 945
+    status: limited
+  - startDate: 2026-05-21
+    endDate: 2026-05-28
+    priceFrom: 945
+    status: open
+  - startDate: 2026-06-07
+    endDate: 2026-06-14
+    priceFrom: 945
+    status: limited
+  - startDate: 2026-06-20
+    endDate: 2026-06-27
+    priceFrom: 945
+    status: limited
+  - startDate: 2026-07-08
+    endDate: 2026-07-15
+    priceFrom: 1020
+    status: limited
+  - startDate: 2026-07-21
+    endDate: 2026-07-28
+    priceFrom: 1020
+    status: full
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/znakomstvo-s-kirgizskoy-loshadyu
 seo:

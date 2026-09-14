@@ -92,6 +92,55 @@ equipment:
   - Warm fleece hat or light balaclava
   - Trekking/Hiking boots
   - Footwear for around camp
+priceFrom: 345
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Per-person price falls sharply with group size, because pack horses, the horseman and the
+  guide are fixed costs. What moves it: your final group size, a single tent or single room
+  supplement, joining a scheduled departure versus a private trek, the number of pack horses the
+  route needs, and national park entry fees.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 860
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 605
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 465
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 385
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 345
+departures:
+  - startDate: 2026-06-07
+    endDate: 2026-06-09
+    priceFrom: 345
+    status: open
+  - startDate: 2026-06-22
+    endDate: 2026-06-24
+    priceFrom: 345
+    status: open
+  - startDate: 2026-07-07
+    endDate: 2026-07-09
+    priceFrom: 375
+    status: full
+  - startDate: 2026-07-20
+    endDate: 2026-07-22
+    priceFrom: 375
+    status: open
+  - startDate: 2026-08-06
+    endDate: 2026-08-08
+    priceFrom: 375
+    status: open
+  - startDate: 2026-08-20
+    endDate: 2026-08-22
+    priceFrom: 375
+    status: limited
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/trek-son-kul-lake
 seo:

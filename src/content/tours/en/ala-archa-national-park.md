@@ -51,6 +51,54 @@ equipment:
   - Thin gloves for trekking
   - Sun hat or scarf
   - Trekking/Hiking boots with spare laces
+priceFrom: 60
+currency: USD
+priceProvisional: true
+priceNote: >-
+  This is an add-on, priced per person and falling with group size. What moves it: your final
+  group size, transfer distance from Bishkek or from your hotel, equipment hire where the
+  activity needs it, and park entry fees.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 180
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 115
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 85
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 68
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 60
+departures:
+  - startDate: 2026-05-09
+    endDate: 2026-05-10
+    priceFrom: 60
+    status: open
+  - startDate: 2026-05-23
+    endDate: 2026-05-24
+    priceFrom: 60
+    status: limited
+  - startDate: 2026-06-06
+    endDate: 2026-06-07
+    priceFrom: 60
+    status: limited
+  - startDate: 2026-06-20
+    endDate: 2026-06-21
+    priceFrom: 60
+    status: limited
+  - startDate: 2026-07-06
+    endDate: 2026-07-07
+    priceFrom: 65
+    status: limited
+  - startDate: 2026-07-20
+    endDate: 2026-07-21
+    priceFrom: 65
+    status: open
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/ala-archa-national-park
 seo:

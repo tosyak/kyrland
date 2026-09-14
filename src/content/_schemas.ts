@@ -28,9 +28,9 @@ export const localeSchema = z.enum(CONTENT_LOCALES);
 /* ------------------------------------------------------------ closed sets */
 
 /**
- * The seven tour categories, taken from the live kyrgyzland.com catalogue
- * rather than invented — these are the groupings the business actually sells
- * under, and the migrated tours map onto them one to one.
+ * Tour categories. Seven come from the live kyrgyzland.com catalogue; the
+ * eighth, `jeep-tours`, is a new product line with no equivalent on the old
+ * site, so nothing migrated into it.
  */
 export const CATEGORIES = [
   'classic',
@@ -39,6 +39,7 @@ export const CATEGORIES = [
   'cycling',
   'ski-touring',
   'mountaineering',
+  'jeep-tours',
   'day-trips',
 ] as const;
 export type Category = (typeof CATEGORIES)[number];

@@ -112,6 +112,55 @@ equipment:
   - Горнолыжный костюм
   - Пуховка (по желанию)
   - Лыжные перчатки
+priceFrom: 1480
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека падает с ростом группы, но соотношение гид/участники ограничено по лавинной
+  безопасности, поэтому кривая более пологая, чем в летних турах. На неё влияют: итоговый размер
+  группы, доплата за одноместное размещение, аренда бипера, лопаты и щупа, если вы едете не со
+  своим, и используется ли в какой-то день ратрак или заброска вертолётом.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 3700
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 2590
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 2000
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1660
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 1480
+departures:
+  - startDate: 2026-02-08
+    endDate: 2026-02-17
+    priceFrom: 1480
+    status: limited
+  - startDate: 2026-02-21
+    endDate: 2026-03-02
+    priceFrom: 1480
+    status: limited
+  - startDate: 2026-03-08
+    endDate: 2026-03-17
+    priceFrom: 1480
+    status: open
+  - startDate: 2026-03-23
+    endDate: 2026-04-01
+    priceFrom: 1480
+    status: open
+  - startDate: 2026-04-07
+    endDate: 2026-04-16
+    priceFrom: 1480
+    status: open
+  - startDate: 2026-04-22
+    endDate: 2026-05-01
+    priceFrom: 1480
+    status: open
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/skitur-v-suusamyrskoy-doline-i-arslanbobe
 seo:

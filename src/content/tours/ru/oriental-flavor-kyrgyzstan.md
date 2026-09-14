@@ -147,6 +147,55 @@ equipment:
   - Головной убор от солнца и шарф
   - Треккинговая обувь
   - Удобные ботинки (кроссовки и сандалии)
+priceFrom: 1050
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека заметно падает с ростом группы: машина и гид стоят одинаково и для двоих, и
+  для десяти. На неё влияют: в какой тариф попадает итоговый размер группы, доплата за
+  одноместное размещение, сборная группа или индивидуальный выезд, категория отеля в Бишкеке и
+  входные сборы в природные парки.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 2625
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1840
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 1420
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1175
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 1050
+departures:
+  - startDate: 2026-04-09
+    endDate: 2026-04-18
+    priceFrom: 1050
+    status: open
+  - startDate: 2026-04-21
+    endDate: 2026-04-30
+    priceFrom: 1050
+    status: limited
+  - startDate: 2026-05-06
+    endDate: 2026-05-15
+    priceFrom: 1050
+    status: open
+  - startDate: 2026-05-20
+    endDate: 2026-05-29
+    priceFrom: 1050
+    status: open
+  - startDate: 2026-06-09
+    endDate: 2026-06-18
+    priceFrom: 1050
+    status: limited
+  - startDate: 2026-06-23
+    endDate: 2026-07-02
+    priceFrom: 1050
+    status: open
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/vostochnyy-kolorit-kyrgyzstana
 seo:

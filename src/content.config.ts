@@ -134,7 +134,13 @@ const tours = defineCollection({
               title: z.string().min(1),
               description: z.string().min(1),
               overnight: z.enum(ACCOMMODATION).optional(),
+              /** The specific place slept at, where naming it matters. */
+              overnightName: z.string().min(1).optional(),
               meals: z.array(z.enum(MEALS)).default([]),
+              /** What the driving surface actually is on this day. */
+              roadSurface: z.enum(ROAD_SURFACES).optional(),
+              /** Plain note on the state of the road — ruts, fords, washboard. */
+              roadNote: z.string().min(1).optional(),
               /** Set only when the source states one unambiguous number.
                   Ranges such as "10-12 km" stay verbatim in `notes`. */
               distanceKm: z.number().nonnegative().optional(),
@@ -169,6 +175,8 @@ const tours = defineCollection({
           .default([]),
 
         guides: z.array(slugSchema).default([]),
+        /** Vehicles used on this programme, named. */
+        vehicles: z.array(z.string().min(1)).default([]),
         gallery: gallerySchema(context).default([]),
         heroImage: context.image().optional(),
         featured: z.boolean().default(false),
@@ -179,6 +187,14 @@ const tours = defineCollection({
          * here with no price, so they are all drafts until pricing is added.
          */
         draft: z.boolean().default(false),
+
+        /**
+         * The figures in `priceFrom`, `priceTiers` and `departures` are
+         * modelled placeholders awaiting confirmation, not quoted prices.
+         * A tour carrying this cannot be published — see the gate below — so a
+         * placeholder cannot reach a customer by accident.
+         */
+        priceProvisional: z.boolean().default(false),
 
         /** Provenance: the page this entry was migrated from. */
         sourceUrl: z.string().url().optional(),
@@ -254,7 +270,18 @@ const tours = defineCollection({
             'A published tour needs priceFrom and at least one price tier. Set draft: true until pricing is filled in.',
           path: ['priceFrom'],
         },
-      ),
+      )
+      /**
+       * Provisional pricing must never reach a customer. These figures are
+       * modelled from published market rates, not quoted, so clearing `draft`
+       * while `priceProvisional` is still set fails the build — the only
+       * reliable way to stop a placeholder being read as a quote.
+       */
+      .refine((tour) => tour.draft || !tour.priceProvisional, {
+        message:
+          'priceProvisional is still true — these figures are modelled placeholders, not quoted prices. Confirm them with the office and set priceProvisional: false before publishing.',
+        path: ['priceProvisional'],
+      }),
 });
 
 /* ------------------------------------------------------------- categories */

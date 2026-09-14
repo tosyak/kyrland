@@ -1,5 +1,4 @@
 old_url,new_url,locale,status,note
-,/tours/trekking/trek-sary-chelek-lake/,en,,no English page existed on the old site; nothing to redirect
 /en/tours/acquaintance-kyrgyz-horse,/tours/horse-riding/acquaintance-kyrgyz-horse/,en,301,slug unchanged
 /en/tours/aksuu-traverse,/tours/trekking/aksuu-traverse/,en,301,slug unchanged
 /en/tours/ala-archa-national-park,/tours/day-trips/ala-archa-national-park/,en,301,slug unchanged
@@ -32,6 +31,12 @@ old_url,new_url,locale,status,note
 /en/tours/trek-son-kul-lake,/tours/trekking/trek-son-kul-lake/,en,301,slug unchanged
 /en/tours/trekking,/tours/trekking/,en,301,category landing page — VERIFY the old path against the live site
 /en/tours/weekend-tours,/tours/day-trips/,en,301,category landing page — VERIFY the old path against the live site
+,/tours/jeep-tours/,en,,"new category landing page, no old URL"
+,/tours/jeep-tours/bishkek-to-osh-southern-crossing-4x4/,en,,"new programme, no old URL - nothing to redirect"
+,/tours/jeep-tours/issyk-kul-high-passes-4x4/,en,,"new programme, no old URL - nothing to redirect"
+,/tours/jeep-tours/kel-suu-and-naryn-4x4/,en,,"new programme, no old URL - nothing to redirect"
+,/tours/jeep-tours/winter-4x4-issyk-kul-and-chon-kemin/,en,,"new programme, no old URL - nothing to redirect"
+,/tours/trekking/trek-sary-chelek-lake/,en,,no English page existed on the old site; nothing to redirect
 /ru/tours/altyn-kyungey,/ru/tours/trekking/altyn-kungey-trail/,ru,301,slug changed to the shared English slug
 /ru/tours/aziatskaya-patagoniya,/ru/tours/trekking/asian-patagonia/,ru,301,slug changed to the shared English slug
 /ru/tours/dzhany-korgon-trek-i-voshozhdenie,/ru/tours/trekking/djany-korgon-trekking-and-ascent/,ru,301,slug changed to the shared English slug
@@ -65,3 +70,7 @@ old_url,new_url,locale,status,note
 /ru/tours/voshozhdeniya-v-rayone-hrebta-kuylyu,/ru/tours/mountaineering/kuilu-range-mountaineering/,ru,301,slug changed to the shared English slug
 /ru/tours/vostochnyy-kolorit-kyrgyzstana,/ru/tours/classic/oriental-flavor-kyrgyzstan/,ru,301,slug changed to the shared English slug
 /ru/tours/znakomstvo-s-kirgizskoy-loshadyu,/ru/tours/horse-riding/acquaintance-kyrgyz-horse/,ru,301,slug changed to the shared English slug
+,/ru/tours/jeep-tours/bishkek-to-osh-southern-crossing-4x4/,ru,,"new programme, no old URL - nothing to redirect"
+,/ru/tours/jeep-tours/issyk-kul-high-passes-4x4/,ru,,"new programme, no old URL - nothing to redirect"
+,/ru/tours/jeep-tours/kel-suu-and-naryn-4x4/,ru,,"new programme, no old URL - nothing to redirect"
+,/ru/tours/jeep-tours/winter-4x4-issyk-kul-and-chon-kemin/,ru,,"new programme, no old URL - nothing to redirect"

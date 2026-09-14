@@ -147,6 +147,55 @@ equipment:
   - Горнолыжный костюм
   - Пуховка (по желанию)
   - Лыжные перчатки
+priceFrom: 2070
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека падает с ростом группы, но соотношение гид/участники ограничено по лавинной
+  безопасности, поэтому кривая более пологая, чем в летних турах. На неё влияют: итоговый размер
+  группы, доплата за одноместное размещение, аренда бипера, лопаты и щупа, если вы едете не со
+  своим, и используется ли в какой-то день ратрак или заброска вертолётом.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 5180
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 3625
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 2795
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 2320
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 2070
+departures:
+  - startDate: 2026-02-07
+    endDate: 2026-02-20
+    priceFrom: 2070
+    status: limited
+  - startDate: 2026-02-22
+    endDate: 2026-03-07
+    priceFrom: 2070
+    status: limited
+  - startDate: 2026-03-08
+    endDate: 2026-03-21
+    priceFrom: 2070
+    status: limited
+  - startDate: 2026-03-21
+    endDate: 2026-04-03
+    priceFrom: 2070
+    status: limited
+  - startDate: 2026-04-07
+    endDate: 2026-04-20
+    priceFrom: 2070
+    status: open
+  - startDate: 2026-04-22
+    endDate: 2026-05-05
+    priceFrom: 2070
+    status: open
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/skitur-v-ala-arche-i-doline-arabel
 seo:

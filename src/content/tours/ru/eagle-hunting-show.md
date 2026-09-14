@@ -15,6 +15,29 @@ itinerary: []
 included: []
 excluded: []
 equipment: []
+priceFrom: 25
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Это дополнение к программе, цена за человека и падает с ростом группы. На неё влияют: итоговый
+  размер группы, расстояние трансфера от Бишкека или от вашего отеля, аренда снаряжения там, где
+  оно нужно, и входные сборы парков.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 120
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 70
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 45
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 32
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 25
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/shou-sokolinoy-ohoty
 seo:

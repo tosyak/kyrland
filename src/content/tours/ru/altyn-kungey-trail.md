@@ -120,6 +120,55 @@ equipment:
   - Трекинговые ботинки
   - Обувь для лагеря (кроссовки или сандалии)
   - Также участникам желательно иметь медицинскую страховку
+priceFrom: 460
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека заметно падает с ростом группы: вьючные лошади, коневод и гид — фиксированные
+  затраты. На неё влияют: итоговый размер группы, доплата за одноместную палатку или номер,
+  сборная группа или индивидуальный трек, число вьючных лошадей на маршруте и входные сборы в
+  природные парки.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 1150
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 805
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 620
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 515
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 460
+departures:
+  - startDate: 2026-05-09
+    endDate: 2026-05-12
+    priceFrom: 460
+    status: open
+  - startDate: 2026-05-21
+    endDate: 2026-05-24
+    priceFrom: 460
+    status: open
+  - startDate: 2026-06-09
+    endDate: 2026-06-12
+    priceFrom: 460
+    status: limited
+  - startDate: 2026-06-23
+    endDate: 2026-06-26
+    priceFrom: 460
+    status: limited
+  - startDate: 2026-07-09
+    endDate: 2026-07-12
+    priceFrom: 495
+    status: open
+  - startDate: 2026-07-21
+    endDate: 2026-07-24
+    priceFrom: 495
+    status: open
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/altyn-kyungey
 seo:

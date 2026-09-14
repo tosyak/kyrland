@@ -169,6 +169,55 @@ equipment:
   - Головной убор от солнца и шарф
   - Удобная обувь кроссовки и сандалии
   - Также участникам желательно иметь медицинскую страховку
+priceFrom: 1050
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека заметно падает с ростом группы: машина и гид стоят одинаково и для двоих, и
+  для десяти. На неё влияют: в какой тариф попадает итоговый размер группы, доплата за
+  одноместное размещение, сборная группа или индивидуальный выезд, категория отеля в Бишкеке и
+  входные сборы в природные парки.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 2625
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1840
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 1420
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1175
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 1050
+departures:
+  - startDate: 2026-06-06
+    endDate: 2026-06-15
+    priceFrom: 1050
+    status: limited
+  - startDate: 2026-06-20
+    endDate: 2026-06-29
+    priceFrom: 1050
+    status: open
+  - startDate: 2026-07-09
+    endDate: 2026-07-18
+    priceFrom: 1135
+    status: open
+  - startDate: 2026-07-23
+    endDate: 2026-08-01
+    priceFrom: 1135
+    status: open
+  - startDate: 2026-08-08
+    endDate: 2026-08-17
+    priceFrom: 1135
+    status: open
+  - startDate: 2026-08-21
+    endDate: 2026-08-30
+    priceFrom: 1135
+    status: limited
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/klassicheskiy-tur
 seo:

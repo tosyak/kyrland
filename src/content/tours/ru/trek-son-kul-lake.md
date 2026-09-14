@@ -91,6 +91,55 @@ equipment:
   - Трекинговые ботинки
   - Обувь для лагеря (кроссовки или сандалии)
   - Также участникам желательно иметь медицинскую страховку
+priceFrom: 345
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека заметно падает с ростом группы: вьючные лошади, коневод и гид — фиксированные
+  затраты. На неё влияют: итоговый размер группы, доплата за одноместную палатку или номер,
+  сборная группа или индивидуальный трек, число вьючных лошадей на маршруте и входные сборы в
+  природные парки.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 860
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 605
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 465
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 385
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 345
+departures:
+  - startDate: 2026-06-07
+    endDate: 2026-06-09
+    priceFrom: 345
+    status: open
+  - startDate: 2026-06-22
+    endDate: 2026-06-24
+    priceFrom: 345
+    status: open
+  - startDate: 2026-07-07
+    endDate: 2026-07-09
+    priceFrom: 375
+    status: full
+  - startDate: 2026-07-20
+    endDate: 2026-07-22
+    priceFrom: 375
+    status: open
+  - startDate: 2026-08-06
+    endDate: 2026-08-08
+    priceFrom: 375
+    status: open
+  - startDate: 2026-08-20
+    endDate: 2026-08-22
+    priceFrom: 375
+    status: limited
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/trek-k-ozeru-son-kul
 seo:

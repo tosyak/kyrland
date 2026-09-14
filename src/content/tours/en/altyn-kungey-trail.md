@@ -110,6 +110,55 @@ equipment:
   - Warm fleece hat or light balaclava
   - Trekking/Hiking boots
   - Footwear for around camp
+priceFrom: 460
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Per-person price falls sharply with group size, because pack horses, the horseman and the
+  guide are fixed costs. What moves it: your final group size, a single tent or single room
+  supplement, joining a scheduled departure versus a private trek, the number of pack horses the
+  route needs, and national park entry fees.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 1150
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 805
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 620
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 515
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 460
+departures:
+  - startDate: 2026-05-09
+    endDate: 2026-05-12
+    priceFrom: 460
+    status: open
+  - startDate: 2026-05-21
+    endDate: 2026-05-24
+    priceFrom: 460
+    status: open
+  - startDate: 2026-06-09
+    endDate: 2026-06-12
+    priceFrom: 460
+    status: limited
+  - startDate: 2026-06-23
+    endDate: 2026-06-26
+    priceFrom: 460
+    status: limited
+  - startDate: 2026-07-09
+    endDate: 2026-07-12
+    priceFrom: 495
+    status: open
+  - startDate: 2026-07-21
+    endDate: 2026-07-24
+    priceFrom: 495
+    status: open
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/altyn-kungey-trail
 seo:

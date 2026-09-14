@@ -169,6 +169,55 @@ equipment:
   - Теплая шапка
   - Обувь для велотура, сандалии
   - Также участникам желательно иметь медицинскую страховку
+priceFrom: 1750
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека падает с ростом группы: машина сопровождения, водитель и гид — фиксированные
+  затраты. На неё влияют: итоговый размер группы, доплата за одноместное размещение, сборная
+  группа или индивидуальная поездка, аренда велосипеда, если вы едете не на своём, и входные
+  сборы в природные парки.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 4375
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 3060
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 2360
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1960
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 1750
+departures:
+  - startDate: 2026-06-07
+    endDate: 2026-06-20
+    priceFrom: 1750
+    status: limited
+  - startDate: 2026-06-22
+    endDate: 2026-07-05
+    priceFrom: 1750
+    status: limited
+  - startDate: 2026-07-07
+    endDate: 2026-07-20
+    priceFrom: 1890
+    status: open
+  - startDate: 2026-07-22
+    endDate: 2026-08-04
+    priceFrom: 1890
+    status: full
+  - startDate: 2026-08-06
+    endDate: 2026-08-19
+    priceFrom: 1890
+    status: open
+  - startDate: 2026-08-22
+    endDate: 2026-09-04
+    priceFrom: 1890
+    status: open
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/pyat-soten-mil-po-tyan-shanyu
 seo:

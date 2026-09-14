@@ -108,6 +108,55 @@ equipment:
   - Репшнур, жумар
   - Обувь для лагеря (кроссовки или сандалии)
   - Также участникам необходимо иметь медицинскую страховку
+priceFrom: 790
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека падает с ростом группы, но соотношение гид/участники ограничено, поэтому
+  падение более пологое, чем в треке. На неё влияют: итоговый размер группы, выбранная вершина и
+  её категория, аренда технического снаряжения, доплата за одноместное размещение, сборы парка и
+  спасательной службы.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 1980
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1385
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 1070
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 885
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 790
+departures:
+  - startDate: 2026-01-09
+    endDate: 2026-01-14
+    priceFrom: 790
+    status: open
+  - startDate: 2026-01-21
+    endDate: 2026-01-26
+    priceFrom: 790
+    status: open
+  - startDate: 2026-02-09
+    endDate: 2026-02-14
+    priceFrom: 790
+    status: limited
+  - startDate: 2026-02-23
+    endDate: 2026-02-28
+    priceFrom: 790
+    status: open
+  - startDate: 2026-03-06
+    endDate: 2026-03-11
+    priceFrom: 790
+    status: open
+  - startDate: 2026-03-20
+    endDate: 2026-03-25
+    priceFrom: 790
+    status: open
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/voshozhdeniya-v-prirodnom-parke-ala-archa
 seo:

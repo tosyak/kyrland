@@ -82,6 +82,54 @@ equipment:
   - Climbing shoes
   - Feather clothes
   - If required, possible to rent alpine equipment
+priceFrom: 530
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Per-person price falls with group size, but the guide-to-climber ratio is capped, so it falls
+  less steeply than on a trek. What moves it: your final group size, the peak chosen and its
+  grade, technical equipment hire, a single supplement, and park and rescue-service fees.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 1320
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 925
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 715
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 590
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 530
+departures:
+  - startDate: 2026-06-07
+    endDate: 2026-06-10
+    priceFrom: 530
+    status: open
+  - startDate: 2026-06-20
+    endDate: 2026-06-23
+    priceFrom: 530
+    status: limited
+  - startDate: 2026-07-07
+    endDate: 2026-07-10
+    priceFrom: 570
+    status: full
+  - startDate: 2026-07-20
+    endDate: 2026-07-23
+    priceFrom: 570
+    status: full
+  - startDate: 2026-08-07
+    endDate: 2026-08-10
+    priceFrom: 570
+    status: open
+  - startDate: 2026-08-20
+    endDate: 2026-08-23
+    priceFrom: 570
+    status: limited
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/ala-kul-lake-trekking-and-ascent
 seo:

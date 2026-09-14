@@ -109,6 +109,55 @@ equipment:
   - Ski suit
   - 'Avalanche safety kit (minimum: beeper, shovel, probe)'
   - Personal ski tour equipment
+priceFrom: 1035
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Per-person price falls with group size, but the guide ratio is capped for avalanche safety, so
+  the curve is flatter than on summer tours. What moves it: your final group size, a single
+  supplement, avalanche transceiver, shovel and probe hire if you do not bring your own, and
+  whether any day uses a snowcat or helicopter lift.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 2590
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 1815
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 1400
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1160
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 1035
+departures:
+  - startDate: 2026-01-08
+    endDate: 2026-01-14
+    priceFrom: 1035
+    status: open
+  - startDate: 2026-01-21
+    endDate: 2026-01-27
+    priceFrom: 1035
+    status: limited
+  - startDate: 2026-02-08
+    endDate: 2026-02-14
+    priceFrom: 1035
+    status: limited
+  - startDate: 2026-02-23
+    endDate: 2026-03-01
+    priceFrom: 1035
+    status: open
+  - startDate: 2026-03-07
+    endDate: 2026-03-13
+    priceFrom: 1035
+    status: limited
+  - startDate: 2026-03-22
+    endDate: 2026-03-28
+    priceFrom: 1035
+    status: open
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/issyk-kul-area-ski-tour-stay-yurt-camp
 seo:

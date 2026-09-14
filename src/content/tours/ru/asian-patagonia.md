@@ -182,6 +182,47 @@ equipment:
   - Трекинговые ботинки
   - Обувь для лагеря (кроссовки или сандалии)
   - Также участникам желательно иметь медицинскую страховку
+priceFrom: 1495
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Цена на человека заметно падает с ростом группы: вьючные лошади, коневод и гид — фиксированные
+  затраты. На неё влияют: итоговый размер группы, доплата за одноместную палатку или номер,
+  сборная группа или индивидуальный трек, число вьючных лошадей на маршруте и входные сборы в
+  природные парки.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 3740
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 2615
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 2020
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 1675
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 1495
+departures:
+  - startDate: 2026-07-08
+    endDate: 2026-07-20
+    priceFrom: 1615
+    status: limited
+  - startDate: 2026-07-21
+    endDate: 2026-08-02
+    priceFrom: 1615
+    status: open
+  - startDate: 2026-08-07
+    endDate: 2026-08-19
+    priceFrom: 1615
+    status: open
+  - startDate: 2026-08-22
+    endDate: 2026-09-03
+    priceFrom: 1615
+    status: open
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/aziatskaya-patagoniya
 seo:

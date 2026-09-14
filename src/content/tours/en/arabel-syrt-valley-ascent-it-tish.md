@@ -41,6 +41,31 @@ equipment:
   - Climbing shoes
   - Feather clothes
   - If required, possible to rent alpine equipment
+priceFrom: 130
+currency: USD
+priceProvisional: true
+priceNote: >-
+  Per-person price falls with group size, but the guide-to-climber ratio is capped, so it falls
+  less steeply than on a trek. What moves it: your final group size, the peak chosen and its
+  grade, technical equipment hire, a single supplement, and park and rescue-service fees.
+  Because the length of this programme depends on the peak and route chosen, the figures below
+  are per person per day rather than a package total.
+priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 330
+  - minPeople: 2
+    maxPeople: 2
+    pricePerPerson: 230
+  - minPeople: 3
+    maxPeople: 4
+    pricePerPerson: 180
+  - minPeople: 5
+    maxPeople: 8
+    pricePerPerson: 150
+  - minPeople: 9
+    maxPeople: 12
+    pricePerPerson: 130
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/arabel-syrt-valley-ascent-it-tish
 seo:

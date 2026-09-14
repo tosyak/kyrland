@@ -136,6 +136,7 @@ departures:
     endDate: 2026-09-09
     priceFrom: 2565
     status: limited
+places: [bishkek, karakol, kuilu, tamga, issyk-kul]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/voshozhdeniya-v-rayone-hrebta-kuylyu
 seo:

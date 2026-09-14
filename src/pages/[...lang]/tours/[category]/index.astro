@@ -5,14 +5,29 @@ import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../../components/PageHeader.astro';
 import TourCard from '../../../../components/TourCard.astro';
 import Picture from '../../../../components/Picture.astro';
-import { t } from '../../../../i18n';
+import Accordion from '../../../../components/Accordion.astro';
+import AccordionItem from '../../../../components/AccordionItem.astro';
+import ShyrdakRule from '../../../../components/ShyrdakRule.astro';
+import Icon from '../../../../components/Icon.astro';
+import { t, localeTags } from '../../../../i18n';
 import { langParam, localizePath } from '../../../../i18n/routing';
 import {
+  getAllTours,
   getAvailableLocales,
   getCategories,
-  getToursByCategory,
+  getDestinations,
 } from '../../../../lib/content';
+import { heroImage, seasonWindow } from '../../../../lib/tour';
+import { placeLabel } from '../../../../data/places';
 
+/**
+ * Category landing page — a page in its own right, not a filtered grid.
+ *
+ * Order: introduction, the programmes, the category's own questions, then the
+ * places those programmes go. Each one targets a search phrase ("Kyrgyzstan
+ * trekking tours", "Kyrgyzstan jeep tours"), so the introduction is 300-500
+ * words of genuine copy rather than a line above a list.
+ */
 export async function getStaticPaths() {
   const entries = await Promise.all(
     (['en', 'ru'] as const).map(async (locale) => {
@@ -35,8 +50,36 @@ export async function getStaticPaths() {
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale, category, available } = Astro.props;
-const tours = await getToursByCategory(category.data.slug, locale);
+const tag = localeTags[locale];
+
+/* Drafts included for the same reason as the catalogue: every tour is
+   provisionally priced, and a category page with no programmes on it would
+   misrepresent what we run. */
+const tours = (await getAllTours(locale)).filter(
+  (tour) => tour.data.category === category.data.slug,
+);
 const { Content } = await render(category);
+
+/* "Where these tours go" is derived from the programmes themselves — the
+   places their own route lines mention, most common first — rather than being
+   a hand-kept list that would drift out of step. */
+const counts = new Map<string, number>();
+for (const tour of tours) {
+  for (const place of tour.data.places) counts.set(place, (counts.get(place) ?? 0) + 1);
+}
+const destinations = await getDestinations(locale);
+const destinationSlugs = new Set(destinations.map((entry) => entry.data.slug));
+const visited = [...counts.entries()]
+  .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+  .slice(0, 12)
+  .map(([slug, count]) => ({
+    slug,
+    count,
+    label: placeLabel(slug, locale),
+    href: destinationSlugs.has(slug)
+      ? localizePath(`/destinations/${slug}/`, locale)
+      : undefined,
+  }));
 ---
 
 <BaseLayout
@@ -67,13 +110,15 @@ const { Content } = await render(category);
     pictureClass="block"
   />
 
-  <div class="text-ink-muted measure mt-8 leading-relaxed">
+  <div class="text-ink-muted measure mt-8 space-y-4 leading-relaxed [&>h2]:text-ink [&>h2]:text-xl [&>h2]:mt-8">
     <Content />
   </div>
 
-  <section aria-labelledby="tours" class="mt-12">
-    <h2 id="tours" class="text-2xl mb-6">
-      {t(locale, 'tours.heading')}
+  <ShyrdakRule variant="contour" class="my-12" />
+
+  <section aria-labelledby="programmes">
+    <h2 id="programmes" class="text-2xl mb-6">
+      {t(locale, 'category.programmes')}
     </h2>
     {tours.length === 0 ? (
       <p class="border-rule bg-sunk text-ink-muted measure border p-6 text-sm">
@@ -89,14 +134,65 @@ const { Content } = await render(category);
               title={tour.data.title}
               summary={tour.data.summary}
               category={category.data.name}
-              days={tour.data.durationDays ?? 0}
-              maxAltitudeM={tour.data.maxElevationM ?? 0}
-              priceFrom={tour.data.priceFrom ?? 0}
-              difficulty={tour.data.difficulty ?? 3}
+              difficulty={tour.data.difficulty}
+              days={tour.data.durationDays}
+              maxAltitudeM={tour.data.maxElevationM}
+              priceFrom={tour.data.priceFrom}
+              currency={tour.data.currency}
+              season={seasonWindow(tour.data.seasonMonths, tag)}
+              groupMax={tour.data.groupSizeMax}
+              places={tour.data.places}
+              image={heroImage(tour, category)}
+              provisional={tour.data.priceProvisional}
             />
           </li>
         ))}
       </ul>
     )}
   </section>
+
+  {category.data.faq.length > 0 && (
+    <section aria-labelledby="category-faq" class="mt-12">
+      <h2 id="category-faq" class="text-2xl mb-6">
+        {t(locale, 'category.questions')}
+      </h2>
+      <Accordion class="measure">
+        {category.data.faq.map((entry, index) => (
+          <AccordionItem summary={entry.question} open={index === 0}>
+            {entry.answer}
+          </AccordionItem>
+        ))}
+      </Accordion>
+    </section>
+  )}
+
+  {visited.length > 0 && (
+    <section aria-labelledby="where" class="mt-12">
+      <h2 id="where" class="text-2xl mb-6">
+        {t(locale, 'category.relatedDestinations')}
+      </h2>
+      <ul role="list" class="flex flex-wrap gap-2">
+        {visited.map((place) => (
+          <li>
+            {place.href ? (
+              <a
+                href={place.href}
+                class="border-rule bg-surface hover:border-rule-strong hover:text-accent-text inline-flex items-baseline gap-1 rounded-sm border px-3 py-1 text-sm no-underline transition-colors"
+              >
+                <Icon name="pin" size={13} class="translate-y-0.5" />
+                {place.label}
+                <span class="text-ink-faint font-mono text-xs">{place.count}</span>
+              </a>
+            ) : (
+              <span class="border-rule bg-sunk text-ink-muted inline-flex items-baseline gap-1 rounded-sm border px-3 py-1 text-sm">
+                <Icon name="pin" size={13} class="translate-y-0.5" />
+                {place.label}
+                <span class="text-ink-faint font-mono text-xs">{place.count}</span>
+              </span>
+            )}
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
 </BaseLayout>

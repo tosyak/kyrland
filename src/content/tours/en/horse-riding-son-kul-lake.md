@@ -177,6 +177,7 @@ departures:
     endDate: 2026-08-28
     priceFrom: 765
     status: full
+places: [bishkek, kochkor, song-kul]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/horse-riding-son-kul-lake
 seo:

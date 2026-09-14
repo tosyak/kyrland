@@ -196,6 +196,7 @@ departures:
     endDate: 2026-07-02
     priceFrom: 1050
     status: open
+places: [osh, jalal-abad, bishkek, ala-archa, sary-chelek, arslanbob]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/vostochnyy-kolorit-kyrgyzstana
 seo:

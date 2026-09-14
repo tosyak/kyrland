@@ -130,6 +130,7 @@ departures:
     endDate: 2026-08-23
     priceFrom: 570
     status: limited
+places: [karakol, altyn-arashan, ala-kul]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/ala-kul-lake-trekking-and-ascent
 seo:

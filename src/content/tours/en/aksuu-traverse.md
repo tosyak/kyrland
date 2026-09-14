@@ -206,6 +206,7 @@ departures:
     endDate: 2026-08-29
     priceFrom: 995
     status: open
+places: [karakol, bishkek, jyrgalan, altyn-arashan, turkestan-range]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/aksuu-traverse
 seo:

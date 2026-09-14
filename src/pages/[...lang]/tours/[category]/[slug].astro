@@ -29,7 +29,7 @@ import {
   getRelatedTours,
   getReviews,
 } from '../../../../lib/content';
-import { elevationDays, heroAlt, heroImage } from '../../../../lib/tour';
+import { elevationDays, heroAlt, heroImage, seasonWindow } from '../../../../lib/tour';
 import { guidePortraits } from '../../../../data/images';
 
 /**
@@ -364,10 +364,16 @@ const regionNames = new Intl.DisplayNames([localeTags[locale]], { type: 'region'
                   title={other.data.title}
                   summary={other.data.summary}
                   category={category?.data.name ?? other.data.category}
-                  days={other.data.durationDays ?? 0}
-                  maxAltitudeM={other.data.maxElevationM ?? 0}
-                  priceFrom={other.data.priceFrom ?? 0}
-                  difficulty={other.data.difficulty ?? 3}
+                  days={other.data.durationDays}
+                  maxAltitudeM={other.data.maxElevationM}
+                  priceFrom={other.data.priceFrom}
+                  currency={other.data.currency}
+                  difficulty={other.data.difficulty}
+                  season={seasonWindow(other.data.seasonMonths, localeTags[locale])}
+                  groupMax={other.data.groupSizeMax}
+                  places={other.data.places}
+                  image={heroImage(other, category)}
+                  provisional={other.data.priceProvisional}
                 />
               </li>
             ))}

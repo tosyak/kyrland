@@ -189,6 +189,44 @@ Helpers live in `src/lib/tour.ts`. They return `undefined` rather than a guess �
 (true for only 7 of 30 tours), and `statedTotals()` refuses to sum a column
 unless every day states it, because a partial total is a wrong total.
 
+### The catalogue and the category pages
+
+`/tours` renders **every** tour statically and filters client-side in one
+island (`TourCatalog.astro`). Five axes — category, destination, month,
+duration band, difficulty — plus a price sort, mirrored into the query string
+with `history.replaceState` so a filtered view is shareable and restorable.
+
+Three rules hold it together:
+
+- **Without JavaScript the full list renders and the filter panel does not.**
+  The panel ships with `hidden` and an inline script removes it. Dead controls
+  are worse than absent ones; the category grid below is the no-JS way to
+  narrow.
+- **A filter value only appears if some tour has it.** An axis that can return
+  nothing is a trap.
+- **Zero results names the culprit.** The empty state works out which single
+  filter is excluding everything and offers to clear it, with the count each
+  would restore — never a blank box.
+
+`destinations` on a tour are _references_ to pages; **`places` are labels**,
+derived from the tour's own route line (`src/data/places.ts`), and carry no
+referential check. That split is what lets a tour say it visits Tash-Rabat
+without a Tash-Rabat page having to exist.
+
+Category pages are landing pages, not filtered grids: 300–500 words of body
+copy, then programmes, then a category FAQ, then the places those programmes
+actually go (derived from their `places`, most frequent first). Each targets a
+search phrase, so the copy is real and lives in the Markdown body.
+
+The seasonal panel above the catalogue is rendered from the **build month** so
+it works with no JavaScript, then corrected client-side if the month has moved
+on since deploy. November to March leads with ski touring.
+
+**The card contract.** `TourCard` carries image, title, category, duration,
+from-price, difficulty, season window, group cap and the places visited —
+everything needed to rule a tour in or out before a click. Facts the source
+does not state are omitted, never shown blank.
+
 ### Two layers of validation
 
 1. **Zod, per entry** — runs on every build via content sync. Required `seo.title`

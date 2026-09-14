@@ -197,6 +197,7 @@ departures:
     endDate: 2026-09-04
     priceFrom: 1890
     status: open
+places: [bishkek, suusamyr, song-kul, tosor, issyk-kul, tamga, jeti-oguz, karakol]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/five-hundred-tien-shan-miles
 seo:

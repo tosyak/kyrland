@@ -171,6 +171,7 @@ departures:
     endDate: 2026-06-30
     priceFrom: 945
     status: limited
+places: [issyk-kul, bishkek, tamga, barskoon, arabel, jeti-oguz, karakol]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/snowy-mountains-and-golden-sands-issyk-kul-lake
 seo:

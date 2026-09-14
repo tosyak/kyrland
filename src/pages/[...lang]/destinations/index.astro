@@ -5,13 +5,21 @@ import PageHeader from '../../../components/PageHeader.astro';
 import DestinationCard from '../../../components/DestinationCard.astro';
 import { t } from '../../../i18n';
 import { localePaths, localizePath } from '../../../i18n/routing';
-import { destinations, toursInDestination } from '../../../data/catalog';
-import { destinationImages } from '../../../data/images';
+import { getDestinations, getToursByDestination } from '../../../lib/content';
 
-export const getStaticPaths = localePaths;
+export function getStaticPaths() {
+  return localePaths();
+}
+
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
+const destinations = await getDestinations(locale);
+const counts = await Promise.all(
+  destinations.map(
+    async (entry) => (await getToursByDestination(entry.data.slug, locale)).length,
+  ),
+);
 ---
 
 <BaseLayout
@@ -30,17 +38,17 @@ const { locale } = Astro.props;
   />
 
   <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-    {destinations.map((destination) => (
+    {destinations.map((destination, index) => (
       <li class="contents">
         <DestinationCard
           locale={locale}
-          href={localizePath(`/destinations/${destination.slug}/`, locale)}
-          name={destination.name[locale]}
-          summary={destination.summary[locale]}
-          tourCount={toursInDestination(destination.slug).length}
-          bestTime={destination.bestTime[locale]}
-          coordinates={destination.coordinates}
-          image={destinationImages[destination.slug]}
+          href={localizePath(`/destinations/${destination.data.slug}/`, locale)}
+          name={destination.data.name}
+          summary={destination.data.intro}
+          tourCount={counts[index] ?? 0}
+          bestTime={destination.data.bestMonths.join(', ')}
+          coordinates={`${destination.data.coordinates.lat}° N ${destination.data.coordinates.lng}° E`}
+          image={destination.data.heroImage}
         />
       </li>
     ))}

@@ -19,6 +19,8 @@ difficultyNote: >-
   Три из пяти, и сложность здесь в дороге, а не в ходьбе. Финальный подъезд — около 100 км
   разбитой колеи от Нарына, пять-восемь часов в одну сторону в зависимости от состояния пути, с
   бродами, грязью и камнями. Единственный пеший день — 8-12 км и около 300 м набора.
+groupSizeMin: 1
+groupSizeMax: 12
 activities:
   - trekking
   - photography
@@ -289,6 +291,7 @@ departures:
     endDate: 2026-08-28
     priceFrom: 1095
     status: full
+places: [bishkek, kochkor, naryn, tash-rabat, kel-suu, song-kul]
 draft: true
 order: 1
 seo:

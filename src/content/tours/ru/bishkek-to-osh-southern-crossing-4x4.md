@@ -21,6 +21,8 @@ difficultyNote: >-
   Три из пяти. Сложность здесь в расстояниях и покрытии, а не в высоте или ходьбе. Два дня —
   семь часов и больше по гравию, а выезд к Саймалуу-Ташу добавляет подъезд на внедорожнике и
   три-четыре часа пешком на 3 000 м.
+groupSizeMin: 1
+groupSizeMax: 12
 activities:
   - photography
   - cultural-visit
@@ -328,6 +330,8 @@ departures:
     endDate: 2026-09-30
     priceFrom: 1395
     status: limited
+places:
+  [bishkek, suusamyr, song-kul, kazarman, saimaluu-tash, jalal-abad, arslanbob, uzgen, osh]
 draft: true
 order: 3
 seo:

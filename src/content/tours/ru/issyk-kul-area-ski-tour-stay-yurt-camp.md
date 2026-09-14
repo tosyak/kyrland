@@ -151,6 +151,7 @@ departures:
     endDate: 2026-03-28
     priceFrom: 1035
     status: open
+places: [bishkek, cholpon-ata, karakol, tamga, issyk-kul, turkestan-range]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/skitur-v-rayone-issyk-kulya-razmeshchenie-v-yurtochnyh-lageryah
 seo:

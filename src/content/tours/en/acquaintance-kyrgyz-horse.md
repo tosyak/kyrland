@@ -167,6 +167,7 @@ departures:
     endDate: 2026-07-28
     priceFrom: 1020
     status: full
+places: [bishkek, tamga, tosor, osh]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/acquaintance-kyrgyz-horse
 seo:

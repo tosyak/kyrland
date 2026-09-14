@@ -305,6 +305,37 @@ const en = {
   'surface.gravel': 'Gravel',
   'surface.dirt-track': 'Dirt track',
   'surface.4wd-track': '4WD track',
+
+  // Catalogue filters and cards
+  'filter.destination': 'Destination',
+  'filter.duration': 'Duration',
+  'filter.month': 'Month of travel',
+  'filter.active': 'filters active',
+  'filter.clearAll': 'Clear all',
+  'filter.showing': 'Showing',
+  'filter.of': 'of',
+  'filter.noResults': 'Nothing matches all of those at once.',
+  'filter.relaxHint': 'Try relaxing one of these:',
+  'filter.wouldShow': 'would show',
+  'filter.legend': 'Narrow the catalogue',
+  'duration.1-3': '1–3 days',
+  'duration.4-7': '4–7 days',
+  'duration.8-14': '8–14 days',
+  'duration.15': '15+ days',
+  'card.visits': 'Visits',
+  'card.groupCap': 'Max group',
+  'card.season': 'Runs',
+  'card.provisional': 'Price being confirmed',
+  'catalog.winterLead': 'It is ski touring season',
+  'catalog.winterLeadBody':
+    'From November to March the high routes are shut and the skiing is at its best — dry continental snow in the Terskey Ala-Too, and almost nobody on it.',
+  'catalog.summerLead': 'The passes are open',
+  'catalog.summerLeadBody':
+    'From June to September the high passes clear, the yurt camps go up on the summer pasture, and the border-zone tracks become drivable.',
+  'catalog.seeCategory': 'See the programmes',
+  'category.relatedDestinations': 'Where these tours go',
+  'category.questions': 'Questions about this category',
+  'category.programmes': 'Programmes',
 } as const;
 
 export default en;

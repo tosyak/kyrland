@@ -37,6 +37,7 @@ priceTiers:
   - minPeople: 9
     maxPeople: 12
     pricePerPerson: 48
+places: []
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/skalnye-zanyatiya
 seo:

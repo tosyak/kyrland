@@ -299,6 +299,37 @@ const de: UIStrings = {
   'surface.gravel': 'Schotter',
   'surface.dirt-track': 'Feldweg',
   'surface.4wd-track': '4WD-Piste',
+
+  // Catalogue filters and cards
+  'filter.destination': 'Reiseziel',
+  'filter.duration': 'Dauer',
+  'filter.month': 'Reisemonat',
+  'filter.active': 'Filter aktiv',
+  'filter.clearAll': 'Alle zurücksetzen',
+  'filter.showing': 'Angezeigt',
+  'filter.of': 'von',
+  'filter.noResults': 'Nichts passt auf alle Kriterien zugleich.',
+  'filter.relaxHint': 'Lockern Sie eines dieser Kriterien:',
+  'filter.wouldShow': 'ergäbe',
+  'filter.legend': 'Katalog eingrenzen',
+  'duration.1-3': '1–3 Tage',
+  'duration.4-7': '4–7 Tage',
+  'duration.8-14': '8–14 Tage',
+  'duration.15': '15+ Tage',
+  'card.visits': 'Besucht',
+  'card.groupCap': 'Max. Gruppe',
+  'card.season': 'Saison',
+  'card.provisional': 'Preis wird bestätigt',
+  'catalog.winterLead': 'Jetzt ist Skitouren-Saison',
+  'catalog.winterLeadBody':
+    'Von November bis März sind die Hochrouten gesperrt und das Skifahren ist am besten: trockener Kontinentalschnee im Terskej Ala-Too.',
+  'catalog.summerLead': 'Die Pässe sind offen',
+  'catalog.summerLeadBody':
+    'Von Juni bis September werden die hohen Pässe frei, die Jurtenlager stehen auf der Sommerweide, und die Grenzzonenpisten werden befahrbar.',
+  'catalog.seeCategory': 'Programme ansehen',
+  'category.relatedDestinations': 'Wohin diese Reisen führen',
+  'category.questions': 'Fragen zu dieser Kategorie',
+  'category.programmes': 'Programme',
 };
 
 export default de;

@@ -202,6 +202,7 @@ departures:
     endDate: 2026-05-05
     priceFrom: 2070
     status: open
+places: [bishkek, ala-archa, issyk-kul, tamga, arabel]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/ski-tour-ala-archa-and-arabel
 seo:

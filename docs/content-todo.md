@@ -217,6 +217,35 @@ rather than rendering an empty page.
 
 ---
 
+## Catalogue decisions that need your sign-off
+
+**The catalogue lists draft tours.** `/tours` and the category pages call
+`getAllTours`, not `getTours`, so all 30 appear. The alternative was a catalogue
+that lists nothing, since every tour is a draft while pricing is provisional.
+Each card says "Price being confirmed", and the schema still refuses to let a
+provisional tour be marked published. **Before launch, confirm the prices, clear
+`priceProvisional`, clear `draft`, and switch these two pages back to
+`getTours`** so the draft gate does its job again.
+
+**Group cap is on four tours only.** The card contract asks for it, and the four
+jeep programmes state one (1–12, from a fleet of three vehicles at four to six
+seats). The 26 migrated tours do not state a group size anywhere in the source,
+so their cards omit the row. Supplying the real caps would complete the contract
+on every card.
+
+**`places` are derived, not authored.** Each tour's places come from matching a
+curated vocabulary against its own route line. Four add-ons matched nothing
+because they have no route: `felt-workshop`, `eagle-hunting-show`,
+`rock-climbing-training`, `one-day-ascent-zelenkovoy-peak`. Worth a read-through
+to check nothing important was missed.
+
+**Only three places have destination pages.** The "Where these tours go" section
+links a place to a destination page where one exists and renders plain text where
+it does not — currently three linked out of roughly thirty. Migrating the
+destinations collection would turn those into internal links.
+
+---
+
 ## Per tour
 
 ### classic

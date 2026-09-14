@@ -297,6 +297,37 @@ const ru: UIStrings = {
   'surface.gravel': 'Гравий',
   'surface.dirt-track': 'Грунт',
   'surface.4wd-track': 'Внедорожная колея',
+
+  // Catalogue filters and cards
+  'filter.destination': 'Направление',
+  'filter.duration': 'Длительность',
+  'filter.month': 'Месяц поездки',
+  'filter.active': 'фильтра активно',
+  'filter.clearAll': 'Сбросить всё',
+  'filter.showing': 'Показано',
+  'filter.of': 'из',
+  'filter.noResults': 'Ничего не подходит под все условия сразу.',
+  'filter.relaxHint': 'Попробуйте ослабить один из фильтров:',
+  'filter.wouldShow': 'даст',
+  'filter.legend': 'Сузить каталог',
+  'duration.1-3': '1–3 дня',
+  'duration.4-7': '4–7 дней',
+  'duration.8-14': '8–14 дней',
+  'duration.15': '15+ дней',
+  'card.visits': 'Посещаем',
+  'card.groupCap': 'Макс. группа',
+  'card.season': 'Сезон',
+  'card.provisional': 'Цена уточняется',
+  'catalog.winterLead': 'Сейчас сезон ски-тура',
+  'catalog.winterLeadBody':
+    'С ноября по март высокие маршруты закрыты, а катание — лучшее в году: сухой континентальный снег в Терскей Ала-Тоо и почти никого на склонах.',
+  'catalog.summerLead': 'Перевалы открыты',
+  'catalog.summerLeadBody':
+    'С июня по сентябрь высокие перевалы очищаются, на джайлоо встают юрточные лагеря, а погранзонные колеи становятся проезжими.',
+  'catalog.seeCategory': 'Смотреть программы',
+  'category.relatedDestinations': 'Куда идут эти маршруты',
+  'category.questions': 'Вопросы по этой категории',
+  'category.programmes': 'Программы',
 };
 
 export default ru;

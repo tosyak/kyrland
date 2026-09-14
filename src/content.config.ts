@@ -116,6 +116,12 @@ const tours = defineCollection({
 
         activities: z.array(z.enum(ACTIVITIES)).default([]),
         destinations: z.array(slugSchema).default([]),
+        /**
+         * Places the route passes through, derived from the tour's own route
+         * line. Unlike `destinations` these are labels and filter values only,
+         * not references to pages, so they carry no referential check.
+         */
+        places: z.array(slugSchema).default([]),
         startCity: z.string().min(1).optional(),
         endCity: z.string().min(1).optional(),
         /** The route line as the source states it, place by place. */
@@ -301,6 +307,10 @@ const categories = defineCollection({
       longDescription: z.string().min(1),
       heroImage: image(),
       order: z.number().int().default(0),
+      /** Category-level questions, distinct from any single tour's FAQ. */
+      faq: z
+        .array(z.object({ question: z.string().min(1), answer: z.string().min(1) }))
+        .default([]),
       seo: seoSchema,
     }),
 });

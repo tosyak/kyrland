@@ -104,3 +104,40 @@ export function upcomingDepartures(tour: TourEntry, from: Date = new Date()) {
     .filter((departure) => departure.startDate >= from)
     .sort((a, b) => a.startDate.getTime() - b.startDate.getTime());
 }
+
+/**
+ * A compact season window, e.g. "Jun – Sep", for the card.
+ *
+ * The full SeasonBar is twelve cells and too heavy for a card, but the season
+ * is part of the card contract, so this collapses the month list to its range.
+ * A list with a gap in it (a tour that runs in spring and again in autumn) is
+ * rendered as the outer bounds with an ellipsis, rather than pretending it is
+ * continuous.
+ */
+export function seasonWindow(months: number[], localeTag: string): string | undefined {
+  if (months.length === 0) return undefined;
+  const sorted = [...months].sort((a, b) => a - b);
+  const format = new Intl.DateTimeFormat(localeTag, { month: 'short' });
+  const name = (month: number) => format.format(new Date(Date.UTC(2024, month - 1, 1)));
+
+  if (sorted.length === 12) return undefined;
+
+  const contiguous = sorted.every(
+    (month, index) => index === 0 || month === (sorted[index - 1] ?? 0) + 1,
+  );
+  const first = sorted[0]!;
+  const last = sorted.at(-1)!;
+  if (sorted.length === 1) return name(first);
+  return contiguous ? `${name(first)} – ${name(last)}` : `${name(first)} … ${name(last)}`;
+}
+
+/** Which duration band a tour falls in, for the catalogue filter. */
+export type DurationBand = '1-3' | '4-7' | '8-14' | '15';
+
+export function durationBand(days: number | undefined): DurationBand | undefined {
+  if (days === undefined) return undefined;
+  if (days <= 3) return '1-3';
+  if (days <= 7) return '4-7';
+  if (days <= 14) return '8-14';
+  return '15';
+}

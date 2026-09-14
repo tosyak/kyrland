@@ -5,16 +5,21 @@ import Tag from './Tag.astro';
 import Price from './Price.astro';
 import DifficultyMeter from './DifficultyMeter.astro';
 import StatPair from './StatPair.astro';
+import Icon from './Icon.astro';
 import { t, localeTags, type Locale } from '../i18n';
+import { placeLabel } from '../data/places';
 
 /**
- * Catalogue card for a tour.
+ * The catalogue card, and the contract it keeps.
  *
- * Shape comes from the shyrdak cut — two carved corners, two square — rather
- * than from uniform rounding, and elevation is the hard offset shadow that
- * only appears on hover. The whole card is one hit target via a stretched
- * link on the title, so there is a single tab stop and the accessible name is
- * the tour name rather than "read more".
+ * Everything a reader needs in order to rule a tour in or out is here, before
+ * any click: image, title, category, duration, from-price, difficulty, the
+ * season window, the group cap and the places visited. A fact worth knowing
+ * belongs on the card — the detail page is for depth, not for basics.
+ *
+ * Facts the source does not state are omitted rather than shown blank. An
+ * empty "Max group" row reads as a broken card; its absence reads as a tour
+ * that has not published a cap.
  */
 export interface Props {
   locale: Locale;
@@ -23,12 +28,20 @@ export interface Props {
   summary: string;
   category: string;
   categoryHref?: string;
-  days: number;
-  maxAltitudeM: number;
-  priceFrom: number;
   /** 1-5; a plain number because collection data arrives untyped. */
-  difficulty: number;
+  difficulty?: number;
+  days?: number;
+  maxAltitudeM?: number;
+  priceFrom?: number;
+  currency?: string;
+  /** Compact season window, e.g. "Jun – Sep". */
+  season?: string;
+  groupMax?: number;
+  /** Place slugs from the tour's own route line; the first three are shown. */
+  places?: string[];
   image?: ImageMetadata;
+  /** Pricing not yet confirmed — marked so a placeholder never reads as a quote. */
+  provisional?: boolean;
   class?: string;
 }
 
@@ -39,15 +52,22 @@ const {
   summary,
   category,
   categoryHref,
+  difficulty,
   days,
   maxAltitudeM,
   priceFrom,
-  difficulty,
+  currency = 'USD',
+  season,
+  groupMax,
+  places = [],
   image,
+  provisional = false,
   class: className,
 } = Astro.props;
 
 const nf = new Intl.NumberFormat(localeTags[locale]);
+const shown = places.slice(0, 3).map((slug) => placeLabel(slug, locale));
+const more = Math.max(0, places.length - shown.length);
 ---
 
 <article
@@ -76,11 +96,12 @@ const nf = new Intl.NumberFormat(localeTags[locale]);
       <Tag href={categoryHref} size="sm">
         {category}
       </Tag>
-      <DifficultyMeter level={difficulty} locale={locale} showLabel={false} size="sm" />
+      {difficulty !== undefined && (
+        <DifficultyMeter level={difficulty} locale={locale} showLabel={false} size="sm" />
+      )}
     </div>
 
     <h3 class="text-lg">
-      {/* Stretched link: one tab stop, and the card is the hit area. */}
       <a
         href={href}
         class="after:absolute after:inset-0 after:content-[''] hover:text-accent-text no-underline transition-colors"
@@ -91,24 +112,60 @@ const nf = new Intl.NumberFormat(localeTags[locale]);
 
     <p class="text-ink-muted flex-1 text-sm leading-relaxed">{summary}</p>
 
-    <dl class="border-rule mt-2 grid grid-cols-2 gap-x-4 gap-y-2 border-t pt-2">
-      <StatPair
-        label={t(locale, 'stat.duration')}
-        value={nf.format(days)}
-        unit={t(locale, 'units.days')}
-        size="sm"
-        icon="clock"
-      />
-      <StatPair
-        label={t(locale, 'stat.maxAltitude')}
-        value={nf.format(maxAltitudeM)}
-        unit={t(locale, 'units.m')}
-        size="sm"
-        icon="peak"
-        tone="accent"
-      />
+    {shown.length > 0 && (
+      <p class="text-ink-faint flex flex-wrap items-baseline gap-x-1 text-xs">
+        <Icon name="pin" size={12} class="translate-y-0.5" />
+        <span class="caps">{t(locale, 'card.visits')}</span>
+        <span class="text-ink-muted">
+          {shown.join(' · ')}
+          {more > 0 && ` +${nf.format(more)}`}
+        </span>
+      </p>
+    )}
+
+    <dl class="border-rule mt-1 grid grid-cols-2 gap-x-4 gap-y-2 border-t pt-2">
+      {days !== undefined && (
+        <StatPair
+          label={t(locale, 'stat.duration')}
+          value={nf.format(days)}
+          unit={t(locale, 'units.days')}
+          size="sm"
+          icon="clock"
+        />
+      )}
+      {maxAltitudeM !== undefined && (
+        <StatPair
+          label={t(locale, 'stat.maxAltitude')}
+          value={nf.format(maxAltitudeM)}
+          unit={t(locale, 'units.m')}
+          size="sm"
+          icon="peak"
+          tone="accent"
+        />
+      )}
+      {season && (
+        <StatPair label={t(locale, 'card.season')} value={season} size="sm" icon="calendar" />
+      )}
+      {groupMax !== undefined && (
+        <StatPair
+          label={t(locale, 'card.groupCap')}
+          value={nf.format(groupMax)}
+          unit={t(locale, 'tour.people')}
+          size="sm"
+          icon="route"
+        />
+      )}
     </dl>
 
-    <Price amount={priceFrom} locale={locale} perPerson class="mt-2" />
+    {priceFrom !== undefined ? (
+      <div class="mt-1">
+        <Price amount={priceFrom} locale={locale} currency={currency} perPerson />
+        {provisional && (
+          <p class="text-ink-faint mt-0.5 text-xs">{t(locale, 'card.provisional')}</p>
+        )}
+      </div>
+    ) : (
+      <p class="text-ink-faint mt-1 text-xs">{t(locale, 'card.provisional')}</p>
+    )}
   </div>
 </article>

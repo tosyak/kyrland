@@ -63,6 +63,7 @@ departures:
     endDate: 2026-07-21
     priceFrom: 65
     status: open
+places: [bishkek, ala-archa]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/prirodnyy-park-ala-archa
 seo:

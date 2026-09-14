@@ -143,6 +143,7 @@ departures:
     endDate: 2026-07-24
     priceFrom: 620
     status: full
+places: [tamga, barskoon]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/dzhany-korgon-trek-i-voshozhdenie
 seo:

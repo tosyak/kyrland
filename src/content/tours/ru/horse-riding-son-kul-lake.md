@@ -167,6 +167,7 @@ departures:
     endDate: 2026-08-28
     priceFrom: 765
     status: full
+places: [bishkek, kochkor, song-kul]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/konnyy-trek-k-ozeru-son-kul
 seo:

@@ -169,6 +169,7 @@ departures:
     endDate: 2026-07-24
     priceFrom: 495
     status: open
+places: [tamga]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/altyn-kyungey
 seo:

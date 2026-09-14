@@ -223,6 +223,7 @@ departures:
     endDate: 2026-09-03
     priceFrom: 1615
     status: open
+places: [bishkek, osh, turkestan-range]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/aziatskaya-patagoniya
 seo:

@@ -20,6 +20,8 @@ difficultyNote: >-
   Три из пяти, и оценка здесь про холод и готовность, а не про усилие. Ничего технического и
   долгой ходьбы нет, но в иное утро будет минус пятнадцать и ниже, а колея на Алтын-Арашан —
   настоящая зимняя дорога на цепях, где последний час нет мобильной связи.
+groupSizeMin: 1
+groupSizeMax: 12
 activities:
   - photography
   - hot-springs
@@ -247,6 +249,19 @@ departures:
     endDate: 2026-03-26
     priceFrom: 760
     status: limited
+places:
+  [
+    bishkek,
+    chon-kemin,
+    cholpon-ata,
+    karakol,
+    altyn-arashan,
+    jeti-oguz,
+    tamga,
+    skazka,
+    barskoon,
+    issyk-kul,
+  ]
 draft: true
 order: 4
 seo:

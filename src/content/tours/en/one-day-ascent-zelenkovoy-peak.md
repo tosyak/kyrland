@@ -37,6 +37,7 @@ priceTiers:
   - minPeople: 9
     maxPeople: 12
     pricePerPerson: 88
+places: []
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/one-day-ascent-zelenkovoy-peak
 seo:

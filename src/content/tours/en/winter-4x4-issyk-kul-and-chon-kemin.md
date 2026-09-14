@@ -21,6 +21,8 @@ difficultyNote: >-
   technical and there is no long walking, but you will be at -15 C or colder on some mornings,
   and the Altyn-Arashan track is a genuine winter drive on chains with no mobile signal for the
   last hour.
+groupSizeMin: 1
+groupSizeMax: 12
 activities:
   - photography
   - hot-springs
@@ -249,6 +251,19 @@ departures:
     endDate: 2026-03-26
     priceFrom: 760
     status: limited
+places:
+  [
+    bishkek,
+    chon-kemin,
+    cholpon-ata,
+    karakol,
+    altyn-arashan,
+    jeti-oguz,
+    tamga,
+    skazka,
+    barskoon,
+    issyk-kul,
+  ]
 draft: true
 order: 4
 seo:

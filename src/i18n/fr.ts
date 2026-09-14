@@ -302,6 +302,37 @@ const fr: UIStrings = {
   'surface.gravel': 'Gravier',
   'surface.dirt-track': 'Piste',
   'surface.4wd-track': 'Piste 4x4',
+
+  // Catalogue filters and cards
+  'filter.destination': 'Destination',
+  'filter.duration': 'Durée',
+  'filter.month': 'Mois de voyage',
+  'filter.active': 'filtres actifs',
+  'filter.clearAll': 'Tout effacer',
+  'filter.showing': 'Affichés',
+  'filter.of': 'sur',
+  'filter.noResults': 'Rien ne correspond à tous ces critères à la fois.',
+  'filter.relaxHint': 'Essayez d’assouplir l’un de ces critères :',
+  'filter.wouldShow': 'donnerait',
+  'filter.legend': 'Affiner le catalogue',
+  'duration.1-3': '1–3 jours',
+  'duration.4-7': '4–7 jours',
+  'duration.8-14': '8–14 jours',
+  'duration.15': '15+ jours',
+  'card.visits': 'Étapes',
+  'card.groupCap': 'Groupe max.',
+  'card.season': 'Saison',
+  'card.provisional': 'Tarif en cours de confirmation',
+  'catalog.winterLead': 'C’est la saison du ski de randonnée',
+  'catalog.winterLeadBody':
+    'De novembre à mars, les hautes routes sont fermées et le ski est à son meilleur : neige continentale sèche dans le Terskeï Ala-Too.',
+  'catalog.summerLead': 'Les cols sont ouverts',
+  'catalog.summerLeadBody':
+    'De juin à septembre, les hauts cols se libèrent, les campements de yourtes montent sur les estives et les pistes frontalières deviennent praticables.',
+  'catalog.seeCategory': 'Voir les programmes',
+  'category.relatedDestinations': 'Où vont ces voyages',
+  'category.questions': 'Questions sur cette catégorie',
+  'category.programmes': 'Programmes',
 };
 
 export default fr;

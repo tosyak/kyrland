@@ -19,6 +19,8 @@ difficultyNote: >-
   Two of five. There is no trekking and no altitude camping: you sleep at 1 685 m every night
   and drive up to 4 020 m during the day. Anyone who is comfortable being driven on rough
   mountain roads will manage it, but the height gained and lost each day is real and is felt.
+groupSizeMin: 1
+groupSizeMax: 12
 activities:
   - photography
   - cultural-visit
@@ -237,6 +239,7 @@ departures:
     endDate: 2026-08-27
     priceFrom: 820
     status: open
+places: [bishkek, cholpon-ata, tamga, barskoon, arabel, tosor, skazka, jeti-oguz, issyk-kul]
 draft: true
 order: 2
 seo:

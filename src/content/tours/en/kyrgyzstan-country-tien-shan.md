@@ -193,6 +193,8 @@ departures:
     endDate: 2026-08-30
     priceFrom: 1135
     status: full
+places:
+  [issyk-kul, naryn, bishkek, karakol, jeti-oguz, tamga, barskoon, skazka, kochkor, song-kul]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/kyrgyzstan-country-tien-shan
 seo:

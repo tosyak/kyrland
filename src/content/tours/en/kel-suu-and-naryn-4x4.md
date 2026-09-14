@@ -20,6 +20,8 @@ difficultyNote: >-
   roughly 100 km of rough track from Naryn, five to eight hours each way depending on
   conditions, with river fords, mud and loose rock. The one walking day is 8-12 km with about
   300 m of gain.
+groupSizeMin: 1
+groupSizeMax: 12
 activities:
   - trekking
   - photography
@@ -293,6 +295,7 @@ departures:
     endDate: 2026-08-28
     priceFrom: 1095
     status: full
+places: [bishkek, kochkor, naryn, tash-rabat, kel-suu, song-kul]
 draft: true
 order: 1
 seo:

@@ -157,6 +157,7 @@ departures:
     endDate: 2026-03-25
     priceFrom: 790
     status: open
+places: [bishkek, ala-archa]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/voshozhdeniya-v-prirodnom-parke-ala-archa
 seo:

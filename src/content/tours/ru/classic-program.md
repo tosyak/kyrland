@@ -218,6 +218,22 @@ departures:
     endDate: 2026-08-30
     priceFrom: 1135
     status: limited
+places:
+  [
+    bishkek,
+    cholpon-ata,
+    karakol,
+    altyn-arashan,
+    jeti-oguz,
+    tamga,
+    arabel,
+    kochkor,
+    song-kul,
+    ala-archa,
+    barskoon,
+    skazka,
+    turkestan-range,
+  ]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/klassicheskiy-tur
 seo:

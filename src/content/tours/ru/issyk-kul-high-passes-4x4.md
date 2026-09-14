@@ -19,6 +19,8 @@ difficultyNote: >-
   Два из пяти. Ни треккинга, ни ночёвок на высоте: спите каждую ночь на 1 685 м, а днём
   поднимаетесь до 4 020 м. Справится любой, кому комфортно ехать по горным грунтовым дорогам, но
   набор и сброс высоты каждый день реальные и ощущаются.
+groupSizeMin: 1
+groupSizeMax: 12
 activities:
   - photography
   - cultural-visit
@@ -236,6 +238,7 @@ departures:
     endDate: 2026-08-27
     priceFrom: 820
     status: open
+places: [bishkek, cholpon-ata, tamga, barskoon, arabel, tosor, skazka, jeti-oguz, issyk-kul]
 draft: true
 order: 2
 seo:

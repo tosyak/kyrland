@@ -21,6 +21,8 @@ difficultyNote: >-
   Three of five. The difficulty is distance and road surface rather than altitude or walking.
   Two days are seven hours or more on gravel, and the Saimaluu-Tash excursion adds a 4WD
   approach plus three to four hours on foot at 3 000 m.
+groupSizeMin: 1
+groupSizeMax: 12
 activities:
   - photography
   - cultural-visit
@@ -333,6 +335,8 @@ departures:
     endDate: 2026-09-30
     priceFrom: 1395
     status: limited
+places:
+  [bishkek, suusamyr, song-kul, kazarman, saimaluu-tash, jalal-abad, arslanbob, uzgen, osh]
 draft: true
 order: 3
 seo:

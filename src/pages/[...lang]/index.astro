@@ -10,9 +10,15 @@ import TrustStrip from '../../components/TrustStrip.astro';
 import ShyrdakRule from '../../components/ShyrdakRule.astro';
 import { t, localeTags } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
-import { getCategories, getTours } from '../../lib/content';
-import { destinations, guides, posts, toursInDestination } from '../../data/catalog';
-import { destinationImages, postImages, pass } from '../../data/images';
+import { heroImage, seasonWindow } from '../../lib/tour';
+import {
+  getCategories,
+  getDestinations,
+  getTours,
+  getToursByDestination,
+} from '../../lib/content';
+import { guides, posts } from '../../data/catalog';
+import { postImages, pass } from '../../data/images';
 
 export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
@@ -26,7 +32,12 @@ const nf = new Intl.NumberFormat(localeTags[locale]);
 const featuredTours = (await getTours(locale)).slice(0, 3);
 const allCategories = await getCategories(locale);
 const featuredCategories = allCategories.slice(0, 3);
-const featuredDestinations = destinations.slice(0, 3);
+const featuredDestinations = (await getDestinations(locale)).slice(0, 3);
+const destinationTourCounts = await Promise.all(
+  featuredDestinations.map(
+    async (entry) => (await getToursByDestination(entry.data.slug, locale)).length,
+  ),
+);
 const latestPosts = posts.slice(0, 3);
 const categoryName = (slug: string) =>
   allCategories.find((entry) => entry.data.slug === slug)?.data.name ?? slug;
@@ -108,10 +119,19 @@ const trust = [
               title={tour.data.title}
               summary={tour.data.summary}
               category={categoryName(tour.data.category)}
-              days={tour.data.durationDays ?? 0}
-              maxAltitudeM={tour.data.maxElevationM ?? 0}
-              priceFrom={tour.data.priceFrom ?? 0}
-              difficulty={tour.data.difficulty ?? 3}
+              days={tour.data.durationDays}
+              maxAltitudeM={tour.data.maxElevationM}
+              priceFrom={tour.data.priceFrom}
+              currency={tour.data.currency}
+              difficulty={tour.data.difficulty}
+              season={seasonWindow(tour.data.seasonMonths, localeTags[locale])}
+              groupMax={tour.data.groupSizeMax}
+              places={tour.data.places}
+              image={heroImage(
+                tour,
+                allCategories.find((c) => c.data.slug === tour.data.category),
+              )}
+              provisional={tour.data.priceProvisional}
             />
           </li>
         ))}
@@ -140,17 +160,17 @@ const trust = [
   <section class="mx-auto max-w-6xl px-4 py-12">
     <h2 class="text-2xl mb-6">{t(locale, 'home.popularDestinations')}</h2>
     <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      {featuredDestinations.map((destination) => (
+      {featuredDestinations.map((destination, index) => (
         <li class="contents">
           <DestinationCard
             locale={locale}
-            href={localizePath(`/destinations/${destination.slug}/`, locale)}
-            name={destination.name[locale]}
-            summary={destination.summary[locale]}
-            tourCount={toursInDestination(destination.slug).length}
-            bestTime={destination.bestTime[locale]}
-            coordinates={destination.coordinates}
-            image={destinationImages[destination.slug]}
+            href={localizePath(`/destinations/${destination.data.slug}/`, locale)}
+            name={destination.data.name}
+            summary={destination.data.intro}
+            tourCount={destinationTourCounts[index] ?? 0}
+            bestTime={destination.data.bestMonths.join(', ')}
+            coordinates={`${destination.data.coordinates.lat}° N ${destination.data.coordinates.lng}° E`}
+            image={destination.data.heroImage}
           />
         </li>
       ))}

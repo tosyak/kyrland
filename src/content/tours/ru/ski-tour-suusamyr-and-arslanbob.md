@@ -161,6 +161,7 @@ departures:
     endDate: 2026-05-01
     priceFrom: 1480
     status: open
+places: [suusamyr, arslanbob, bishkek]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/skitur-v-suusamyrskoy-doline-i-arslanbobe
 seo:

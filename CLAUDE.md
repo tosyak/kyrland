@@ -135,9 +135,121 @@ it to `eager` + `fetchpriority="high"`.
 Images must be imported local assets (`src/assets/`) so Astro can fingerprint and
 transform them.
 
-## Styling
+## Design system
 
-Tailwind 4 is configured entirely in `src/styles/global.css` via `@theme`.
-There is deliberately **no `tailwind.config.js`** — do not add one. Design tokens
-declared in `@theme` become both CSS variables and utilities (`--color-ink-900`
-gives `text-ink-900`, `bg-ink-900`, …).
+Everything below is rendered, with every state, at **`/styleguide`** (noindex,
+excluded from the sitemap). Read that page before changing tokens or adding a
+component — it is the contract.
+
+Two references run through the system structurally, never as decoration: the
+interlocking cut of a **shyrdak** felt carpet, and the conventions of a
+**topographic survey document**. A third, the family's **archive back to 1997**,
+has its own vocabulary (see below).
+
+### Tokens
+
+Tailwind 4 is configured entirely in `src/styles/global.css`. There is
+deliberately **no `tailwind.config.js`** — do not add one.
+
+The file has three layers, in order:
+
+1. **Primitives** — raw ramps in `:root` (`--wool-*`, `--dusk-*`, `--madder-*`,
+   `--indigo-*`, `--ochre-*`, `--pine-*`, `--glacier-*`). Unprefixed, so they
+   generate no utilities. **Components must never reference these directly.**
+2. **Semantic tokens** — in `@theme`, so Tailwind generates `bg-canvas`,
+   `text-ink-muted`, `border-rule`, `shadow-raised` and so on. Components use
+   only these.
+3. **Theme packs** — `[data-theme='dark']` and `[data-theme='light']` remap the
+   semantic layer. Both are element-scoped, not `:root`-scoped, so a subtree can
+   force a theme (that is how the styleguide shows both at once).
+
+Five saturated values plus two neutral ramps. Both neutrals carry a hue bias —
+`wool` warm at h≈80, `dusk` cold at h≈258 — nothing is a pure grey. **Ochre is
+the only accent and is spent on exactly three things: price, primary action, and
+elevation figures.** Do not reach for it elsewhere.
+
+All 34 foreground/background pairings are verified against WCAG AA in both
+themes. If you change a colour token, re-check the pair.
+
+### Spacing: a namespace trap
+
+Spacing lives in `:root` as `--space-*`, **not** in `@theme`. Tailwind's
+`--spacing-*` namespace also feeds the sizing utilities, so declaring
+`--spacing-md` silently redefines `max-w-md` from 28rem to 1.5rem. That cost us
+a broken footer once. Markup uses Tailwind's numeric scale, which maps 1:1:
+
+```
+--space-3xs 0.25rem p-1   --space-sm 1rem    p-4   --space-2xl 4rem p-16
+--space-2xs 0.5rem  p-2   --space-md 1.5rem  p-6   --space-3xl 6rem p-24
+--space-xs  0.75rem p-3   --space-lg 2rem    p-8   --space-4xl 8rem p-32
+                          --space-xl 3rem    p-12
+```
+
+### Type
+
+Bitter (display slab), IBM Plex Sans (body), IBM Plex Mono (every figure). All
+three were verified to serve `cyrillic` **and** `cyrillic-ext` — the latter
+carries Ө, Ү and Ң, which Kyrgyz place names (Ысык-Көл, Соң-Көл) need and the
+basic Cyrillic block lacks. **Check any replacement face against the Google
+Fonts API for both subsets before swapping it in.**
+
+`font-variant-numeric: tabular-nums` is applied to the mono face in the base
+layer, so no component can forget it. Altitudes, distances, durations, dates and
+prices are always mono.
+
+Scale is modular, ratio 1.25; the three display steps are fluid via `clamp()`.
+
+### Shape and elevation
+
+- Exactly **two** elevation levels, both hard-edged offsets (`--shadow-raised`,
+  `--shadow-overlay`). No blurred drop shadows anywhere.
+- `.horn` / `.horn-flip` carve **two opposite corners** and leave two square.
+  Never round all four — uniform rounded cards are the look this system avoids.
+- Square corners with a heavy frame are reserved for archive material.
+
+### Components
+
+`src/components/`. Every one is responsive to 360px, keyboard-operable, has a
+visible focus ring, correct ARIA, and is readable in both themes.
+
+**Nothing may rely on colour alone.** `Badge` pairs every tone with an icon and a
+word; `DifficultyMeter` encodes level as bar count, staircase height and text;
+`SeasonBar` separates running from closed by fill and rule weight, a texture
+difference. Links stay underlined.
+
+Other standing rules:
+
+- Prefer native elements. `Accordion` is `details`/`summary`; `FilterBar` is
+  native `select`s. Do not reimplement these with divs and ARIA.
+- Charts need a text equivalent. `ElevationProfile` carries an `aria-label`
+  summary and repeats every figure in a visually hidden table. Note that table
+  is wrapped in a `.sr-only` **div** — `.sr-only` on a `<table>` does not clip,
+  because a table box is never narrower than its min-content width.
+- Cards use a stretched link on the title, so there is one tab stop and the
+  accessible name is the subject, not "read more".
+- Icons come from `src/components/icons.ts` and are `aria-hidden` by default.
+  **No emoji, ever.**
+- Client scripts read their strings from a `data-` attribute. No English string
+  literals in any script.
+
+### Archive vocabulary
+
+The family has filmed and photographed every season since 1997, including VHS.
+A 4:3, colour-shifted still dropped into a grid of modern photography reads as a
+broken image, so `ArchiveFrame` **declares** the difference instead of hiding it:
+
+1. a specimen header with ARCHIVE and a catalogue reference — visibly _filed_,
+   not merely old;
+2. square corners and a heavy frame, deliberately opposite to the carved corner
+   modern cards use (shape, not colour, separates the eras);
+3. the media letterboxed onto a dark archive ground at its **true** aspect ratio
+   — never cropped or stretched to match neighbours; the pillarbox bars are part
+   of the frame and carry the format tab;
+4. a format tab naming the capture medium (VHS / Hi8 / 35 mm);
+5. a fixed caption convention — date and place in the body face, then
+   coordinates and altitude in mono, as a survey slip runs.
+
+`ThenAndNow` pairs a holding with its modern counterpart and states the interval
+in words. `TimelineEntry` sets the year in a mono gutter on a drawn spine.
+
+Do not "fix" archive material by cropping it to 16:9. The letterbox is the point.

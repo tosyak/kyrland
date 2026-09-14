@@ -1,0 +1,48 @@
+---
+import Icon from './Icon.astro';
+import type { IconName } from './icons';
+import { type Locale } from '../i18n';
+
+/**
+ * The proof row: years operating, guides in the family, repeat clients.
+ *
+ * Figures are mono and tabular so they align into a measured row, and the
+ * items are separated by drawn rules rather than by cards — this is a data
+ * strip from a document, not four floating tiles.
+ */
+export interface TrustItem {
+  value: string;
+  label: string;
+  icon?: IconName;
+}
+
+export interface Props {
+  locale: Locale;
+  items: TrustItem[];
+  /** Accessible name for the region. */
+  label: string;
+  class?: string;
+}
+
+const { items, label, class: className } = Astro.props satisfies { locale: Locale } & Props;
+---
+
+<section aria-label={label} class:list={['border-rule bg-sunk border-t', className]}>
+  {/*
+    Every cell carries its own right and bottom rule and the grid clips the
+    overhang, so rules landing on the container edge simply disappear. Doing it
+    with nth-child instead meant the final cell kept a right border at one
+    breakpoint and lost it at another.
+  */}
+  <dl class="mx-auto grid max-w-6xl grid-cols-2 overflow-hidden lg:grid-cols-4">
+    {items.map((item) => (
+      <div class="border-rule flex flex-col gap-1 border-r border-b p-4">
+        <dt class="caps text-ink-faint flex items-center gap-1">
+          {item.icon && <Icon name={item.icon} size={13} />}
+          {item.label}
+        </dt>
+        <dd class="text-ink font-mono text-xl leading-none font-semibold">{item.value}</dd>
+      </div>
+    ))}
+  </dl>
+</section>

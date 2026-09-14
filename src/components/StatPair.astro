@@ -1,0 +1,56 @@
+---
+import Icon from './Icon.astro';
+import type { IconName } from './icons';
+
+/**
+ * The workhorse of the expedition-document look: a measured value under a
+ * small-caps label, the way a survey sheet or a route card states a figure.
+ *
+ * The value is always mono and tabular so that a row of StatPairs — altitude,
+ * distance, ascent — lines up digit for digit.
+ */
+export interface Props {
+  label: string;
+  value: string | number;
+  /** Unit rendered after the value at a smaller size, e.g. "m" or "km". */
+  unit?: string;
+  icon?: IconName;
+  /** `accent` reserves the ochre for elevation figures. */
+  tone?: 'default' | 'accent';
+  orientation?: 'stacked' | 'inline';
+  size?: 'sm' | 'md';
+  class?: string;
+}
+
+const {
+  label,
+  value,
+  unit,
+  icon,
+  tone = 'default',
+  orientation = 'stacked',
+  size = 'md',
+  class: className,
+} = Astro.props;
+
+const valueSize = size === 'sm' ? 'text-base' : 'text-lg';
+const valueTone = tone === 'accent' ? 'text-accent-text' : 'text-ink';
+---
+
+<div
+  class:list={[
+    orientation === 'stacked'
+      ? 'flex flex-col gap-1'
+      : 'flex flex-wrap items-baseline gap-x-2 gap-y-1',
+    className,
+  ]}
+>
+  <dt class="caps text-ink-faint flex items-center gap-1">
+    {icon && <Icon name={icon} size={13} />}
+    {label}
+  </dt>
+  <dd class:list={['font-mono font-semibold leading-snug', valueSize, valueTone]}>
+    {value}
+    {unit && <span class="text-ink-faint ml-[0.15em] text-sm font-normal">{unit}</span>}
+  </dd>
+</div>

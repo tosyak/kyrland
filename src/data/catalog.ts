@@ -1,11 +1,16 @@
 import type { Locale } from '../i18n';
+import type { ElevationDay } from '../components/ElevationProfile.astro';
 
 /**
- * Placeholder catalogue driving the dynamic routes.
+ * Placeholder catalogue for a family guiding outfit in the Kyrgyz Tien Shan.
  *
  * This is *content*, not interface text, so it does not live in src/i18n —
  * that directory is reserved for UI strings. Swap this module for a content
  * collection or a CMS client without touching the routes.
+ *
+ * Note which fields are and are not localised. Place names (Ala-Kul, Song-Köl,
+ * Karakol) are proper nouns and stay in one form across every locale; only
+ * prose is an `L10n`. That is also why itinerary day labels are plain strings.
  */
 
 /** A string that exists in every locale. */
@@ -20,11 +25,17 @@ export interface TourCategory {
 export interface Tour {
   slug: string;
   category: string;
-  title: L10n;
-  summary: L10n;
+  destination: string;
   days: number;
   priceFrom: number;
-  destination: string;
+  /** 1–5, rendered by DifficultyMeter as a shape, never as a colour. */
+  difficulty: 1 | 2 | 3 | 4 | 5;
+  maxAltitudeM: number;
+  /** Months the tour departs, 1 = January. */
+  months: number[];
+  title: L10n;
+  summary: L10n;
+  itinerary: ElevationDay[];
 }
 
 export interface Destination {
@@ -32,6 +43,8 @@ export interface Destination {
   name: L10n;
   summary: L10n;
   bestTime: L10n;
+  coordinates: string;
+  altitudeM: number;
 }
 
 export interface Post {
@@ -40,310 +53,479 @@ export interface Post {
   excerpt: L10n;
   date: string;
   readingMinutes: number;
+  /** Drawn from the 1997-onward archive; rendered with the analogue treatment. */
+  fromArchive?: boolean;
+}
+
+export interface Guide {
+  slug: string;
+  name: string;
+  role: L10n;
+  since: number;
+  languages: string[];
+  certifications: string[];
+}
+
+export interface ArchiveItem {
+  id: string;
+  date: string;
+  reference: string;
+  format: 'vhs' | 'hi8' | '35mm' | 'digital';
+  caption: L10n;
+  place: string;
+  coordinates: string;
+  altitudeM: number;
 }
 
 export const tourCategories: TourCategory[] = [
   {
-    slug: 'heritage-walks',
+    slug: 'high-passes',
     name: {
-      en: 'Heritage walks',
-      ru: 'Прогулки по наследию',
-      de: 'Kulturerbe-Spaziergänge',
-      fr: 'Promenades patrimoniales',
+      en: 'High passes',
+      ru: 'Высокие перевалы',
+      de: 'Hohe Pässe',
+      fr: 'Hauts cols',
     },
     summary: {
-      en: 'Old towns, workshops and the people still keeping them going.',
-      ru: 'Старые города, мастерские и люди, которые их сохраняют.',
-      de: 'Altstädte, Werkstätten und die Menschen, die sie erhalten.',
-      fr: 'Vieilles villes, ateliers et celles et ceux qui les font vivre.',
+      en: 'Multi-day crossings above 3 500 m, on foot, with pack horses.',
+      ru: 'Многодневные переходы выше 3 500 м пешком, с вьючными лошадьми.',
+      de: 'Mehrtägige Übergänge über 3 500 m, zu Fuß, mit Packpferden.',
+      fr: 'Traversées de plusieurs jours au-dessus de 3 500 m, à pied, avec chevaux de bât.',
     },
   },
   {
-    slug: 'food-and-wine',
+    slug: 'lakes-and-jailoo',
     name: {
-      en: 'Food and wine',
-      ru: 'Еда и вино',
-      de: 'Kulinarik und Wein',
-      fr: 'Gastronomie et vin',
+      en: 'Lakes and jailoo',
+      ru: 'Озёра и джайлоо',
+      de: 'Seen und Jailoo',
+      fr: 'Lacs et jailoo',
     },
     summary: {
-      en: 'Markets, cellars and long lunches with the growers.',
-      ru: 'Рынки, погреба и долгие обеды с виноделами.',
-      de: 'Märkte, Keller und lange Mittagessen mit den Erzeugern.',
-      fr: 'Marchés, caves et longs déjeuners chez les producteurs.',
+      en: 'Summer pasture, herders’ camps and the lakes they move between.',
+      ru: 'Летние пастбища, стоянки чабанов и озёра, между которыми они кочуют.',
+      de: 'Sommerweiden, Hirtenlager und die Seen dazwischen.',
+      fr: 'Pâturages d’été, campements de bergers et les lacs qu’ils relient.',
     },
   },
   {
-    slug: 'landscape',
+    slug: 'felt-and-craft',
     name: {
-      en: 'Landscape',
-      ru: 'Ландшафты',
-      de: 'Landschaft',
-      fr: 'Paysages',
+      en: 'Felt and craft',
+      ru: 'Войлок и ремесло',
+      de: 'Filz und Handwerk',
+      fr: 'Feutre et artisanat',
     },
     summary: {
-      en: 'Ridge lines, river valleys and the routes that cross them.',
-      ru: 'Горные хребты, речные долины и маршруты через них.',
-      de: 'Bergkämme, Flusstäler und die Wege, die sie queren.',
-      fr: 'Crêtes, vallées fluviales et les chemins qui les traversent.',
+      en: 'Shyrdak workshops in Kochkor, with the women who still cut them.',
+      ru: 'Мастерские ширдаков в Кочкоре с мастерицами, которые их кроят.',
+      de: 'Schyrdak-Werkstätten in Kotschkor, mit den Frauen, die sie schneiden.',
+      fr: 'Ateliers de shyrdak à Kotchkor, avec les femmes qui les découpent.',
     },
   },
 ];
 
 export const tours: Tour[] = [
   {
-    slug: 'old-town-stonecutters',
-    category: 'heritage-walks',
-    destination: 'north-coast',
-    days: 3,
-    priceFrom: 640,
-    title: {
-      en: 'The stonecutters of the old town',
-      ru: 'Каменотёсы старого города',
-      de: 'Die Steinmetze der Altstadt',
-      fr: 'Les tailleurs de pierre de la vieille ville',
-    },
-    summary: {
-      en: 'Three days tracing a masonry tradition through courtyards and quarries.',
-      ru: 'Три дня по следам каменного ремесла — от дворов до каменоломен.',
-      de: 'Drei Tage auf den Spuren einer Steinmetztradition durch Höfe und Brüche.',
-      fr: 'Trois jours sur les traces d’une tradition de la pierre, des cours aux carrières.',
-    },
-  },
-  {
-    slug: 'monastery-libraries',
-    category: 'heritage-walks',
-    destination: 'high-valley',
-    days: 4,
-    priceFrom: 890,
-    title: {
-      en: 'Monastery libraries',
-      ru: 'Монастырские библиотеки',
-      de: 'Klosterbibliotheken',
-      fr: 'Bibliothèques monastiques',
-    },
-    summary: {
-      en: 'Four days among manuscripts, with the archivists who catalogue them.',
-      ru: 'Четыре дня среди рукописей вместе с архивистами, которые их описывают.',
-      de: 'Vier Tage zwischen Handschriften, mit den Archivarinnen, die sie erfassen.',
-      fr: 'Quatre jours parmi les manuscrits, avec les archivistes qui les cataloguent.',
-    },
-  },
-  {
-    slug: 'cellar-to-cellar',
-    category: 'food-and-wine',
-    destination: 'river-plain',
+    slug: 'ala-kul-traverse',
+    category: 'high-passes',
+    destination: 'karakol',
     days: 5,
-    priceFrom: 1180,
+    priceFrom: 690,
+    difficulty: 4,
+    maxAltitudeM: 3860,
+    months: [6, 7, 8, 9],
     title: {
-      en: 'Cellar to cellar',
-      ru: 'От погреба к погребу',
-      de: 'Von Keller zu Keller',
-      fr: 'De cave en cave',
+      en: 'The Ala-Kul traverse',
+      ru: 'Траверс Ала-Көл',
+      de: 'Die Ala-Köl-Überschreitung',
+      fr: 'La traversée d’Ala-Köl',
     },
     summary: {
-      en: 'Five days along a single valley, one grower at a time.',
-      ru: 'Пять дней по одной долине — от винодела к виноделу.',
-      de: 'Fünf Tage entlang eines Tals, ein Winzer nach dem anderen.',
-      fr: 'Cinq jours le long d’une vallée, un vigneron après l’autre.',
+      en: 'Five days over the pass to the hot springs, the route the family has walked since 1997.',
+      ru: 'Пять дней через перевал к горячим источникам — маршрут, который семья ходит с 1997 года.',
+      de: 'Fünf Tage über den Pass zu den heißen Quellen — die Route der Familie seit 1997.',
+      fr: 'Cinq jours par le col jusqu’aux sources chaudes, l’itinéraire familial depuis 1997.',
     },
+    itinerary: [
+      { day: 1, label: 'Karakol → Sirota', startM: 1745, endM: 2540, km: 12 },
+      { day: 2, label: 'Sirota → Ala-Kul lake', startM: 2540, endM: 3560, km: 9 },
+      {
+        day: 3,
+        label: 'Ala-Kul pass → Altyn-Arashan',
+        startM: 3560,
+        endM: 2600,
+        km: 14,
+        peakM: 3860,
+      },
+      { day: 4, label: 'Altyn-Arashan → Ak-Suu', startM: 2600, endM: 1980, km: 16 },
+      { day: 5, label: 'Ak-Suu → Karakol', startM: 1980, endM: 1745, km: 11 },
+    ],
   },
   {
-    slug: 'market-mornings',
-    category: 'food-and-wine',
-    destination: 'north-coast',
-    days: 2,
-    priceFrom: 380,
-    title: {
-      en: 'Market mornings',
-      ru: 'Утро на рынке',
-      de: 'Marktmorgen',
-      fr: 'Matins de marché',
-    },
-    summary: {
-      en: 'A weekend of early starts, coastal produce and a cooking table.',
-      ru: 'Выходные с ранними подъёмами, местными продуктами и общим столом.',
-      de: 'Ein Wochenende mit frühem Start, Küstenprodukten und Kochtisch.',
-      fr: 'Un week-end de départs matinaux, de produits côtiers et de cuisine partagée.',
-    },
-  },
-  {
-    slug: 'ridge-traverse',
-    category: 'landscape',
-    destination: 'high-valley',
-    days: 6,
-    priceFrom: 1340,
-    title: {
-      en: 'The ridge traverse',
-      ru: 'Траверс по хребту',
-      de: 'Die Gratüberschreitung',
-      fr: 'La traversée des crêtes',
-    },
-    summary: {
-      en: 'Six days on the high route, sleeping in staffed mountain huts.',
-      ru: 'Шесть дней по высокогорному маршруту с ночёвками в приютах.',
-      de: 'Sechs Tage auf der Höhenroute, mit Nächten in bewirtschafteten Hütten.',
-      fr: 'Six jours sur la haute route, en refuges gardés.',
-    },
-  },
-  {
-    slug: 'river-mouth-to-source',
-    category: 'landscape',
-    destination: 'river-plain',
+    slug: 'kel-suu-basin',
+    category: 'high-passes',
+    destination: 'kel-suu',
     days: 7,
-    priceFrom: 1520,
+    priceFrom: 1180,
+    difficulty: 4,
+    maxAltitudeM: 3930,
+    months: [7, 8, 9],
     title: {
-      en: 'River mouth to source',
-      ru: 'От устья к истоку',
-      de: 'Von der Mündung zur Quelle',
-      fr: 'De l’embouchure à la source',
+      en: 'Kel-Suu and the closed basin',
+      ru: 'Кел-Суу и закрытая котловина',
+      de: 'Kel-Suu und das abflusslose Becken',
+      fr: 'Kel-Suu et le bassin fermé',
     },
     summary: {
-      en: 'A week following one river upstream, on foot and by boat.',
-      ru: 'Неделя вверх по течению одной реки — пешком и на лодке.',
-      de: 'Eine Woche flussaufwärts, zu Fuß und mit dem Boot.',
-      fr: 'Une semaine à remonter une rivière, à pied et en bateau.',
+      en: 'A week in the Naryn highlands, ending at a lake that drains underground.',
+      ru: 'Неделя в нарынском высокогорье и озеро, которое уходит под землю.',
+      de: 'Eine Woche im Hochland von Naryn, am Ende ein See, der unterirdisch abfließt.',
+      fr: 'Une semaine dans les hauts plateaux de Naryn, jusqu’à un lac qui s’écoule sous terre.',
     },
+    itinerary: [
+      { day: 1, label: 'Naryn → Ak-Tal', startM: 2040, endM: 2310, km: 8 },
+      { day: 2, label: 'Ak-Tal → Kurtka', startM: 2310, endM: 2880, km: 13 },
+      { day: 3, label: 'Kurtka → Jaman-Echki', startM: 2880, endM: 3420, km: 11 },
+      { day: 4, label: 'Jaman-Echki pass', startM: 3420, endM: 3930, km: 9 },
+      { day: 5, label: 'Descent to Kel-Suu', startM: 3930, endM: 3514, km: 12 },
+      { day: 6, label: 'Kel-Suu shore', startM: 3514, endM: 3514, km: 7 },
+      { day: 7, label: 'Kel-Suu → Naryn', startM: 3514, endM: 2040, km: 15 },
+    ],
+  },
+  {
+    slug: 'song-kol-jailoo',
+    category: 'lakes-and-jailoo',
+    destination: 'song-kol',
+    days: 4,
+    priceFrom: 460,
+    difficulty: 2,
+    maxAltitudeM: 3446,
+    months: [6, 7, 8, 9],
+    title: {
+      en: 'Song-Köl summer pasture',
+      ru: 'Летовка на Сон-Көл',
+      de: 'Sommerweide am Song-Köl',
+      fr: 'Les estives de Song-Köl',
+    },
+    summary: {
+      en: 'Four days on the jailoo, sleeping in the yurts of families we have known for decades.',
+      ru: 'Четыре дня на джайлоо, с ночёвками в юртах семей, которых мы знаем десятилетиями.',
+      de: 'Vier Tage auf dem Jailoo, in den Jurten von Familien, die wir seit Jahrzehnten kennen.',
+      fr: 'Quatre jours sur le jailoo, sous la yourte de familles connues depuis des décennies.',
+    },
+    itinerary: [
+      { day: 1, label: 'Kochkor → Kalmak-Ashuu', startM: 1800, endM: 3446, km: 10 },
+      { day: 2, label: 'Kalmak-Ashuu → Song-Köl north', startM: 3446, endM: 3016, km: 14 },
+      { day: 3, label: 'Song-Köl north → south shore', startM: 3016, endM: 3016, km: 16 },
+      { day: 4, label: 'Song-Köl → Kochkor', startM: 3016, endM: 1800, km: 12 },
+    ],
+  },
+  {
+    slug: 'jyrgalan-ridges',
+    category: 'high-passes',
+    destination: 'jyrgalan',
+    days: 6,
+    priceFrom: 940,
+    difficulty: 5,
+    maxAltitudeM: 3800,
+    months: [7, 8],
+    title: {
+      en: 'The Jyrgalan ridges',
+      ru: 'Хребты Жыргалана',
+      de: 'Die Grate von Dschyrgalan',
+      fr: 'Les crêtes de Jyrgalan',
+    },
+    summary: {
+      en: 'Our hardest route: six days of ridge walking out of a former coal village.',
+      ru: 'Наш самый трудный маршрут: шесть дней по хребтам из бывшего шахтёрского посёлка.',
+      de: 'Unsere härteste Route: sechs Tage Gratwandern ab einem früheren Bergarbeiterdorf.',
+      fr: 'Notre itinéraire le plus dur : six jours de crêtes au départ d’un ancien village minier.',
+    },
+    itinerary: [
+      { day: 1, label: 'Jyrgalan → Turnaly', startM: 2200, endM: 2650, km: 9 },
+      { day: 2, label: 'Turnaly → Boz-Uchuk lakes', startM: 2650, endM: 3200, km: 12 },
+      { day: 3, label: 'Boz-Uchuk → Terim-Tor', startM: 3200, endM: 3620, km: 11 },
+      { day: 4, label: 'Terim-Tor ridge', startM: 3620, endM: 3800, km: 8 },
+      { day: 5, label: 'Descent to Eki-Chat', startM: 3800, endM: 2800, km: 14 },
+      { day: 6, label: 'Eki-Chat → Jyrgalan', startM: 2800, endM: 2200, km: 10 },
+    ],
+  },
+  {
+    slug: 'shyrdak-workshop',
+    category: 'felt-and-craft',
+    destination: 'song-kol',
+    days: 3,
+    priceFrom: 320,
+    difficulty: 1,
+    maxAltitudeM: 1840,
+    months: [4, 5, 6, 7, 8, 9, 10],
+    title: {
+      en: 'Cutting a shyrdak',
+      ru: 'Как кроят ширдак',
+      de: 'Einen Schyrdak schneiden',
+      fr: 'Découper un shyrdak',
+    },
+    summary: {
+      en: 'Three days in Kochkor learning the interlocking cut, from wool to finished border.',
+      ru: 'Три дня в Кочкоре: учимся встречному крою — от шерсти до готовой каймы.',
+      de: 'Drei Tage in Kotschkor: der ineinandergreifende Schnitt, von der Wolle bis zur Bordüre.',
+      fr: 'Trois jours à Kotchkor pour apprendre la découpe imbriquée, de la laine à la bordure.',
+    },
+    itinerary: [
+      { day: 1, label: 'Kochkor — wool and dye', startM: 1800, endM: 1800, km: 2 },
+      { day: 2, label: 'Kochkor — cutting the pattern', startM: 1800, endM: 1840, km: 3 },
+      { day: 3, label: 'Kochkor — stitching the border', startM: 1840, endM: 1800, km: 2 },
+    ],
+  },
+  {
+    slug: 'ysyk-kol-south-shore',
+    category: 'lakes-and-jailoo',
+    destination: 'karakol',
+    days: 5,
+    priceFrom: 580,
+    difficulty: 2,
+    maxAltitudeM: 2480,
+    months: [5, 6, 7, 8, 9, 10],
+    title: {
+      en: 'The south shore of Ysyk-Köl',
+      ru: 'Южный берег Ысык-Көл',
+      de: 'Das Südufer des Ysyk-Köl',
+      fr: 'La rive sud d’Ysyk-Köl',
+    },
+    summary: {
+      en: 'Petroglyphs, red canyons and a lake that has never frozen.',
+      ru: 'Петроглифы, красные каньоны и озеро, которое никогда не замерзает.',
+      de: 'Petroglyphen, rote Schluchten und ein See, der nie zufriert.',
+      fr: 'Pétroglyphes, canyons rouges et un lac qui ne gèle jamais.',
+    },
+    itinerary: [
+      { day: 1, label: 'Balykchy → Tamga', startM: 1607, endM: 1620, km: 6 },
+      { day: 2, label: 'Tamga → Barskoon', startM: 1620, endM: 2100, km: 14 },
+      { day: 3, label: 'Barskoon valley', startM: 2100, endM: 2480, km: 12 },
+      { day: 4, label: 'Barskoon → Jeti-Ögüz', startM: 2480, endM: 1900, km: 15 },
+      { day: 5, label: 'Jeti-Ögüz → Karakol', startM: 1900, endM: 1745, km: 9 },
+    ],
   },
 ];
 
 export const destinations: Destination[] = [
   {
-    slug: 'north-coast',
-    name: {
-      en: 'The north coast',
-      ru: 'Северное побережье',
-      de: 'Die Nordküste',
-      fr: 'La côte nord',
-    },
+    slug: 'karakol',
+    coordinates: '42.4907° N 78.3956° E',
+    altitudeM: 1745,
+    name: { en: 'Karakol', ru: 'Каракол', de: 'Karakol', fr: 'Karakol' },
     summary: {
-      en: 'Fishing towns, limestone cliffs and a working harbour.',
-      ru: 'Рыбацкие городки, известняковые скалы и живой порт.',
-      de: 'Fischerorte, Kalksteinklippen und ein arbeitender Hafen.',
-      fr: 'Villages de pêcheurs, falaises calcaires et un port en activité.',
-    },
-    bestTime: {
-      en: 'May to early October',
-      ru: 'С мая по начало октября',
-      de: 'Mai bis Anfang Oktober',
-      fr: 'De mai à début octobre',
-    },
-  },
-  {
-    slug: 'high-valley',
-    name: {
-      en: 'The high valley',
-      ru: 'Высокогорная долина',
-      de: 'Das Hochtal',
-      fr: 'La haute vallée',
-    },
-    summary: {
-      en: 'Alpine pasture, monastic archives and very good bread.',
-      ru: 'Альпийские пастбища, монастырские архивы и очень хороший хлеб.',
-      de: 'Almwiesen, Klosterarchive und sehr gutes Brot.',
-      fr: 'Alpages, archives monastiques et un très bon pain.',
+      en: 'Our base at the east end of the lake, under the Terskey Ala-Too.',
+      ru: 'Наша база в восточной части озера, под Терскей Ала-Тоо.',
+      de: 'Unsere Basis am Ostufer des Sees, unter dem Terskej Ala-Too.',
+      fr: 'Notre base à l’est du lac, sous le Terskeï Ala-Too.',
     },
     bestTime: {
       en: 'June to September',
-      ru: 'С июня по сентябрь',
+      ru: 'Июнь — сентябрь',
       de: 'Juni bis September',
       fr: 'De juin à septembre',
     },
   },
   {
-    slug: 'river-plain',
-    name: {
-      en: 'The river plain',
-      ru: 'Речная долина',
-      de: 'Die Flussebene',
-      fr: 'La plaine fluviale',
-    },
+    slug: 'song-kol',
+    coordinates: '41.8383° N 75.1361° E',
+    altitudeM: 3016,
+    name: { en: 'Song-Köl', ru: 'Сон-Көл', de: 'Song-Köl', fr: 'Song-Köl' },
     summary: {
-      en: 'Vineyards, water meadows and towns built on the trade.',
-      ru: 'Виноградники, заливные луга и города, выросшие на торговле.',
-      de: 'Weinberge, Auenwiesen und Städte, die vom Handel leben.',
-      fr: 'Vignobles, prairies inondables et villes bâties sur le commerce.',
+      en: 'A high lake ringed by summer pasture, empty for eight months of the year.',
+      ru: 'Высокогорное озеро в кольце пастбищ, пустое восемь месяцев в году.',
+      de: 'Ein Hochsee im Ring der Sommerweiden, acht Monate im Jahr leer.',
+      fr: 'Un lac d’altitude cerné d’estives, désert huit mois par an.',
     },
     bestTime: {
-      en: 'April to June, then September',
-      ru: 'С апреля по июнь и в сентябре',
-      de: 'April bis Juni, dann September',
-      fr: 'D’avril à juin, puis septembre',
+      en: 'Late June to September',
+      ru: 'Конец июня — сентябрь',
+      de: 'Ende Juni bis September',
+      fr: 'De fin juin à septembre',
     },
   },
   {
-    slug: 'eastern-steppe',
-    name: {
-      en: 'The eastern steppe',
-      ru: 'Восточная степь',
-      de: 'Die Oststeppe',
-      fr: 'La steppe orientale',
-    },
+    slug: 'kel-suu',
+    coordinates: '40.7500° N 76.2500° E',
+    altitudeM: 3514,
+    name: { en: 'Kel-Suu', ru: 'Кел-Суу', de: 'Kel-Suu', fr: 'Kel-Suu' },
     summary: {
-      en: 'Long horizons, burial mounds and a horse-breeding tradition.',
-      ru: 'Далёкие горизонты, курганы и традиция коневодства.',
-      de: 'Weite Horizonte, Grabhügel und eine Pferdezuchttradition.',
-      fr: 'Horizons lointains, tumulus et une tradition d’élevage équin.',
+      en: 'A drowned gorge on the Chinese border, reachable for ten weeks a year.',
+      ru: 'Затопленное ущелье у китайской границы, доступное десять недель в году.',
+      de: 'Eine geflutete Schlucht an der chinesischen Grenze, zehn Wochen im Jahr erreichbar.',
+      fr: 'Une gorge noyée à la frontière chinoise, accessible dix semaines par an.',
     },
     bestTime: {
-      en: 'Late April to June',
-      ru: 'С конца апреля по июнь',
-      de: 'Ende April bis Juni',
-      fr: 'De fin avril à juin',
+      en: 'July to early September',
+      ru: 'Июль — начало сентября',
+      de: 'Juli bis Anfang September',
+      fr: 'De juillet à début septembre',
+    },
+  },
+  {
+    slug: 'jyrgalan',
+    coordinates: '42.5500° N 78.9500° E',
+    altitudeM: 2200,
+    name: { en: 'Jyrgalan', ru: 'Жыргалан', de: 'Dschyrgalan', fr: 'Jyrgalan' },
+    summary: {
+      en: 'A coal village that ran out of coal and turned to its ridges instead.',
+      ru: 'Шахтёрский посёлок, где кончился уголь — и остались хребты.',
+      de: 'Ein Bergarbeiterdorf ohne Kohle, das sich seinen Graten zuwandte.',
+      fr: 'Un village minier à court de charbon, reconverti vers ses crêtes.',
+    },
+    bestTime: {
+      en: 'July and August',
+      ru: 'Июль и август',
+      de: 'Juli und August',
+      fr: 'Juillet et août',
     },
   },
 ];
 
 export const posts: Post[] = [
   {
-    slug: 'what-a-guide-carries',
+    slug: 'reading-a-shyrdak',
     date: '2026-06-18',
+    readingMinutes: 8,
+    title: {
+      en: 'How to read a shyrdak',
+      ru: 'Как читать ширдак',
+      de: 'Wie man einen Schyrdak liest',
+      fr: 'Comment lire un shyrdak',
+    },
+    excerpt: {
+      en: 'The border tells you the workshop, the horns tell you the family.',
+      ru: 'Кайма говорит о мастерской, рога — о семье.',
+      de: 'Die Bordüre nennt die Werkstatt, die Hörner die Familie.',
+      fr: 'La bordure indique l’atelier, les cornes la famille.',
+    },
+  },
+  {
+    slug: 'first-season-1997',
+    date: '2026-07-02',
+    readingMinutes: 11,
+    fromArchive: true,
+    title: {
+      en: 'The first season, 1997',
+      ru: 'Первый сезон, 1997',
+      de: 'Die erste Saison, 1997',
+      fr: 'La première saison, 1997',
+    },
+    excerpt: {
+      en: 'Four clients, one borrowed tent and a camcorder that ate batteries.',
+      ru: 'Четыре клиента, одна одолженная палатка и камера, жравшая батарейки.',
+      de: 'Vier Gäste, ein geliehenes Zelt und ein Camcorder, der Batterien fraß.',
+      fr: 'Quatre clients, une tente empruntée et un caméscope avide de piles.',
+    },
+  },
+  {
+    slug: 'acclimatising-properly',
+    date: '2026-08-11',
     readingMinutes: 6,
     title: {
-      en: 'What a guide carries',
-      ru: 'Что носит с собой гид',
-      de: 'Was ein Guide mit sich trägt',
-      fr: 'Ce qu’un guide emporte',
+      en: 'Acclimatising properly',
+      ru: 'Как правильно акклиматизироваться',
+      de: 'Richtig akklimatisieren',
+      fr: 'S’acclimater correctement',
     },
     excerpt: {
-      en: 'An inventory of the rucksack that follows every group, and why.',
-      ru: 'Опись рюкзака, который идёт за каждой группой, и объяснение зачем.',
-      de: 'Eine Inventur des Rucksacks, der jede Gruppe begleitet — und warum.',
-      fr: 'L’inventaire du sac qui suit chaque groupe, et pourquoi.',
+      en: 'Why our Ala-Kul itinerary spends a night at 2 540 m that it does not need to.',
+      ru: 'Почему на Ала-Көл мы ночуем на 2 540 м, хотя могли бы не ночевать.',
+      de: 'Warum unsere Ala-Köl-Route eine Nacht auf 2 540 m einlegt, die sie nicht bräuchte.',
+      fr: 'Pourquoi notre itinéraire d’Ala-Köl dort à 2 540 m sans nécessité.',
+    },
+  },
+];
+
+export const guides: Guide[] = [
+  {
+    slug: 'baktybek',
+    name: 'Baktybek Sarybaev',
+    since: 1997,
+    languages: ['Кыргызча', 'Русский', 'English'],
+    certifications: ['UIMLA', 'WFR'],
+    role: {
+      en: 'Founder, lead guide',
+      ru: 'Основатель, старший гид',
+      de: 'Gründer, leitender Guide',
+      fr: 'Fondateur, guide principal',
     },
   },
   {
-    slug: 'reading-a-facade',
-    date: '2026-07-02',
-    readingMinutes: 9,
-    title: {
-      en: 'How to read a facade',
-      ru: 'Как читать фасад',
-      de: 'Wie man eine Fassade liest',
-      fr: 'Comment lire une façade',
-    },
-    excerpt: {
-      en: 'Window order, brick bonds and the seams where a building was rebuilt.',
-      ru: 'Ритм окон, кладка и швы там, где здание перестраивали.',
-      de: 'Fensterachsen, Mauerverbände und die Nähte späterer Umbauten.',
-      fr: 'Rythme des fenêtres, appareillage et coutures des remaniements.',
+    slug: 'aisuluu',
+    name: 'Aisuluu Sarybaeva',
+    since: 2009,
+    languages: ['Кыргызча', 'Русский', 'Deutsch', 'English'],
+    certifications: ['UIMLA', 'WFR'],
+    role: {
+      en: 'Guide, felt workshops',
+      ru: 'Гид, войлочные мастерские',
+      de: 'Guide, Filzwerkstätten',
+      fr: 'Guide, ateliers de feutre',
     },
   },
   {
-    slug: 'shoulder-season-argument',
-    date: '2026-08-11',
-    readingMinutes: 5,
-    title: {
-      en: 'The case for the shoulder season',
-      ru: 'В защиту межсезонья',
-      de: 'Ein Plädoyer für die Nebensaison',
-      fr: 'Plaidoyer pour l’entre-saison',
+    slug: 'emil',
+    name: 'Emil Sarybaev',
+    since: 2016,
+    languages: ['Кыргызча', 'Русский', 'English', 'Français'],
+    certifications: ['WFR'],
+    role: {
+      en: 'Guide, high routes',
+      ru: 'Гид, высокогорные маршруты',
+      de: 'Guide, Hochrouten',
+      fr: 'Guide, hautes routes',
     },
-    excerpt: {
-      en: 'Fewer people, better light, and the reason we schedule the way we do.',
-      ru: 'Меньше людей, лучше свет — и почему мы строим расписание именно так.',
-      de: 'Weniger Menschen, besseres Licht — und warum wir so planen.',
-      fr: 'Moins de monde, une meilleure lumière, et notre logique de calendrier.',
+  },
+];
+
+/** Holdings from the 1997-onward archive, used by the archive components. */
+export const archive: ArchiveItem[] = [
+  {
+    id: 'ala-kul-1998',
+    date: '1998-08-12',
+    reference: 'KG-1998-014',
+    format: 'vhs',
+    place: 'Ala-Kul pass',
+    coordinates: '42.4083° N 78.5389° E',
+    altitudeM: 3860,
+    caption: {
+      en: 'The second season on the pass. Shot on a Panasonic M9 the clients had brought.',
+      ru: 'Второй сезон на перевале. Снято на Panasonic M9, который привезли клиенты.',
+      de: 'Die zweite Saison am Pass. Gefilmt mit einer Panasonic M9 der Gäste.',
+      fr: 'La deuxième saison au col. Filmé avec le Panasonic M9 des clients.',
+    },
+  },
+  {
+    id: 'kochkor-2003',
+    date: '2003-05-04',
+    reference: 'KG-2003-062',
+    format: 'hi8',
+    place: 'Kochkor',
+    coordinates: '42.2139° N 75.7500° E',
+    altitudeM: 1800,
+    caption: {
+      en: 'Gulnara apa cutting a border pattern, the year we started the felt workshops.',
+      ru: 'Гүлнара апа кроит кайму — в тот год мы начали войлочные мастерские.',
+      de: 'Gulnara apa schneidet eine Bordüre, im Jahr unserer ersten Filzwerkstätten.',
+      fr: 'Gulnara apa découpe une bordure, l’année de nos premiers ateliers de feutre.',
+    },
+  },
+  {
+    id: 'song-kol-1999',
+    date: '1999-07-21',
+    reference: 'KG-1999-031',
+    format: '35mm',
+    place: 'Song-Köl',
+    coordinates: '41.8383° N 75.1361° E',
+    altitudeM: 3016,
+    caption: {
+      en: 'First night on the jailoo. The yurt belonged to the Osmonov family.',
+      ru: 'Первая ночь на джайлоо. Юрта семьи Осмоновых.',
+      de: 'Erste Nacht auf dem Jailoo. Die Jurte gehörte der Familie Osmonow.',
+      fr: 'Première nuit sur le jailoo. La yourte de la famille Osmonov.',
     },
   },
 ];

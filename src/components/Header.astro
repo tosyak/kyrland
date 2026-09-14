@@ -1,0 +1,185 @@
+---
+import Icon from './Icon.astro';
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import ThemeToggle from './ThemeToggle.astro';
+import { t, type Locale, type UIKey } from '../i18n';
+import { localizePath, stripLocale } from '../i18n/routing';
+
+/**
+ * Site header.
+ *
+ * The strip along the top states where the office actually is, in the grid
+ * reference and altitude convention used throughout the site. It is the first
+ * thing a visitor reads, and it sets the register before any photograph does.
+ *
+ * The desktop navigation and the mobile drawer are separate elements rather
+ * than one element that reflows. Each is display:none at the other's
+ * breakpoint, which takes it out of the accessibility tree too, so there is
+ * never a duplicated nav landmark.
+ */
+export interface Props {
+  locale: Locale;
+  /** Base coordinates shown in the top strip. */
+  coordinates?: string;
+  basecampAltitudeM?: number;
+  establishedYear?: number;
+}
+
+const {
+  locale,
+  coordinates = '42.4907° N 78.3956° E',
+  basecampAltitudeM = 1745,
+  establishedYear = 1997,
+} = Astro.props;
+
+const links: { path: string; key: UIKey }[] = [
+  { path: '/tours/', key: 'nav.tours' },
+  { path: '/destinations/', key: 'nav.destinations' },
+  { path: '/heritage/', key: 'nav.heritage' },
+  { path: '/guides/', key: 'nav.guides' },
+  { path: '/about/', key: 'nav.about' },
+  { path: '/blog/', key: 'nav.blog' },
+  { path: '/contact/', key: 'nav.contact' },
+];
+
+const route = stripLocale(Astro.url.pathname);
+const isActive = (path: string) => route === path || (path !== '/' && route.startsWith(path));
+
+const linkClass = (path: string) =>
+  [
+    'border-b-2 py-1 text-sm no-underline transition-colors',
+    isActive(path)
+      ? 'border-b-accent text-ink font-medium'
+      : 'border-b-transparent text-ink-muted hover:text-ink hover:border-b-rule',
+  ].join(' ');
+---
+
+<header class="border-rule bg-canvas sticky top-0 z-50 border-b">
+  <!-- Survey strip -->
+  <div class="bg-inverse-surface text-ink-inverse">
+    <p class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-1 px-4 py-1 font-mono text-[0.65rem] tracking-wide uppercase">
+      <span>{coordinates}</span>
+      <span aria-hidden="true" class="opacity-40">
+        ·
+      </span>
+      <span>
+        <span class="opacity-60">{t(locale, 'stat.altitude')}</span>
+        {basecampAltitudeM}&nbsp;{t(locale, 'units.m')}
+      </span>
+      <span aria-hidden="true" class="opacity-40">
+        ·
+      </span>
+      <span>Est. {establishedYear}</span>
+    </p>
+  </div>
+
+  <div class="mx-auto flex max-w-6xl items-center gap-4 px-4 py-2">
+    <a
+      href={localizePath('/', locale)}
+      class="font-display text-ink shrink-0 text-lg leading-none font-bold tracking-tight no-underline uppercase"
+    >
+      {t(locale, 'site.name')}
+    </a>
+
+    <!-- Desktop navigation -->
+    <nav aria-label={t(locale, 'nav.primary')} class="ms-auto hidden lg:block">
+      <ul role="list" class="flex items-center gap-6">
+        {links.map((link) => (
+          <li>
+            <a
+              href={localizePath(link.path, locale)}
+              aria-current={isActive(link.path) ? 'page' : undefined}
+              class={linkClass(link.path)}
+            >
+              {t(locale, link.key)}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <div class="ms-auto flex items-center gap-2 lg:ms-0">
+      <LanguageSwitcher locale={locale} class="hidden sm:block" />
+      <ThemeToggle locale={locale} />
+
+      <button
+        type="button"
+        class="border-rule text-ink hover:bg-sunk inline-flex items-center justify-center border p-1 transition-colors lg:hidden"
+        data-menu-toggle
+        aria-expanded="false"
+        aria-controls="site-menu"
+        aria-label={t(locale, 'nav.openMenu')}
+        data-label-open={t(locale, 'nav.openMenu')}
+        data-label-close={t(locale, 'nav.closeMenu')}
+      >
+        <Icon name="filter" size={18} class="data-[open]:hidden" />
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile drawer -->
+  <div id="site-menu" class="border-rule border-t lg:hidden" data-menu-panel hidden>
+    <nav aria-label={t(locale, 'nav.primary')} class="mx-auto max-w-6xl px-4 py-4">
+      <ul role="list" class="divide-rule divide-y">
+        {links.map((link) => (
+          <li>
+            <a
+              href={localizePath(link.path, locale)}
+              aria-current={isActive(link.path) ? 'page' : undefined}
+              class:list={[
+                'block py-2 no-underline transition-colors',
+                isActive(link.path)
+                  ? 'text-accent-text font-medium'
+                  : 'text-ink-muted hover:text-ink',
+              ]}
+            >
+              {t(locale, link.key)}
+            </a>
+          </li>
+        ))}
+      </ul>
+      <LanguageSwitcher locale={locale} class="mt-4 sm:hidden" />
+    </nav>
+  </div>
+</header>
+
+<script>
+  function activate(button: HTMLButtonElement): void {
+    const panelId = button.getAttribute('aria-controls');
+    const panel = panelId ? document.getElementById(panelId) : null;
+    if (!panel) return;
+
+    function setOpen(open: boolean): void {
+      panel!.hidden = !open;
+      button.setAttribute('aria-expanded', String(open));
+      button.toggleAttribute('data-open', open);
+      const label = open ? button.dataset.labelClose : button.dataset.labelOpen;
+      if (label) button.setAttribute('aria-label', label);
+    }
+
+    button.addEventListener('click', () => {
+      setOpen(button.getAttribute('aria-expanded') !== 'true');
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape') return;
+      if (button.getAttribute('aria-expanded') !== 'true') return;
+      setOpen(false);
+      button.focus();
+    });
+
+    // A resize past the breakpoint leaves the drawer stranded; reset it.
+    window.matchMedia('(min-width: 64rem)').addEventListener('change', (event) => {
+      if (event.matches) setOpen(false);
+    });
+  }
+
+  function init(): void {
+    for (const button of document.querySelectorAll<HTMLButtonElement>('[data-menu-toggle]')) {
+      activate(button);
+    }
+  }
+
+  init();
+  document.addEventListener('astro:after-swap', init);
+</script>

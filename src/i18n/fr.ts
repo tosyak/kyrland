@@ -2,10 +2,10 @@ import type { UIStrings } from './types';
 
 const fr: UIStrings = {
   // Site
-  'site.name': 'Wanderlands',
-  'site.tagline': 'Voyages au cœur d’un patrimoine vivant',
+  'site.name': 'Ala-Too Guides',
+  'site.tagline': 'Trois générations sur les hauts cols',
   'site.description':
-    'Voyages culturels en petits groupes, promenades patrimoniales et guides locaux expérimentés.',
+    'Une famille de guides dans le Tien Shan kirghize. Hauts cols, estives et ateliers de feutre, avec ceux qui y vivent. Depuis 1997.',
 
   // Navigation
   'nav.home': 'Accueil',
@@ -40,12 +40,12 @@ const fr: UIStrings = {
   'action.explore': 'Explorer',
 
   // Page: home
-  'home.title': 'Voyages culturels et patrimoniaux',
+  'home.title': 'Treks guidés dans le Tien Shan kirghize',
   'home.description':
-    'Découvrez nos voyages en petits groupes, nos itinéraires historiques et nos guides locaux. Préparez votre séjour avec celles et ceux qui vivent sur place.',
-  'home.heroHeading': 'Voyager lentement. Regarder de près.',
+    'Hauts cols, estives et ateliers de feutre au Kirghizistan, avec une famille qui guide ici depuis 1997.',
+  'home.heroHeading': 'Nous franchissons ce col depuis 1997',
   'home.heroLead':
-    'De petits groupes, des guides locaux et des itinéraires construits autour des lieux qui les ont façonnés.',
+    'Une famille de guides de Karakol. Petits groupes, chevaux de bât et des itinéraires connus en toute saison.',
   'home.featuredTours': 'Voyages à la une',
   'home.popularDestinations': 'Destinations populaires',
   'home.fromTheJournal': 'Du journal',
@@ -80,20 +80,21 @@ const fr: UIStrings = {
   'about.description':
     'Qui nous sommes, comment nous travaillons et pourquoi nos groupes restent petits.',
   'about.heading': 'À propos',
-  'about.lead': 'Une petite équipe de guides, d’historiennes et de marcheurs têtus.',
+  'about.lead': 'Trois générations, une vallée et une armoire pleine de cassettes.',
 
   // Page: heritage
   'heritage.title': 'Patrimoine',
   'heritage.description':
     'L’histoire, l’architecture et les traditions artisanales des lieux que nous visitons.',
   'heritage.heading': 'Patrimoine',
-  'heritage.lead': 'Le contexte de ce que vous avez sous les yeux, et pourquoi il a survécu.',
+  'heritage.lead':
+    'Feutre, teinture et découpe imbriquée — ce que les motifs consignent vraiment.',
 
   // Page: guides
   'guides.title': 'Nos guides',
   'guides.description': 'Rencontrez les guides locaux qui accompagnent nos voyages.',
   'guides.heading': 'Nos guides',
-  'guides.lead': 'Diplômés, du pays, et vraiment difficiles à interrompre.',
+  'guides.lead': 'Diplômés, du pays, et de la même famille.',
 
   // Page: practical
   'practical.title': 'Infos pratiques',
@@ -158,6 +159,107 @@ const fr: UIStrings = {
   'footer.support': 'Aide',
   'footer.rights': 'Tous droits réservés.',
   'footer.builtWith': 'Conçu pour le voyage lent.',
+
+  // Theme toggle
+  'theme.label': 'Thème',
+  'theme.light': 'Clair',
+  'theme.dark': 'Sombre',
+  'theme.system': 'Système',
+
+  // Units, figures and statistics
+  'units.m': 'm',
+  'units.km': 'km',
+  'units.days': 'jours',
+  'units.nights': 'nuits',
+  'units.hours': 'h',
+  'units.people': 'personnes',
+  'stat.altitude': 'Altitude',
+  'stat.maxAltitude': 'Altitude max.',
+  'stat.distance': 'Distance',
+  'stat.duration': 'Durée',
+  'stat.ascent': 'Dénivelé +',
+  'stat.descent': 'Dénivelé −',
+  'stat.groupSize': 'Taille du groupe',
+  'stat.coordinates': 'Coordonnées',
+  'difficulty.label': 'Difficulté',
+  'difficulty.1': 'Facile',
+  'difficulty.2': 'Modéré',
+  'difficulty.3': 'Exigeant',
+  'difficulty.4': 'Difficile',
+  'difficulty.5': 'Très difficile',
+  'difficulty.outOf': 'sur 5',
+  'season.label': 'Saison',
+  'season.runs': 'Départs',
+  'season.closed': 'Pas de départs',
+  'elevation.label': 'Profil altimétrique',
+  'elevation.dataTable': 'Données d’altitude',
+  'price.from': 'Dès',
+  'price.perPerson': 'par personne',
+
+  // Archive, guides, itinerary and interface controls
+  'itinerary.label': 'Itinéraire',
+  'itinerary.day': 'Jour',
+  'itinerary.overnight': 'Nuitée',
+  'archive.label': 'Archives',
+  'archive.format': 'Format',
+  'archive.ref': 'Réf.',
+  'archive.then': 'Avant',
+  'archive.now': 'Aujourd’hui',
+  'archive.yearsApart': 'ans d’écart',
+  'archive.silent': 'Sans son',
+  'archive.fromArchive': 'De nos archives',
+  'guide.label': 'Guide',
+  'guide.since': 'Guide depuis',
+  'guide.certified': 'Certifié',
+  'guide.languages': 'Langues',
+  'trust.label': 'Pourquoi nous',
+  'filter.label': 'Filtrer les voyages',
+  'filter.category': 'Catégorie',
+  'filter.any': 'Toutes',
+  'filter.clear': 'Réinitialiser',
+  'filter.results': 'voyages trouvés',
+  'sort.label': 'Trier par',
+  'sort.recommended': 'Recommandés',
+  'sort.priceLow': 'Prix croissant',
+  'sort.priceHigh': 'Prix décroissant',
+  'sort.durationShort': 'Les plus courts',
+  'sort.altitudeHigh': 'Altitude max.',
+  'form.phone': 'Téléphone',
+  'form.groupSize': 'Nombre de voyageurs',
+  'form.preferredDates': 'Dates souhaitées',
+  'form.tourOfInterest': 'Voyage souhaité',
+  'form.requiredMark': 'obligatoire',
+  'form.errorSummary': 'Veuillez corriger les champs ci-dessous.',
+  'form.enquiry': 'Envoyer la demande',
+  'gallery.label': 'Galerie',
+  'a11y.breadcrumb': 'Fil d’Ariane',
+  'a11y.opensNewTab': 'ouvre un nouvel onglet',
+  'nav.openMenu': 'Ouvrir le menu',
+  'nav.closeMenu': 'Fermer le menu',
+
+  // Page content
+  'about.timelineLabel': 'Comment nous en sommes arrivés là',
+  'about.y1997': 'La première saison',
+  'about.y1997Body':
+    'Baktybek emmène quatre clients néerlandais par l’Ala-Köl avec une tente empruntée. Quelqu’un apporte un caméscope ; nous avons encore la cassette.',
+  'about.y2003': 'Les ateliers de feutre commencent',
+  'about.y2003Body':
+    'Gulnara apa accepte d’enseigner la découpe imbriquée à Kotchkor. Vingt-trois ans plus tard, sa petite-fille anime le même cours.',
+  'about.y2011': 'Kel-Suu s’ouvre aux visiteurs',
+  'about.y2011Body':
+    'Le permis de zone frontalière devient accessible. Nous faisons la première traversée en août et perdons deux jours à cause du temps.',
+  'about.y2019': 'La deuxième génération prend la relève',
+  'about.y2019Body':
+    'Aisuluu et Emil reprennent la conception des itinéraires. Baktybek marche toujours la traversée d’Ala-Köl chaque saison.',
+  'archive.sectionLabel': 'Depuis les archives',
+  'archive.sectionLead':
+    'Nous filmons et photographions chaque saison depuis 1997. Le matériel ancien est en 4:3, doux et décalé en couleur — nous l’encadrons comme un document plutôt que de le recadrer.',
+  'heritage.sameSlope': 'La même pente, 26 ans plus tard',
+
+  // Trust strip
+  'trust.years': 'Ans de guidage',
+  'trust.guides': 'Guides dans la famille',
+  'trust.highest': 'Col le plus haut',
 };
 
 export default fr;

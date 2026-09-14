@@ -2,13 +2,24 @@
 import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
-import { t } from '../../i18n';
-import { localePaths } from '../../i18n/routing';
+import Accordion from '../../components/Accordion.astro';
+import AccordionItem from '../../components/AccordionItem.astro';
+import { t, type UIKey } from '../../i18n';
+import { localePaths, localizePath } from '../../i18n/routing';
 
 export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
+
+/* Placeholder entries reuse existing copy; the component contract is what
+   matters here, not the answers. */
+const entries: { summary: UIKey; body: UIKey }[] = [
+  { summary: 'difficulty.label', body: 'tours.description' },
+  { summary: 'season.label', body: 'destinations.description' },
+  { summary: 'stat.groupSize', body: 'about.description' },
+  { summary: 'practical.title', body: 'practical.description' },
+];
 ---
 
 <BaseLayout
@@ -16,7 +27,21 @@ const { locale } = Astro.props;
   title={t(locale, 'faq.title')}
   description={t(locale, 'faq.description')}
 >
-  <PageHeader heading={t(locale, 'faq.heading')} lead={t(locale, 'faq.lead')} />
+  <PageHeader
+    locale={locale}
+    heading={t(locale, 'faq.heading')}
+    lead={t(locale, 'faq.lead')}
+    breadcrumb={[
+      { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
+      { label: t(locale, 'faq.heading') },
+    ]}
+  />
 
-  <p class="text-ink-600 max-w-2xl">{t(locale, 'faq.description')}</p>
+  <Accordion class="measure">
+    {entries.map((entry, index) => (
+      <AccordionItem summary={t(locale, entry.summary)} name="faq" open={index === 0}>
+        {t(locale, entry.body)}
+      </AccordionItem>
+    ))}
+  </Accordion>
 </BaseLayout>

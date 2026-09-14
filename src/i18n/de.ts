@@ -2,10 +2,10 @@ import type { UIStrings } from './types';
 
 const de: UIStrings = {
   // Site
-  'site.name': 'Wanderlands',
-  'site.tagline': 'Reisen durch lebendiges Erbe',
+  'site.name': 'Ala-Too Guides',
+  'site.tagline': 'Drei Generationen auf den hohen Pässen',
   'site.description':
-    'Kulturreisen in kleinen Gruppen, Spaziergänge zum kulturellen Erbe und erfahrene lokale Guides.',
+    'Ein Familienbetrieb im kirgisischen Tienschan. Hohe Pässe, Sommerweiden und Filzwerkstätten, geführt von Einheimischen. Seit 1997.',
 
   // Navigation
   'nav.home': 'Startseite',
@@ -40,12 +40,12 @@ const de: UIStrings = {
   'action.explore': 'Entdecken',
 
   // Page: home
-  'home.title': 'Kulturreisen und Reisen zum kulturellen Erbe',
+  'home.title': 'Geführte Touren im kirgisischen Tienschan',
   'home.description':
-    'Entdecken Sie Reisen in kleinen Gruppen, historische Routen und lokale Guides. Planen Sie Ihre Reise mit Menschen, die dort leben.',
-  'home.heroHeading': 'Langsam reisen. Genau hinsehen.',
+    'Hohe Pässe, Sommerweiden und Filzwerkstätten in Kirgisistan, geführt von einer Familie seit 1997.',
+  'home.heroHeading': 'Diesen Pass gehen wir seit 1997',
   'home.heroLead':
-    'Kleine Gruppen, lokale Guides und Routen rund um die Orte, die sie geprägt haben.',
+    'Eine Guide-Familie aus Karakol. Kleine Gruppen, Packpferde und Routen, die wir zu jeder Jahreszeit kennen.',
   'home.featuredTours': 'Ausgewählte Reisen',
   'home.popularDestinations': 'Beliebte Reiseziele',
   'home.fromTheJournal': 'Aus dem Journal',
@@ -79,20 +79,21 @@ const de: UIStrings = {
   'about.title': 'Über uns',
   'about.description': 'Wer wir sind, wie wir arbeiten und warum unsere Gruppen klein bleiben.',
   'about.heading': 'Über uns',
-  'about.lead': 'Ein kleines Team aus Guides, Historikerinnen und sturen Fußgängern.',
+  'about.lead': 'Drei Generationen, ein Tal und ein Schrank voller Kassetten.',
 
   // Page: heritage
   'heritage.title': 'Kulturerbe',
   'heritage.description':
     'Die Geschichte, Architektur und Handwerkstraditionen der Orte, die wir besuchen.',
   'heritage.heading': 'Kulturerbe',
-  'heritage.lead': 'Kontext für das, was Sie sehen — und warum es überdauert hat.',
+  'heritage.lead':
+    'Filz, Farbe und der ineinandergreifende Schnitt — was die Muster festhalten.',
 
   // Page: guides
   'guides.title': 'Unsere Guides',
   'guides.description': 'Lernen Sie die lokalen Guides kennen, die unsere Reisen leiten.',
   'guides.heading': 'Unsere Guides',
-  'guides.lead': 'Lizenziert, ortskundig und wirklich schwer zu unterbrechen.',
+  'guides.lead': 'Zertifiziert, ortskundig und miteinander verwandt.',
 
   // Page: practical
   'practical.title': 'Praktische Hinweise',
@@ -156,6 +157,107 @@ const de: UIStrings = {
   'footer.support': 'Service',
   'footer.rights': 'Alle Rechte vorbehalten.',
   'footer.builtWith': 'Gemacht für langsames Reisen.',
+
+  // Theme toggle
+  'theme.label': 'Erscheinungsbild',
+  'theme.light': 'Hell',
+  'theme.dark': 'Dunkel',
+  'theme.system': 'Systemvorgabe',
+
+  // Units, figures and statistics
+  'units.m': 'm',
+  'units.km': 'km',
+  'units.days': 'Tage',
+  'units.nights': 'Nächte',
+  'units.hours': 'Std.',
+  'units.people': 'Personen',
+  'stat.altitude': 'Höhe',
+  'stat.maxAltitude': 'Maximalhöhe',
+  'stat.distance': 'Distanz',
+  'stat.duration': 'Dauer',
+  'stat.ascent': 'Aufstieg',
+  'stat.descent': 'Abstieg',
+  'stat.groupSize': 'Gruppengröße',
+  'stat.coordinates': 'Koordinaten',
+  'difficulty.label': 'Schwierigkeit',
+  'difficulty.1': 'Leicht',
+  'difficulty.2': 'Mäßig',
+  'difficulty.3': 'Anspruchsvoll',
+  'difficulty.4': 'Schwer',
+  'difficulty.5': 'Sehr schwer',
+  'difficulty.outOf': 'von 5',
+  'season.label': 'Saison',
+  'season.runs': 'Termine',
+  'season.closed': 'Keine Termine',
+  'elevation.label': 'Höhenprofil',
+  'elevation.dataTable': 'Höhendaten',
+  'price.from': 'Ab',
+  'price.perPerson': 'pro Person',
+
+  // Archive, guides, itinerary and interface controls
+  'itinerary.label': 'Reiseverlauf',
+  'itinerary.day': 'Tag',
+  'itinerary.overnight': 'Übernachtung',
+  'archive.label': 'Archiv',
+  'archive.format': 'Format',
+  'archive.ref': 'Sign.',
+  'archive.then': 'Damals',
+  'archive.now': 'Heute',
+  'archive.yearsApart': 'Jahre dazwischen',
+  'archive.silent': 'Ohne Ton',
+  'archive.fromArchive': 'Aus unserem Archiv',
+  'guide.label': 'Guide',
+  'guide.since': 'Guide seit',
+  'guide.certified': 'Zertifiziert',
+  'guide.languages': 'Sprachen',
+  'trust.label': 'Warum mit uns',
+  'filter.label': 'Reisen filtern',
+  'filter.category': 'Kategorie',
+  'filter.any': 'Alle',
+  'filter.clear': 'Zurücksetzen',
+  'filter.results': 'Reisen gefunden',
+  'sort.label': 'Sortieren nach',
+  'sort.recommended': 'Empfohlen',
+  'sort.priceLow': 'Preis aufsteigend',
+  'sort.priceHigh': 'Preis absteigend',
+  'sort.durationShort': 'Kürzeste zuerst',
+  'sort.altitudeHigh': 'Höchste zuerst',
+  'form.phone': 'Telefon',
+  'form.groupSize': 'Anzahl Reisender',
+  'form.preferredDates': 'Wunschtermin',
+  'form.tourOfInterest': 'Gewünschte Reise',
+  'form.requiredMark': 'Pflichtfeld',
+  'form.errorSummary': 'Bitte korrigieren Sie die markierten Felder.',
+  'form.enquiry': 'Anfrage senden',
+  'gallery.label': 'Galerie',
+  'a11y.breadcrumb': 'Brotkrumennavigation',
+  'a11y.opensNewTab': 'öffnet in neuem Tab',
+  'nav.openMenu': 'Menü öffnen',
+  'nav.closeMenu': 'Menü schließen',
+
+  // Page content
+  'about.timelineLabel': 'Wie es dazu kam',
+  'about.y1997': 'Die erste Saison',
+  'about.y1997Body':
+    'Baktybek führt vier niederländische Gäste mit geliehenem Zelt über den Ala-Köl. Jemand bringt einen Camcorder mit; die Kassette haben wir noch.',
+  'about.y2003': 'Die Filzwerkstätten beginnen',
+  'about.y2003Body':
+    'Gulnara apa bringt Besuchern in Kotschkor den ineinandergreifenden Schnitt bei. 23 Jahre später leitet ihre Enkelin denselben Kurs.',
+  'about.y2011': 'Kel-Suu öffnet für Besucher',
+  'about.y2011Body':
+    'Die Genehmigung für die Grenzzone wird erhältlich. Im August gehen wir die Route erstmals und verlieren zwei Tage an das Wetter.',
+  'about.y2019': 'Die zweite Generation übernimmt',
+  'about.y2019Body':
+    'Aisuluu und Emil übernehmen die Routenplanung. Baktybek geht weiterhin jede Saison den Ala-Köl-Traverse.',
+  'archive.sectionLabel': 'Aus dem Archiv',
+  'archive.sectionLead':
+    'Seit 1997 filmen und fotografieren wir jede Saison. Das frühe Material ist 4:3, weich und farbverschoben — wir rahmen es als Dokument, statt es zuzuschneiden.',
+  'heritage.sameSlope': 'Derselbe Hang, 26 Jahre später',
+
+  // Trust strip
+  'trust.years': 'Jahre als Guides',
+  'trust.guides': 'Guides in der Familie',
+  'trust.highest': 'Höchster Pass',
 };
 
 export default de;

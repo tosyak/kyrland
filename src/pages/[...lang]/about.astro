@@ -2,13 +2,29 @@
 import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
-import { t } from '../../i18n';
-import { localePaths } from '../../i18n/routing';
+import TimelineEntry from '../../components/TimelineEntry.astro';
+import ArchiveFrame from '../../components/ArchiveFrame.astro';
+import ThenAndNow from '../../components/ThenAndNow.astro';
+import Picture from '../../components/Picture.astro';
+import ShyrdakRule from '../../components/ShyrdakRule.astro';
+import { t, type UIKey } from '../../i18n';
+import { localePaths, localizePath } from '../../i18n/routing';
+import { archive } from '../../data/catalog';
+import { archiveImages, ridgeNow } from '../../data/images';
 
 export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
+
+const milestones: { year: number; title: UIKey; body: UIKey }[] = [
+  { year: 1997, title: 'about.y1997', body: 'about.y1997Body' },
+  { year: 2003, title: 'about.y2003', body: 'about.y2003Body' },
+  { year: 2011, title: 'about.y2011', body: 'about.y2011Body' },
+  { year: 2019, title: 'about.y2019', body: 'about.y2019Body' },
+];
+
+const passItem = archive.find((item) => item.id === 'ala-kul-1998');
 ---
 
 <BaseLayout
@@ -16,7 +32,91 @@ const { locale } = Astro.props;
   title={t(locale, 'about.title')}
   description={t(locale, 'about.description')}
 >
-  <PageHeader heading={t(locale, 'about.heading')} lead={t(locale, 'about.lead')} />
+  <PageHeader
+    locale={locale}
+    heading={t(locale, 'about.heading')}
+    lead={t(locale, 'about.lead')}
+    breadcrumb={[
+      { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
+      { label: t(locale, 'about.heading') },
+    ]}
+  />
 
-  <p class="text-ink-600 max-w-2xl">{t(locale, 'about.description')}</p>
+  <section aria-labelledby="timeline-heading">
+    <h2 id="timeline-heading" class="text-2xl mb-8">
+      {t(locale, 'about.timelineLabel')}
+    </h2>
+    <ol role="list" class="m-0 list-none p-0">
+      {milestones.map((entry, index) => (
+        <TimelineEntry
+          year={entry.year}
+          title={t(locale, entry.title)}
+          last={index === milestones.length - 1}
+        >
+          {t(locale, entry.body)}
+        </TimelineEntry>
+      ))}
+    </ol>
+  </section>
+
+  <ShyrdakRule variant="horn" class="my-12" />
+
+  {passItem && (
+    <section aria-labelledby="archive-heading" class="mt-12">
+      <h2 id="archive-heading" class="text-2xl">
+        {t(locale, 'archive.sectionLabel')}
+      </h2>
+      <p class="text-ink-muted measure mt-2 mb-8">{t(locale, 'archive.sectionLead')}</p>
+
+      <ThenAndNow
+        locale={locale}
+        thenYear={1998}
+        nowYear={2024}
+        subject={t(locale, 'heritage.sameSlope')}
+      >
+        <Fragment slot="then">
+          <ArchiveFrame
+            locale={locale}
+            date={passItem.date}
+            reference={passItem.reference}
+            format={passItem.format}
+            caption={passItem.caption[locale]}
+            place={passItem.place}
+            coordinates={passItem.coordinates}
+            altitudeM={passItem.altitudeM}
+            frameAspect="16/9"
+            mediaAspect="4/3"
+          >
+            <Picture
+              src={archiveImages[passItem.id]!}
+              alt={passItem.caption[locale]}
+              widths={[420, 840]}
+              sizes="(min-width: 40rem) 24rem, 90vw"
+              class="h-full w-full object-cover"
+              pictureClass="block h-full"
+            />
+          </ArchiveFrame>
+        </Fragment>
+
+        <Fragment slot="now">
+          <figure class="border-rule m-0 border">
+            <div class="bg-sunk aspect-[16/9] overflow-hidden">
+              <Picture
+                src={ridgeNow}
+                alt={t(locale, 'heritage.sameSlope')}
+                widths={[420, 840]}
+                sizes="(min-width: 40rem) 24rem, 90vw"
+                class="h-full w-full object-cover"
+                pictureClass="block h-full"
+              />
+            </div>
+            <figcaption class="px-2 py-3">
+              <p class="text-ink text-sm leading-snug">{t(locale, 'heritage.sameSlope')}</p>
+              <p class="text-ink-faint mt-1 font-mono text-xs">2024 · {passItem.coordinates}</p>
+            </figcaption>
+          </figure>
+        </Fragment>
+      </ThenAndNow>
+    </section>
+  )}
 </BaseLayout>

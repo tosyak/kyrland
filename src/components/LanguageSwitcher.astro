@@ -1,0 +1,52 @@
+---
+import { locales, localeTags, t, type Locale, type UIKey } from '../i18n';
+import { localizePath, stripLocale } from '../i18n/routing';
+
+/**
+ * Four locales, shown inline rather than behind a dropdown — at four options
+ * a disclosure costs a click and buys nothing.
+ *
+ * Switching keeps the reader on the same route (/tours/ becomes /ru/tours/),
+ * derived from the URL, so it works on every page including the dynamic ones
+ * with no per-page wiring.
+ *
+ * Each option carries `lang` and `hreflang`, so a screen reader pronounces
+ * "Русский" in Russian rather than reading it as mangled English. The current
+ * locale is marked with aria-current AND a filled surface AND a rule beneath.
+ */
+export interface Props {
+  locale: Locale;
+  class?: string;
+}
+
+const { locale, class: className } = Astro.props;
+const route = stripLocale(Astro.url.pathname);
+---
+
+<nav aria-label={t(locale, 'lang.label')} class={className}>
+  <ul role="list" class="border-rule flex items-center border">
+    {locales.map((candidate) => {
+      const current = candidate === locale;
+      return (
+        <li class="contents">
+          <a
+            href={localizePath(route, candidate)}
+            lang={localeTags[candidate]}
+            hreflang={localeTags[candidate]}
+            aria-current={current ? 'true' : undefined}
+            title={t(candidate, `lang.${candidate}` as UIKey)}
+            class:list={[
+              'border-b-2 px-2 py-1 font-mono text-xs uppercase no-underline transition-colors',
+              current
+                ? 'bg-sunk text-ink border-b-accent font-semibold'
+                : 'text-ink-faint hover:bg-sunk hover:text-ink border-b-transparent',
+            ]}
+          >
+            {candidate}
+            <span class="sr-only"> — {t(candidate, `lang.${candidate}` as UIKey)}</span>
+          </a>
+        </li>
+      );
+    })}
+  </ul>
+</nav>

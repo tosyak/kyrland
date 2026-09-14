@@ -3,7 +3,7 @@ import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import { t } from '../../i18n';
-import { localePaths } from '../../i18n/routing';
+import { localePaths, localizePath } from '../../i18n/routing';
 
 export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
@@ -16,7 +16,15 @@ const { locale } = Astro.props;
   title={t(locale, 'practical.title')}
   description={t(locale, 'practical.description')}
 >
-  <PageHeader heading={t(locale, 'practical.heading')} lead={t(locale, 'practical.lead')} />
+  <PageHeader
+    locale={locale}
+    heading={t(locale, 'practical.heading')}
+    lead={t(locale, 'practical.lead')}
+    breadcrumb={[
+      { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
+      { label: t(locale, 'practical.heading') },
+    ]}
+  />
 
-  <p class="text-ink-600 max-w-2xl">{t(locale, 'practical.description')}</p>
+  <p class="text-ink-muted measure">{t(locale, 'practical.description')}</p>
 </BaseLayout>

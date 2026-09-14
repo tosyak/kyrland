@@ -1,0 +1,31 @@
+---
+/**
+ * A categorical label — tour theme, region, article topic.
+ *
+ * Always a word. Tags never encode state (that is Badge's job), so they carry
+ * no semantic colour and need no icon.
+ */
+export interface Props {
+  href?: string;
+  size?: 'sm' | 'md';
+  class?: string;
+}
+
+const { href, size = 'md', class: className } = Astro.props;
+
+const sizes = {
+  sm: 'px-1 py-[1px] text-xs',
+  md: 'px-2 py-[2px] text-xs',
+};
+
+const base =
+  'inline-flex items-center caps border border-rule text-ink-muted bg-sunk rounded-sm ' +
+  'whitespace-nowrap';
+
+const interactive = 'hover:border-rule-strong hover:text-ink transition-colors no-underline';
+const Tag = href ? 'a' : 'span';
+---
+
+<Tag class:list={[base, sizes[size], href && interactive, className]} href={href}>
+  <slot />
+</Tag>

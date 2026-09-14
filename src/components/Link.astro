@@ -1,0 +1,48 @@
+---
+import Icon from './Icon.astro';
+import { t, type Locale } from '../i18n';
+
+/**
+ * Inline and standalone links.
+ *
+ * Underlines stay on by default — a link identified by colour alone fails
+ * both the brief and WCAG 1.4.1. External links announce themselves in text
+ * for screen readers as well as with the arrow glyph.
+ */
+export interface Props {
+  href: string;
+  locale: Locale;
+  variant?: 'inline' | 'standalone';
+  external?: boolean;
+  class?: string;
+}
+
+const { href, locale, variant = 'inline', external = false, class: className } = Astro.props;
+
+const styles = {
+  inline:
+    'underline decoration-from-font underline-offset-2 text-ink hover:text-accent-text ' +
+    'decoration-rule-strong hover:decoration-accent-text',
+  standalone:
+    'inline-flex items-center gap-1 no-underline font-medium text-ink ' +
+    'hover:text-accent-text group',
+};
+---
+
+<a
+  href={href}
+  class:list={[styles[variant], 'transition-colors', className]}
+  target={external ? '_blank' : undefined}
+  rel={external ? 'noopener noreferrer' : undefined}
+>
+  <slot />
+  {variant === 'standalone' && !external && (
+    <Icon
+      name="arrow-right"
+      size={16}
+      class="transition-transform group-hover:translate-x-0.5"
+    />
+  )}
+  {external && <Icon name="arrow-up-right" size={14} />}
+  {external && <span class="sr-only">({t(locale, 'a11y.opensNewTab')})</span>}
+</a>

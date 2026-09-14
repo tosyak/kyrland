@@ -2,10 +2,10 @@ import type { UIStrings } from './types';
 
 const ru: UIStrings = {
   // Site
-  'site.name': 'Wanderlands',
-  'site.tagline': 'Путешествия сквозь живое наследие',
+  'site.name': 'Ala-Too Guides',
+  'site.tagline': 'Три поколения на высоких перевалах',
   'site.description':
-    'Культурные туры малыми группами, прогулки по историческим местам и опытные местные гиды.',
+    'Семейная команда гидов в кыргызском Тянь-Шане. Высокие перевалы, джайлоо и войлочные мастерские — с теми, кто здесь живёт. С 1997 года.',
 
   // Navigation
   'nav.home': 'Главная',
@@ -40,12 +40,12 @@ const ru: UIStrings = {
   'action.explore': 'Смотреть',
 
   // Page: home
-  'home.title': 'Культурные туры и путешествия по местам наследия',
+  'home.title': 'Походы с гидом по кыргызскому Тянь-Шаню',
   'home.description':
-    'Туры малыми группами, исторические маршруты и местные гиды. Планируйте поездку вместе с теми, кто здесь живёт.',
-  'home.heroHeading': 'Путешествуйте медленно. Смотрите внимательно.',
+    'Высокие перевалы, джайлоо и войлочные мастерские в Кыргызстане — с семьёй, которая водит здесь с 1997 года.',
+  'home.heroHeading': 'Мы ходим этот перевал с 1997 года',
   'home.heroLead':
-    'Малые группы, местные гиды и маршруты, выстроенные вокруг мест, которые их сформировали.',
+    'Семья гидов из Каракола. Малые группы, вьючные лошади и маршруты, которые мы знаем в любой сезон.',
   'home.featuredTours': 'Избранные туры',
   'home.popularDestinations': 'Популярные направления',
   'home.fromTheJournal': 'Из журнала',
@@ -79,20 +79,20 @@ const ru: UIStrings = {
   'about.title': 'О нас',
   'about.description': 'Кто мы, как мы работаем и почему держим группы небольшими.',
   'about.heading': 'О нас',
-  'about.lead': 'Небольшая команда гидов, историков и упрямых пешеходов.',
+  'about.lead': 'Три поколения, одна долина и шкаф с кассетами.',
 
   // Page: heritage
   'heritage.title': 'Наследие',
   'heritage.description':
     'История, архитектура и ремесленные традиции мест, которые мы посещаем.',
   'heritage.heading': 'Наследие',
-  'heritage.lead': 'Контекст того, на что вы смотрите, и почему это сохранилось.',
+  'heritage.lead': 'Войлок, краска и встречный крой — что на самом деле записано в узорах.',
 
   // Page: guides
   'guides.title': 'Наши гиды',
   'guides.description': 'Познакомьтесь с местными гидами, которые ведут наши туры.',
   'guides.heading': 'Наши гиды',
-  'guides.lead': 'Лицензированные, местные и которых по-настоящему трудно перебить.',
+  'guides.lead': 'Сертифицированные, местные и родственники.',
 
   // Page: practical
   'practical.title': 'Полезная информация',
@@ -155,6 +155,107 @@ const ru: UIStrings = {
   'footer.support': 'Поддержка',
   'footer.rights': 'Все права защищены.',
   'footer.builtWith': 'Сделано для медленных путешествий.',
+
+  // Theme toggle
+  'theme.label': 'Оформление',
+  'theme.light': 'Светлое',
+  'theme.dark': 'Тёмное',
+  'theme.system': 'Как в системе',
+
+  // Units, figures and statistics
+  'units.m': 'м',
+  'units.km': 'км',
+  'units.days': 'дней',
+  'units.nights': 'ночей',
+  'units.hours': 'ч',
+  'units.people': 'человек',
+  'stat.altitude': 'Высота',
+  'stat.maxAltitude': 'Макс. высота',
+  'stat.distance': 'Расстояние',
+  'stat.duration': 'Длительность',
+  'stat.ascent': 'Набор высоты',
+  'stat.descent': 'Сброс высоты',
+  'stat.groupSize': 'Размер группы',
+  'stat.coordinates': 'Координаты',
+  'difficulty.label': 'Сложность',
+  'difficulty.1': 'Лёгкий',
+  'difficulty.2': 'Умеренный',
+  'difficulty.3': 'Требовательный',
+  'difficulty.4': 'Трудный',
+  'difficulty.5': 'Очень трудный',
+  'difficulty.outOf': 'из 5',
+  'season.label': 'Сезон',
+  'season.runs': 'Есть выезды',
+  'season.closed': 'Нет выездов',
+  'elevation.label': 'Профиль высот',
+  'elevation.dataTable': 'Данные о высотах',
+  'price.from': 'От',
+  'price.perPerson': 'с человека',
+
+  // Archive, guides, itinerary and interface controls
+  'itinerary.label': 'Маршрут по дням',
+  'itinerary.day': 'День',
+  'itinerary.overnight': 'Ночёвка',
+  'archive.label': 'Архив',
+  'archive.format': 'Формат',
+  'archive.ref': 'Шифр',
+  'archive.then': 'Тогда',
+  'archive.now': 'Сейчас',
+  'archive.yearsApart': 'лет между снимками',
+  'archive.silent': 'Без звука',
+  'archive.fromArchive': 'Из нашего архива',
+  'guide.label': 'Гид',
+  'guide.since': 'Водит с',
+  'guide.certified': 'Сертификация',
+  'guide.languages': 'Языки',
+  'trust.label': 'Почему с нами',
+  'filter.label': 'Фильтр туров',
+  'filter.category': 'Категория',
+  'filter.any': 'Любая',
+  'filter.clear': 'Сбросить',
+  'filter.results': 'туров найдено',
+  'sort.label': 'Сортировка',
+  'sort.recommended': 'Рекомендуемые',
+  'sort.priceLow': 'Цена по возрастанию',
+  'sort.priceHigh': 'Цена по убыванию',
+  'sort.durationShort': 'Короткие сначала',
+  'sort.altitudeHigh': 'Выше всего',
+  'form.phone': 'Телефон',
+  'form.groupSize': 'Количество человек',
+  'form.preferredDates': 'Желаемые даты',
+  'form.tourOfInterest': 'Интересующий тур',
+  'form.requiredMark': 'обязательно',
+  'form.errorSummary': 'Исправьте, пожалуйста, поля ниже.',
+  'form.enquiry': 'Отправить запрос',
+  'gallery.label': 'Галерея',
+  'a11y.breadcrumb': 'Навигационная цепочка',
+  'a11y.opensNewTab': 'откроется в новой вкладке',
+  'nav.openMenu': 'Открыть меню',
+  'nav.closeMenu': 'Закрыть меню',
+
+  // Page content
+  'about.timelineLabel': 'Как мы к этому пришли',
+  'about.y1997': 'Первый сезон',
+  'about.y1997Body':
+    'Бактыбек ведёт четверых клиентов из Нидерландов через Ала-Көл с одолженной палаткой. Кто-то привозит видеокамеру — кассета сохранилась.',
+  'about.y2003': 'Начинаются войлочные мастерские',
+  'about.y2003Body':
+    'Гүлнара апа соглашается учить встречному крою в Кочкоре. Двадцать три года спустя тот же курс ведёт её внучка.',
+  'about.y2011': 'Кел-Суу открывают для посещения',
+  'about.y2011Body':
+    'Пропуск в погранзону становится доступным. В августе мы проходим маршрут впервые и теряем два дня из-за погоды.',
+  'about.y2019': 'Второе поколение берёт руководство',
+  'about.y2019Body':
+    'Айсулуу и Эмиль берут на себя планирование маршрутов. Бактыбек по-прежнему ходит траверс Ала-Көл каждый сезон.',
+  'archive.sectionLabel': 'Из архива',
+  'archive.sectionLead':
+    'Мы снимаем каждый сезон с 1997 года. Ранние материалы — 4:3, мягкие, со сдвинутым цветом. Мы оформляем их как документ, а не подгоняем под современный кадр.',
+  'heritage.sameSlope': 'Тот же склон, 26 лет спустя',
+
+  // Trust strip
+  'trust.years': 'Лет в горах',
+  'trust.guides': 'Гидов в семье',
+  'trust.highest': 'Высшая точка',
 };
 
 export default ru;

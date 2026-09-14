@@ -10,10 +10,10 @@
  */
 const en = {
   // Site
-  'site.name': 'Wanderlands',
-  'site.tagline': 'Journeys through living heritage',
+  'site.name': 'Ala-Too Guides',
+  'site.tagline': 'Three generations on the high passes',
   'site.description':
-    'Small-group cultural tours, heritage walks and expert local guides across the region.',
+    'A family guiding outfit in the Kyrgyz Tien Shan. High passes, summer pasture and felt workshops, led by the people who live there. Since 1997.',
 
   // Navigation
   'nav.home': 'Home',
@@ -48,12 +48,12 @@ const en = {
   'action.explore': 'Explore',
 
   // Page: home
-  'home.title': 'Cultural tours and heritage journeys',
+  'home.title': 'Guided treks in the Kyrgyz Tien Shan',
   'home.description':
-    'Discover small-group tours, historic routes and local guides. Plan your journey with people who live there.',
-  'home.heroHeading': 'Travel slowly. Look closely.',
+    'High passes, summer pasture and felt workshops in Kyrgyzstan, led by a family that has guided here since 1997.',
+  'home.heroHeading': 'We have walked this pass since 1997',
   'home.heroLead':
-    'Small groups, local guides and routes built around the places that shaped them.',
+    'A family of guides from Karakol. Small groups, pack horses, and routes we know in every season.',
   'home.featuredTours': 'Featured tours',
   'home.popularDestinations': 'Popular destinations',
   'home.fromTheJournal': 'From the journal',
@@ -87,20 +87,20 @@ const en = {
   'about.title': 'About us',
   'about.description': 'Who we are, how we work, and why we keep our groups small.',
   'about.heading': 'About us',
-  'about.lead': 'A small team of guides, historians and stubborn walkers.',
+  'about.lead': 'Three generations, one valley, and a filing cabinet of tapes.',
 
   // Page: heritage
   'heritage.title': 'Heritage',
   'heritage.description':
     'The history, architecture and craft traditions behind the places we visit.',
   'heritage.heading': 'Heritage',
-  'heritage.lead': 'Context for what you are looking at, and why it survived.',
+  'heritage.lead': 'Felt, dye and the interlocking cut — what the patterns actually record.',
 
   // Page: guides
   'guides.title': 'Our guides',
   'guides.description': 'Meet the local guides who lead our tours.',
   'guides.heading': 'Our guides',
-  'guides.lead': 'Licensed, local, and genuinely hard to interrupt.',
+  'guides.lead': 'Certified, local, and related to each other.',
 
   // Page: practical
   'practical.title': 'Practical information',
@@ -163,6 +163,107 @@ const en = {
   'footer.support': 'Support',
   'footer.rights': 'All rights reserved.',
   'footer.builtWith': 'Built for slow travel.',
+
+  // Theme toggle
+  'theme.label': 'Theme',
+  'theme.light': 'Light',
+  'theme.dark': 'Dark',
+  'theme.system': 'System',
+
+  // Units, figures and statistics
+  'units.m': 'm',
+  'units.km': 'km',
+  'units.days': 'days',
+  'units.nights': 'nights',
+  'units.hours': 'h',
+  'units.people': 'people',
+  'stat.altitude': 'Altitude',
+  'stat.maxAltitude': 'Max altitude',
+  'stat.distance': 'Distance',
+  'stat.duration': 'Duration',
+  'stat.ascent': 'Ascent',
+  'stat.descent': 'Descent',
+  'stat.groupSize': 'Group size',
+  'stat.coordinates': 'Coordinates',
+  'difficulty.label': 'Difficulty',
+  'difficulty.1': 'Gentle',
+  'difficulty.2': 'Moderate',
+  'difficulty.3': 'Demanding',
+  'difficulty.4': 'Hard',
+  'difficulty.5': 'Severe',
+  'difficulty.outOf': 'out of 5',
+  'season.label': 'Season',
+  'season.runs': 'Departs',
+  'season.closed': 'No departures',
+  'elevation.label': 'Elevation profile',
+  'elevation.dataTable': 'Elevation data',
+  'price.from': 'From',
+  'price.perPerson': 'per person',
+
+  // Archive, guides, itinerary and interface controls
+  'itinerary.label': 'Itinerary',
+  'itinerary.day': 'Day',
+  'itinerary.overnight': 'Overnight',
+  'archive.label': 'Archive',
+  'archive.format': 'Format',
+  'archive.ref': 'Ref.',
+  'archive.then': 'Then',
+  'archive.now': 'Now',
+  'archive.yearsApart': 'years apart',
+  'archive.silent': 'Silent footage',
+  'archive.fromArchive': 'From our archive',
+  'guide.label': 'Guide',
+  'guide.since': 'Guiding since',
+  'guide.certified': 'Certified',
+  'guide.languages': 'Languages',
+  'trust.label': 'Why travel with us',
+  'filter.label': 'Filter tours',
+  'filter.category': 'Category',
+  'filter.any': 'Any',
+  'filter.clear': 'Clear filters',
+  'filter.results': 'tours match',
+  'sort.label': 'Sort by',
+  'sort.recommended': 'Recommended',
+  'sort.priceLow': 'Price, lowest',
+  'sort.priceHigh': 'Price, highest',
+  'sort.durationShort': 'Duration, shortest',
+  'sort.altitudeHigh': 'Altitude, highest',
+  'form.phone': 'Phone',
+  'form.groupSize': 'Number of travellers',
+  'form.preferredDates': 'Preferred dates',
+  'form.tourOfInterest': 'Tour of interest',
+  'form.requiredMark': 'required',
+  'form.errorSummary': 'Please correct the fields below.',
+  'form.enquiry': 'Send enquiry',
+  'gallery.label': 'Gallery',
+  'a11y.breadcrumb': 'Breadcrumb',
+  'a11y.opensNewTab': 'opens in a new tab',
+  'nav.openMenu': 'Open menu',
+  'nav.closeMenu': 'Close menu',
+
+  // Page content
+  'about.timelineLabel': 'How we got here',
+  'about.y1997': 'The first season',
+  'about.y1997Body':
+    'Baktybek takes four Dutch clients over Ala-Kul with a borrowed tent. Someone brings a camcorder; we still have the tape.',
+  'about.y2003': 'The felt workshops begin',
+  'about.y2003Body':
+    'Gulnara apa agrees to teach the interlocking cut to visitors in Kochkor. Twenty-three years later her granddaughter runs the same course.',
+  'about.y2011': 'Kel-Suu opens to visitors',
+  'about.y2011Body':
+    'The border zone permit becomes obtainable. We run the first crossing that August and lose two days to weather.',
+  'about.y2019': 'The second generation takes the lead',
+  'about.y2019Body':
+    'Aisuluu and Emil take over route planning. Baktybek still walks the Ala-Kul traverse every season.',
+  'archive.sectionLabel': 'From the archive',
+  'archive.sectionLead':
+    'We have filmed and photographed every season since 1997. The early material is 4:3, soft and colour-shifted — we frame it as the record it is rather than cropping it to match.',
+  'heritage.sameSlope': 'The same slope, 26 years apart',
+
+  // Trust strip
+  'trust.years': 'Years guiding',
+  'trust.guides': 'Family guides',
+  'trust.highest': 'Highest pass',
 } as const;
 
 export default en;

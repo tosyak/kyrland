@@ -1,0 +1,55 @@
+---
+import { t, localeTags, type Locale } from '../i18n';
+
+/**
+ * The price figure.
+ *
+ * One of exactly three places the ochre accent is allowed (price, primary
+ * action, elevation figures). Set in the mono face with tabular figures so a
+ * column of prices in a catalogue aligns on the decimal.
+ *
+ * The amount is formatted through Intl so separators follow the locale —
+ * €1 180 in French, 1.180 € in German — rather than being hard-coded.
+ */
+export interface Props {
+  amount: number;
+  locale: Locale;
+  currency?: string;
+  /** Show the "From" qualifier. */
+  from?: boolean;
+  /** Show the "per person" suffix. */
+  perPerson?: boolean;
+  size?: 'sm' | 'md' | 'lg';
+  class?: string;
+}
+
+const {
+  amount,
+  locale,
+  currency = 'EUR',
+  from = true,
+  perPerson = false,
+  size = 'md',
+  class: className,
+} = Astro.props;
+
+const formatted = new Intl.NumberFormat(localeTags[locale], {
+  style: 'currency',
+  currency,
+  maximumFractionDigits: 0,
+}).format(amount);
+
+const sizes = {
+  sm: 'text-base',
+  md: 'text-lg',
+  lg: 'text-2xl',
+};
+---
+
+<p class:list={['flex flex-wrap items-baseline gap-1', className]}>
+  {from && <span class="caps text-ink-faint">{t(locale, 'price.from')}</span>}
+  <span class:list={['font-mono font-semibold text-accent-text', sizes[size]]}>
+    {formatted}
+  </span>
+  {perPerson && <span class="text-sm text-ink-faint">{t(locale, 'price.perPerson')}</span>}
+</p>

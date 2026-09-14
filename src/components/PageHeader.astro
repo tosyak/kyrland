@@ -1,16 +1,29 @@
 ---
+import Breadcrumb from './Breadcrumb.astro';
+import type { Locale } from '../i18n';
+
+/**
+ * Standard page opening: breadcrumb, title, lead. Deliberately not a hero —
+ * no full-bleed image, no 100vh, no centred column. The page starts where the
+ * content starts.
+ */
 export interface Props {
+  locale: Locale;
   heading: string;
   lead?: string;
+  /** Small-caps line above the title, e.g. a section name. */
+  eyebrow?: string;
+  breadcrumb?: { label: string; href?: string }[];
+  class?: string;
 }
 
-const { heading, lead } = Astro.props;
+const { locale, heading, lead, eyebrow, breadcrumb, class: className } = Astro.props;
 ---
 
-<header class="mb-10">
-  <h1 class="font-serif text-ink-900 text-3xl font-semibold tracking-tight sm:text-4xl">
-    {heading}
-  </h1>
-  {lead && <p class="text-ink-600 mt-3 max-w-2xl text-lg">{lead}</p>}
+<header class:list={['mb-12', className]}>
+  {breadcrumb && <Breadcrumb locale={locale} items={breadcrumb} class="mb-4" />}
+  {eyebrow && <p class="caps text-accent-text mb-2">{eyebrow}</p>}
+  <h1 class="text-4xl">{heading}</h1>
+  {lead && <p class="text-ink-muted measure mt-4 text-lg">{lead}</p>}
   <slot />
 </header>

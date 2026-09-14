@@ -1,0 +1,71 @@
+---
+import { t, localeTags, type Locale } from '../i18n';
+
+/**
+ * A historic frame paired with its modern counterpart — the same col, the
+ * same face, the same glacier, decades apart.
+ *
+ * The pairing is explicit rather than implied: each panel is labelled Then or
+ * Now, each carries its year in mono, and the gap between them states the
+ * interval in words. On a narrow screen the two stack and the interval marker
+ * rotates to sit between them, so the relationship never depends on the two
+ * images being side by side.
+ *
+ * Pass the historic side an <ArchiveFrame> and the modern side a <Picture>;
+ * this component supplies the pairing, not the frames.
+ */
+export interface Props {
+  locale: Locale;
+  thenYear: number;
+  nowYear: number;
+  /** Shared subject line — what both images are of. */
+  subject?: string;
+  class?: string;
+}
+
+const { locale, thenYear, nowYear, subject, class: className } = Astro.props;
+/* Years are not quantities; the interval is, so it keeps Intl. */
+const nf = new Intl.NumberFormat(localeTags[locale]);
+const year = (value: number) => String(value);
+const interval = Math.abs(nowYear - thenYear);
+---
+
+<section class:list={['border-rule border-t pt-6', className]}>
+  {subject && <h3 class="text-lg mb-4">{subject}</h3>}
+
+  <div class="grid items-start gap-4 sm:grid-cols-[1fr_auto_1fr] sm:gap-3">
+    <div>
+      <p class="caps text-ink-faint mb-2 flex items-baseline gap-2">
+        {t(locale, 'archive.then')}
+        <span class="font-mono text-sm font-semibold not-italic">{year(thenYear)}</span>
+      </p>
+      <slot name="then" />
+    </div>
+
+    <!-- Interval marker. Horizontal on wide screens, vertical when stacked. -->
+    <div
+      class="text-ink-faint flex items-center justify-center gap-2 sm:h-full sm:flex-col sm:pt-12"
+      aria-hidden="true"
+    >
+      <span class="bg-rule h-px w-full sm:h-full sm:w-px"></span>
+      <span class="border-rule bg-surface shrink-0 border px-2 py-1 text-center font-mono text-xs leading-tight whitespace-nowrap">
+        +{nf.format(interval)}
+        <span class="block text-[0.6rem]">{t(locale, 'archive.yearsApart')}</span>
+      </span>
+      <span class="bg-rule h-px w-full sm:h-full sm:w-px"></span>
+    </div>
+
+    <div>
+      <p class="caps text-ink-faint mb-2 flex items-baseline gap-2">
+        {t(locale, 'archive.now')}
+        <span class="font-mono text-sm font-semibold">{year(nowYear)}</span>
+      </p>
+      <slot name="now" />
+    </div>
+  </div>
+
+  <p class="sr-only">
+    {t(locale, 'archive.then')} {year(thenYear)}, {t(locale, 'archive.now')}
+    {year(nowYear)} — {nf.format(interval)} {t(locale, 'archive.yearsApart')}.
+  </p>
+</section>

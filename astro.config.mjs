@@ -66,7 +66,9 @@ export default defineConfig({
           fr: 'fr',
         },
       },
-      filter: (page) => !page.includes('/404'),
+      // /404 is not a destination, and /styleguide is an internal reference
+      // that carries noindex — neither belongs in a sitemap.
+      filter: (page) => !page.includes('/404') && !page.includes('/styleguide'),
     }),
   ],
 

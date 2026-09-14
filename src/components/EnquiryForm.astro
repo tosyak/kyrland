@@ -1,0 +1,268 @@
+---
+import Button from './Button.astro';
+import { getDictionary, t, type Locale } from '../i18n';
+
+/**
+ * The enquiry form.
+ *
+ * Accessibility is the whole substance of this component:
+ *   - every control has a real <label>, never a placeholder standing in;
+ *   - errors are announced through aria-invalid and aria-describedby, and the
+ *     message sits next to the field rather than only in a summary;
+ *   - a summary at the top takes role="alert" and moves focus to the first
+ *     bad field, so a keyboard user is not left hunting;
+ *   - required fields are marked in text as well as with the attribute.
+ *
+ * Validation strings come from the dictionary via a data attribute, so the
+ * client script never hard-codes English.
+ */
+export interface Props {
+  locale: Locale;
+  /** Tours offered in the "tour of interest" select. */
+  tours?: { value: string; label: string }[];
+  class?: string;
+}
+
+const { locale, tours = [], class: className } = Astro.props;
+
+const dictionary = getDictionary(locale);
+const messages = {
+  required: dictionary['error.required'],
+  email: dictionary['error.email'],
+  tooShort: dictionary['error.tooShort'],
+};
+
+const field =
+  'border-rule bg-surface text-ink w-full rounded-sm border px-2 py-1 text-base ' +
+  'hover:border-rule-strong transition-colors aria-[invalid=true]:border-danger ' +
+  'aria-[invalid=true]:border-2';
+const label = 'text-ink mb-1 block text-sm font-medium';
+const required = '<span class="text-danger" aria-hidden="true">*</span>';
+---
+
+<form
+  class:list={['grid gap-6', className]}
+  data-enquiry-form
+  data-messages={JSON.stringify(messages)}
+  novalidate
+>
+  <div
+    class="border-danger bg-danger-soft text-danger border-2 p-4 text-sm"
+    data-error-summary
+    role="alert"
+    hidden
+  >
+    {t(locale, 'form.errorSummary')}
+  </div>
+
+  <p class="text-ink-faint text-xs">
+    <span class="text-danger" aria-hidden="true">
+      *
+    </span>
+    {t(locale, 'form.requiredMark')}
+  </p>
+
+  <div class="grid gap-6 sm:grid-cols-2">
+    <div>
+      <label class={label} for="enq-name">
+        {t(locale, 'form.name')} <Fragment set:html={required} />
+      </label>
+      <input
+        class={field}
+        id="enq-name"
+        name="name"
+        type="text"
+        required
+        minlength="2"
+        autocomplete="name"
+      />
+      <p class="text-danger mt-1 text-xs" id="enq-name-error" data-error-for="name" hidden></p>
+    </div>
+
+    <div>
+      <label class={label} for="enq-email">
+        {t(locale, 'form.email')} <Fragment set:html={required} />
+      </label>
+      <input
+        class={field}
+        id="enq-email"
+        name="email"
+        type="email"
+        required
+        autocomplete="email"
+      />
+      <p
+        class="text-danger mt-1 text-xs"
+        id="enq-email-error"
+        data-error-for="email"
+        hidden
+      ></p>
+    </div>
+
+    <div>
+      <label class={label} for="enq-phone">
+        {t(locale, 'form.phone')}
+        <span class="text-ink-faint font-normal">({t(locale, 'form.optional')})</span>
+      </label>
+      <input class={field} id="enq-phone" name="phone" type="tel" autocomplete="tel" />
+    </div>
+
+    <div>
+      <label class={label} for="enq-group">
+        {t(locale, 'form.groupSize')}
+      </label>
+      <input
+        class={field}
+        id="enq-group"
+        name="groupSize"
+        type="number"
+        min="1"
+        max="20"
+        inputmode="numeric"
+      />
+    </div>
+
+    {tours.length > 0 && (
+      <div class="sm:col-span-2">
+        <label class={label} for="enq-tour">
+          {t(locale, 'form.tourOfInterest')}
+        </label>
+        <select class={field} id="enq-tour" name="tour">
+          <option value="">{t(locale, 'filter.any')}</option>
+          {tours.map((tour) => (
+            <option value={tour.value}>{tour.label}</option>
+          ))}
+        </select>
+      </div>
+    )}
+
+    <div class="sm:col-span-2">
+      <label class={label} for="enq-dates">
+        {t(locale, 'form.preferredDates')}
+        <span class="text-ink-faint font-normal">({t(locale, 'form.optional')})</span>
+      </label>
+      <input class={field} id="enq-dates" name="dates" type="text" />
+    </div>
+
+    <div class="sm:col-span-2">
+      <label class={label} for="enq-message">
+        {t(locale, 'form.message')} <Fragment set:html={required} />
+      </label>
+      <textarea
+        class={field}
+        id="enq-message"
+        name="message"
+        rows="5"
+        required
+        minlength="10"
+      ></textarea>
+      <p
+        class="text-danger mt-1 text-xs"
+        id="enq-message-error"
+        data-error-for="message"
+        hidden
+      ></p>
+    </div>
+  </div>
+
+  {/* Spam trap: off-screen and hidden from assistive tech, never autofilled. */}
+  <div class="sr-only" aria-hidden="true">
+    <label for="enq-website">Website</label>
+    <input id="enq-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+  </div>
+
+  <div class="flex flex-wrap items-center gap-4">
+    <Button
+      variant="primary"
+      type="submit"
+      iconEnd="arrow-right"
+      data-submit
+      data-label-idle={t(locale, 'form.enquiry')}
+      data-label-busy={t(locale, 'form.sending')}
+    >
+      {t(locale, 'form.enquiry')}
+    </Button>
+    <p class="text-success text-sm font-medium" data-success hidden>
+      {t(locale, 'form.success')}
+    </p>
+  </div>
+</form>
+
+<script>
+  type Field = HTMLInputElement | HTMLTextAreaElement;
+
+  function activate(form: HTMLFormElement): void {
+    const messages = JSON.parse(form.dataset.messages ?? '{}') as Record<string, string>;
+    const summary = form.querySelector<HTMLElement>('[data-error-summary]');
+    const success = form.querySelector<HTMLElement>('[data-success]');
+    const fields = Array.from(
+      form.querySelectorAll<Field>('input[required], textarea[required], input[type=email]'),
+    );
+
+    function setError(input: Field, message: string | null): void {
+      const slot = form.querySelector<HTMLElement>(`[data-error-for="${input.name}"]`);
+      input.setAttribute('aria-invalid', message === null ? 'false' : 'true');
+      if (!slot) return;
+      slot.textContent = message ?? '';
+      slot.hidden = message === null;
+      if (message === null) input.removeAttribute('aria-describedby');
+      else input.setAttribute('aria-describedby', slot.id);
+    }
+
+    function validate(input: Field): boolean {
+      const value = input.value.trim();
+      if (input.required && value === '') {
+        setError(input, messages.required ?? '');
+        return false;
+      }
+      if (input.type === 'email' && value !== '' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+        setError(input, messages.email ?? '');
+        return false;
+      }
+      if (input.minLength > 0 && value !== '' && value.length < input.minLength) {
+        setError(input, messages.tooShort ?? '');
+        return false;
+      }
+      setError(input, null);
+      return true;
+    }
+
+    for (const input of fields) {
+      input.addEventListener('blur', () => validate(input));
+      input.addEventListener('input', () => {
+        if (input.getAttribute('aria-invalid') === 'true') validate(input);
+      });
+    }
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+
+      // Honeypot: a filled value means a bot. Fail silently.
+      const trap = form.querySelector<HTMLInputElement>('[name="website"]');
+      if (trap && trap.value !== '') return;
+
+      const results = fields.map(validate);
+      const firstBad = fields[results.indexOf(false)];
+
+      if (firstBad) {
+        if (summary) summary.hidden = false;
+        firstBad.focus();
+        return;
+      }
+
+      if (summary) summary.hidden = true;
+      if (success) success.hidden = false;
+      form.reset();
+      for (const input of fields) setError(input, null);
+    });
+  }
+
+  function init(): void {
+    for (const form of document.querySelectorAll<HTMLFormElement>('[data-enquiry-form]')) {
+      activate(form);
+    }
+  }
+
+  init();
+  document.addEventListener('astro:after-swap', init);
+</script>

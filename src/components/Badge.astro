@@ -1,0 +1,41 @@
+---
+import Icon from './Icon.astro';
+import type { IconName } from './icons';
+
+/**
+ * A state marker: departing, sold out, new, archive.
+ *
+ * Every tone ships with its own icon *and* its own text, so the meaning
+ * survives greyscale printing, low-vision use and every form of colour
+ * blindness. Colour is the third signal here, never the only one.
+ */
+export interface Props {
+  tone?: 'neutral' | 'success' | 'info' | 'accent' | 'danger';
+  /** Override the tone's default icon. */
+  icon?: IconName;
+  class?: string;
+}
+
+const { tone = 'neutral', icon, class: className } = Astro.props;
+
+const tones: Record<NonNullable<Props['tone']>, { classes: string; icon: IconName }> = {
+  neutral: { classes: 'bg-sunk text-ink-muted border-rule', icon: 'minus' },
+  success: { classes: 'bg-success-soft text-success border-success', icon: 'check' },
+  info: { classes: 'bg-info-soft text-info border-info', icon: 'pin' },
+  accent: { classes: 'bg-accent-soft text-accent-text border-accent', icon: 'star' },
+  danger: { classes: 'bg-danger-soft text-danger border-danger', icon: 'close' },
+};
+
+const resolved = tones[tone];
+---
+
+<span
+  class:list={[
+    'inline-flex items-center gap-1 border px-2 py-[2px] text-xs font-semibold rounded-sm',
+    resolved.classes,
+    className,
+  ]}
+>
+  <Icon name={icon ?? resolved.icon} size={13} />
+  <slot />
+</span>

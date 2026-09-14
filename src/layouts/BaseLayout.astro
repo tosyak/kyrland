@@ -1,7 +1,8 @@
 ---
 import type { ImageMetadata } from 'astro';
 import Head from '../components/Head.astro';
-import Nav from '../components/Nav.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { localeDirections, localeTags, t, toLocale, type Locale } from '../i18n';
 import '../styles/global.css';
@@ -13,9 +14,19 @@ export interface Props {
   canonical?: string | URL;
   ogImage?: ImageMetadata | string;
   noindex?: boolean;
+  /** Drop the default max-width wrapper, for pages that manage their own. */
+  bare?: boolean;
 }
 
-const { title, description, locale: localeProp, canonical, ogImage, noindex } = Astro.props;
+const {
+  title,
+  description,
+  locale: localeProp,
+  canonical,
+  ogImage,
+  noindex,
+  bare = false,
+} = Astro.props;
 
 const locale = localeProp ?? toLocale(Astro.currentLocale);
 ---
@@ -31,15 +42,19 @@ const locale = localeProp ?? toLocale(Astro.currentLocale);
       noindex={noindex}
       locale={locale}
     />
+    <ThemeScript />
   </head>
   <body class="flex min-h-screen flex-col">
-    <a href="#main" class="skip-link bg-ink-900 text-ink-50 px-4 py-2 text-sm">
+    <a
+      href="#main"
+      class="skip-link bg-accent text-accent-ink border-rule-strong border px-4 py-2 text-sm font-medium"
+    >
       {t(locale, 'nav.skipToContent')}
     </a>
 
-    <Nav locale={locale} />
+    <Header locale={locale} />
 
-    <main id="main" class="mx-auto w-full max-w-6xl flex-1 px-gutter py-12">
+    <main id="main" class:list={['flex-1', !bare && 'mx-auto w-full max-w-6xl px-4 py-12']}>
       <slot />
     </main>
 

@@ -1,0 +1,37 @@
+---
+import Icon from './Icon.astro';
+
+/**
+ * One disclosure, built on native <details>/<summary>.
+ *
+ * Native elements are used deliberately: they are focusable, operable with
+ * Enter and Space, correctly announced as expanded or collapsed, and
+ * searchable by the browser's find-in-page — all things a div-and-ARIA
+ * reimplementation tends to get subtly wrong.
+ *
+ * Passing the same `name` to sibling items makes the group exclusive.
+ */
+export interface Props {
+  summary: string;
+  /** Shared group name; siblings sharing it behave as one accordion. */
+  name?: string;
+  open?: boolean;
+  class?: string;
+}
+
+const { summary, name, open = false, class: className } = Astro.props;
+---
+
+<details name={name} open={open} class:list={['group', className]}>
+  <summary class="hover:bg-sunk flex cursor-pointer list-none items-center justify-between gap-4 px-2 py-4 font-medium transition-colors [&::-webkit-details-marker]:hidden">
+    <span class="text-base">{summary}</span>
+    <Icon
+      name="chevron-down"
+      size={18}
+      class="text-ink-faint shrink-0 transition-transform group-open:rotate-180"
+    />
+  </summary>
+  <div class="text-ink-muted measure px-2 pb-4 text-sm leading-relaxed">
+    <slot />
+  </div>
+</details>

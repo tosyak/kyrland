@@ -1,0 +1,22 @@
+---
+/** Styleguide-only chrome. Not part of the published component library. */
+export interface Props {
+  id: string;
+  title: string;
+  note?: string;
+}
+
+const { id, title, note } = Astro.props;
+---
+
+<section id={id} class="scroll-mt-32 border-rule border-t pt-8 pb-16">
+  <h2 class="text-2xl">
+    <a href={`#${id}`} class="text-ink hover:text-accent-text no-underline transition-colors">
+      {title}
+    </a>
+  </h2>
+  {note && <p class="text-ink-muted measure mt-2 text-sm">{note}</p>}
+  <div class="mt-8">
+    <slot />
+  </div>
+</section>

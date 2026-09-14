@@ -1,0 +1,85 @@
+---
+import { t, localeTags, type Locale } from '../i18n';
+
+/**
+ * Twelve months, showing when a tour actually departs.
+ *
+ * Month names come from Intl rather than a dozen translation keys per locale,
+ * so the strip localises itself.
+ *
+ * Running months are marked by a filled cell, a heavier weight AND a solid
+ * rule beneath; closed months get a hatched cell and a hairline. The hatch is
+ * a texture difference, so the strip survives greyscale and every form of
+ * colour blindness. Each cell also carries its own visually-hidden sentence,
+ * because a screen reader cannot see a fill.
+ */
+export interface Props {
+  /** Months the tour runs, 1 = January. */
+  months: number[];
+  locale: Locale;
+  class?: string;
+}
+
+const { months, locale, class: className } = Astro.props;
+
+const tag = localeTags[locale];
+const narrow = new Intl.DateTimeFormat(tag, { month: 'narrow' });
+const long = new Intl.DateTimeFormat(tag, { month: 'long' });
+
+const cells = Array.from({ length: 12 }, (_, index) => {
+  const monthNumber = index + 1;
+  const date = new Date(Date.UTC(2024, index, 1));
+  return {
+    monthNumber,
+    narrow: narrow.format(date),
+    long: long.format(date),
+    running: months.includes(monthNumber),
+  };
+});
+---
+
+<div class={className}>
+  <p class="caps text-ink-faint mb-2">{t(locale, 'season.label')}</p>
+
+  <ul class="border-rule grid grid-cols-12 border" role="list">
+    {cells.map((cell) => (
+      <li
+        class:list={[
+          'border-rule relative flex flex-col items-center gap-[3px] border-r px-[1px] py-1 last:border-r-0',
+          cell.running ? 'bg-accent-soft' : 'bg-sunk',
+        ]}
+      >
+        <span
+          aria-hidden="true"
+          class:list={[
+            'font-mono text-xs leading-none',
+            cell.running ? 'text-ink font-semibold' : 'text-ink-faint',
+          ]}
+        >
+          {cell.narrow}
+        </span>
+
+        {/* Texture, not hue: solid bar when running, hairline when not. */}
+        <span
+          aria-hidden="true"
+          class:list={['block w-full', cell.running ? 'bg-ink h-[3px]' : 'bg-rule h-px']}
+        />
+
+        <span class="sr-only">
+          {cell.long}: {cell.running ? t(locale, 'season.runs') : t(locale, 'season.closed')}
+        </span>
+      </li>
+    ))}
+  </ul>
+
+  <p class="text-ink-faint mt-2 flex flex-wrap items-center gap-4 text-xs">
+    <span class="flex items-center gap-1">
+      <span aria-hidden="true" class="bg-ink inline-block h-[3px] w-4" />
+      {t(locale, 'season.runs')}
+    </span>
+    <span class="flex items-center gap-1">
+      <span aria-hidden="true" class="bg-rule inline-block h-px w-4" />
+      {t(locale, 'season.closed')}
+    </span>
+  </p>
+</div>

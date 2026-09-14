@@ -1,0 +1,75 @@
+---
+import { t, type Locale, type UIKey } from '../i18n';
+
+/**
+ * Difficulty, 1 to 5.
+ *
+ * Encoded three times over, none of them hue: the number of filled bars, the
+ * rising height of the staircase (which reads as a slope profile), and the
+ * word. Someone who cannot distinguish the fill colour still gets the level
+ * from the silhouette and the label.
+ */
+export interface Props {
+  level: 1 | 2 | 3 | 4 | 5;
+  locale: Locale;
+  /** Hide the word, e.g. inside a dense card footer. The bars keep their
+      accessible name either way. */
+  showLabel?: boolean;
+  size?: 'sm' | 'md';
+  class?: string;
+}
+
+const { level, locale, showLabel = true, size = 'md', class: className } = Astro.props;
+
+const word = t(locale, `difficulty.${level}` as UIKey);
+const accessibleName = `${t(locale, 'difficulty.label')}: ${word}, ${level} ${t(locale, 'difficulty.outOf')}`;
+
+const barWidth = size === 'sm' ? 4 : 5;
+const gap = size === 'sm' ? 2 : 3;
+const unit = size === 'sm' ? 3 : 4;
+const maxHeight = unit * 5;
+const width = 5 * barWidth + 4 * gap;
+
+/* Geometry is resolved here rather than in the template: a `<=` inside a
+   template expression is parsed as the start of a tag by the Astro compiler. */
+const bars = Array.from({ length: 5 }, (_, index) => {
+  const step = index + 1;
+  const height = unit * step;
+  return {
+    x: index * (barWidth + gap),
+    y: maxHeight - height,
+    height,
+    filled: step <= level,
+  };
+});
+---
+
+<div class:list={['flex items-center gap-2', className]}>
+  <svg
+    width={width}
+    height={maxHeight}
+    viewBox={`0 0 ${width} ${maxHeight}`}
+    role="img"
+    aria-label={accessibleName}
+    focusable="false"
+    class="overflow-visible"
+  >
+    {bars.map((bar) => (
+      <rect
+        x={bar.x}
+        y={bar.y}
+        width={barWidth}
+        height={bar.height}
+        class={bar.filled ? 'fill-ink' : 'fill-none stroke-rule-strong'}
+        stroke-width="1"
+      />
+    ))}
+  </svg>
+
+  {showLabel && (
+    <span class="text-sm font-medium">
+      {word}
+      <span class="text-ink-faint font-mono text-xs"> {level}/5</span>
+    </span>
+  )}
+</div>

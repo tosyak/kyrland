@@ -1,0 +1,29 @@
+---
+/**
+ * Grid for mixed material — modern photography and archive holdings side by
+ * side.
+ *
+ * The grid deliberately does not normalise its children's heights. An
+ * ArchiveFrame is taller than a plain photograph because it carries a header
+ * and a two-line caption, and forcing them to match would undo the point of
+ * the archive treatment. Items align to the top of their row instead.
+ */
+export interface Props {
+  label: string;
+  columns?: 2 | 3;
+  class?: string;
+}
+
+const { label, columns = 3, class: className } = Astro.props;
+
+const cols = {
+  2: 'sm:grid-cols-2',
+  3: 'sm:grid-cols-2 lg:grid-cols-3',
+};
+---
+
+<section aria-label={label} class={className}>
+  <ul role="list" class:list={['grid items-start gap-6', cols[columns]]}>
+    <slot />
+  </ul>
+</section>

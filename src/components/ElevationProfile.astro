@@ -1,0 +1,239 @@
+---
+import { t, localeTags, type Locale } from '../i18n';
+
+/**
+ * The route drawn as an expedition document would draw it: altitude against
+ * distance, plotted on survey paper, with day boundaries ticked off along the
+ * base and the high point called out in the accent.
+ *
+ * Built entirely from the day-by-day array — nothing is hand-positioned, so a
+ * changed itinerary redraws itself.
+ *
+ * Accessibility: the SVG is a single labelled image, and the same numbers are
+ * repeated underneath in a real <table> that is visually hidden. A chart that
+ * only exists as vector paths is unreadable to a screen reader; a table is
+ * not.
+ */
+export interface ElevationDay {
+  day: number;
+  label: string;
+  /** Altitude in metres at the start of the day. */
+  startM: number;
+  /** Altitude in metres at the end of the day. */
+  endM: number;
+  /**
+   * High point reached *during* the day, if it is higher than either end — a
+   * pass crossed before descending to camp. Without this the profile can only
+   * plot day boundaries, so a tour appears to top out at its campsite rather
+   * than at its pass.
+   */
+  peakM?: number;
+  /** Distance covered that day, in kilometres. */
+  km: number;
+}
+
+export interface Props {
+  days: ElevationDay[];
+  locale: Locale;
+  class?: string;
+}
+
+const { days, locale, class: className } = Astro.props;
+const nf = new Intl.NumberFormat(localeTags[locale]);
+
+/* ---- Geometry -------------------------------------------------------- */
+const W = 760;
+const H = 260;
+const padL = 54;
+const padR = 14;
+const padT = 20;
+const padB = 34;
+const plotW = W - padL - padR;
+const plotH = H - padT - padB;
+
+/* Altitude at each day boundary: the start of day 1, then each day's end. */
+const cumulative = days.reduce<number[]>((acc, d) => [...acc, (acc.at(-1) ?? 0) + d.km], [0]);
+const totalKm = cumulative.at(-1) ?? 1;
+
+/* The plotted line: day-boundary altitudes, plus any mid-day pass placed at
+   the midpoint of that day's distance. */
+const plotted: { km: number; m: number }[] = [{ km: 0, m: days[0]?.startM ?? 0 }];
+let travelled = 0;
+for (const day of days) {
+  if (day.peakM !== undefined) plotted.push({ km: travelled + day.km / 2, m: day.peakM });
+  travelled += day.km;
+  plotted.push({ km: travelled, m: day.endM });
+}
+
+const altitudes = plotted.map((point) => point.m);
+const rawMin = Math.min(...altitudes);
+const rawMax = Math.max(...altitudes);
+const step = rawMax - rawMin > 2000 ? 1000 : 500;
+const yMin = Math.floor(rawMin / step) * step;
+const yMax = Math.ceil(rawMax / step) * step;
+const ySpan = Math.max(yMax - yMin, step);
+
+const x = (km: number) => padL + (km / (totalKm || 1)) * plotW;
+const y = (m: number) => padT + plotH - ((m - yMin) / ySpan) * plotH;
+
+const points = plotted.map((point) => ({ x: x(point.km), y: y(point.m), m: point.m }));
+const line = points
+  .map((p, i) => `${i === 0 ? 'M' : 'L'}${p.x.toFixed(1)} ${p.y.toFixed(1)}`)
+  .join(' ');
+const area = `${line} L${x(totalKm).toFixed(1)} ${padT + plotH} L${padL} ${padT + plotH} Z`;
+
+const gridLines: number[] = [];
+for (let m = yMin; m <= yMax; m += step) gridLines.push(m);
+
+const peakIndex = altitudes.indexOf(rawMax);
+const peak = points[peakIndex];
+
+const summary = `${t(locale, 'elevation.label')}: ${days.length} ${t(locale, 'units.days')}, ${nf.format(
+  Math.round(totalKm),
+)} ${t(locale, 'units.km')}, ${t(locale, 'stat.maxAltitude')} ${nf.format(rawMax)} ${t(locale, 'units.m')}.`;
+---
+
+<figure class:list={['m-0', className]}>
+  <figcaption class="caps text-ink-faint mb-2">{t(locale, 'elevation.label')}</figcaption>
+
+  <div class="border-rule bg-surface border p-2">
+    <svg
+      viewBox={`0 0 ${W} ${H}`}
+      width="100%"
+      class="block h-auto w-full"
+      role="img"
+      aria-label={summary}
+      focusable="false"
+    >
+      <!-- Altitude gridlines, labelled in the mono face -->
+      {gridLines.map((m) => (
+        <>
+          <line
+            x1={padL}
+            x2={W - padR}
+            y1={y(m)}
+            y2={y(m)}
+            class="stroke-rule"
+            stroke-width="1"
+            stroke-dasharray={m === yMin ? undefined : '2 3'}
+          />
+          <text
+            x={padL - 8}
+            y={y(m)}
+            text-anchor="end"
+            dominant-baseline="middle"
+            class="fill-ink-faint font-mono"
+            style="font-size:11px"
+          >
+            {nf.format(m)}
+          </text>
+        </>
+      ))}
+
+      <!-- Profile -->
+      <path d={area} class="fill-cold-soft" />
+      <path d={line} class="stroke-ink" stroke-width="2" fill="none" stroke-linejoin="round" />
+
+      <!-- Day boundaries -->
+      {days.map((d, i) => {
+        const bx = x(cumulative[i + 1] ?? 0);
+        return (
+          <>
+            <line
+              x1={bx}
+              x2={bx}
+              y1={padT}
+              y2={padT + plotH}
+              class="stroke-rule"
+              stroke-width="1"
+            />
+            <text
+              x={bx}
+              y={padT + plotH + 16}
+              text-anchor="middle"
+              class="fill-ink-faint font-mono"
+              style="font-size:10px"
+            >
+              {d.day}
+            </text>
+          </>
+        );
+      })}
+      <text
+        x={padL}
+        y={padT + plotH + 16}
+        text-anchor="middle"
+        class="fill-ink-faint font-mono"
+        style="font-size:10px"
+      >
+        0
+      </text>
+      <text
+        x={padL}
+        y={padT + plotH + 29}
+        text-anchor="start"
+        class="fill-ink-faint caps"
+        style="font-size:9px"
+      >
+        {t(locale, 'itinerary.day')}
+      </text>
+
+      <!-- High point: the one elevation figure that earns the accent -->
+      {peak && (
+        <>
+          <circle
+            cx={peak.x}
+            cy={peak.y}
+            r="4"
+            class="fill-accent stroke-rule-strong"
+            stroke-width="1.5"
+          />
+          <text
+            x={Math.min(peak.x + 8, W - padR - 54)}
+            y={Math.max(peak.y - 8, padT + 10)}
+            class="fill-accent-text font-mono font-semibold"
+            style="font-size:12px"
+          >
+            {nf.format(rawMax)} {t(locale, 'units.m')}
+          </text>
+        </>
+      )}
+    </svg>
+  </div>
+
+  {/*
+    The table is wrapped rather than given .sr-only directly: a table box is
+    never laid out narrower than its min-content width, so `width: 1px` is
+    ignored and the table forces a horizontal scrollbar on a phone. A block
+    wrapper takes the clip and the table inside it is hidden by overflow.
+  */}
+  <div class="sr-only">
+    <table>
+      <caption>{t(locale, 'elevation.dataTable')}</caption>
+      <thead>
+        <tr>
+          <th scope="col">{t(locale, 'itinerary.day')}</th>
+          <th scope="col">{t(locale, 'stat.distance')}</th>
+          <th scope="col">{t(locale, 'stat.altitude')}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {days.map((d) => (
+          <tr>
+            <th scope="row">
+              {d.day}. {d.label}
+            </th>
+            <td>
+              {nf.format(d.km)} {t(locale, 'units.km')}
+            </td>
+            <td>
+              {nf.format(d.startM)}–{nf.format(d.endM)} {t(locale, 'units.m')}
+              {d.peakM !== undefined &&
+                `, ${t(locale, 'stat.maxAltitude')} ${nf.format(d.peakM)} ${t(locale, 'units.m')}`}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</figure>

@@ -2,13 +2,12 @@
 import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../../components/PageHeader.astro';
-import Card from '../../../../components/Card.astro';
-import CardGrid from '../../../../components/CardGrid.astro';
+import TourCard from '../../../../components/TourCard.astro';
 import { locales, t } from '../../../../i18n';
 import { langParam, localizePath } from '../../../../i18n/routing';
 import { tourCategories, toursInCategory } from '../../../../data/catalog';
+import { tourImages } from '../../../../data/images';
 
-/** Every category, in every locale. */
 export function getStaticPaths() {
   return locales.flatMap((locale) =>
     tourCategories.map((category) => ({
@@ -29,27 +28,38 @@ const categoryTours = toursInCategory(category.slug);
   title={category.name[locale]}
   description={category.summary[locale]}
 >
-  <PageHeader heading={category.name[locale]} lead={category.summary[locale]}>
-    <p class="mt-4">
-      <a href={localizePath('/tours/', locale)} class="text-clay-700 text-sm hover:underline">
-        {t(locale, 'action.backTo')}
-        {t(locale, 'tours.heading').toLocaleLowerCase(locale)}
-      </a>
-    </p>
-  </PageHeader>
+  <PageHeader
+    locale={locale}
+    eyebrow={t(locale, 'tours.categories')}
+    heading={category.name[locale]}
+    lead={category.summary[locale]}
+    breadcrumb={[
+      { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
+      { label: t(locale, 'nav.tours'), href: localizePath('/tours/', locale) },
+      { label: category.name[locale] },
+    ]}
+  />
 
   {categoryTours.length === 0 ? (
-    <p class="text-ink-600">{t(locale, 'tours.noResults')}</p>
+    <p class="text-ink-muted">{t(locale, 'tours.noResults')}</p>
   ) : (
-    <CardGrid>
+    <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {categoryTours.map((tour) => (
-        <Card
-          href={localizePath(`/tours/${tour.category}/${tour.slug}/`, locale)}
-          title={tour.title[locale]}
-          summary={tour.summary[locale]}
-          meta={`${tour.days} ${t(locale, 'tours.days')} · ${t(locale, 'tours.from')} €${tour.priceFrom}`}
-        />
+        <li class="contents">
+          <TourCard
+            locale={locale}
+            href={localizePath(`/tours/${tour.category}/${tour.slug}/`, locale)}
+            title={tour.title[locale]}
+            summary={tour.summary[locale]}
+            category={category.name[locale]}
+            days={tour.days}
+            maxAltitudeM={tour.maxAltitudeM}
+            priceFrom={tour.priceFrom}
+            difficulty={tour.difficulty}
+            image={tourImages[tour.slug]}
+          />
+        </li>
       ))}
-    </CardGrid>
+    </ul>
   )}
 </BaseLayout>

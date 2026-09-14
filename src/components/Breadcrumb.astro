@@ -1,0 +1,44 @@
+---
+import { t, type Locale } from '../i18n';
+
+/**
+ * Trail back up the hierarchy. The final entry is the current page: it is
+ * plain text carrying aria-current, not a link to where you already are.
+ *
+ * Separators are decorative and hidden from assistive tech, which reads the
+ * list structure instead.
+ */
+export interface Props {
+  locale: Locale;
+  items: { label: string; href?: string }[];
+  class?: string;
+}
+
+const { locale, items, class: className } = Astro.props;
+---
+
+<nav aria-label={t(locale, 'a11y.breadcrumb')} class={className}>
+  <ol class="text-ink-faint flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">
+    {items.map((item, index) => (
+      <li class="flex items-center gap-x-2">
+        {index > 0 && (
+          <span aria-hidden="true" class="text-rule-strong font-mono select-none">
+            /
+          </span>
+        )}
+        {item.href && index < items.length - 1 ? (
+          <a
+            href={item.href}
+            class="hover:text-ink underline decoration-from-font underline-offset-2 transition-colors"
+          >
+            {item.label}
+          </a>
+        ) : (
+          <span class="text-ink font-medium" aria-current="page">
+            {item.label}
+          </span>
+        )}
+      </li>
+    ))}
+  </ol>
+</nav>

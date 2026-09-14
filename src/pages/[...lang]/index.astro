@@ -1,99 +1,159 @@
 ---
 import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import Card from '../../components/Card.astro';
-import CardGrid from '../../components/CardGrid.astro';
+import Button from '../../components/Button.astro';
 import Picture from '../../components/Picture.astro';
-import { t } from '../../i18n';
+import TourCard from '../../components/TourCard.astro';
+import DestinationCard from '../../components/DestinationCard.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import TrustStrip from '../../components/TrustStrip.astro';
+import ShyrdakRule from '../../components/ShyrdakRule.astro';
+import { t, localeTags } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
-import { destinations, posts, tours } from '../../data/catalog';
-import hero from '../../assets/hero.jpg';
+import {
+  destinations,
+  guides,
+  posts,
+  tours,
+  toursInDestination,
+  tourCategories,
+} from '../../data/catalog';
+import { tourImages, destinationImages, postImages, pass } from '../../data/images';
 
 export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
+const nf = new Intl.NumberFormat(localeTags[locale]);
 
 const featuredTours = tours.slice(0, 3);
 const featuredDestinations = destinations.slice(0, 3);
 const latestPosts = posts.slice(0, 3);
+const categoryName = (slug: string) =>
+  tourCategories.find((entry) => entry.slug === slug)?.name[locale] ?? slug;
+
+const trust = [
+  {
+    value: String(new Date().getFullYear() - 1997),
+    label: t(locale, 'trust.years'),
+    icon: 'calendar' as const,
+  },
+  { value: '6–12', label: t(locale, 'stat.groupSize'), icon: 'route' as const },
+  { value: nf.format(3860), label: t(locale, 'trust.highest'), icon: 'peak' as const },
+  { value: String(guides.length), label: t(locale, 'trust.guides'), icon: 'pin' as const },
+];
 ---
 
 <BaseLayout
   locale={locale}
   title={t(locale, 'home.title')}
   description={t(locale, 'home.description')}
-  ogImage={hero}
+  ogImage={pass}
+  bare
 >
-  <section class="mb-16">
-    <h1 class="font-serif text-ink-900 max-w-3xl text-4xl font-semibold tracking-tight sm:text-5xl">
-      {t(locale, 'home.heroHeading')}
-    </h1>
-    <p class="text-ink-600 mt-4 max-w-2xl text-lg">{t(locale, 'home.heroLead')}</p>
+  {/* Opening: a measured two-column statement, not a full-bleed hero. */}
+  <section class="mx-auto grid max-w-6xl gap-8 px-4 py-12 lg:grid-cols-[1.05fr_1fr] lg:items-end">
+    <div>
+      <p class="caps text-accent-text mb-4">{t(locale, 'site.tagline')}</p>
+      <h1 class="text-5xl">{t(locale, 'home.heroHeading')}</h1>
+      <p class="text-ink-muted measure mt-6 text-lg">{t(locale, 'home.heroLead')}</p>
 
-    <a
-      href={localizePath('/tours/', locale)}
-      class="bg-clay-600 hover:bg-clay-700 mt-6 inline-block rounded px-5 py-2.5 text-sm font-medium text-white transition-colors"
-    >
-      {t(locale, 'action.explore')}
-    </a>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <Button variant="primary" href={localizePath('/tours/', locale)} iconEnd="arrow-right">
+          {t(locale, 'nav.tours')}
+        </Button>
+        <Button variant="secondary" href={localizePath('/about/', locale)}>
+          {t(locale, 'nav.about')}
+        </Button>
+      </div>
+    </div>
 
-    {/* Above the fold: `priority` makes this eager + fetchpriority="high". */}
-    <Picture
-      src={hero}
-      alt={t(locale, 'site.tagline')}
-      priority
-      widths={[640, 960, 1280, 1600]}
-      sizes="(min-width: 72rem) 72rem, 100vw"
-      pictureClass="mt-10 block"
-      class="rounded-card w-full object-cover"
-    />
+    <figure class="m-0">
+      <Picture
+        src={pass}
+        alt={t(locale, 'home.heroLead')}
+        priority
+        widths={[560, 860, 1160]}
+        sizes="(min-width: 64rem) 34rem, 92vw"
+        class="horn border-rule w-full border object-cover"
+        pictureClass="block"
+      />
+      <figcaption class="text-ink-faint mt-2 flex flex-wrap gap-x-4 gap-y-1 font-mono text-xs">
+        <span>Ala-Kul pass</span>
+        <span aria-hidden="true">·</span>
+        <span>42.4083° N 78.5389° E</span>
+        <span aria-hidden="true">·</span>
+        <span class="text-accent-text font-semibold">
+          {nf.format(3860)} {t(locale, 'units.m')}
+        </span>
+      </figcaption>
+    </figure>
   </section>
 
-  <section class="mb-16">
-    <h2 class="font-serif text-ink-900 mb-6 text-2xl font-semibold">
-      {t(locale, 'home.featuredTours')}
-    </h2>
-    <CardGrid>
+  <TrustStrip locale={locale} label={t(locale, 'trust.label')} items={trust} />
+
+  <section class="mx-auto max-w-6xl px-4 py-12">
+    <h2 class="text-2xl mb-6">{t(locale, 'home.featuredTours')}</h2>
+    <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {featuredTours.map((tour) => (
-        <Card
-          href={localizePath(`/tours/${tour.category}/${tour.slug}/`, locale)}
-          title={tour.title[locale]}
-          summary={tour.summary[locale]}
-          meta={`${tour.days} ${t(locale, 'tours.days')} · ${t(locale, 'tours.from')} €${tour.priceFrom}`}
-        />
+        <li class="contents">
+          <TourCard
+            locale={locale}
+            href={localizePath(`/tours/${tour.category}/${tour.slug}/`, locale)}
+            categoryHref={localizePath(`/tours/${tour.category}/`, locale)}
+            title={tour.title[locale]}
+            summary={tour.summary[locale]}
+            category={categoryName(tour.category)}
+            days={tour.days}
+            maxAltitudeM={tour.maxAltitudeM}
+            priceFrom={tour.priceFrom}
+            difficulty={tour.difficulty}
+            image={tourImages[tour.slug]}
+          />
+        </li>
       ))}
-    </CardGrid>
+    </ul>
   </section>
 
-  <section class="mb-16">
-    <h2 class="font-serif text-ink-900 mb-6 text-2xl font-semibold">
-      {t(locale, 'home.popularDestinations')}
-    </h2>
-    <CardGrid>
+  <ShyrdakRule variant="contour" />
+
+  <section class="mx-auto max-w-6xl px-4 py-12">
+    <h2 class="text-2xl mb-6">{t(locale, 'home.popularDestinations')}</h2>
+    <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {featuredDestinations.map((destination) => (
-        <Card
-          href={localizePath(`/destinations/${destination.slug}/`, locale)}
-          title={destination.name[locale]}
-          summary={destination.summary[locale]}
-        />
+        <li class="contents">
+          <DestinationCard
+            locale={locale}
+            href={localizePath(`/destinations/${destination.slug}/`, locale)}
+            name={destination.name[locale]}
+            summary={destination.summary[locale]}
+            tourCount={toursInDestination(destination.slug).length}
+            bestTime={destination.bestTime[locale]}
+            coordinates={destination.coordinates}
+            image={destinationImages[destination.slug]}
+          />
+        </li>
       ))}
-    </CardGrid>
+    </ul>
   </section>
 
-  <section>
-    <h2 class="font-serif text-ink-900 mb-6 text-2xl font-semibold">
-      {t(locale, 'home.fromTheJournal')}
-    </h2>
-    <CardGrid>
+  <section class="mx-auto max-w-6xl px-4 py-12">
+    <h2 class="text-2xl mb-6">{t(locale, 'home.fromTheJournal')}</h2>
+    <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {latestPosts.map((post) => (
-        <Card
-          href={localizePath(`/blog/${post.slug}/`, locale)}
-          title={post.title[locale]}
-          summary={post.excerpt[locale]}
-          meta={`${post.readingMinutes} ${t(locale, 'blog.readingTime')}`}
-        />
+        <li class="contents">
+          <ArticleCard
+            locale={locale}
+            href={localizePath(`/blog/${post.slug}/`, locale)}
+            title={post.title[locale]}
+            excerpt={post.excerpt[locale]}
+            date={post.date}
+            readingMinutes={post.readingMinutes}
+            fromArchive={post.fromArchive}
+            image={postImages[post.slug]}
+          />
+        </li>
       ))}
-    </CardGrid>
+    </ul>
   </section>
 </BaseLayout>

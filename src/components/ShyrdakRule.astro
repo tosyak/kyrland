@@ -1,0 +1,79 @@
+---
+/**
+ * Section divider built from the kochkor muyuz ("ram's horn") motif that runs
+ * along the border of a shyrdak felt carpet — opposed hooks interlocking
+ * across a centre line.
+ *
+ * This is the structural use of the reference: it separates sections the way
+ * the felt border separates fields. It is never a background image, never
+ * sits behind text, and carries no meaning, so it is hidden from assistive
+ * tech; the headings either side do the structural work.
+ *
+ * `contour` swaps the motif for nested survey contours, for use where the
+ * topographic register fits better than the textile one.
+ */
+export interface Props {
+  variant?: 'horn' | 'contour';
+  /** Colour role for the stroke. */
+  tone?: 'rule' | 'accent' | 'primary';
+  class?: string;
+}
+
+const { variant = 'horn', tone = 'rule', class: className } = Astro.props;
+
+/* Pattern ids must be unique per instance: two rules on one page sharing an id
+   would both resolve to whichever <defs> came first. */
+const uid = `shyrdak-${variant}-${Math.random().toString(36).slice(2, 10)}`;
+
+const tones = {
+  rule: 'text-rule-strong',
+  accent: 'text-accent',
+  primary: 'text-primary',
+};
+
+/*
+  One tile of the repeat: a pair of opposed kochkor muyuz ("ram's horn") hooks.
+  The upper hook sweeps up from the left and curls inward; the lower is its
+  180° rotation about the tile centre. They overlap across the centre line,
+  which is what makes the border read as interlocking rather than as a row of
+  separate ornaments.
+
+  Drawn with a heavy stroke because a shyrdak is cut felt, not line work — a
+  hairline version reads as decorative doodling instead of as a border.
+*/
+const horn = `
+  <path d="M2 12 C 2 5, 8 1.5, 14 3.5 C 19.5 5.3, 20.5 11, 16.5 12.8 C 13.2 14.3, 10.6 11.4, 12.4 9.2" />
+  <path d="M38 12 C 38 19, 32 22.5, 26 20.5 C 20.5 18.7, 19.5 13, 23.5 11.2 C 26.8 9.7, 29.4 12.6, 27.6 14.8" />
+`;
+
+const contour = `
+  <path d="M0 17 C 8 17, 11 8, 20 8 C 29 8, 32 17, 40 17" stroke-width="1" />
+  <path d="M0 21 C 8 21, 12 12.5, 20 12.5 C 28 12.5, 32 21, 40 21" stroke-width="1" />
+  <path d="M0 13 C 8 13, 10 3.5, 20 3.5 C 30 3.5, 32 13, 40 13" stroke-width="1" opacity="0.45" />
+`;
+---
+
+<div class:list={['w-full', tones[tone], className]} aria-hidden="true">
+  <!--
+    No viewBox, deliberately. A viewBox would scale the whole drawing to the
+    element width, stretching one 60-unit tile across the full rule. Without
+    one, user units equal CSS pixels, so patternUnits="userSpaceOnUse" tiles
+    the motif every 60px at its true size however wide the container is.
+  -->
+  <svg
+    width="100%"
+    height="24"
+    fill="none"
+    stroke="currentColor"
+    stroke-width={variant === 'horn' ? 2.75 : 1}
+    stroke-linecap="round"
+    focusable="false"
+  >
+    <defs>
+      <pattern id={uid} x="0" y="0" width="40" height="24" patternUnits="userSpaceOnUse">
+        <Fragment set:html={variant === 'horn' ? horn : contour} />
+      </pattern>
+    </defs>
+    <rect width="100%" height="24" fill={`url(#${uid})`} stroke="none" />
+  </svg>
+</div>

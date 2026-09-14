@@ -1,0 +1,106 @@
+---
+import Icon from './Icon.astro';
+import { t, type Locale, type UIKey } from '../i18n';
+import type { IconName } from './icons';
+
+/**
+ * Three-state theme control: light, dark, or follow the system.
+ *
+ * Rendered as real <button>s in a labelled group, so every option is a tab
+ * stop and `aria-pressed` reports the state to assistive tech. The selected
+ * option is marked by a filled surface *and* a rule beneath it — never by hue
+ * alone.
+ */
+export interface Props {
+  locale: Locale;
+  class?: string;
+}
+
+const { locale, class: className } = Astro.props;
+
+const options: { value: 'light' | 'dark' | 'system'; icon: IconName; key: UIKey }[] = [
+  { value: 'light', icon: 'sun', key: 'theme.light' },
+  { value: 'dark', icon: 'moon', key: 'theme.dark' },
+  { value: 'system', icon: 'monitor', key: 'theme.system' },
+];
+---
+
+<div
+  class:list={['border-rule inline-flex items-center border', className]}
+  role="group"
+  aria-label={t(locale, 'theme.label')}
+  data-theme-toggle
+>
+  {options.map((option) => (
+    <button
+      type="button"
+      class="text-ink-faint hover:text-ink hover:bg-sunk data-[active]:text-ink data-[active]:bg-sunk data-[active]:border-b-accent inline-flex items-center justify-center border-b-2 border-b-transparent px-2 py-1 transition-colors"
+      data-theme-option={option.value}
+      aria-pressed="false"
+      aria-label={t(locale, option.key)}
+      title={t(locale, option.key)}
+    >
+      <Icon name={option.icon} size={16} />
+    </button>
+  ))}
+</div>
+
+<script>
+  type Choice = 'light' | 'dark' | 'system';
+
+  function readChoice(): Choice {
+    try {
+      const stored = localStorage.getItem('theme');
+      return stored === 'light' || stored === 'dark' ? stored : 'system';
+    } catch {
+      return 'system';
+    }
+  }
+
+  function applyChoice(choice: Choice): void {
+    const root = document.documentElement;
+    if (choice === 'system') {
+      root.removeAttribute('data-theme');
+    } else {
+      root.setAttribute('data-theme', choice);
+    }
+
+    try {
+      if (choice === 'system') localStorage.removeItem('theme');
+      else localStorage.setItem('theme', choice);
+    } catch {
+      /* Storage unavailable: the choice still applies for this page view. */
+    }
+  }
+
+  function sync(choice: Choice): void {
+    for (const group of document.querySelectorAll<HTMLElement>('[data-theme-toggle]')) {
+      for (const button of group.querySelectorAll<HTMLButtonElement>('[data-theme-option]')) {
+        const active = button.dataset.themeOption === choice;
+        button.setAttribute('aria-pressed', String(active));
+        button.toggleAttribute('data-active', active);
+      }
+    }
+  }
+
+  function init(): void {
+    sync(readChoice());
+
+    for (const group of document.querySelectorAll<HTMLElement>('[data-theme-toggle]')) {
+      group.addEventListener('click', (event) => {
+        const button = (event.target as HTMLElement).closest<HTMLButtonElement>(
+          '[data-theme-option]',
+        );
+        if (!button) return;
+
+        const choice = button.dataset.themeOption as Choice;
+        applyChoice(choice);
+        sync(choice);
+      });
+    }
+  }
+
+  init();
+  // Astro's view transitions swap the DOM; re-bind if they are ever enabled.
+  document.addEventListener('astro:after-swap', init);
+</script>

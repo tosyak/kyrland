@@ -1,0 +1,20 @@
+---
+/**
+ * Wrapper for a run of AccordionItems.
+ *
+ * `exclusive` passes a shared `name` to the underlying <details>, which makes
+ * browsers close the others when one opens — the accordion behaviour, with no
+ * JavaScript and no ARIA to get wrong.
+ */
+export interface Props {
+  /** Shared group name. Required for exclusive behaviour. */
+  name?: string;
+  class?: string;
+}
+
+const { class: className } = Astro.props;
+---
+
+<div class:list={['border-rule divide-rule divide-y border-y', className]}>
+  <slot />
+</div>

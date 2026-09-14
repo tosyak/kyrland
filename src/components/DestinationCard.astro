@@ -1,0 +1,84 @@
+---
+import type { ImageMetadata } from 'astro';
+import Picture from './Picture.astro';
+import StatPair from './StatPair.astro';
+import { t, localeTags, type Locale } from '../i18n';
+
+/**
+ * Catalogue card for a region. Lighter than TourCard — a destination is a
+ * place, not a product, so it carries no price and no difficulty, and leads
+ * with its coordinates instead.
+ */
+export interface Props {
+  locale: Locale;
+  href: string;
+  name: string;
+  summary: string;
+  tourCount: number;
+  bestTime: string;
+  coordinates?: string;
+  image?: ImageMetadata;
+  class?: string;
+}
+
+const {
+  locale,
+  href,
+  name,
+  summary,
+  tourCount,
+  bestTime,
+  coordinates,
+  image,
+  class: className,
+} = Astro.props;
+
+const nf = new Intl.NumberFormat(localeTags[locale]);
+---
+
+<article
+  class:list={[
+    'group border-rule bg-surface horn-flip relative flex flex-col overflow-hidden border transition-[box-shadow,border-color,transform]',
+    'hover:border-rule-strong hover:shadow-raised hover:-translate-x-px hover:-translate-y-px',
+    'focus-within:border-rule-strong focus-within:shadow-raised',
+    className,
+  ]}
+>
+  {image && (
+    <div class="bg-sunk aspect-[4/3] overflow-hidden">
+      <Picture
+        src={image}
+        alt=""
+        widths={[360, 560, 760]}
+        sizes="(min-width: 64rem) 22rem, (min-width: 40rem) 45vw, 92vw"
+        class="h-full w-full object-cover"
+        pictureClass="block h-full"
+      />
+    </div>
+  )}
+
+  <div class="flex flex-1 flex-col gap-2 p-4">
+    <h3 class="text-lg">
+      <a
+        href={href}
+        class="after:absolute after:inset-0 after:content-[''] hover:text-accent-text no-underline transition-colors"
+      >
+        {name}
+      </a>
+    </h3>
+
+    {coordinates && <p class="text-ink-faint font-mono text-xs">{coordinates}</p>}
+
+    <p class="text-ink-muted flex-1 text-sm leading-relaxed">{summary}</p>
+
+    <dl class="border-rule mt-2 grid grid-cols-2 gap-x-4 gap-y-2 border-t pt-2">
+      <StatPair
+        label={t(locale, 'nav.tours')}
+        value={nf.format(tourCount)}
+        size="sm"
+        icon="route"
+      />
+      <StatPair label={t(locale, 'season.label')} value={bestTime} size="sm" icon="calendar" />
+    </dl>
+  </div>
+</article>

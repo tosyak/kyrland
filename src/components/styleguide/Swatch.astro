@@ -1,0 +1,19 @@
+---
+/** Styleguide-only chrome: one colour chip with its token name. */
+export interface Props {
+  token: string;
+  /** Show the resolved value under the name. */
+  scope?: 'primitive' | 'semantic';
+}
+
+const { token } = Astro.props;
+---
+
+<li class="flex items-center gap-2">
+  <span
+    class="border-rule-strong block h-9 w-9 shrink-0 border"
+    style={`background: var(${token})`}
+    aria-hidden="true"
+  ></span>
+  <code class="text-ink-muted font-mono text-xs break-all">{token}</code>
+</li>

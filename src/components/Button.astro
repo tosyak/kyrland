@@ -1,0 +1,86 @@
+---
+import Icon from './Icon.astro';
+import type { IconName } from './icons';
+
+/**
+ * Three variants, and only three.
+ *
+ *   primary   — ochre fill. This is where the accent gets spent; there should
+ *               be at most one on screen at a time.
+ *   secondary — drawn outline, no fill.
+ *   quiet     — text only, for tertiary actions sitting inside dense UI.
+ *
+ * Buttons are stamped, not floating: the raised elevation is a hard offset
+ * that collapses on :active, so pressing one reads as physically pushing a
+ * printed block down. No blur, no soft shadow.
+ *
+ * Renders <a> when `href` is set and <button> otherwise, so a navigation
+ * action is never a button with an onclick.
+ */
+export interface Props {
+  variant?: 'primary' | 'secondary' | 'quiet';
+  size?: 'sm' | 'md';
+  href?: string;
+  type?: 'button' | 'submit' | 'reset';
+  disabled?: boolean;
+  /** Icon placed after the label. */
+  iconEnd?: IconName;
+  /** Icon placed before the label. */
+  iconStart?: IconName;
+  /** Stretch to the container width — used in the mobile drawer and forms. */
+  block?: boolean;
+  class?: string;
+  'aria-label'?: string;
+}
+
+const {
+  variant = 'secondary',
+  size = 'md',
+  href,
+  type = 'button',
+  disabled = false,
+  iconEnd,
+  iconStart,
+  block = false,
+  class: className,
+  ...rest
+} = Astro.props;
+
+const base =
+  'inline-flex items-center justify-center gap-2 border font-medium no-underline ' +
+  'transition-[transform,box-shadow,background-color,border-color] select-none ' +
+  'disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50';
+
+const sizes = {
+  sm: 'px-3 py-1 text-sm rounded-sm',
+  md: 'px-4 py-2 text-base rounded-sm',
+};
+
+const variants = {
+  primary:
+    'bg-accent text-accent-ink border-rule-strong shadow-raised ' +
+    'hover:-translate-x-px hover:-translate-y-px hover:shadow-overlay ' +
+    'active:translate-x-px active:translate-y-px active:shadow-none',
+  secondary:
+    'bg-surface text-ink border-rule-strong ' +
+    'hover:bg-sunk hover:-translate-x-px hover:-translate-y-px hover:shadow-raised ' +
+    'active:translate-x-px active:translate-y-px active:shadow-none',
+  quiet: 'bg-transparent text-ink-muted border-transparent hover:text-ink hover:bg-sunk',
+};
+
+const classes = [base, sizes[size], variants[variant], block && 'w-full', className];
+const Tag = href ? 'a' : 'button';
+---
+
+<Tag
+  class:list={classes}
+  href={href}
+  type={href ? undefined : type}
+  disabled={href ? undefined : disabled}
+  aria-disabled={href && disabled ? 'true' : undefined}
+  {...rest}
+>
+  {iconStart && <Icon name={iconStart} size={size === 'sm' ? 15 : 17} />}
+  <slot />
+  {iconEnd && <Icon name={iconEnd} size={size === 'sm' ? 15 : 17} />}
+</Tag>

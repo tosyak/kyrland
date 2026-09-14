@@ -1,0 +1,160 @@
+---
+import { t, localeTags, type Locale } from '../i18n';
+
+/**
+ * The container for historic material — our own archive runs back to 1997,
+ * including VHS.
+ *
+ * The problem this solves: a 4:3, soft, colour-shifted VHS still dropped into
+ * a grid of modern 3:2 photography reads as a broken image. The fix is not to
+ * hide the difference but to *declare* it, the way an archive declares a
+ * holding:
+ *
+ *   - A specimen header carrying ARCHIVE and a catalogue reference, so the
+ *     item is visibly filed rather than merely old.
+ *   - Square corners and a heavy frame, deliberately opposite to the carved
+ *     `.horn` corner every modern card uses. Shape, not colour, separates the
+ *     two eras — which also means the distinction survives greyscale.
+ *   - The media is letterboxed onto a dark archive ground at its true aspect
+ *     ratio. It is never cropped or stretched to match modern neighbours; the
+ *     pillarbox bars are part of the frame and carry the format tab.
+ *   - A format tab (VHS / HI8 / 35MM) naming the capture medium.
+ *   - A fixed caption convention: date and place in the body face, then
+ *     coordinates and altitude in mono, exactly as a survey slip would run.
+ *
+ * Analogue sources additionally get a colour grade and, for tape, scanlines,
+ * so the material reads as a different generation of capture rather than as a
+ * processing error.
+ */
+export interface Props {
+  locale: Locale;
+  /** ISO date of capture. Formatted through Intl for the active locale. */
+  date: string;
+  /** Catalogue reference, e.g. "KG-1998-014". */
+  reference?: string;
+  /** Capture medium. Anything other than `digital` gets the analogue grade. */
+  format?: 'vhs' | 'hi8' | '35mm' | 'digital';
+  caption: string;
+  place?: string;
+  /** Decimal or DMS coordinates, rendered in mono. */
+  coordinates?: string;
+  altitudeM?: number;
+  /** Aspect of the slot the frame fills. */
+  frameAspect?: '16/9' | '4/3' | '3/2' | '1/1';
+  /** True aspect of the material inside. Letterboxed when it differs. */
+  mediaAspect?: '4/3' | '16/9' | '3/2' | '1/1';
+  class?: string;
+}
+
+const {
+  locale,
+  date,
+  reference,
+  format = 'digital',
+  caption,
+  place,
+  coordinates,
+  altitudeM,
+  frameAspect = '16/9',
+  mediaAspect = '4/3',
+  class: className,
+} = Astro.props;
+
+const nf = new Intl.NumberFormat(localeTags[locale]);
+const formattedDate = new Intl.DateTimeFormat(localeTags[locale], { dateStyle: 'long' }).format(
+  new Date(date),
+);
+const year = new Date(date).getUTCFullYear();
+
+const isAnalogue = format !== 'digital';
+const isTape = format === 'vhs' || format === 'hi8';
+const formatLabel = { vhs: 'VHS', hi8: 'Hi8', '35mm': '35 mm', digital: 'Digital' }[format];
+
+const frameRatio = {
+  '16/9': 'aspect-[16/9]',
+  '4/3': 'aspect-[4/3]',
+  '3/2': 'aspect-[3/2]',
+  '1/1': 'aspect-square',
+}[frameAspect];
+const mediaRatio = {
+  '4/3': 'aspect-[4/3]',
+  '16/9': 'aspect-[16/9]',
+  '3/2': 'aspect-[3/2]',
+  '1/1': 'aspect-square',
+}[mediaAspect];
+---
+
+<figure
+  class:list={[
+    'border-archive-frame bg-surface m-0 border-2',
+    /* Square corners throughout: the archive never gets the carved corner. */
+    'rounded-none',
+    className,
+  ]}
+>
+  <!-- Specimen header -->
+  <div class="border-archive-frame text-ink-faint flex items-center justify-between gap-2 border-b px-2 py-[3px]">
+    <span class="caps flex items-center gap-1">
+      <span aria-hidden="true" class="bg-archive-tab inline-block h-2 w-2"></span>
+      {t(locale, 'archive.label')}
+    </span>
+    <span class="font-mono text-xs">
+      {reference ? `${t(locale, 'archive.ref')} ${reference}` : year}
+    </span>
+  </div>
+
+  <!-- Media, letterboxed at its true ratio onto the archive ground -->
+  <div
+    class:list={[
+      'bg-archive-ground relative flex items-center justify-center overflow-hidden',
+      frameRatio,
+    ]}
+  >
+    <div
+      class:list={[
+        'relative h-full',
+        mediaRatio,
+        isAnalogue && 'analogue',
+        isTape && 'vhs-scan',
+      ]}
+    >
+      <slot />
+    </div>
+
+    <!-- Format tab, sitting in the pillarbox rather than over the picture -->
+    <span class="bg-archive-tab text-ink absolute bottom-0 left-0 px-2 py-[2px] font-mono text-xs font-semibold">
+      {formatLabel}
+    </span>
+    <span class="text-archive-ink absolute right-0 bottom-0 px-2 py-[2px] font-mono text-xs opacity-80">
+      {year}
+    </span>
+  </div>
+
+  <!-- Caption convention: prose line, then survey line -->
+  <figcaption class="px-2 py-3">
+    <p class="text-ink text-sm leading-snug">{caption}</p>
+    <p class="text-ink-faint mt-1 flex flex-wrap items-center gap-x-2 gap-y-[2px] font-mono text-xs">
+      <span>{formattedDate}</span>
+      {place && (
+        <>
+          <span aria-hidden="true">·</span>
+          <span>{place}</span>
+        </>
+      )}
+      {coordinates && (
+        <>
+          <span aria-hidden="true">·</span>
+          <span>{coordinates}</span>
+        </>
+      )}
+      {altitudeM !== undefined && (
+        <>
+          <span aria-hidden="true">·</span>
+          <span class="text-accent-text font-semibold">
+            {nf.format(altitudeM)}&nbsp;{t(locale, 'units.m')}
+          </span>
+        </>
+      )}
+    </p>
+  </figcaption>
+</figure>

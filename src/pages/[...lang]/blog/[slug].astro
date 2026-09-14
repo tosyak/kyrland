@@ -2,9 +2,13 @@
 import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../components/PageHeader.astro';
+import ArchiveFrame from '../../../components/ArchiveFrame.astro';
+import Picture from '../../../components/Picture.astro';
+import Badge from '../../../components/Badge.astro';
 import { locales, localeTags, t } from '../../../i18n';
 import { langParam, localizePath } from '../../../i18n/routing';
-import { posts } from '../../../data/catalog';
+import { archive, posts } from '../../../data/catalog';
+import { archiveImages, postImages } from '../../../data/images';
 
 export function getStaticPaths() {
   return locales.flatMap((locale) =>
@@ -18,26 +22,77 @@ export function getStaticPaths() {
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale, post } = Astro.props;
-
+const nf = new Intl.NumberFormat(localeTags[locale]);
 const dateFormat = new Intl.DateTimeFormat(localeTags[locale], { dateStyle: 'long' });
+
+/* An archive-sourced piece leads with the holding itself rather than with a
+   modern photograph. */
+const holding = post.fromArchive
+  ? archive.find((item) => item.id === 'ala-kul-1998')
+  : undefined;
 ---
 
 <BaseLayout locale={locale} title={post.title[locale]} description={post.excerpt[locale]}>
-  <PageHeader heading={post.title[locale]} lead={post.excerpt[locale]}>
-    <p class="text-ink-400 mt-4 text-xs tracking-wide uppercase">
-      {t(locale, 'blog.publishedOn')}
-      <time datetime={post.date}>{dateFormat.format(new Date(post.date))}</time>·{' '}
-      {post.readingMinutes} {t(locale, 'blog.readingTime')}
-    </p>
-    <p class="mt-4">
-      <a href={localizePath('/blog/', locale)} class="text-clay-700 text-sm hover:underline">
-        {t(locale, 'action.backTo')}
-        {t(locale, 'blog.heading').toLocaleLowerCase(locale)}
-      </a>
+  <PageHeader
+    locale={locale}
+    heading={post.title[locale]}
+    lead={post.excerpt[locale]}
+    breadcrumb={[
+      { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
+      { label: t(locale, 'blog.heading'), href: localizePath('/blog/', locale) },
+      { label: post.title[locale] },
+    ]}
+  >
+    <p class="text-ink-faint mt-6 flex flex-wrap items-center gap-4 font-mono text-xs">
+      <span>
+        {t(locale, 'blog.publishedOn')}
+        <time datetime={post.date}>{dateFormat.format(new Date(post.date))}</time>
+      </span>
+      <span aria-hidden="true">·</span>
+      <span>
+        {nf.format(post.readingMinutes)} {t(locale, 'blog.readingTime')}
+      </span>
+      {post.fromArchive && <Badge tone="accent">{t(locale, 'archive.fromArchive')}</Badge>}
     </p>
   </PageHeader>
 
-  <article class="text-ink-600 max-w-2xl leading-relaxed">
-    <p>{post.excerpt[locale]}</p>
-  </article>
+  <div class="measure">
+    {holding ? (
+      <ArchiveFrame
+        locale={locale}
+        date={holding.date}
+        reference={holding.reference}
+        format={holding.format}
+        caption={holding.caption[locale]}
+        place={holding.place}
+        coordinates={holding.coordinates}
+        altitudeM={holding.altitudeM}
+        frameAspect="16/9"
+        mediaAspect="4/3"
+        class="mb-8"
+      >
+        <Picture
+          src={archiveImages[holding.id]!}
+          alt={holding.caption[locale]}
+          widths={[480, 960]}
+          sizes="(min-width: 48rem) 40rem, 92vw"
+          class="h-full w-full object-cover"
+          pictureClass="block h-full"
+        />
+      </ArchiveFrame>
+    ) : (
+      <Picture
+        src={postImages[post.slug]!}
+        alt={post.title[locale]}
+        widths={[480, 960]}
+        sizes="(min-width: 48rem) 40rem, 92vw"
+        class="horn border-rule mb-8 w-full border object-cover"
+        pictureClass="block"
+      />
+    )}
+
+    <article class="text-ink-muted leading-relaxed">
+      <p>{post.excerpt[locale]}</p>
+    </article>
+  </div>
 </BaseLayout>

@@ -1,0 +1,40 @@
+---
+import { iconPaths, type IconName } from './icons';
+
+/**
+ * Renders one icon from the set in ./icons.ts.
+ *
+ * Icons are decorative by default (`aria-hidden`), because in this system an
+ * icon never carries meaning alone; it always sits beside a text label. Pass
+ * `title` only when the icon genuinely is the sole content and the parent has
+ * no accessible name of its own.
+ */
+export interface Props {
+  name: IconName;
+  /** Pixel size. */
+  size?: number;
+  class?: string;
+  /** Accessible name. Omit unless the icon is the sole content. */
+  title?: string;
+}
+
+const { name, size = 20, class: className, title } = Astro.props;
+---
+
+<svg
+  width={size}
+  height={size}
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.5"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class={className}
+  role={title ? 'img' : undefined}
+  aria-hidden={title ? undefined : 'true'}
+  aria-label={title}
+  focusable="false"
+>
+  <Fragment set:html={iconPaths[name]} />
+</svg>

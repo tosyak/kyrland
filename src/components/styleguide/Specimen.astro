@@ -1,0 +1,20 @@
+---
+/** Styleguide-only chrome: a labelled specimen well. */
+export interface Props {
+  label: string;
+  note?: string;
+  /** Let the specimen sit directly on the page rather than in a well. */
+  bare?: boolean;
+  class?: string;
+}
+
+const { label, note, bare = false, class: className } = Astro.props;
+---
+
+<div class:list={['mb-8', className]}>
+  <p class="caps text-ink-faint mb-2">{label}</p>
+  {note && <p class="text-ink-muted measure mb-2 text-sm">{note}</p>}
+  <div class:list={[!bare && 'border-rule bg-surface border p-6']}>
+    <slot />
+  </div>
+</div>

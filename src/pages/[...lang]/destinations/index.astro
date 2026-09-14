@@ -2,11 +2,11 @@
 import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../components/PageHeader.astro';
-import Card from '../../../components/Card.astro';
-import CardGrid from '../../../components/CardGrid.astro';
+import DestinationCard from '../../../components/DestinationCard.astro';
 import { t } from '../../../i18n';
 import { localePaths, localizePath } from '../../../i18n/routing';
-import { destinations } from '../../../data/catalog';
+import { destinations, toursInDestination } from '../../../data/catalog';
+import { destinationImages } from '../../../data/images';
 
 export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
@@ -20,18 +20,29 @@ const { locale } = Astro.props;
   description={t(locale, 'destinations.description')}
 >
   <PageHeader
+    locale={locale}
     heading={t(locale, 'destinations.heading')}
     lead={t(locale, 'destinations.lead')}
+    breadcrumb={[
+      { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
+      { label: t(locale, 'destinations.heading') },
+    ]}
   />
 
-  <CardGrid>
+  <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
     {destinations.map((destination) => (
-      <Card
-        href={localizePath(`/destinations/${destination.slug}/`, locale)}
-        title={destination.name[locale]}
-        summary={destination.summary[locale]}
-        meta={`${t(locale, 'destinations.bestTime')}: ${destination.bestTime[locale]}`}
-      />
+      <li class="contents">
+        <DestinationCard
+          locale={locale}
+          href={localizePath(`/destinations/${destination.slug}/`, locale)}
+          name={destination.name[locale]}
+          summary={destination.summary[locale]}
+          tourCount={toursInDestination(destination.slug).length}
+          bestTime={destination.bestTime[locale]}
+          coordinates={destination.coordinates}
+          image={destinationImages[destination.slug]}
+        />
+      </li>
     ))}
-  </CardGrid>
+  </ul>
 </BaseLayout>

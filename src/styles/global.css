@@ -1,50 +1,426 @@
 @import 'tailwindcss';
 
-/*
- * Tailwind 4 configuration lives here, not in a JS config file.
- * Tokens declared in @theme become both CSS variables and utility classes
- * (e.g. --color-ink-700 -> `text-ink-700`, `bg-ink-700`, `border-ink-700`).
- */
-@theme {
-  --font-sans: 'Inter var', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-serif: 'Newsreader', ui-serif, Georgia, Cambria, serif;
+/* ===========================================================================
+   PRIMITIVES
+   Raw ramps. Never referenced directly by components — only by the semantic
+   tokens below. Unprefixed so Tailwind does not generate utilities for them;
+   the styleguide reads them via var() for its swatches.
 
-  --color-ink-50: oklch(0.98 0.004 250);
-  --color-ink-100: oklch(0.95 0.006 250);
-  --color-ink-200: oklch(0.89 0.008 250);
-  --color-ink-400: oklch(0.64 0.014 250);
-  --color-ink-600: oklch(0.47 0.019 250);
-  --color-ink-800: oklch(0.29 0.021 250);
-  --color-ink-900: oklch(0.21 0.021 250);
+   Palette budget: five saturated values (madder, indigo, ochre, pine,
+   glacier) within the permitted six, plus two neutral ramps. Shyrdak felt
+   uses two or three saturated dyes on undyed wool, so the restraint is the
+   point: madder and indigo carry structure, ochre is the single accent, pine
+   and glacier are functional only.
 
-  --color-clay-100: oklch(0.94 0.03 62);
-  --color-clay-500: oklch(0.63 0.13 52);
-  --color-clay-600: oklch(0.55 0.13 48);
-  --color-clay-700: oklch(0.46 0.11 46);
+   Both neutral ramps carry a deliberate hue bias — `wool` runs warm (h≈80,
+   undyed felt) and `dusk` runs cold (h≈258, night at altitude). Neither is
+   ever pure grey.
+   ======================================================================== */
+:root {
+  /* -- Neutral: wool (warm, h≈80) — light theme surfaces ------------------ */
+  --wool-50: oklch(0.985 0.006 85);
+  --wool-100: oklch(0.966 0.009 85);
+  --wool-200: oklch(0.928 0.012 84);
+  --wool-300: oklch(0.868 0.014 83);
+  --wool-400: oklch(0.745 0.016 82);
+  --wool-500: oklch(0.62 0.016 80);
+  --wool-600: oklch(0.505 0.015 78);
+  --wool-700: oklch(0.408 0.014 76);
+  --wool-800: oklch(0.322 0.012 74);
+  --wool-900: oklch(0.248 0.011 72);
+  --wool-950: oklch(0.19 0.01 70);
 
-  --spacing-gutter: 1.25rem;
-  --radius-card: 0.75rem;
+  /* -- Neutral: dusk (cold, h≈258) — dark theme surfaces ------------------ */
+  --dusk-50: oklch(0.975 0.006 255);
+  --dusk-100: oklch(0.945 0.009 255);
+  --dusk-200: oklch(0.895 0.013 256);
+  --dusk-300: oklch(0.815 0.017 257);
+  --dusk-400: oklch(0.69 0.02 258);
+  --dusk-500: oklch(0.57 0.022 258);
+  --dusk-600: oklch(0.465 0.022 258);
+  --dusk-700: oklch(0.372 0.021 258);
+  --dusk-800: oklch(0.288 0.02 258);
+  --dusk-900: oklch(0.218 0.018 258);
+  --dusk-950: oklch(0.152 0.016 258);
 
-  --breakpoint-xs: 26rem;
+  /* -- Madder red — shyrdak dye no.1, structural ------------------------- */
+  --madder-100: oklch(0.92 0.045 30);
+  --madder-300: oklch(0.75 0.115 30);
+  --madder-500: oklch(0.545 0.175 29);
+  --madder-700: oklch(0.435 0.15 28);
+  --madder-900: oklch(0.315 0.105 27);
+
+  /* -- Indigo — shyrdak dye no.2, structural ----------------------------- */
+  --indigo-100: oklch(0.925 0.035 262);
+  --indigo-300: oklch(0.755 0.085 260);
+  --indigo-500: oklch(0.505 0.135 262);
+  --indigo-700: oklch(0.395 0.12 262);
+  --indigo-900: oklch(0.285 0.085 262);
+
+  /* -- Ochre — THE ACCENT. Price, primary action, elevation figures only. - */
+  --ochre-100: oklch(0.955 0.045 85);
+  --ochre-300: oklch(0.865 0.105 82);
+  --ochre-500: oklch(0.76 0.145 76);
+  --ochre-700: oklch(0.62 0.13 70);
+  --ochre-900: oklch(0.445 0.095 66);
+
+  /* -- Pine — functional: success, in-season ----------------------------- */
+  --pine-100: oklch(0.935 0.035 160);
+  --pine-300: oklch(0.79 0.075 160);
+  --pine-500: oklch(0.565 0.095 162);
+  --pine-700: oklch(0.445 0.08 163);
+  --pine-900: oklch(0.32 0.058 164);
+
+  /* -- Spacing scale -----------------------------------------------------
+     Deliberately NOT in @theme. Tailwind's --spacing-* namespace also feeds
+     the sizing utilities, so declaring --spacing-md here would silently
+     redefine `max-w-md` from 28rem to 1.5rem — a trap that cost us a broken
+     footer once already. These are documentation tokens for use in raw CSS;
+     markup uses Tailwind's numeric scale, which maps to them one to one.
+
+       --space-3xs  0.25rem   p-1        --space-xl   3rem     p-12
+       --space-2xs  0.5rem    p-2        --space-2xl  4rem     p-16
+       --space-xs   0.75rem   p-3        --space-3xl  6rem     p-24
+       --space-sm   1rem      p-4        --space-4xl  8rem     p-32
+       --space-md   1.5rem    p-6
+       --space-lg   2rem      p-8
+     -------------------------------------------------------------------- */
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs: 0.75rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  --space-4xl: 8rem;
+
+  /* -- Glacier — functional: altitude, cold, high season ------------------ */
+  --glacier-100: oklch(0.96 0.022 225);
+  --glacier-300: oklch(0.88 0.048 228);
+  --glacier-500: oklch(0.77 0.072 230);
+  --glacier-700: oklch(0.615 0.075 232);
+  --glacier-900: oklch(0.43 0.06 234);
 }
 
+/* ===========================================================================
+   SEMANTIC TOKENS  (light theme = the default)
+   Components reference only these. Tailwind generates utilities from the
+   --color-* namespace, so `bg-surface`, `text-ink-muted`, `border-rule` all
+   exist and all follow the active theme automatically.
+   ======================================================================== */
+@theme {
+  /* -- Surfaces ---------------------------------------------------------- */
+  --color-canvas: var(--wool-100);
+  --color-surface: var(--wool-50);
+  --color-sunk: var(--wool-200);
+  --color-inverse-surface: var(--wool-950);
+
+  /* -- Text -------------------------------------------------------------- */
+  --color-ink: var(--wool-950);
+  --color-ink-muted: var(--wool-700);
+  --color-ink-faint: var(--wool-600);
+  --color-ink-inverse: var(--wool-50);
+
+  /* -- Rules. `rule` is the hairline, `rule-strong` the drawn line. ------- */
+  --color-rule: var(--wool-400);
+  --color-rule-strong: var(--wool-950);
+
+  /* -- Accent (ochre). `accent` fills, `accent-text` is accent-as-text. --- */
+  --color-accent: var(--ochre-500);
+  --color-accent-ink: var(--wool-950);
+  --color-accent-text: var(--ochre-900);
+  --color-accent-soft: var(--ochre-100);
+
+  /* -- Brand structure --------------------------------------------------- */
+  --color-primary: var(--madder-700);
+  --color-primary-ink: var(--wool-50);
+  --color-primary-soft: var(--madder-100);
+  --color-secondary: var(--indigo-700);
+  --color-secondary-ink: var(--wool-50);
+  --color-secondary-soft: var(--indigo-100);
+
+  /* -- Functional -------------------------------------------------------- */
+  --color-success: var(--pine-700);
+  --color-success-soft: var(--pine-100);
+  --color-danger: var(--madder-700);
+  --color-danger-soft: var(--madder-100);
+  --color-info: var(--indigo-700);
+  --color-info-soft: var(--indigo-100);
+  --color-cold: var(--glacier-900);
+  --color-cold-soft: var(--glacier-100);
+
+  /* -- Archive. A distinct ground so analogue material reads as filed
+        evidence, never as a broken image. --------------------------------- */
+  --color-archive-ground: var(--wool-900);
+  --color-archive-frame: var(--wool-800);
+  --color-archive-ink: var(--wool-100);
+  --color-archive-tab: var(--ochre-300);
+
+  --color-focus: var(--indigo-500);
+
+  /* -- Type ------------------------------------------------------------- */
+  --font-display: 'Bitter', 'Roboto Slab', Georgia, Cambria, 'Times New Roman', serif;
+  --font-body:
+    'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --font-mono:
+    'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+
+  /* Modular scale, ratio 1.25 (major third), base 1rem.
+     The three display steps go fluid so headings hold at 360px. */
+  --text-xs: 0.64rem;
+  --text-sm: 0.8rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5625rem;
+  --text-2xl: 1.953rem;
+  --text-3xl: clamp(1.8rem, 1.35rem + 2.2vw, 2.441rem);
+  --text-4xl: clamp(2.1rem, 1.45rem + 3.2vw, 3.052rem);
+  --text-5xl: clamp(2.4rem, 1.5rem + 4.5vw, 3.815rem);
+
+  --leading-tight: 1.12;
+  --leading-snug: 1.28;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.72;
+
+  --tracking-tight: -0.015em;
+  --tracking-wide: 0.04em;
+  --tracking-caps: 0.11em;
+
+  /* -- Radius. Deliberately near-square. `horn` is the single carved corner
+        that echoes the shyrdak ram's-horn cut — never applied to all four. - */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-horn: 1.25rem;
+
+  /* -- Elevation. Exactly two levels, both hard-edged: this is a printed,
+        stamped vocabulary, not a soft-shadow one. ------------------------- */
+  --shadow-raised: 3px 3px 0 0 var(--color-rule-strong);
+  --shadow-overlay: 6px 6px 0 0 var(--color-rule-strong), 0 12px 32px -12px oklch(0 0 0 / 0.4);
+}
+
+/* ===========================================================================
+   DARK THEME
+   Only the semantic tokens are remapped; every primitive stays put. The
+   explicit [data-theme] selectors win in both directions so the toggle can
+   override the system preference either way.
+   ======================================================================== */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --color-canvas: var(--dusk-950);
+    --color-surface: var(--dusk-900);
+    --color-sunk: var(--dusk-800);
+    --color-inverse-surface: var(--dusk-50);
+
+    --color-ink: var(--dusk-50);
+    --color-ink-muted: var(--dusk-300);
+    --color-ink-faint: var(--dusk-400);
+    --color-ink-inverse: var(--dusk-950);
+
+    --color-rule: var(--dusk-700);
+    --color-rule-strong: var(--dusk-300);
+
+    --color-accent: var(--ochre-500);
+    --color-accent-ink: var(--dusk-950);
+    --color-accent-text: var(--ochre-300);
+    --color-accent-soft: oklch(0.445 0.095 66 / 0.28);
+
+    --color-primary: var(--madder-300);
+    --color-primary-ink: var(--dusk-950);
+    --color-primary-soft: oklch(0.435 0.15 28 / 0.3);
+    --color-secondary: var(--indigo-300);
+    --color-secondary-ink: var(--dusk-950);
+    --color-secondary-soft: oklch(0.395 0.12 262 / 0.34);
+
+    --color-success: var(--pine-300);
+    --color-success-soft: oklch(0.445 0.08 163 / 0.32);
+    --color-danger: var(--madder-300);
+    --color-danger-soft: oklch(0.435 0.15 28 / 0.3);
+    --color-info: var(--indigo-300);
+    --color-info-soft: oklch(0.395 0.12 262 / 0.34);
+    --color-cold: var(--glacier-300);
+    --color-cold-soft: oklch(0.615 0.075 232 / 0.28);
+
+    --color-archive-ground: var(--dusk-950);
+    --color-archive-frame: var(--dusk-600);
+    --color-archive-ink: var(--dusk-100);
+    --color-archive-tab: var(--ochre-500);
+
+    --color-focus: var(--glacier-300);
+
+    --shadow-raised: 3px 3px 0 0 var(--color-rule-strong);
+    --shadow-overlay:
+      6px 6px 0 0 var(--color-rule-strong), 0 12px 32px -12px oklch(0 0 0 / 0.75);
+  }
+}
+
+[data-theme='dark'] {
+  --color-canvas: var(--dusk-950);
+  --color-surface: var(--dusk-900);
+  --color-sunk: var(--dusk-800);
+  --color-inverse-surface: var(--dusk-50);
+
+  --color-ink: var(--dusk-50);
+  --color-ink-muted: var(--dusk-300);
+  --color-ink-faint: var(--dusk-400);
+  --color-ink-inverse: var(--dusk-950);
+
+  --color-rule: var(--dusk-700);
+  --color-rule-strong: var(--dusk-300);
+
+  --color-accent: var(--ochre-500);
+  --color-accent-ink: var(--dusk-950);
+  --color-accent-text: var(--ochre-300);
+  --color-accent-soft: oklch(0.445 0.095 66 / 0.28);
+
+  --color-primary: var(--madder-300);
+  --color-primary-ink: var(--dusk-950);
+  --color-primary-soft: oklch(0.435 0.15 28 / 0.3);
+  --color-secondary: var(--indigo-300);
+  --color-secondary-ink: var(--dusk-950);
+  --color-secondary-soft: oklch(0.395 0.12 262 / 0.34);
+
+  --color-success: var(--pine-300);
+  --color-success-soft: oklch(0.445 0.08 163 / 0.32);
+  --color-danger: var(--madder-300);
+  --color-danger-soft: oklch(0.435 0.15 28 / 0.3);
+  --color-info: var(--indigo-300);
+  --color-info-soft: oklch(0.395 0.12 262 / 0.34);
+  --color-cold: var(--glacier-300);
+  --color-cold-soft: oklch(0.615 0.075 232 / 0.28);
+
+  --color-archive-ground: var(--dusk-950);
+  --color-archive-frame: var(--dusk-600);
+  --color-archive-ink: var(--dusk-100);
+  --color-archive-tab: var(--ochre-500);
+
+  --color-focus: var(--glacier-300);
+
+  --shadow-raised: 3px 3px 0 0 var(--color-rule-strong);
+  --shadow-overlay: 6px 6px 0 0 var(--color-rule-strong), 0 12px 32px -12px oklch(0 0 0 / 0.75);
+
+  /* `color` and `background-color` are re-applied here, not just the tokens.
+     `body { color: var(--color-ink) }` computes once and is then *inherited*
+     as a resolved colour, so redefining --color-ink inside a subtree does not
+     recolour text that merely inherited it. Restating them makes any
+     [data-theme] element a self-contained theme scope — which is what lets
+     /styleguide render a dark panel beside a light one. */
+  color: var(--color-ink);
+  background-color: var(--color-canvas);
+}
+
+/* ===========================================================================
+   VARIANTS
+   The built-in `dark:` variant only reads prefers-color-scheme, which would
+   ignore an explicit toggle. This one honours both, in both directions.
+   ======================================================================== */
+@custom-variant dark {
+  &:where([data-theme='dark'], [data-theme='dark'] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-theme='light']), :root:not([data-theme='light']) *) {
+      @slot;
+    }
+  }
+}
+
+/* ===========================================================================
+   BASE
+   ======================================================================== */
 @layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) {
+      color-scheme: dark;
+    }
+  }
+
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+  }
+
+  :root[data-theme='light'] {
+    color-scheme: light;
+  }
+
   html {
-    scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
   }
 
   body {
-    background-color: var(--color-ink-50);
-    color: var(--color-ink-900);
-    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    line-height: var(--leading-normal);
     text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
   }
 
-  /* Visible keyboard focus everywhere, without a ring on mouse clicks. */
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: var(--leading-tight);
+    letter-spacing: var(--tracking-tight);
+    text-wrap: balance;
+  }
+
+  /* Figures must align in every column they appear in — altitudes, distances,
+     durations, dates, prices. Applied to the mono face itself so no component
+     can forget it. */
+  code,
+  kbd,
+  samp,
+  pre,
+  .font-mono,
+  [class*='font-mono'] {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums lining-nums;
+    font-feature-settings:
+      'tnum' 1,
+      'lnum' 1;
+  }
+
+  /* Long-form itinerary prose gets a measure cap and looser leading. */
+  p {
+    text-wrap: pretty;
+  }
+
   :focus-visible {
-    outline: 2px solid var(--color-clay-600);
+    outline: 2px solid var(--color-focus);
     outline-offset: 2px;
+    border-radius: var(--radius-sm);
+  }
+
+  /* The toggle swaps themes instantly; nothing should cross-fade. */
+  ::selection {
+    background-color: var(--color-accent);
+    color: var(--color-accent-ink);
+  }
+
+  hr {
+    border: 0;
+    border-top: 1px solid var(--color-rule);
+  }
+
+  img,
+  svg,
+  video {
+    max-width: 100%;
+  }
+
+  [hidden] {
+    display: none !important;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -58,10 +434,97 @@
       animation-duration: 0.01ms !important;
       animation-iteration-count: 1 !important;
       transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
     }
+  }
+
+  /* `color` and `background-color` are re-applied here, not just the tokens.
+     `body { color: var(--color-ink) }` computes once and is then *inherited*
+     as a resolved colour, so redefining --color-ink inside a subtree does not
+     recolour text that merely inherited it. Restating them makes any
+     [data-theme] element a self-contained theme scope — which is what lets
+     /styleguide render a dark panel beside a light one. */
+  color: var(--color-ink);
+  background-color: var(--color-canvas);
+}
+
+/* ===========================================================================
+   STRUCTURAL UTILITIES
+   The shyrdak and topographic vocabulary, expressed as structure — a carved
+   corner, a survey grid, an analogue scanline — rather than as decorative
+   background imagery.
+   ======================================================================== */
+
+/* Tabular figures on demand, for digits inside body-face text. */
+@utility num {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings:
+    'tnum' 1,
+    'lnum' 1;
+}
+
+/* The small caps label used on map legends and data tables. */
+@utility caps {
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-caps);
+  font-weight: 600;
+  font-size: var(--text-xs);
+}
+
+/* The shyrdak cut: two opposite corners carved, two left square. Never all
+   four — uniform rounding is exactly the look this system avoids. */
+@utility horn {
+  border-radius: var(--radius-horn) var(--radius-sm) var(--radius-horn) var(--radius-sm);
+}
+
+@utility horn-flip {
+  border-radius: var(--radius-sm) var(--radius-horn) var(--radius-sm) var(--radius-horn);
+}
+
+/* Surveyor's graph paper. Used as the ground for elevation profiles and data
+   tables so figures read as plotted, not decorated. */
+@utility grid-ref {
+  background-image:
+    linear-gradient(
+      to right,
+      color-mix(in oklch, var(--color-rule) 55%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      color-mix(in oklch, var(--color-rule) 55%, transparent) 1px,
+      transparent 1px
+    );
+  background-size: 0.5rem 0.5rem;
+}
+
+/* Analogue video signature. Sits above the frame, below the caption. */
+@utility vhs-scan {
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      oklch(0 0 0 / 0.16) 0px,
+      oklch(0 0 0 / 0.16) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+    mix-blend-mode: multiply;
   }
 }
 
+/* Archive material is colour-graded so it reads as a different era of
+   capture, not as a badly processed modern photo. */
+@utility analogue {
+  filter: saturate(0.72) contrast(1.06) sepia(0.16);
+}
+
+/* Skip link: off-screen until focused. */
 @utility skip-link {
   position: absolute;
   left: -9999px;
@@ -71,4 +534,55 @@
   &:focus {
     left: 0;
   }
+}
+
+/* Long-form measure for itinerary prose. */
+@utility measure {
+  max-width: 68ch;
+}
+
+@utility measure-tight {
+  max-width: 54ch;
+}
+
+/* Explicit light pack. Generated from the @theme block above and kept
+   byte-identical to it. Needed only so that a [data-theme='light'] subtree can
+   override a dark ancestor — which is what lets /styleguide show both themes
+   on one page. */
+[data-theme='light'] {
+  --color-canvas: var(--wool-100);
+  --color-surface: var(--wool-50);
+  --color-sunk: var(--wool-200);
+  --color-inverse-surface: var(--wool-950);
+  --color-ink: var(--wool-950);
+  --color-ink-muted: var(--wool-700);
+  --color-ink-faint: var(--wool-600);
+  --color-ink-inverse: var(--wool-50);
+  --color-rule: var(--wool-400);
+  --color-rule-strong: var(--wool-950);
+  --color-accent: var(--ochre-500);
+  --color-accent-ink: var(--wool-950);
+  --color-accent-text: var(--ochre-900);
+  --color-accent-soft: var(--ochre-100);
+  --color-primary: var(--madder-700);
+  --color-primary-ink: var(--wool-50);
+  --color-primary-soft: var(--madder-100);
+  --color-secondary: var(--indigo-700);
+  --color-secondary-ink: var(--wool-50);
+  --color-secondary-soft: var(--indigo-100);
+  --color-success: var(--pine-700);
+  --color-success-soft: var(--pine-100);
+  --color-danger: var(--madder-700);
+  --color-danger-soft: var(--madder-100);
+  --color-info: var(--indigo-700);
+  --color-info-soft: var(--indigo-100);
+  --color-cold: var(--glacier-900);
+  --color-cold-soft: var(--glacier-100);
+  --color-archive-ground: var(--wool-900);
+  --color-archive-frame: var(--wool-800);
+  --color-archive-ink: var(--wool-100);
+  --color-archive-tab: var(--ochre-300);
+  --color-focus: var(--indigo-500);
+  --shadow-raised: 3px 3px 0 0 var(--color-rule-strong);
+  --shadow-overlay: 6px 6px 0 0 var(--color-rule-strong), 0 12px 32px -12px oklch(0 0 0 / 0.4);
 }

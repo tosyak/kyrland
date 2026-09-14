@@ -1,0 +1,109 @@
+---
+import StatPair from './StatPair.astro';
+import { t, localeTags, type Locale } from '../i18n';
+
+/**
+ * One day of a route, set as an expedition log entry rather than as a card:
+ * the day number in a fixed mono gutter, a spine running down the left of the
+ * text, and the day's figures stated as a measured row before the prose.
+ *
+ * The gutter width is fixed so that a run of days forms a single aligned
+ * column of numbers all the way down the page — the alignment is the design.
+ */
+export interface Props {
+  locale: Locale;
+  day: number;
+  title: string;
+  /** Altitude at the end of the day. */
+  altitudeM?: number;
+  distanceKm?: number;
+  ascentM?: number;
+  /** Where the group sleeps — yurt, guesthouse, camp. */
+  overnight?: string;
+  last?: boolean;
+  class?: string;
+}
+
+const {
+  locale,
+  day,
+  title,
+  altitudeM,
+  distanceKm,
+  ascentM,
+  overnight,
+  last = false,
+  class: className,
+} = Astro.props;
+
+const nf = new Intl.NumberFormat(localeTags[locale]);
+const dayLabel = String(day).padStart(2, '0');
+
+/* A descent day has no ascent worth stating; "+0 m" is noise. */
+const showAscent = ascentM !== undefined && ascentM > 0;
+---
+
+<li class:list={['grid grid-cols-[2.75rem_1fr] gap-x-4 sm:grid-cols-[4rem_1fr]', className]}>
+  <div class="relative flex flex-col items-end">
+    <span class="caps text-ink-faint leading-none">{t(locale, 'itinerary.day')}</span>
+    <span class="text-ink font-mono text-2xl leading-none font-semibold tabular-nums">
+      {dayLabel}
+    </span>
+    {!last && (
+      <span
+        aria-hidden="true"
+        class="bg-rule absolute top-[3rem] right-[-0.5px] bottom-[-2.5rem] w-px"
+      />
+    )}
+  </div>
+
+  <div class:list={['border-rule min-w-0 border-l pl-6', last ? 'pb-0' : 'pb-8']}>
+    <h3 class="text-lg">{title}</h3>
+
+    {(altitudeM !== undefined || distanceKm !== undefined || showAscent) && (
+      <dl class="border-rule mt-2 flex flex-wrap gap-x-6 gap-y-2 border-y py-2">
+        {altitudeM !== undefined && (
+          <StatPair
+            label={t(locale, 'stat.altitude')}
+            value={nf.format(altitudeM)}
+            unit={t(locale, 'units.m')}
+            size="sm"
+            icon="peak"
+            tone="accent"
+            orientation="inline"
+          />
+        )}
+        {distanceKm !== undefined && (
+          <StatPair
+            label={t(locale, 'stat.distance')}
+            value={nf.format(distanceKm)}
+            unit={t(locale, 'units.km')}
+            size="sm"
+            icon="route"
+            orientation="inline"
+          />
+        )}
+        {showAscent && (
+          <StatPair
+            label={t(locale, 'stat.ascent')}
+            value={`+${nf.format(ascentM)}`}
+            unit={t(locale, 'units.m')}
+            size="sm"
+            orientation="inline"
+          />
+        )}
+      </dl>
+    )}
+
+    <div class="text-ink-muted measure mt-3 text-sm leading-relaxed">
+      <slot />
+    </div>
+
+    {overnight && (
+      <p class="text-ink-faint mt-3 flex items-baseline gap-2 text-sm">
+        <span class="caps">{t(locale, 'itinerary.overnight')}</span>
+        <span class="text-ink">{overnight}</span>
+      </p>
+    )}
+  </div>
+</li>

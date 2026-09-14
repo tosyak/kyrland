@@ -3,12 +3,20 @@ import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../../components/PageHeader.astro';
 import Picture from '../../../../components/Picture.astro';
-import { locales, t } from '../../../../i18n';
+import Price from '../../../../components/Price.astro';
+import Button from '../../../../components/Button.astro';
+import StatPair from '../../../../components/StatPair.astro';
+import DifficultyMeter from '../../../../components/DifficultyMeter.astro';
+import SeasonBar from '../../../../components/SeasonBar.astro';
+import ElevationProfile from '../../../../components/ElevationProfile.astro';
+import ItineraryDay from '../../../../components/ItineraryDay.astro';
+import GuideBadge from '../../../../components/GuideBadge.astro';
+import ShyrdakRule from '../../../../components/ShyrdakRule.astro';
+import { locales, t, localeTags } from '../../../../i18n';
 import { langParam, localizePath } from '../../../../i18n/routing';
-import { destinations, tourCategories, tours } from '../../../../data/catalog';
-import hero from '../../../../assets/hero.jpg';
+import { destinations, guides, tourCategories, tours } from '../../../../data/catalog';
+import { tourImages, guidePortraits } from '../../../../data/images';
 
-/** Every tour, in every locale. */
 export function getStaticPaths() {
   return locales.flatMap((locale) =>
     tours.map((tour) => ({
@@ -26,81 +34,151 @@ export function getStaticPaths() {
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale, tour, category, destination } = Astro.props;
+const nf = new Intl.NumberFormat(localeTags[locale]);
 
-const facts = [
-  { label: t(locale, 'tours.duration'), value: `${tour.days} ${t(locale, 'tours.days')}` },
-  { label: t(locale, 'tours.groupSize'), value: '6–12' },
-  {
-    label: t(locale, 'tours.from'),
-    value: `€${tour.priceFrom} ${t(locale, 'tours.perPerson')}`,
-  },
-];
+const totalKm = tour.itinerary.reduce((sum, day) => sum + day.km, 0);
+const totalAscent = tour.itinerary.reduce(
+  (sum, day) => sum + Math.max(0, day.endM - day.startM),
+  0,
+);
+const lead = guides[0];
 ---
 
 <BaseLayout
   locale={locale}
   title={tour.title[locale]}
   description={tour.summary[locale]}
-  ogImage={hero}
+  ogImage={tourImages[tour.slug]}
 >
-  <PageHeader heading={tour.title[locale]} lead={tour.summary[locale]}>
-    {category && (
-      <p class="mt-4">
-        <a
-          href={localizePath(`/tours/${category.slug}/`, locale)}
-          class="text-clay-700 text-sm hover:underline"
-        >
-          {t(locale, 'action.backTo')} {category.name[locale].toLocaleLowerCase(locale)}
-        </a>
-      </p>
-    )}
-  </PageHeader>
-
-  <Picture
-    src={hero}
-    alt={tour.title[locale]}
-    widths={[640, 960, 1280]}
-    sizes="(min-width: 72rem) 72rem, 100vw"
-    pictureClass="block"
-    class="rounded-card w-full object-cover"
+  <PageHeader
+    locale={locale}
+    eyebrow={category?.name[locale]}
+    heading={tour.title[locale]}
+    lead={tour.summary[locale]}
+    breadcrumb={[
+      { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
+      { label: t(locale, 'nav.tours'), href: localizePath('/tours/', locale) },
+      ...(category
+        ? [
+            {
+              label: category.name[locale],
+              href: localizePath(`/tours/${category.slug}/`, locale),
+            },
+          ]
+        : []),
+      { label: tour.title[locale] },
+    ]}
   />
 
-  <dl class="border-ink-200 mt-8 grid gap-6 border-t pt-6 sm:grid-cols-3">
-    {facts.map((fact) => (
-      <div>
-        <dt class="text-ink-400 text-xs tracking-wide uppercase">{fact.label}</dt>
-        <dd class="text-ink-900 mt-1 text-sm font-medium">{fact.value}</dd>
+  <div class="grid gap-8 lg:grid-cols-[1.6fr_1fr] lg:items-start">
+    <div class="min-w-0">
+      <Picture
+        src={tourImages[tour.slug]!}
+        alt={tour.title[locale]}
+        widths={[560, 860, 1160]}
+        sizes="(min-width: 64rem) 44rem, 92vw"
+        class="horn border-rule w-full border object-cover"
+        pictureClass="block"
+      />
+
+      <ElevationProfile days={tour.itinerary} locale={locale} class="mt-8" />
+
+      <ShyrdakRule variant="horn" class="my-12" />
+
+      <section>
+        <h2 class="text-2xl mb-6">{t(locale, 'itinerary.label')}</h2>
+        <ol role="list" class="m-0 list-none p-0">
+          {tour.itinerary.map((day, index) => (
+            <ItineraryDay
+              locale={locale}
+              day={day.day}
+              title={day.label}
+              altitudeM={day.endM}
+              distanceKm={day.km}
+              ascentM={Math.max(0, day.endM - day.startM)}
+              last={index === tour.itinerary.length - 1}
+            />
+          ))}
+        </ol>
+      </section>
+    </div>
+
+    {/* Booking rail */}
+    <aside class="border-rule bg-surface horn border p-6 lg:sticky lg:top-32">
+      <Price amount={tour.priceFrom} locale={locale} size="lg" perPerson />
+
+      <dl class="border-rule mt-6 grid grid-cols-2 gap-6 border-t pt-6">
+        <StatPair
+          label={t(locale, 'stat.duration')}
+          value={nf.format(tour.days)}
+          unit={t(locale, 'units.days')}
+          icon="clock"
+        />
+        <StatPair
+          label={t(locale, 'stat.maxAltitude')}
+          value={nf.format(tour.maxAltitudeM)}
+          unit={t(locale, 'units.m')}
+          icon="peak"
+          tone="accent"
+        />
+        <StatPair
+          label={t(locale, 'stat.distance')}
+          value={nf.format(Math.round(totalKm))}
+          unit={t(locale, 'units.km')}
+          icon="route"
+        />
+        <StatPair
+          label={t(locale, 'stat.ascent')}
+          value={`+${nf.format(totalAscent)}`}
+          unit={t(locale, 'units.m')}
+        />
+      </dl>
+
+      <div class="border-rule mt-6 border-t pt-6">
+        <p class="caps text-ink-faint mb-2">{t(locale, 'difficulty.label')}</p>
+        <DifficultyMeter level={tour.difficulty} locale={locale} />
       </div>
-    ))}
-  </dl>
 
-  <section class="mt-10">
-    <h2 class="font-serif text-ink-900 text-xl font-semibold">
-      {t(locale, 'tours.itinerary')}
-    </h2>
-    <p class="text-ink-600 mt-2 max-w-2xl">{tour.summary[locale]}</p>
-  </section>
+      <SeasonBar months={tour.months} locale={locale} class="mt-6" />
 
-  {destination && (
-    <section class="mt-10">
-      <h2 class="font-serif text-ink-900 text-xl font-semibold">
-        {t(locale, 'destinations.heading')}
-      </h2>
-      <p class="mt-2">
-        <a
-          href={localizePath(`/destinations/${destination.slug}/`, locale)}
-          class="text-clay-700 hover:underline"
-        >
-          {destination.name[locale]}
-        </a>
-      </p>
-    </section>
-  )}
+      <Button
+        variant="primary"
+        href={localizePath('/contact/', locale)}
+        iconEnd="arrow-right"
+        block
+        class="mt-6"
+      >
+        {t(locale, 'action.enquire')}
+      </Button>
 
-  <a
-    href={localizePath('/contact/', locale)}
-    class="bg-clay-600 hover:bg-clay-700 mt-10 inline-block rounded px-5 py-2.5 text-sm font-medium text-white transition-colors"
-  >
-    {t(locale, 'action.bookNow')}
-  </a>
+      {destination && (
+        <p class="border-rule mt-6 border-t pt-6 text-sm">
+          <span class="caps text-ink-faint block">{t(locale, 'destinations.heading')}</span>
+          <a
+            href={localizePath(`/destinations/${destination.slug}/`, locale)}
+            class="text-ink hover:text-accent-text underline decoration-from-font underline-offset-2 transition-colors"
+          >
+            {destination.name[locale]}
+          </a>
+          <span class="text-ink-faint mt-1 block font-mono text-xs">
+            {destination.coordinates}
+          </span>
+        </p>
+      )}
+
+      {lead && (
+        <div class="border-rule mt-6 border-t pt-6">
+          <p class="caps text-ink-faint mb-2">{t(locale, 'guide.label')}</p>
+          <GuideBadge
+            locale={locale}
+            name={lead.name}
+            role={lead.role[locale]}
+            since={lead.since}
+            portrait={guidePortraits[lead.slug]}
+            compact
+          />
+        </div>
+      )}
+    </aside>
+  </div>
 </BaseLayout>

@@ -1,0 +1,49 @@
+---
+/**
+ * One entry in the family history, drawn as a survey column: the year set in
+ * mono in a fixed-width gutter, a contour tick on the spine, and the account
+ * beside it.
+ *
+ * The spine is a single continuous rule drawn by the entries themselves, so a
+ * list of these needs no wrapper chrome. `last` closes the line off.
+ */
+export interface Props {
+  year: number;
+  title: string;
+  /** Marks the final entry so the connecting line stops rather than running on. */
+  last?: boolean;
+  class?: string;
+}
+
+const { year, title, last = false, class: className } = Astro.props;
+
+/* Years are not quantities: Intl grouping would render 1997 as "1,997". */
+const yearLabel = String(year);
+---
+
+<li class:list={['grid grid-cols-[3.25rem_1fr] gap-x-4 sm:grid-cols-[4.5rem_1fr]', className]}>
+  <!-- Gutter: year, tick, and the spine running down to the next entry -->
+  <div class="relative flex flex-col items-end">
+    <span class="text-accent-text font-mono text-sm font-semibold tabular-nums">
+      {yearLabel}
+    </span>
+    <span
+      aria-hidden="true"
+      class="border-rule-strong bg-surface absolute top-[1.55rem] right-[-5px] h-2.5 w-2.5 rotate-45 border"
+    ></span>
+    {!last && (
+      <span
+        aria-hidden="true"
+        class="bg-rule absolute top-[2.6rem] right-0 bottom-[-2rem] w-px translate-x-[-0.5px]"
+      />
+    )}
+  </div>
+
+  <div class="border-rule min-w-0 border-l pb-12 pl-6">
+    <h3 class="text-lg">{title}</h3>
+    <div class="text-ink-muted measure mt-2 text-sm leading-relaxed">
+      <slot />
+    </div>
+    <slot name="media" />
+  </div>
+</li>

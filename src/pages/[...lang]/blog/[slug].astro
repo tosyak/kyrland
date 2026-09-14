@@ -1,0 +1,43 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../components/PageHeader.astro';
+import { locales, localeTags, t } from '../../../i18n';
+import { langParam, localizePath } from '../../../i18n/routing';
+import { posts } from '../../../data/catalog';
+
+export function getStaticPaths() {
+  return locales.flatMap((locale) =>
+    posts.map((post) => ({
+      params: { lang: langParam(locale), slug: post.slug },
+      props: { locale, post },
+    })),
+  );
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale, post } = Astro.props;
+
+const dateFormat = new Intl.DateTimeFormat(localeTags[locale], { dateStyle: 'long' });
+---
+
+<BaseLayout locale={locale} title={post.title[locale]} description={post.excerpt[locale]}>
+  <PageHeader heading={post.title[locale]} lead={post.excerpt[locale]}>
+    <p class="text-ink-400 mt-4 text-xs tracking-wide uppercase">
+      {t(locale, 'blog.publishedOn')}
+      <time datetime={post.date}>{dateFormat.format(new Date(post.date))}</time>·{' '}
+      {post.readingMinutes} {t(locale, 'blog.readingTime')}
+    </p>
+    <p class="mt-4">
+      <a href={localizePath('/blog/', locale)} class="text-clay-700 text-sm hover:underline">
+        {t(locale, 'action.backTo')}
+        {t(locale, 'blog.heading').toLocaleLowerCase(locale)}
+      </a>
+    </p>
+  </PageHeader>
+
+  <article class="text-ink-600 max-w-2xl leading-relaxed">
+    <p>{post.excerpt[locale]}</p>
+  </article>
+</BaseLayout>

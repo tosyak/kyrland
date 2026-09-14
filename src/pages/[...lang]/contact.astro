@@ -1,0 +1,147 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import { getDictionary, t } from '../../i18n';
+import { localePaths } from '../../i18n/routing';
+
+export const getStaticPaths = localePaths;
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale } = Astro.props;
+
+/**
+ * Client-side validation messages come from the same dictionary as the rest of
+ * the interface — the script below reads them from a data attribute rather
+ * than hard-coding English.
+ */
+const dictionary = getDictionary(locale);
+const errorMessages = {
+  required: dictionary['error.required'],
+  email: dictionary['error.email'],
+  tooShort: dictionary['error.tooShort'],
+};
+
+const fieldClass =
+  'border-ink-200 focus:border-clay-500 mt-1 w-full rounded border bg-white px-3 py-2 text-sm';
+const labelClass = 'text-ink-900 block text-sm font-medium';
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'contact.title')}
+  description={t(locale, 'contact.description')}
+>
+  <PageHeader heading={t(locale, 'contact.heading')} lead={t(locale, 'contact.lead')} />
+
+  <form
+    id="contact-form"
+    class="max-w-xl space-y-5"
+    method="post"
+    action="#"
+    novalidate
+    data-errors={JSON.stringify(errorMessages)}
+  >
+    <div>
+      <label class={labelClass} for="name">
+        {t(locale, 'form.name')}
+      </label>
+      <input class={fieldClass} id="name" name="name" type="text" required minlength="2" />
+      <p class="mt-1 text-xs text-red-700" data-error-for="name" hidden></p>
+    </div>
+
+    <div>
+      <label class={labelClass} for="email">
+        {t(locale, 'form.email')}
+      </label>
+      <input class={fieldClass} id="email" name="email" type="email" required />
+      <p class="mt-1 text-xs text-red-700" data-error-for="email" hidden></p>
+    </div>
+
+    <div>
+      <label class={labelClass} for="subject">
+        {t(locale, 'form.subject')}
+        <span class="text-ink-400 font-normal">({t(locale, 'form.optional')})</span>
+      </label>
+      <input class={fieldClass} id="subject" name="subject" type="text" />
+    </div>
+
+    <div>
+      <label class={labelClass} for="message">
+        {t(locale, 'form.message')}
+      </label>
+      <textarea
+        class={fieldClass}
+        id="message"
+        name="message"
+        rows="5"
+        required
+        minlength="10"
+      ></textarea>
+      <p class="mt-1 text-xs text-red-700" data-error-for="message" hidden></p>
+    </div>
+
+    <button
+      type="submit"
+      class="bg-clay-600 hover:bg-clay-700 rounded px-5 py-2.5 text-sm font-medium text-white transition-colors"
+      data-label-idle={t(locale, 'form.submit')}
+      data-label-busy={t(locale, 'form.sending')}
+    >
+      {t(locale, 'form.submit')}
+    </button>
+
+    <p class="text-sm text-green-800" data-form-success hidden>
+      {t(locale, 'form.success')}
+    </p>
+  </form>
+</BaseLayout>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('#contact-form');
+  if (form) {
+    const messages = JSON.parse(form.dataset.errors ?? '{}') as Record<string, string>;
+
+    const showError = (
+      field: HTMLInputElement | HTMLTextAreaElement,
+      message: string | null,
+    ) => {
+      const slot = form.querySelector<HTMLElement>(`[data-error-for="${field.name}"]`);
+      if (!slot) return;
+      slot.textContent = message ?? '';
+      slot.hidden = message === null;
+      field.setAttribute('aria-invalid', message === null ? 'false' : 'true');
+    };
+
+    const validate = (field: HTMLInputElement | HTMLTextAreaElement): boolean => {
+      const value = field.value.trim();
+      if (field.required && value === '')
+        return (showError(field, messages.required ?? ''), false);
+      if (field.type === 'email' && value !== '' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+        return (showError(field, messages.email ?? ''), false);
+      }
+      if (field.minLength > 0 && value !== '' && value.length < field.minLength) {
+        return (showError(field, messages.tooShort ?? ''), false);
+      }
+      showError(field, null);
+      return true;
+    };
+
+    const fields = Array.from(
+      form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('input, textarea'),
+    );
+
+    for (const field of fields) {
+      field.addEventListener('blur', () => validate(field));
+    }
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const valid = fields.map(validate).every(Boolean);
+      if (!valid) return;
+
+      const success = form.querySelector<HTMLElement>('[data-form-success]');
+      if (success) success.hidden = false;
+      form.reset();
+    });
+  }
+</script>

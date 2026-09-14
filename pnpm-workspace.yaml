@@ -1,0 +1,5 @@
+# Build scripts Astro's toolchain needs in order to place native binaries.
+# pnpm 12 reads these approvals from here (not from package.json).
+allowBuilds:
+  esbuild: true
+  sharp: true

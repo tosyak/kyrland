@@ -1,0 +1,106 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../../components/PageHeader.astro';
+import Picture from '../../../../components/Picture.astro';
+import { locales, t } from '../../../../i18n';
+import { langParam, localizePath } from '../../../../i18n/routing';
+import { destinations, tourCategories, tours } from '../../../../data/catalog';
+import hero from '../../../../assets/hero.jpg';
+
+/** Every tour, in every locale. */
+export function getStaticPaths() {
+  return locales.flatMap((locale) =>
+    tours.map((tour) => ({
+      params: { lang: langParam(locale), category: tour.category, slug: tour.slug },
+      props: {
+        locale,
+        tour,
+        category: tourCategories.find((entry) => entry.slug === tour.category),
+        destination: destinations.find((entry) => entry.slug === tour.destination),
+      },
+    })),
+  );
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale, tour, category, destination } = Astro.props;
+
+const facts = [
+  { label: t(locale, 'tours.duration'), value: `${tour.days} ${t(locale, 'tours.days')}` },
+  { label: t(locale, 'tours.groupSize'), value: '6–12' },
+  {
+    label: t(locale, 'tours.from'),
+    value: `€${tour.priceFrom} ${t(locale, 'tours.perPerson')}`,
+  },
+];
+---
+
+<BaseLayout
+  locale={locale}
+  title={tour.title[locale]}
+  description={tour.summary[locale]}
+  ogImage={hero}
+>
+  <PageHeader heading={tour.title[locale]} lead={tour.summary[locale]}>
+    {category && (
+      <p class="mt-4">
+        <a
+          href={localizePath(`/tours/${category.slug}/`, locale)}
+          class="text-clay-700 text-sm hover:underline"
+        >
+          {t(locale, 'action.backTo')} {category.name[locale].toLocaleLowerCase(locale)}
+        </a>
+      </p>
+    )}
+  </PageHeader>
+
+  <Picture
+    src={hero}
+    alt={tour.title[locale]}
+    widths={[640, 960, 1280]}
+    sizes="(min-width: 72rem) 72rem, 100vw"
+    pictureClass="block"
+    class="rounded-card w-full object-cover"
+  />
+
+  <dl class="border-ink-200 mt-8 grid gap-6 border-t pt-6 sm:grid-cols-3">
+    {facts.map((fact) => (
+      <div>
+        <dt class="text-ink-400 text-xs tracking-wide uppercase">{fact.label}</dt>
+        <dd class="text-ink-900 mt-1 text-sm font-medium">{fact.value}</dd>
+      </div>
+    ))}
+  </dl>
+
+  <section class="mt-10">
+    <h2 class="font-serif text-ink-900 text-xl font-semibold">
+      {t(locale, 'tours.itinerary')}
+    </h2>
+    <p class="text-ink-600 mt-2 max-w-2xl">{tour.summary[locale]}</p>
+  </section>
+
+  {destination && (
+    <section class="mt-10">
+      <h2 class="font-serif text-ink-900 text-xl font-semibold">
+        {t(locale, 'destinations.heading')}
+      </h2>
+      <p class="mt-2">
+        <a
+          href={localizePath(`/destinations/${destination.slug}/`, locale)}
+          class="text-clay-700 hover:underline"
+        >
+          {destination.name[locale]}
+        </a>
+      </p>
+    </section>
+  )}
+
+  <a
+    href={localizePath('/contact/', locale)}
+    class="bg-clay-600 hover:bg-clay-700 mt-10 inline-block rounded px-5 py-2.5 text-sm font-medium text-white transition-colors"
+  >
+    {t(locale, 'action.bookNow')}
+  </a>
+</BaseLayout>

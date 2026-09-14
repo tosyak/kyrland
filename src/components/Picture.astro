@@ -1,0 +1,74 @@
+---
+import { Picture as AstroPicture } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+/**
+ * Project-wide image wrapper.
+ *
+ * Emits an <picture> with AVIF and WebP sources plus a raster fallback, all
+ * generated at build time by the Sharp service configured in astro.config.mjs.
+ *
+ * Two things it guarantees that a bare <img> does not:
+ *   - explicit width/height on the <img>, derived from the source file's
+ *     intrinsic aspect ratio, so the browser reserves space and the page does
+ *     not shift as images decode;
+ *   - `loading="lazy"` by default. Pass `priority` for anything above the
+ *     fold — that flips it to eager + fetchpriority="high" and preloads.
+ */
+export interface Props {
+  /** Imported local asset (`import hero from '../assets/hero.jpg'`). */
+  src: ImageMetadata;
+  /** Required. Use `alt=""` only for genuinely decorative images. */
+  alt: string;
+  /** Rendered CSS width in px; defaults to the source's intrinsic width. */
+  width?: number;
+  /** Candidate widths for the srcset. */
+  widths?: number[];
+  /** `sizes` attribute; required for a meaningful srcset. */
+  sizes?: string;
+  /** Above the fold: eager-load, high priority, no lazy attribute. */
+  priority?: boolean;
+  /** Raster format browsers fall back to when AVIF and WebP are unsupported. */
+  fallbackFormat?: 'jpg' | 'png' | 'webp';
+  class?: string;
+  pictureClass?: string;
+}
+
+const {
+  src,
+  alt,
+  width,
+  widths,
+  sizes,
+  priority = false,
+  fallbackFormat = 'jpg',
+  class: className,
+  pictureClass,
+} = Astro.props;
+
+// Never upscale past the source file.
+const displayWidth = Math.min(width ?? src.width, src.width);
+const displayHeight = Math.round((displayWidth * src.height) / src.width);
+
+// Only offer candidate widths the source can actually satisfy.
+const candidateWidths = (widths ?? [displayWidth, displayWidth * 2])
+  .map((w) => Math.round(Math.min(w, src.width)))
+  .filter((w, index, all) => all.indexOf(w) === index)
+  .sort((a, b) => a - b);
+---
+
+<AstroPicture
+  src={src}
+  alt={alt}
+  formats={['avif', 'webp']}
+  fallbackFormat={fallbackFormat}
+  widths={candidateWidths}
+  sizes={sizes ?? `${displayWidth}px`}
+  width={displayWidth}
+  height={displayHeight}
+  loading={priority ? 'eager' : 'lazy'}
+  decoding={priority ? 'sync' : 'async'}
+  fetchpriority={priority ? 'high' : 'auto'}
+  class={className}
+  pictureAttributes={{ class: pictureClass }}
+/>

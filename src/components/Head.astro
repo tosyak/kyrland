@@ -1,0 +1,96 @@
+---
+import type { ImageMetadata } from 'astro';
+import { localeTags, openGraphLocales, locales, toLocale, type Locale } from '../i18n';
+import { getAlternates, localizePath, stripLocale } from '../i18n/routing';
+import { t } from '../i18n';
+
+export interface Props {
+  /** Page title, already localised. Rendered as "<title> · <site name>". */
+  title: string;
+  /** Meta description, already localised. */
+  description: string;
+  /**
+   * Override the canonical URL. Defaults to the current route at the current
+   * locale, which is correct for every page in this site.
+   */
+  canonical?: string | URL;
+  /** Social share image. A local import is preferred so Astro fingerprints it. */
+  ogImage?: ImageMetadata | string;
+  /** Emit `noindex, nofollow` — for thin, duplicate or in-progress pages. */
+  noindex?: boolean;
+  /** Locale of the current page. Falls back to Astro's inferred locale. */
+  locale?: Locale;
+}
+
+const {
+  title,
+  description,
+  canonical,
+  ogImage,
+  noindex = false,
+  locale: localeProp,
+} = Astro.props;
+
+const locale = localeProp ?? toLocale(Astro.currentLocale);
+const site = Astro.site ?? new URL(Astro.url.origin);
+
+const route = stripLocale(Astro.url.pathname);
+const canonicalUrl = canonical
+  ? new URL(canonical, site)
+  : new URL(localizePath(route, locale), site);
+
+/**
+ * The full hreflang cluster, derived from the route rather than hand-written
+ * per page: every page automatically advertises all four locales plus
+ * x-default. Astro's i18n `fallbackType: 'redirect'` keeps these honest even
+ * for routes a locale has not been built for.
+ */
+const alternates = getAlternates(Astro.url.pathname, site);
+
+const siteName = t(locale, 'site.name');
+const fullTitle = title === siteName ? title : `${title} · ${siteName}`;
+
+const ogImageUrl = ogImage
+  ? new URL(typeof ogImage === 'string' ? ogImage : ogImage.src, site).href
+  : undefined;
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="generator" content={Astro.generator} />
+
+<title>{fullTitle}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonicalUrl.href} />
+
+{noindex && <meta name="robots" content="noindex, nofollow" />}
+
+{
+  /* hreflang cluster — one entry per locale, plus x-default on the default locale. */
+  alternates.map((alternate) => (
+    <link rel="alternate" hreflang={alternate.hreflang} href={alternate.href} />
+  ))
+}
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content={siteName} />
+<meta property="og:title" content={fullTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonicalUrl.href} />
+<meta property="og:locale" content={openGraphLocales[locale]} />
+{locales
+  .filter((other) => other !== locale)
+  .map((other) => (
+    <meta property="og:locale:alternate" content={openGraphLocales[other]} />
+  ))}
+{ogImageUrl && <meta property="og:image" content={ogImageUrl} />}
+
+<meta name="twitter:card" content={ogImageUrl ? 'summary_large_image' : 'summary'} />
+<meta name="twitter:title" content={fullTitle} />
+<meta name="twitter:description" content={description} />
+{ogImageUrl && <meta name="twitter:image" content={ogImageUrl} />}
+
+<meta http-equiv="content-language" content={localeTags[locale]} />
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="sitemap" href="/sitemap-index.xml" />

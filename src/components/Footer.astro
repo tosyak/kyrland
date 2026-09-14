@@ -1,0 +1,73 @@
+---
+import { t, type Locale, type UIKey } from '../i18n';
+import { localizePath } from '../i18n/routing';
+
+export interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+
+const columns: { heading: UIKey; links: { path: string; key: UIKey }[] }[] = [
+  {
+    heading: 'footer.explore',
+    links: [
+      { path: '/tours/', key: 'nav.tours' },
+      { path: '/destinations/', key: 'nav.destinations' },
+      { path: '/heritage/', key: 'nav.heritage' },
+      { path: '/blog/', key: 'nav.blog' },
+    ],
+  },
+  {
+    heading: 'footer.company',
+    links: [
+      { path: '/about/', key: 'nav.about' },
+      { path: '/guides/', key: 'nav.guides' },
+      { path: '/reviews/', key: 'nav.reviews' },
+    ],
+  },
+  {
+    heading: 'footer.support',
+    links: [
+      { path: '/practical/', key: 'nav.practical' },
+      { path: '/faq/', key: 'nav.faq' },
+      { path: '/contact/', key: 'nav.contact' },
+    ],
+  },
+];
+
+const year = new Date().getFullYear();
+---
+
+<footer class="border-ink-200 text-ink-600 mt-24 border-t">
+  <div class="mx-auto max-w-6xl px-gutter py-12">
+    <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <p class="font-serif text-ink-900 text-base font-semibold">{t(locale, 'site.name')}</p>
+        <p class="mt-2 max-w-xs text-sm">{t(locale, 'site.tagline')}</p>
+      </div>
+
+      {columns.map((column) => (
+        <nav aria-label={t(locale, column.heading)}>
+          <h2 class="text-ink-900 text-xs font-semibold tracking-wide uppercase">
+            {t(locale, column.heading)}
+          </h2>
+          <ul class="mt-3 space-y-2 text-sm">
+            {column.links.map((link) => (
+              <li>
+                <a href={localizePath(link.path, locale)} class="hover:text-ink-900">
+                  {t(locale, link.key)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      ))}
+    </div>
+
+    <p class="border-ink-200 mt-10 border-t pt-6 text-xs">
+      © {year} {t(locale, 'site.name')}. {t(locale, 'footer.rights')}{' '}
+      {t(locale, 'footer.builtWith')}
+    </p>
+  </div>
+</footer>

@@ -1,0 +1,48 @@
+---
+import type { ImageMetadata } from 'astro';
+import Head from '../components/Head.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import { localeDirections, localeTags, t, toLocale, type Locale } from '../i18n';
+import '../styles/global.css';
+
+export interface Props {
+  title: string;
+  description: string;
+  locale?: Locale;
+  canonical?: string | URL;
+  ogImage?: ImageMetadata | string;
+  noindex?: boolean;
+}
+
+const { title, description, locale: localeProp, canonical, ogImage, noindex } = Astro.props;
+
+const locale = localeProp ?? toLocale(Astro.currentLocale);
+---
+
+<!doctype html>
+<html lang={localeTags[locale]} dir={localeDirections[locale]}>
+  <head>
+    <Head
+      title={title}
+      description={description}
+      canonical={canonical}
+      ogImage={ogImage}
+      noindex={noindex}
+      locale={locale}
+    />
+  </head>
+  <body class="flex min-h-screen flex-col">
+    <a href="#main" class="skip-link bg-ink-900 text-ink-50 px-4 py-2 text-sm">
+      {t(locale, 'nav.skipToContent')}
+    </a>
+
+    <Nav locale={locale} />
+
+    <main id="main" class="mx-auto w-full max-w-6xl flex-1 px-gutter py-12">
+      <slot />
+    </main>
+
+    <Footer locale={locale} />
+  </body>
+</html>

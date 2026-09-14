@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import { defaultLocale, t } from '../i18n';
+import { localizePath } from '../i18n/routing';
+
+/**
+ * Static hosts serve one 404 document for every unmatched path, so this page
+ * cannot know the visitor's locale at build time. It renders in the default
+ * locale and links back to the localised homepages.
+ */
+const locale = defaultLocale;
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'error.404.title')}
+  description={t(locale, 'error.404.lead')}
+  noindex
+>
+  <PageHeader heading={t(locale, 'error.404.heading')} lead={t(locale, 'error.404.lead')}>
+    <p class="mt-4">
+      <a href={localizePath('/', locale)} class="text-clay-700 text-sm hover:underline">
+        {t(locale, 'action.backTo')} {t(locale, 'nav.home').toLocaleLowerCase(locale)}
+      </a>
+    </p>
+  </PageHeader>
+</BaseLayout>

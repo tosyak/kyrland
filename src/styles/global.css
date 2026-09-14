@@ -1,0 +1,74 @@
+@import 'tailwindcss';
+
+/*
+ * Tailwind 4 configuration lives here, not in a JS config file.
+ * Tokens declared in @theme become both CSS variables and utility classes
+ * (e.g. --color-ink-700 -> `text-ink-700`, `bg-ink-700`, `border-ink-700`).
+ */
+@theme {
+  --font-sans: 'Inter var', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Newsreader', ui-serif, Georgia, Cambria, serif;
+
+  --color-ink-50: oklch(0.98 0.004 250);
+  --color-ink-100: oklch(0.95 0.006 250);
+  --color-ink-200: oklch(0.89 0.008 250);
+  --color-ink-400: oklch(0.64 0.014 250);
+  --color-ink-600: oklch(0.47 0.019 250);
+  --color-ink-800: oklch(0.29 0.021 250);
+  --color-ink-900: oklch(0.21 0.021 250);
+
+  --color-clay-100: oklch(0.94 0.03 62);
+  --color-clay-500: oklch(0.63 0.13 52);
+  --color-clay-600: oklch(0.55 0.13 48);
+  --color-clay-700: oklch(0.46 0.11 46);
+
+  --spacing-gutter: 1.25rem;
+  --radius-card: 0.75rem;
+
+  --breakpoint-xs: 26rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-ink-50);
+    color: var(--color-ink-900);
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Visible keyboard focus everywhere, without a ring on mouse clicks. */
+  :focus-visible {
+    outline: 2px solid var(--color-clay-600);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+
+  &:focus {
+    left: 0;
+  }
+}

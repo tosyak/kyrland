@@ -1,0 +1,70 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../components/PageHeader.astro';
+import Card from '../../../components/Card.astro';
+import CardGrid from '../../../components/CardGrid.astro';
+import { locales, t } from '../../../i18n';
+import { langParam, localizePath } from '../../../i18n/routing';
+import { destinations, toursInDestination } from '../../../data/catalog';
+
+export function getStaticPaths() {
+  return locales.flatMap((locale) =>
+    destinations.map((destination) => ({
+      params: { lang: langParam(locale), slug: destination.slug },
+      props: { locale, destination },
+    })),
+  );
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale, destination } = Astro.props;
+const relatedTours = toursInDestination(destination.slug);
+---
+
+<BaseLayout
+  locale={locale}
+  title={destination.name[locale]}
+  description={destination.summary[locale]}
+>
+  <PageHeader heading={destination.name[locale]} lead={destination.summary[locale]}>
+    <p class="mt-4">
+      <a
+        href={localizePath('/destinations/', locale)}
+        class="text-clay-700 text-sm hover:underline"
+      >
+        {t(locale, 'action.backTo')}
+        {t(locale, 'destinations.heading').toLocaleLowerCase(locale)}
+      </a>
+    </p>
+  </PageHeader>
+
+  <p class="text-ink-600 mb-10">
+    <span class="text-ink-400 text-xs tracking-wide uppercase">
+      {t(locale, 'destinations.bestTime')}
+    </span>
+    <br />
+    {destination.bestTime[locale]}
+  </p>
+
+  <section>
+    <h2 class="font-serif text-ink-900 mb-6 text-2xl font-semibold">
+      {t(locale, 'destinations.toursHere')}
+    </h2>
+    {relatedTours.length === 0 ? (
+      <p class="text-ink-600">{t(locale, 'tours.noResults')}</p>
+    ) : (
+      <CardGrid>
+        {relatedTours.map((tour) => (
+          <Card
+            href={localizePath(`/tours/${tour.category}/${tour.slug}/`, locale)}
+            title={tour.title[locale]}
+            summary={tour.summary[locale]}
+            meta={`${tour.days} ${t(locale, 'tours.days')}`}
+          />
+        ))}
+      </CardGrid>
+    )}
+  </section>
+</BaseLayout>

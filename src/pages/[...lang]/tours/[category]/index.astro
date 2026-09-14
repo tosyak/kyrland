@@ -1,0 +1,55 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../../components/PageHeader.astro';
+import Card from '../../../../components/Card.astro';
+import CardGrid from '../../../../components/CardGrid.astro';
+import { locales, t } from '../../../../i18n';
+import { langParam, localizePath } from '../../../../i18n/routing';
+import { tourCategories, toursInCategory } from '../../../../data/catalog';
+
+/** Every category, in every locale. */
+export function getStaticPaths() {
+  return locales.flatMap((locale) =>
+    tourCategories.map((category) => ({
+      params: { lang: langParam(locale), category: category.slug },
+      props: { locale, category },
+    })),
+  );
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale, category } = Astro.props;
+const categoryTours = toursInCategory(category.slug);
+---
+
+<BaseLayout
+  locale={locale}
+  title={category.name[locale]}
+  description={category.summary[locale]}
+>
+  <PageHeader heading={category.name[locale]} lead={category.summary[locale]}>
+    <p class="mt-4">
+      <a href={localizePath('/tours/', locale)} class="text-clay-700 text-sm hover:underline">
+        {t(locale, 'action.backTo')}
+        {t(locale, 'tours.heading').toLocaleLowerCase(locale)}
+      </a>
+    </p>
+  </PageHeader>
+
+  {categoryTours.length === 0 ? (
+    <p class="text-ink-600">{t(locale, 'tours.noResults')}</p>
+  ) : (
+    <CardGrid>
+      {categoryTours.map((tour) => (
+        <Card
+          href={localizePath(`/tours/${tour.category}/${tour.slug}/`, locale)}
+          title={tour.title[locale]}
+          summary={tour.summary[locale]}
+          meta={`${tour.days} ${t(locale, 'tours.days')} · ${t(locale, 'tours.from')} €${tour.priceFrom}`}
+        />
+      ))}
+    </CardGrid>
+  )}
+</BaseLayout>

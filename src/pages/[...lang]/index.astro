@@ -1,0 +1,99 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Card from '../../components/Card.astro';
+import CardGrid from '../../components/CardGrid.astro';
+import Picture from '../../components/Picture.astro';
+import { t } from '../../i18n';
+import { localePaths, localizePath } from '../../i18n/routing';
+import { destinations, posts, tours } from '../../data/catalog';
+import hero from '../../assets/hero.jpg';
+
+export const getStaticPaths = localePaths;
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale } = Astro.props;
+
+const featuredTours = tours.slice(0, 3);
+const featuredDestinations = destinations.slice(0, 3);
+const latestPosts = posts.slice(0, 3);
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'home.title')}
+  description={t(locale, 'home.description')}
+  ogImage={hero}
+>
+  <section class="mb-16">
+    <h1 class="font-serif text-ink-900 max-w-3xl text-4xl font-semibold tracking-tight sm:text-5xl">
+      {t(locale, 'home.heroHeading')}
+    </h1>
+    <p class="text-ink-600 mt-4 max-w-2xl text-lg">{t(locale, 'home.heroLead')}</p>
+
+    <a
+      href={localizePath('/tours/', locale)}
+      class="bg-clay-600 hover:bg-clay-700 mt-6 inline-block rounded px-5 py-2.5 text-sm font-medium text-white transition-colors"
+    >
+      {t(locale, 'action.explore')}
+    </a>
+
+    {/* Above the fold: `priority` makes this eager + fetchpriority="high". */}
+    <Picture
+      src={hero}
+      alt={t(locale, 'site.tagline')}
+      priority
+      widths={[640, 960, 1280, 1600]}
+      sizes="(min-width: 72rem) 72rem, 100vw"
+      pictureClass="mt-10 block"
+      class="rounded-card w-full object-cover"
+    />
+  </section>
+
+  <section class="mb-16">
+    <h2 class="font-serif text-ink-900 mb-6 text-2xl font-semibold">
+      {t(locale, 'home.featuredTours')}
+    </h2>
+    <CardGrid>
+      {featuredTours.map((tour) => (
+        <Card
+          href={localizePath(`/tours/${tour.category}/${tour.slug}/`, locale)}
+          title={tour.title[locale]}
+          summary={tour.summary[locale]}
+          meta={`${tour.days} ${t(locale, 'tours.days')} · ${t(locale, 'tours.from')} €${tour.priceFrom}`}
+        />
+      ))}
+    </CardGrid>
+  </section>
+
+  <section class="mb-16">
+    <h2 class="font-serif text-ink-900 mb-6 text-2xl font-semibold">
+      {t(locale, 'home.popularDestinations')}
+    </h2>
+    <CardGrid>
+      {featuredDestinations.map((destination) => (
+        <Card
+          href={localizePath(`/destinations/${destination.slug}/`, locale)}
+          title={destination.name[locale]}
+          summary={destination.summary[locale]}
+        />
+      ))}
+    </CardGrid>
+  </section>
+
+  <section>
+    <h2 class="font-serif text-ink-900 mb-6 text-2xl font-semibold">
+      {t(locale, 'home.fromTheJournal')}
+    </h2>
+    <CardGrid>
+      {latestPosts.map((post) => (
+        <Card
+          href={localizePath(`/blog/${post.slug}/`, locale)}
+          title={post.title[locale]}
+          summary={post.excerpt[locale]}
+          meta={`${post.readingMinutes} ${t(locale, 'blog.readingTime')}`}
+        />
+      ))}
+    </CardGrid>
+  </section>
+</BaseLayout>

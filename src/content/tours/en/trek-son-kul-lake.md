@@ -141,6 +141,7 @@ departures:
     endDate: 2026-08-22
     priceFrom: 375
     status: limited
+destinations: [song-kul]
 places: [kochkor, song-kul]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/trek-son-kul-lake

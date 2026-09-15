@@ -333,6 +333,81 @@ const fr: UIStrings = {
   'category.relatedDestinations': 'Où vont ces voyages',
   'category.questions': 'Questions sur cette catégorie',
   'category.programmes': 'Programmes',
+
+  // Destinations
+  'dest.gettingThere': 'Y aller',
+  'dest.permit': 'Permis requis',
+  'dest.whatYouDo': 'Que faire',
+  'dest.sleeping': 'Où dormir',
+  'dest.caveat': 'Une réserve honnête',
+  'dest.firstHand': 'Ce que nous savons de première main',
+  'dest.sources': 'Sources',
+  'dest.sourcesNote':
+    'Chaque chiffre de cette page a été vérifié auprès d’au moins deux sources indépendantes.',
+  'dest.ourTours': 'Nos voyages qui y vont',
+  'dest.nearby': 'À proximité',
+  'dest.gallery': 'Galerie',
+  'dest.accessRating': 'Accessibilité',
+  'dest.seasonOpen': 'Accessible',
+  'dest.noTours': 'Aucun de nos voyages ne s’y rend actuellement.',
+  'dest.retrieved': 'consulté',
+  'dest.tourCount': 'voyages',
+  'dest.indexLead':
+    'Tous les lieux où nous allons, en une seule liste. Sans catégories ni distinction.',
+  'dest.filterRegion': 'Région',
+  'region.issyk-kul': 'Issyk-Koul',
+  'region.naryn': 'Naryn',
+  'region.chuy': 'Tchouï',
+  'region.talas': 'Talas',
+  'region.osh': 'Och',
+  'region.jalal-abad': 'Djalal-Abad',
+  'region.batken': 'Batken',
+
+  // Vehicles and activities (destination pages)
+  'vehicle.car': 'Voiture',
+  'vehicle.minibus': 'Minibus',
+  'vehicle.4wd': '4x4 uniquement',
+  'vehicle.on-foot': 'À pied',
+  'vehicle.horseback': 'À cheval',
+  'activity.trekking': 'Trekking',
+  'activity.horse-riding': 'Équitation',
+  'activity.ski-touring': 'Ski de randonnée',
+  'activity.cycling': 'Vélo',
+  'activity.cultural-visit': 'Visite culturelle',
+  'activity.craft-workshop': 'Atelier artisanal',
+  'activity.wildlife-watching': 'Observation de la faune',
+  'activity.photography': 'Photographie',
+  'activity.swimming': 'Baignade',
+  'activity.hot-springs': 'Sources chaudes',
+  'activity.yurt-stay': 'Nuit en yourte',
+  'activity.archive-screening': 'Projection d’archives',
+  'activity.mountaineering': 'Alpinisme',
+  'activity.rock-climbing': 'Escalade',
+  'activity.eagle-hunting': 'Chasse à l’aigle',
+
+  // Destinations index: the country
+  'destIntro.p1':
+    'Le Kirghizstan est un petit pays fait presque entièrement de montagnes. Son altitude moyenne avoisine 2 750 m, environ 94 % du territoire se situe au-dessus de 1 000 m et près d’un tiers au-dessus de 3 000 m. Pas de littoral, une seule grande ville et deux systèmes montagneux : le Tian Shan au nord, à l’est et au centre, et le Pamir-Alaï le long de la frontière sud. Presque tout ce pour quoi on vient découle de cette géométrie : où sont les cols, quand ils ouvrent, et dans quelles vallées la route entre avant que la neige ne les referme.',
+  'destIntro.h2ranges': 'Les chaînes',
+  'destIntro.p2':
+    'Quatre chaînes font l’essentiel du travail. L’**Ala-Too kirghize** dresse un mur au-dessus de la capitale et abrite Ala-Artcha, à une heure de Bichkek. Le **Kungey** et le **Terskey Ala-Too** se font face de part et d’autre de l’Issyk-Koul et portent tout ce qui fait la réputation de Karakol — Ala-Koul, Altyn-Arachan, Jeti-Ögüz, Barskoon. Derrière eux, le **Tian Shan intérieur** s’aplanit en syrts : de hauts bassins froids et sans arbres, entre 3 000 et 4 000 m, où se trouvent Song-Koul, Tchatyr-Koul et Kel-Souou. À l’extrême est, le **Tian Shan central** culmine au Jengish Chokusu (7 439 m) et au Khan Tengri au-dessus du glacier Inyltchek. Au sud, au-delà de la vallée de Ferghana, l’**Alaï** et le **Trans-Alaï** portent le pic Lénine, 7 134 m.',
+  'destIntro.h2lakes': 'Les lacs',
+  'destIntro.p3':
+    'Trois lacs portent l’essentiel du tourisme du pays et ne se ressemblent en rien. L’**Issyk-Koul**, à 1 607 m, est immense, légèrement salé, profond de 668 m et ne gèle jamais ; sa rive nord est balnéaire, sa rive sud montagneuse, et ce sont deux voyages différents. **Song-Koul**, à 3 016 m, est un pâturage d’été avec un lac au milieu, accessible quatre mois et vide pendant huit. **Tchatyr-Koul**, à 3 530 m, se trouve en zone frontalière et ne compte aucun village. Au-delà, le pays est plein de petits lacs d’altitude — Ala-Koul, Kol-Oukok, Sary-Tchelek, Kel-Souou — chacun à une journée ou plus de marche, de cheval ou de piste du bitume le plus proche.',
+  'destIntro.h2seasons': 'Les saisons',
+  'destIntro.p4':
+    'C’est l’altitude qui fixe le calendrier, pas le mois. Les hauts cols gardent la neige jusqu’en juin et se referment dès septembre, ce qui laisse à la haute montagne une saison d’environ dix à douze semaines. Les camps de yourtes ne tiennent que tant que le pâturage est occupé — de fin juin à début septembre le plus souvent —, si bien qu’une réservation début octobre est une réservation pour un plateau vide. En dessous de 2 000 m environ, l’année est bien plus longue : l’Issyk-Koul, Och, Arslanbob et Bichkek sont accessibles tous les mois, et mai et fin septembre sont souvent les meilleures périodes de l’année. L’hiver n’est pas une saison morte mais une autre saison : ski de randonnée à Djyrgalan et Suusamyr, et chasse à l’aigle autour de Bokonbaïevo.',
+  'destIntro.h2regions': 'Comment le pays se divise',
+  'destIntro.p5':
+    'Administrativement, le pays compte sept provinces, mais pour le voyage il se divise en quatre. Le **nord** — Tchouï, Bichkek, Tchon-Kemin, Ala-Artcha, Burana — est la région d’arrivée et la seule dotée de routes réellement bonnes. L’**Issyk-Koul**, c’est le lac et les deux chaînes qui l’encadrent ; il concentre plus d’activités que n’importe quelle autre région. **Naryn et le Tian Shan intérieur** forment le haut pays vide des syrts : Song-Koul, Tach-Rabat, Kel-Souou, Tchatyr-Koul, atteints par des cols non revêtus et, par endroits, derrière un permis de zone frontalière. Le **sud** — Och, Djalal-Abad, Batken, la lisière de la vallée de Ferghana, Arslanbob, Sary-Tchelek et l’Alaï — est plus chaud, plus bas, plus ouzbek de culture et de cuisine, et se rejoint en avion plutôt qu’en voiture.',
+
+  // Tour detail: places visited
+  'tour.destinations': 'Où passe l’itinéraire',
+
+  // Destinations: locale coverage
+  'dest.onlyEnglish':
+    'Les pages de lieux sont d’abord rédigées en anglais. La liste complète se trouve ici :',
+  'dest.onlyEnglishLink': 'Toutes les destinations (English)',
 };
 
 export default fr;

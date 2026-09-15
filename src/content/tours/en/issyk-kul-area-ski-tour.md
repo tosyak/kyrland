@@ -144,6 +144,7 @@ departures:
     endDate: 2026-03-26
     priceFrom: 1035
     status: limited
+destinations: [burana, issyk-kul, karakol]
 places: [bishkek, issyk-kul, karakol]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/issyk-kul-area-ski-tour

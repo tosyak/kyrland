@@ -162,6 +162,7 @@ departures:
     endDate: 2026-03-25
     priceFrom: 790
     status: open
+destinations: [ala-archa]
 places: [bishkek, ala-archa]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/mountaineering-ala-archa-national-park

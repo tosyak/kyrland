@@ -193,6 +193,7 @@ departures:
     endDate: 2026-08-30
     priceFrom: 1135
     status: full
+destinations: [barskoon, burana, issyk-kul, jeti-oguz, karakol, skazka, song-kul, tamga]
 places:
   [issyk-kul, naryn, bishkek, karakol, jeti-oguz, tamga, barskoon, skazka, kochkor, song-kul]
 draft: true

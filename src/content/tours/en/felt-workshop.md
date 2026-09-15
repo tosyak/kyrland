@@ -40,6 +40,7 @@ priceTiers:
   - minPeople: 9
     maxPeople: 12
     pricePerPerson: 15
+destinations: []
 places: []
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/felt-workshop

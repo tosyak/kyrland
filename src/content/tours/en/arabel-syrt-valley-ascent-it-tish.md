@@ -66,6 +66,7 @@ priceTiers:
   - minPeople: 9
     maxPeople: 12
     pricePerPerson: 130
+destinations: [arabel, tamga]
 places: [tamga, arabel]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/arabel-syrt-valley-ascent-it-tish

@@ -150,6 +150,7 @@ departures:
     endDate: 2026-05-01
     priceFrom: 1480
     status: open
+destinations: [arslanbob, suusamyr]
 places: [suusamyr, arslanbob, bishkek]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/ski-tour-suusamyr-and-arslanbob

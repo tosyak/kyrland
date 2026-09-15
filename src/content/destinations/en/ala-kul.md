@@ -3,7 +3,7 @@ slug: ala-kul
 locale: en
 name: Ala-Kul
 region: issyk-kul
-elevationM: 3560
+elevationM: 3532
 coordinates:
   lat: 42.4083
   lng: 78.5389
@@ -13,48 +13,127 @@ seasonOpen: 6
 seasonClose: 9
 bestMonths: [7, 8]
 intro: >-
-  A turquoise lake in a rock basin at 3 560 m, reached over a pass at 3 860 m and frozen for eight months of the year.
+  A turquoise lake in a rock basin above Karakol, reached on foot over a 3 860 m pass and frozen
+  for much of the year.
 longDescription: >-
-  The lake sits in a closed basin below the pass of the same name. It is ice until late June and it can snow on the pass in any month. The colour is glacial flour, not depth.
+  Ala-Kul is the best-known trek in Kyrgyzstan and the one most often underestimated. There is
+  no road: the lake is a full day's walk from the nearest vehicle track in either direction.
 gettingThere:
   - from: Karakol
     hours: 8.0
     roadSurface: dirt-track
     vehicle: on-foot
-nearbyDestinations:
-  - karakol
-  - altyn-arashan
-gallery:
-  - src: ../../../assets/lake.jpg
-    alt: >-
-      A turquoise lake in a rock basin with snow on the far ridge.
-    caption: >-
-      The lake from the moraine above camp, an hour before the pass.
-    location: Ala-Kul
-    elevationM: 3560
-    monthTaken: 7
-    photographer: Baktybek Sarybaev
-    credit: Ala-Too Guides archive
-    licence: CC BY-NC 4.0
-    tourSlug: ala-kul-traverse
-  - src: ../../../assets/archive-pass.jpg
-    alt: >-
-      Walkers in 1990s clothing on a snow slope below a pass.
-    caption: >-
-      The same slope in August 1998, from the VHS transfer.
-    location: Ala-Kul pass
-    elevationM: 3860
-    monthTaken: 8
-    photographer: Unknown client
-    credit: Ala-Too Guides archive
-    licence: All rights reserved
-    tourSlug: ala-kul-traverse
+  - from: Altyn-Arashan
+    hours: 7.0
+    roadSurface: dirt-track
+    vehicle: on-foot
+nearbyDestinations: [karakol, altyn-arashan, jeti-oguz]
+activities: [trekking, photography, mountaineering]
+sleeping: [tent]
+sleepingNote: >-
+  Tents only. There is no hut, no yurt camp and no shelter at the lake.
+caveat: >-
+  The pass above the lake is 3 860 m and the descent from it is loose scree for several hundred
+  metres. It holds snow into July and can take fresh snow in any month. This is the single most
+  common place in the country for walkers to get into trouble, usually by arriving late in the
+  day, tired, on a surface that does not forgive a slip.
+firstHand:
+  - note: >-
+      Published elevations for the lake disagree — 3 532 m and 3 560 m are both widely cited. We
+      use 3 532 m because it is the figure that appears in the mapping sources rather than the
+      trekking blogs, but treat either as approximate.
+    guide: emil
+  - note: >-
+      Our itinerary sleeps at 2 540 m on the first night, which the route does not strictly
+      need. We added that night in 2004 after too many groups reached the lake with headaches.
+      It costs a day and it is the reason our clients enjoy the second one.
+    guide: baktybek
+sources:
+  - label: Visit Kyrgyzstan — Ala-Kul trek
+    url: https://www.visitkyrgyzstan.org/ala-kul-trek/
+    confirms: >-
+      Pass elevation 3 860 m, route from Karakol valley to Altyn-Arashan
+    retrieved: 2026-09-15
+  - label: Journal of Nomads — Ala Kul trek
+    url: https://www.journalofnomads.com/ala-kul-trek/
+    confirms: >-
+      Lake elevation, trek distance and July-August season
+    retrieved: 2026-09-15
+  - label: Against the Compass — Ala Kul trek
+    url: https://againstthecompass.com/en/ala-kul-trek/
+    confirms: >-
+      Independent confirmation of pass height and scree descent
+    retrieved: 2026-09-15
 heroImage: ../../../assets/lake.jpg
 featured: true
-order: 2
+order: 4
 seo:
-  title: Ala-Kul
-  description: A turquoise lake in a rock basin at 3 560 m, reached over a pass at 3 860 m and frozen for eight months of the year.
+  title: Ala-Kul — the lake above Karakol
+  description: >-
+    Ala-Kul lies at about 3 532 m above Karakol, reached over a 3 860 m pass on a two to three
+    day trek. Season, route, and the honest difficulty.
+  keywords:
+    - Ala-Kul
+    - Ala Kul trek
+    - Ala-Kul lake Kyrgyzstan
+    - Karakol trek
 ---
 
-The lake sits in a closed basin below the pass of the same name. It is ice until late June and it can snow on the pass in any month. The colour is glacial flour, not depth.
+Ala-Kul is a glacial lake in a closed rock basin in the Terskey Ala-Too, about 20 km south
+of Karakol as the crow flies and a good deal further on foot. Published figures for its
+surface put it at 3 532 m or 3 560 m depending on the source; the difference is within the
+error of the surveys and either should be read as approximate. What is not in dispute is the
+pass above it, which is 3 860 m and is the highest point of the classic route.
+
+The lake is meltwater held behind a moraine, and its colour — a hard opaque turquoise —
+comes from suspended glacial flour rather than depth. Cliffs drop straight into it on the
+southern side. It is frozen from roughly October to June and often carries ice at the
+margins into early July.
+
+**The route.** The standard crossing runs from the Karakol valley up past the Sirota camp,
+over the pass, and down to the hot springs at Altyn-Arashan — around 50 to 55 km in total,
+done in three days by most groups and two by fast ones. It can be walked in either
+direction. West to east, from Karakol, gives a gentler approach and a steeper descent; the
+reverse is harder going up and easier coming down. We run it westbound because the descent
+to Altyn-Arashan ends at hot water, which is the correct order.
+
+There is no road to the lake and no shelter at it. Everyone camps — usually on the moraine
+above the northern shore, which is the only flat ground with any wind protection. In July
+and August there will be other tents there; in a good week perhaps a dozen, which for the
+most famous trek in the country is not many.
+
+**The difficulty, stated honestly.** This is a demanding walk rather than a technical one.
+There is no rope, no glacier and no scrambling. What makes it hard is the combination of
+altitude gained quickly, a long second day, and the descent from the pass, which drops
+several hundred metres over loose scree and is genuinely unpleasant in the wet. Nearly every
+incident on this route involves a group arriving at the pass late in the afternoon, tired,
+and hurrying down it. Starting early is not advice here so much as the whole safety plan.
+
+Altitude is the other factor people underestimate. Karakol sits at 1 770 m and the pass is 3
+860 m. A route that goes from one to the other in two days will give a substantial
+proportion of any group a headache, nausea or a sleepless night. This is why our own
+itinerary spends the first night at 2 540 m rather than pushing higher — a day that looks
+wasted on paper and is not.
+
+**Season.** Realistically the first week of July to mid-September. The pass holds snow into
+late June and in a heavy winter well beyond it; fresh snow can fall on it in any month, and
+a centimetre of new snow on the scree changes the descent from awkward to serious. September
+is often the clearest month and the coldest at night.
+
+**What else is up there.** A non-technical summit above the lake gives a view down onto the
+whole basin and is within reach of anyone comfortable on steep ground. Beyond that, the
+valley system continues south into much more serious country, and the peaks around Karakol
+run above 5 000 m.
+
+**Where you sleep.** There is nothing at the lake but tents, and in season there are a great
+many of them — the flat ground at the eastern end fills by late afternoon in August. Two yurt
+camps operate on the approach from the Karakol side and one below the pass on the Altyn-Arashan
+side, and all three are seasonal. At 3 532 m the water in a bottle left outside freezes most
+nights of the summer, which is the simplest way to describe what sleeping there is like.
+
+**Getting there and away.** The standard direction is Karakol to Altyn-Arashan, which puts the
+hard climb on the first day and finishes at the hot springs. Reversed, it means a very long
+ascent from Altyn-Arashan and a knee-destroying descent into Karakol, and it is the version
+people regret. The Karakol valley trailhead is a forty-minute drive from town on a road that
+needs clearance in the last few kilometres; from Altyn-Arashan the exit is by 4WD down to Ak-Suu
+or another half-day on foot.

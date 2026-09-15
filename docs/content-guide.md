@@ -341,6 +341,27 @@ gettingThere: # at least one route in
     vehicle: on-foot # car minibus 4wd on-foot horseback
 
 nearbyDestinations: [karakol, altyn-arashan] # must exist; cannot list itself
+
+caveat: >- # REQUIRED — one honest drawback
+  ...
+
+sources: # REQUIRED — at least two, independent of each other and of us
+  - label: Wikipedia — Ala-Kul
+    url: https://en.wikipedia.org/wiki/Ala-Kul
+    confirms: >- # what this source was used for
+      Lake elevation and the pass height
+    retrieved: 2026-09-15
+
+firstHand: # what we know because we have guided here
+  - note: >-
+      ...
+    guide: baktybek # optional, but attribute it if you can
+
+activities: [trekking, horse-riding] # from the shared activity list
+sleeping: [yurt, tent] # hotel guesthouse yurt tent mountain-hut
+sleepingNote: >- # free text, including when "nothing" is the answer
+  ...
+
 gallery: [...]
 heroImage: ../../../assets/lake.jpg
 featured: true
@@ -350,6 +371,41 @@ seo: { ... }
 
 Setting `requiresPermit: true` without a `permitNote` fails the build — a permit
 requirement with no explanation of how to get one is worse than not mentioning it.
+
+### The three fields that make a destination page worth having
+
+**`sources` (at least two, or the build fails).** Every number on the page —
+elevation, distance, driving hours, permit cost, season window — must be
+cross-checked against two independent sources, and those sources go in the
+frontmatter so any figure can be re-verified later. Our own site does not count.
+Facts are free to use; **sentences and photographs are not** — never copy text or
+images from another site. Where a number cannot be confirmed, leave it out and log
+it in `docs/content-todo.md` rather than guessing.
+
+**`caveat` (required).** One honest drawback: the road, the altitude, the cold, the
+August crowds, the lake that runs low. Every place has one, and a page without it is
+an advert. It renders in its own block, not buried in the prose.
+
+**`firstHand`.** Things we know because we have been guiding there, attributed by
+name to the guide who knows them. This is the part no desk-written page can copy and
+it is the reason the section exists. Do not write one unless it is true.
+
+### Length
+
+600–900 words of body per page, covering, in order: what it is and why it matters
+with elevation and geography as actual numbers; best months and exactly when the
+road or pass opens and closes; how you get there; any permit and its lead time; what
+you do there and where you sleep. The tours that visit, the neighbouring places, the
+sources and the gallery are rendered from the frontmatter — do not repeat them in
+prose.
+
+### The cross-link is bidirectional and derived
+
+A destination page lists every tour whose `destinations` array contains its slug, and
+each tour page lists those same places back. Both directions come from the one field,
+so adding a slug to a tour's `destinations` updates both pages. The build fails if a
+slug has no destination entry **in that tour's locale**, which is why destination
+pages must exist before tours can reference them.
 
 ---
 

@@ -3,10 +3,19 @@ import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../components/PageHeader.astro';
 import DestinationCard from '../../../components/DestinationCard.astro';
-import { t } from '../../../i18n';
+import DestinationIndex from '../../../components/DestinationIndex.astro';
+import ShyrdakRule from '../../../components/ShyrdakRule.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import { t, localeTags, type UIKey } from '../../../i18n';
 import { localePaths, localizePath } from '../../../i18n/routing';
 import { getDestinations, getToursByDestination } from '../../../lib/content';
+import { destinationItemList } from '../../../lib/schema-org';
 
+/**
+ * One flat index. Every destination is a card; the region and month controls
+ * are a view over that list, not a taxonomy — there are no sub-category pages
+ * behind them and the unfiltered list is what renders without JavaScript.
+ */
 export function getStaticPaths() {
   return localePaths();
 }
@@ -14,12 +23,44 @@ export function getStaticPaths() {
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
+const tag = localeTags[locale];
 const destinations = await getDestinations(locale);
 const counts = await Promise.all(
   destinations.map(
     async (entry) => (await getToursByDestination(entry.data.slug, locale)).length,
   ),
 );
+
+const monthFormat = new Intl.DateTimeFormat(tag, { month: 'short' });
+const monthName = (m: number) => monthFormat.format(new Date(Date.UTC(2024, m - 1, 1)));
+const bestTime = (months: number[]) =>
+  months.length === 0
+    ? '—'
+    : `${monthName(months[0]!)} – ${monthName(months[months.length - 1]!)}`;
+
+/* The geographic introduction, in reading order. Prose lives in the locale
+   files alongside the other page copy, so all four languages stay in sync and
+   the build fails if one of them is missing a paragraph. */
+const intro: { key: UIKey; heading?: true }[] = [
+  { key: 'destIntro.p1' },
+  { key: 'destIntro.h2ranges', heading: true },
+  { key: 'destIntro.p2' },
+  { key: 'destIntro.h2lakes', heading: true },
+  { key: 'destIntro.p3' },
+  { key: 'destIntro.h2seasons', heading: true },
+  { key: 'destIntro.p4' },
+  { key: 'destIntro.h2regions', heading: true },
+  { key: 'destIntro.p5' },
+];
+
+/* The only markup allowed in that copy is **bold** around a place name. */
+const emphasise = (text: string) =>
+  text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/\*\*(.+?)\*\*/g, '<strong class="text-ink font-medium">$1</strong>');
+
+const site = Astro.site ?? new URL(Astro.url.origin);
 ---
 
 <BaseLayout
@@ -27,6 +68,15 @@ const counts = await Promise.all(
   title={t(locale, 'destinations.title')}
   description={t(locale, 'destinations.description')}
 >
+  <JsonLd
+    data={[
+      destinationItemList(destinations, {
+        site,
+        href: (slug) => localizePath(`/destinations/${slug}/`, locale),
+      }),
+    ]}
+  />
+
   <PageHeader
     locale={locale}
     heading={t(locale, 'destinations.heading')}
@@ -37,20 +87,61 @@ const counts = await Promise.all(
     ]}
   />
 
-  <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-    {destinations.map((destination, index) => (
-      <li class="contents">
-        <DestinationCard
-          locale={locale}
-          href={localizePath(`/destinations/${destination.data.slug}/`, locale)}
-          name={destination.data.name}
-          summary={destination.data.intro}
-          tourCount={counts[index] ?? 0}
-          bestTime={destination.data.bestMonths.join(', ')}
-          coordinates={`${destination.data.coordinates.lat}° N ${destination.data.coordinates.lng}° E`}
-          image={destination.data.heroImage}
+  {/* The geographic introduction: what the country is, before any list of places. */}
+  <section aria-labelledby="the-country" class="measure-wide">
+    <h2 id="the-country" class="sr-only">
+      {t(locale, 'dest.indexLead')}
+    </h2>
+    {intro.map((block) =>
+      block.heading ? (
+        <h3 class="text-ink mt-8 mb-3 text-xl">{t(locale, block.key)}</h3>
+      ) : (
+        <p
+          class="text-ink-muted mb-4 leading-relaxed"
+          set:html={emphasise(t(locale, block.key))}
         />
-      </li>
-    ))}
-  </ul>
+      ),
+    )}
+  </section>
+
+  <ShyrdakRule variant="contour" class="my-10" />
+
+  {
+    /* Place pages are written in English first. Rather than show a filter with
+       nothing to filter, say so and point at the list that does exist. */
+    destinations.length === 0 && (
+      <p class="border-rule bg-sunk text-ink-muted measure border p-6 text-sm">
+        {t(locale, 'dest.onlyEnglish')}{' '}
+        <a href="/destinations/" hreflang="en" lang="en" class="text-ink">
+          {t(locale, 'dest.onlyEnglishLink')}
+        </a>
+      </p>
+    )
+  }
+
+  {destinations.length > 0 && (
+    <DestinationIndex locale={locale} destinations={destinations}>
+      {destinations.map((destination, index) => (
+        <li
+          class="contents"
+          data-place
+          data-region={destination.data.region}
+          data-months={destination.data.bestMonths.join(',')}
+          data-name={destination.data.name}
+        >
+          <DestinationCard
+            locale={locale}
+            href={localizePath(`/destinations/${destination.data.slug}/`, locale)}
+            name={destination.data.name}
+            summary={destination.data.intro}
+            tourCount={counts[index] ?? 0}
+            bestTime={bestTime(destination.data.bestMonths)}
+            elevationM={destination.data.elevationM}
+            region={t(locale, `region.${destination.data.region}` as UIKey)}
+            image={destination.data.heroImage}
+          />
+        </li>
+      ))}
+    </DestinationIndex>
+  )}
 </BaseLayout>

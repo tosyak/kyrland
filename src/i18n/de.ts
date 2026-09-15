@@ -330,6 +330,81 @@ const de: UIStrings = {
   'category.relatedDestinations': 'Wohin diese Reisen führen',
   'category.questions': 'Fragen zu dieser Kategorie',
   'category.programmes': 'Programme',
+
+  // Destinations
+  'dest.gettingThere': 'Anreise',
+  'dest.permit': 'Genehmigung nötig',
+  'dest.whatYouDo': 'Was man dort macht',
+  'dest.sleeping': 'Übernachtung',
+  'dest.caveat': 'Ein ehrlicher Vorbehalt',
+  'dest.firstHand': 'Was wir aus erster Hand wissen',
+  'dest.sources': 'Quellen',
+  'dest.sourcesNote':
+    'Jede Zahl auf dieser Seite wurde gegen mindestens zwei unabhängige Quellen geprüft.',
+  'dest.ourTours': 'Unsere Reisen dorthin',
+  'dest.nearby': 'In der Nähe',
+  'dest.gallery': 'Galerie',
+  'dest.accessRating': 'Erreichbarkeit',
+  'dest.seasonOpen': 'Erreichbar',
+  'dest.noTours': 'Derzeit führt keine unserer Reisen hierher.',
+  'dest.retrieved': 'abgerufen',
+  'dest.tourCount': 'Reisen',
+  'dest.indexLead':
+    'Alle Orte, zu denen wir reisen, in einer Liste. Keine Kategorien, keine Aufteilung.',
+  'dest.filterRegion': 'Region',
+  'region.issyk-kul': 'Yssykköl',
+  'region.naryn': 'Naryn',
+  'region.chuy': 'Tschui',
+  'region.talas': 'Talas',
+  'region.osh': 'Osch',
+  'region.jalal-abad': 'Dschalal-Abad',
+  'region.batken': 'Batken',
+
+  // Vehicles and activities (destination pages)
+  'vehicle.car': 'Pkw',
+  'vehicle.minibus': 'Kleinbus',
+  'vehicle.4wd': 'Nur Allrad',
+  'vehicle.on-foot': 'Zu Fuß',
+  'vehicle.horseback': 'Zu Pferd',
+  'activity.trekking': 'Trekking',
+  'activity.horse-riding': 'Reiten',
+  'activity.ski-touring': 'Skitouren',
+  'activity.cycling': 'Radfahren',
+  'activity.cultural-visit': 'Kulturbesuch',
+  'activity.craft-workshop': 'Handwerks-Workshop',
+  'activity.wildlife-watching': 'Tierbeobachtung',
+  'activity.photography': 'Fotografie',
+  'activity.swimming': 'Schwimmen',
+  'activity.hot-springs': 'Heiße Quellen',
+  'activity.yurt-stay': 'Jurten-Übernachtung',
+  'activity.archive-screening': 'Archiv-Vorführung',
+  'activity.mountaineering': 'Bergsteigen',
+  'activity.rock-climbing': 'Klettern',
+  'activity.eagle-hunting': 'Adlerjagd',
+
+  // Destinations index: the country
+  'destIntro.p1':
+    'Kirgistan ist ein kleines Land, das fast vollständig aus Bergen besteht. Die mittlere Höhe liegt bei etwa 2 750 m, rund 94 Prozent der Fläche über 1 000 m und knapp ein Drittel über 3 000 m. Es gibt keine Küste, eine große Stadt und zwei Gebirgssysteme: den Tienschan im Norden, Osten und in der Mitte und den Pamir-Alai entlang der Südgrenze. Fast alles, wofür man herkommt, folgt aus dieser Geometrie: wo die Pässe liegen, wann sie öffnen und in welche Täler die Straße kommt, bevor der Schnee sie wieder schließt.',
+  'destIntro.h2ranges': 'Die Gebirgszüge',
+  'destIntro.p2':
+    'Vier Gebirgszüge leisten die Hauptarbeit. Das **Kirgisische Ala-Too** bildet die Wand über der Hauptstadt und trägt Ala-Artscha, eine Stunde von Bischkek. **Kungey** und **Terskey Ala-Too** stehen sich über dem Issyk-Kul gegenüber und tragen alles, wofür Karakol bekannt ist — Ala-Kul, Altyn-Araschan, Jeti-Ögüz, Barskoon. Dahinter flacht der **Innere Tienschan** zu den Syrten ab: hohe, kalte, baumlose Becken auf 3 000 bis 4 000 m, in denen Song-Kul, Tschatyr-Kul und Kel-Suu liegen. Im äußersten Osten steigt der **Zentrale Tienschan** zum Jengisch Tschokusu (7 439 m) und zum Khan Tengri über dem Inyltschek-Gletscher. Im Süden, jenseits des Fergana-Tals, tragen **Alai** und **Transalai** den Pik Lenin mit 7 134 m.',
+  'destIntro.h2lakes': 'Die Seen',
+  'destIntro.p3':
+    'Drei Seen tragen den größten Teil des Tourismus, und sie ähneln einander in nichts. **Issyk-Kul** auf 1 607 m ist riesig, leicht salzig, 668 m tief und gefriert nie; er hat ein Kurufer im Norden und ein Bergufer im Süden, und das sind zwei verschiedene Reisen. **Song-Kul** auf 3 016 m ist eine Sommerweide mit einem See in der Mitte, vier Monate erreichbar und acht Monate leer. **Tschatyr-Kul** auf 3 530 m liegt in der Grenzzone und hat keinerlei Siedlung. Daneben ist das Land voller kleiner Hochgebirgsseen — Ala-Kul, Kol-Ukok, Sary-Tschelek, Kel-Suu —, und jeder liegt einen Tag oder mehr zu Fuß, zu Pferd oder auf grober Piste vom nächsten Asphalt entfernt.',
+  'destIntro.h2seasons': 'Die Jahreszeiten',
+  'destIntro.p4':
+    'Den Kalender bestimmt die Höhe, nicht der Monat. Hohe Pässe halten Schnee bis in den Juni und schließen ab September wieder, was dem Hochland eine Saison von etwa zehn bis zwölf Wochen lässt. Jurtenlager stehen nur, solange die Weide belegt ist — vielerorts von Ende Juni bis Anfang September —, eine Buchung für Anfang Oktober ist also eine Buchung für ein leeres Plateau. Unterhalb von etwa 2 000 m ist das Jahr viel länger: Issyk-Kul, Osch, Arslanbob und Bischkek sind in jedem Monat erreichbar, und Mai und später September sind oft die beste Reisezeit überhaupt. Der Winter ist keine tote, sondern eine andere Saison, mit Skitouren in Dschyrgalan und Suusamyr und der Adlerjagd um Bokonbajewo.',
+  'destIntro.h2regions': 'Wie das Land sich gliedert',
+  'destIntro.p5':
+    'Verwaltungsmäßig gibt es sieben Gebiete, für die Reise teilt sich das Land jedoch in vier. Der **Norden** — Tschüi, Bischkek, Tschon-Kemin, Ala-Artscha, Burana — ist die Ankunftsregion und der einzige Teil mit wirklich guten Straßen. **Issyk-Kul** ist der See und die beiden Ketten um ihn herum und trägt mehr von dem, was Besucher tun, als jede andere Region. **Naryn und der Innere Tienschan** sind das hohe, leere Syrtland: Song-Kul, Tasch-Rabat, Kel-Suu, Tschatyr-Kul, erreichbar über unbefestigte Pässe und stellenweise nur mit Grenzgenehmigung. Der **Süden** — Osch, Dschalalabat, Batken, der Rand des Fergana-Tals, Arslanbob, Sary-Tschelek und das Alaital — ist heißer, tiefer, in Küche und Kultur usbekischer geprägt und eher ein Flug als eine Fahrt von der Hauptstadt.',
+
+  // Tour detail: places visited
+  'tour.destinations': 'Wohin es geht',
+
+  // Destinations: locale coverage
+  'dest.onlyEnglish':
+    'Die einzelnen Ortsseiten entstehen zuerst auf Englisch. Die vollständige Liste finden Sie hier:',
+  'dest.onlyEnglishLink': 'Alle Reiseziele (English)',
 };
 
 export default de;

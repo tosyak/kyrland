@@ -336,6 +336,81 @@ const en = {
   'category.relatedDestinations': 'Where these tours go',
   'category.questions': 'Questions about this category',
   'category.programmes': 'Programmes',
+
+  // Destinations
+  'dest.gettingThere': 'Getting there',
+  'dest.permit': 'Permit required',
+  'dest.whatYouDo': 'What you do there',
+  'dest.sleeping': 'Where you sleep',
+  'dest.caveat': 'One honest caveat',
+  'dest.firstHand': 'What we know first-hand',
+  'dest.sources': 'Sources',
+  'dest.sourcesNote':
+    'Every figure on this page was checked against at least two independent sources. They are listed so you can check them too.',
+  'dest.ourTours': 'Our tours that go there',
+  'dest.nearby': 'Nearby',
+  'dest.gallery': 'Gallery',
+  'dest.accessRating': 'Ease of access',
+  'dest.seasonOpen': 'Reachable',
+  'dest.noTours': 'No tour in our catalogue currently goes here.',
+  'dest.retrieved': 'retrieved',
+  'dest.tourCount': 'tours',
+  'dest.indexLead':
+    'Every place we run tours to, in one list. No categories, no popular-versus-hidden split — just the country, alphabetically.',
+  'dest.filterRegion': 'Region',
+  'region.issyk-kul': 'Issyk-Kul',
+  'region.naryn': 'Naryn',
+  'region.chuy': 'Chuy',
+  'region.talas': 'Talas',
+  'region.osh': 'Osh',
+  'region.jalal-abad': 'Jalal-Abad',
+  'region.batken': 'Batken',
+
+  // Vehicles and activities (destination pages)
+  'vehicle.car': 'Any car',
+  'vehicle.minibus': 'Minibus',
+  'vehicle.4wd': '4WD only',
+  'vehicle.on-foot': 'On foot',
+  'vehicle.horseback': 'On horseback',
+  'activity.trekking': 'Trekking',
+  'activity.horse-riding': 'Horse riding',
+  'activity.ski-touring': 'Ski touring',
+  'activity.cycling': 'Cycling',
+  'activity.cultural-visit': 'Cultural visit',
+  'activity.craft-workshop': 'Craft workshop',
+  'activity.wildlife-watching': 'Wildlife watching',
+  'activity.photography': 'Photography',
+  'activity.swimming': 'Swimming',
+  'activity.hot-springs': 'Hot springs',
+  'activity.yurt-stay': 'Yurt stay',
+  'activity.archive-screening': 'Archive screening',
+  'activity.mountaineering': 'Mountaineering',
+  'activity.rock-climbing': 'Rock climbing',
+  'activity.eagle-hunting': 'Eagle hunting',
+
+  // Destinations index: the country
+  'destIntro.p1':
+    'Kyrgyzstan is a small country made almost entirely of mountains. Its average elevation is about 2 750 m, roughly 94 per cent of it lies above 1 000 m, and something close to a third of it is higher than 3 000 m. There is no coast, one major city, and two mountain systems — the Tien Shan across the north, east and centre, and the Pamir-Alay along the southern border. Almost everything worth travelling for is a consequence of that geometry: where the passes are, when they open, and which valleys the road gets into before the snow closes it again.',
+  'destIntro.h2ranges': 'The ranges',
+  'destIntro.p2':
+    'Four ranges do most of the work. The **Kyrgyz Ala-Too** walls the northern capital and holds Ala-Archa, an hour from Bishkek. The **Kungey** and **Terskey Ala-Too** face each other across Issyk-Kul and carry everything the Karakol area is known for — Ala-Kul, Altyn-Arashan, Jeti-Oguz, Barskoon. Behind them the **Inner Tien Shan** flattens into the syrts: high, cold, treeless basins at 3 000 to 4 000 m where Song-Kul, Chatyr-Kul and Kel-Suu sit. In the far east the **Central Tien Shan** rises to Jengish Chokusu at 7 439 m and Khan Tengri above the Inylchek glacier. And in the south, across the Fergana valley, the **Alay** and **Trans-Alay** carry Lenin Peak at 7 134 m.',
+  'destIntro.h2lakes': 'The lakes',
+  'destIntro.p3':
+    "Three lakes carry most of the country's tourism and they are nothing like one another. **Issyk-Kul** at 1 607 m is enormous, slightly saline, 668 m deep and never freezes; it has a resort north shore and a mountain south shore, and the two are different holidays. **Song-Kul** at 3 016 m is a summer pasture with a lake in the middle of it, reachable for four months and empty for eight. **Chatyr-Kul** at 3 530 m sits in the border zone with no settlement on it at all. Beyond those, the country is full of small alpine lakes — Ala-Kul, Kol-Ukok, Sary-Chelek, Kel-Suu — each of which is a day or more of walking, riding or rough driving from the nearest asphalt.",
+  'destIntro.h2seasons': 'The seasons',
+  'destIntro.p4':
+    'Altitude decides the calendar, not the month. High passes hold snow into June and start closing again in September, which gives most of the high country a season of roughly ten to twelve weeks. Yurt camps stand only while the pasture is occupied — late June to early September in most places — so a booking in early October is a booking for an empty plateau. Below about 2 000 m the year is much longer: Issyk-Kul, Osh, Arslanbob and Bishkek are reachable in every month, and the shoulder seasons of May and late September are often the best travelling of the year. Winter is not a dead season but a different one, with ski touring at Jyrgalan and Suusamyr and the eagle-hunting season around Bokonbayevo.',
+  'destIntro.h2regions': 'How the country divides',
+  'destIntro.p5':
+    'Administratively there are seven oblasts, but for travel the country divides into four. The **north** — Chuy, Bishkek, Chon-Kemin, Ala-Archa, Burana — is the arrival region and the only part with genuinely good roads. **Issyk-Kul** is the lake and the two ranges around it, and holds more of what visitors do than anywhere else. **Naryn and the inner Tien Shan** is the high, empty, syrt country: Song-Kul, Tash-Rabat, Kel-Suu, Chatyr-Kul, reached over unsurfaced passes and in some places behind a border permit. And the **south** — Osh, Jalal-Abad, Batken, the Fergana valley edge, Arslanbob, Sary-Chelek and the Alay — is hotter, lower, more Uzbek in culture and food, and a flight rather than a drive from the capital.',
+
+  // Tour detail: places visited
+  'tour.destinations': 'Where this goes',
+
+  // Destinations: locale coverage
+  'dest.onlyEnglish':
+    'The individual place pages are being written in English first. The full list is here:',
+  'dest.onlyEnglishLink': 'All destinations',
 } as const;
 
 export default en;

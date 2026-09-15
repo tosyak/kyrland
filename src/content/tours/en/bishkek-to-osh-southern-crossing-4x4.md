@@ -335,6 +335,7 @@ departures:
     endDate: 2026-09-30
     priceFrom: 1395
     status: limited
+destinations: [arslanbob, kazarman, osh, saimaluu-tash, song-kul, suusamyr]
 places:
   [bishkek, suusamyr, song-kul, kazarman, saimaluu-tash, jalal-abad, arslanbob, uzgen, osh]
 draft: true

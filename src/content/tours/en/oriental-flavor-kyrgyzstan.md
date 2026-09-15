@@ -198,6 +198,7 @@ departures:
     endDate: 2026-07-02
     priceFrom: 1050
     status: open
+destinations: [ala-archa, arslanbob, osh, sary-chelek]
 places: [osh, jalal-abad, bishkek, ala-archa, sary-chelek, arslanbob]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/oriental-flavor-kyrgyzstan

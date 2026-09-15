@@ -1,0 +1,196 @@
+---
+import Button from './Button.astro';
+import { t, localeTags, type Locale, type UIKey } from '../i18n';
+import type { DestinationEntry } from '../lib/content';
+
+/**
+ * A view over the flat destination list — not a taxonomy. Region and month
+ * narrow what is shown; neither has a page of its own, and with JavaScript off
+ * the controls stay hidden and the whole list renders, which is the only
+ * behaviour that does not lie to a reader.
+ *
+ * The cards themselves are passed in as the default slot so that this file
+ * owns the filtering and nothing else.
+ */
+export interface Props {
+  locale: Locale;
+  destinations: DestinationEntry[];
+  class?: string;
+}
+
+const { locale, destinations, class: className } = Astro.props;
+const tag = localeTags[locale];
+const nf = new Intl.NumberFormat(tag);
+const monthFormat = new Intl.DateTimeFormat(tag, { month: 'long' });
+
+/* Only offer a value some destination actually has. */
+const regions = [...new Set(destinations.map((entry) => entry.data.region))].sort();
+const months = Array.from({ length: 12 }, (_, i) => i + 1).filter((m) =>
+  destinations.some((entry) => entry.data.bestMonths.includes(m)),
+);
+
+const selectClass =
+  'border-rule bg-surface text-ink w-full rounded-sm border px-2 py-1 text-sm ' +
+  'hover:border-rule-strong transition-colors';
+const labelClass = 'caps text-ink-faint mb-1 block';
+---
+
+<div class={className}>
+  <form
+    class="border-rule bg-sunk border p-4"
+    data-place-filters
+    aria-label={t(locale, 'filter.legend')}
+    hidden
+  >
+    <div class="grid gap-4 sm:grid-cols-2">
+      <div>
+        <label class={labelClass} for="p-region">
+          {t(locale, 'dest.filterRegion')}
+        </label>
+        <select class={selectClass} id="p-region" data-filter="region">
+          <option value="">{t(locale, 'filter.any')}</option>
+          {regions.map((region) => (
+            <option value={region}>{t(locale, `region.${region}` as UIKey)}</option>
+          ))}
+        </select>
+      </div>
+
+      <div>
+        <label class={labelClass} for="p-month">
+          {t(locale, 'filter.month')}
+        </label>
+        <select class={selectClass} id="p-month" data-filter="month">
+          <option value="">{t(locale, 'filter.any')}</option>
+          {months.map((m) => (
+            <option value={String(m)}>
+              {monthFormat.format(new Date(Date.UTC(2024, m - 1, 1)))}
+            </option>
+          ))}
+        </select>
+      </div>
+    </div>
+
+    <div class="border-rule mt-4 flex flex-wrap items-center justify-between gap-3 border-t pt-3">
+      <p class="text-ink-muted text-sm">
+        {t(locale, 'filter.showing')}
+        <span class="text-ink font-mono font-semibold tabular-nums" data-place-shown>
+          {nf.format(destinations.length)}
+        </span>
+        {t(locale, 'filter.of')}
+        <span class="font-mono tabular-nums">{nf.format(destinations.length)}</span>
+        <span data-place-active-wrap hidden>
+          {' · '}
+          <span class="font-mono tabular-nums" data-place-active>
+            0
+          </span>{' '}
+          {t(locale, 'filter.active')}
+        </span>
+      </p>
+      <Button variant="quiet" size="sm" type="reset" iconStart="close" data-place-clear>
+        {t(locale, 'filter.clearAll')}
+      </Button>
+    </div>
+  </form>
+
+  {/* Unhide at once so the controls never appear and then jump in. */}
+  <script is:inline>
+    (function () {
+      const f = document.querySelector('[data-place-filters]');
+      if (f) f.hidden = false;
+    })();
+  </script>
+  <ul role="list" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-place-grid>
+    <slot />
+  </ul>
+
+  <div class="border-rule bg-sunk measure mt-8 border p-6" data-place-empty hidden>
+    <p class="text-ink font-medium">{t(locale, 'filter.noResults')}</p>
+    <p class="text-ink-muted mt-1 text-sm">
+      {t(locale, 'filter.relaxHint')}{' '}
+      <span class="text-ink font-medium" data-place-empty-text></span>
+    </p>
+  </div>
+</div>
+
+<script>
+  /* Filtering is two axes over a static list, so the whole island is a few
+     lines: read the selects, toggle a class on each row, and say what to relax
+     when the combination returns nothing. State goes into the query string so a
+     narrowed view can be copied out of the address bar. */
+  const form = document.querySelector<HTMLFormElement>('[data-place-filters]');
+  const grid = document.querySelector<HTMLElement>('[data-place-grid]');
+  const empty = document.querySelector<HTMLElement>('[data-place-empty]');
+  const emptyText = document.querySelector<HTMLElement>('[data-place-empty-text]');
+
+  if (form && grid && empty && emptyText) {
+    const rows = [...grid.querySelectorAll<HTMLElement>('[data-place]')];
+    const selects = [...form.querySelectorAll<HTMLSelectElement>('select[data-filter]')];
+    const shown = form.querySelector<HTMLElement>('[data-place-shown]');
+    const activeWrap = form.querySelector<HTMLElement>('[data-place-active-wrap]');
+    const activeCount = form.querySelector<HTMLElement>('[data-place-active]');
+
+    const matches = (row: HTMLElement, axis: string, value: string): boolean => {
+      if (!value) return true;
+      if (axis === 'region') return row.dataset.region === value;
+      return (row.dataset.months ?? '').split(',').includes(value);
+    };
+
+    const state = () =>
+      Object.fromEntries(selects.map((s) => [s.dataset.filter ?? '', s.value])) as Record<
+        string,
+        string
+      >;
+
+    const apply = () => {
+      const values = state();
+      const active = Object.entries(values).filter(([, v]) => v !== '');
+      let count = 0;
+
+      for (const row of rows) {
+        const hit = active.every(([axis, value]) => matches(row, axis, value));
+        row.hidden = !hit;
+        if (hit) count += 1;
+      }
+
+      if (shown) shown.textContent = String(count);
+      if (activeWrap) activeWrap.hidden = active.length === 0;
+      if (activeCount) activeCount.textContent = String(active.length);
+
+      /* An empty box tells a reader nothing. Say which control to widen — the
+         one whose removal would bring results back. */
+      if (count === 0 && active.length > 0) {
+        const culprit = active.find(([axis, value]) =>
+          rows.some(
+            (row) =>
+              !matches(row, axis, value) &&
+              active.every(([a2, v2]) => a2 === axis || matches(row, a2, v2)),
+          ),
+        );
+        const label = culprit
+          ? (form.querySelector<HTMLLabelElement>(`label[for="p-${culprit[0]}"]`)
+              ?.textContent ?? '')
+          : '';
+        emptyText.textContent = label.trim();
+        empty.hidden = false;
+      } else {
+        empty.hidden = true;
+      }
+
+      const params = new URLSearchParams();
+      for (const [axis, value] of active) params.set(axis, value);
+      const query = params.toString();
+      history.replaceState(null, '', query ? `?${query}` : location.pathname);
+    };
+
+    /* Restore whatever the URL asked for before the first paint of results. */
+    const initial = new URLSearchParams(location.search);
+    for (const select of selects) {
+      const value = initial.get(select.dataset.filter ?? '');
+      if (value && [...select.options].some((o) => o.value === value)) select.value = value;
+    }
+
+    form.addEventListener('change', apply);
+    form.addEventListener('reset', () => window.setTimeout(apply, 0));
+    apply();
+  }
+</script>

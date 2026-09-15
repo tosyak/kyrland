@@ -159,6 +159,7 @@ departures:
     endDate: 2026-07-24
     priceFrom: 495
     status: open
+destinations: [tamga]
 places: [tamga]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/altyn-kungey-trail

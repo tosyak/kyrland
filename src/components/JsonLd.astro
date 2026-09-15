@@ -1,0 +1,20 @@
+---
+/**
+ * Emits a JSON-LD block.
+ *
+ * Kept as one component so every page serialises the same way and the graph
+ * cannot drift between templates. The payload is typed loosely on purpose —
+ * schema.org shapes vary per type and validating them here would duplicate
+ * what a structured-data test does better.
+ */
+export interface Props {
+  data: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const { data } = Astro.props;
+const payload = Array.isArray(data)
+  ? { '@context': 'https://schema.org', '@graph': data }
+  : { '@context': 'https://schema.org', ...data };
+---
+
+<script type="application/ld+json" is:inline set:html={JSON.stringify(payload)}></script>

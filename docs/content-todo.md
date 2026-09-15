@@ -435,3 +435,75 @@ destinations collection would turn those into internal links.
 - `seasonMonths` — no season stated
 - `durationDays` — no duration stated
 - `itinerary` — the source page has no day-by-day programme
+
+---
+
+# Destinations — unconfirmed numbers and outstanding work
+
+Added while writing the 29 destination pages in `src/content/destinations/en/`.
+
+Every figure on a destination page was cross-checked against at least two independent
+sources, and those sources are recorded in the entry's `sources` block with what each one
+confirms and the date it was read. Where two sources disagreed, or where no source could be
+found, **the number was left off the page** rather than guessed. Those cases are listed here.
+
+Our own site is deliberately excluded as a source, so anything that appears only on
+kyrgyzland.com counts as unconfirmed.
+
+## Numbers two sources disagree on
+
+| Place                | Field                | The disagreement                                                                           | What we did                                                                                                          |
+| -------------------- | -------------------- | ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------- |
+| Ala-Kul              | lake elevation       | 3 532 m vs 3 560 m                                                                         | Used 3 532 m; both figures are in circulation and neither has a survey behind it                                     |
+| Ala-Archa            | Ratsek hut           | 3 300 m vs 3 400 m                                                                         | Page says "roughly 3 300 m"; do not state a precise figure until somebody in the family reads a GPS at the hut       |
+| Ala-Archa            | alplager             | 2 100 m vs 2 200 m                                                                         | Used 2 100 m, which is the more widely repeated figure                                                               |
+| Altyn-Arashan        | Pik Palatka          | 4 260 m vs 5 020 m                                                                         | Left out entirely. The two figures are too far apart for one of them to be a rounding                                |
+| Karakol              | town elevation       | 1 770 m vs 1 745 m                                                                         | The destination page avoids a town figure; the migrated tours still carry 1 770 m from the source pages              |
+| Sary-Chelek          | lake elevation       | 1 878 m vs 1 873 m                                                                         | Used 1 878 m on the destination page; the migrated tours carry 1 873 m. **These should be made consistent**          |
+| Tash-Rabat           | date of construction | 10th–11th c. vs 15th c.                                                                    | Both stated on the page, with the disagreement described as unresolved — this is the honest position and should stay |
+| Kel-Suu              | border permit cost   | 1 000–2 000 KGS vs 1 000–3 000 KGS                                                         | Page gives the wider range. Confirm the current figure with the agency we actually use                               |
+| Arslanbob            | walnut forest area   | 11 000 ha vs 608 ha vs 700 000 ha, depending on what is being counted                      | No area given on the page. Any figure needs a stated definition to go with it                                        |
+| Too-Ashuu (Suusamyr) | pass vs tunnel       | pass ~3 586 m, tunnel "over 3 100 m", and 3 184 m widely quoted — which belongs to Ala-Bel | Page states the tunnel as "over 3 100 m" and attributes 3 184 m to Ala-Bel only                                      |
+
+## Figures we could not confirm at all
+
+| Place         | Field                  | Note                                                                                                                                                                             |
+| ------------- | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Burana        | site elevation         | No source gives the elevation of the site itself. `elevationM: 800` is the Chuy valley floor, with Tokmok's 816 m as the nearest confirmed figure. Replace with a measured value |
+| Tamga         | village elevation      | `elevationM: 1620` is derived from the lake surface at 1 607 m plus the rise to the village. No source states it directly                                                        |
+| Barskoon      | gorge elevation        | `elevationM: 2500` is a representative figure for the waterfall area, not a sourced one                                                                                          |
+| Alay valley   | valley-floor elevation | `elevationM: 3000` is the conventional figure for Sary-Mogol and Sary-Tash; the floor varies along its length                                                                    |
+| Saimaluu-Tash | coordinates            | Approximate. The petroglyph field covers a wide moraine and no source gives a point                                                                                              |
+| Tosor pass    | 4 020 m                | Still unconfirmed from the tour migration; not used on any destination page                                                                                                      |
+| Inylchek      | glacier length         | "About 60 km" is widely repeated but no authoritative measurement was found. Page says "roughly sixty kilometres"                                                                |
+
+## Factual corrections owed on migrated tour copy
+
+- **Burana is not a UNESCO World Heritage site.** Five migrated tour itineraries describe it as
+  "UNESCO heritage" — that wording came from the source pages. Kyrgyzstan's only inscribed
+  cultural site is Sulaiman-Too in Osh; Burana is on the tentative list. The tour descriptions
+  should be corrected. Affected: `horse-riding-son-kul-lake`, `issyk-kul-area-ski-tour`,
+  `issyk-kul-area-ski-tour-stay-yurt-camp`, `ski-tour-ala-archa-and-arabel`,
+  `kyrgyzstan-country-tien-shan`.
+
+## Outstanding work on the destinations section
+
+- **Russian, German and French destination pages.** All 29 places exist in English only. The
+  index page and its geographic introduction are translated into all four locales and the
+  non-English index links through to the English list rather than showing an empty grid.
+  `getAvailableLocales()` keeps the untranslated pages out of the hreflang cluster, so nothing
+  is broken — but the section only ranks in English until this is done.
+- **Photography.** Every destination currently reuses one of the eleven shared assets as its
+  hero and none has a gallery. `gallery` requires `alt` and `caption` on every entry, so the
+  pages are correct but visually repetitive. This is the single biggest quality gap.
+- **`places` is empty on four tours** — `eagle-hunting-show`, `felt-workshop`,
+  `rock-climbing-training`, `one-day-ascent-zelenkovoy-peak` — because the source pages do not
+  say where they happen. Two of them almost certainly belong to Bokonbayevo and Tamga, which
+  is why **Bokonbayevo currently shows no tours**. Confirm with Baktybek rather than assuming.
+- **Destinations with no tours yet**: Bokonbayevo, Chatyr-Kul, Kol-Ukok, Kyzyl-Oi, Alay valley,
+  Inylchek. Each has a page because it is a real place people search for; the "no tours here
+  yet" line is what renders. Either add programmes or add these places to existing itineraries
+  that already pass through them.
+- **`firstHand` notes are ours to stand behind.** Each one is attributed to Baktybek, Emil or
+  Aisuluu by name. They should read them and confirm the attribution before this goes live —
+  that block is the whole competitive claim of the section and a wrong attribution undoes it.

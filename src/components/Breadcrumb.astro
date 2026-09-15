@@ -1,4 +1,6 @@
 ---
+import JsonLd from './JsonLd.astro';
+import { breadcrumbList } from '../lib/schema-org';
 import { t, type Locale } from '../i18n';
 
 /**
@@ -7,15 +9,31 @@ import { t, type Locale } from '../i18n';
  *
  * Separators are decorative and hidden from assistive tech, which reads the
  * list structure instead.
+ *
+ * It also emits the BreadcrumbList JSON-LD for the same trail, so structured
+ * data cannot drift from what is on the page: any route that renders a
+ * breadcrumb gets the markup for free, and one that does not has nothing to
+ * disagree with. `jsonLd={false}` opts out where a page emits its own graph.
  */
 export interface Props {
   locale: Locale;
   items: { label: string; href?: string }[];
+  /** Set false on a page that already emits this trail in its own graph. */
+  jsonLd?: boolean;
   class?: string;
 }
 
-const { locale, items, class: className } = Astro.props;
+const { locale, items, jsonLd = true, class: className } = Astro.props;
+
+/* The current page has no href of its own, so fall back to the URL we are on. */
+const site = Astro.site ?? new URL(Astro.url.origin);
+const crumbs = items.map((item) => ({
+  name: item.label,
+  url: item.href ?? Astro.url.pathname,
+}));
 ---
+
+{jsonLd && crumbs.length > 1 && <JsonLd data={breadcrumbList(crumbs, site)} />}
 
 <nav aria-label={t(locale, 'a11y.breadcrumb')} class={className}>
   <ol class="text-ink-faint flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">

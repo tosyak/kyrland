@@ -158,6 +158,7 @@ departures:
     endDate: 2026-03-28
     priceFrom: 1035
     status: open
+destinations: [burana, cholpon-ata, issyk-kul, karakol, tamga]
 places: [bishkek, cholpon-ata, karakol, tamga, issyk-kul, turkestan-range]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/issyk-kul-area-ski-tour-stay-yurt-camp

@@ -239,6 +239,7 @@ departures:
     endDate: 2026-08-27
     priceFrom: 820
     status: open
+destinations: [arabel, barskoon, cholpon-ata, issyk-kul, jeti-oguz, skazka, tamga]
 places: [bishkek, cholpon-ata, tamga, barskoon, arabel, tosor, skazka, jeti-oguz, issyk-kul]
 draft: true
 order: 2

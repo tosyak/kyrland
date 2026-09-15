@@ -251,6 +251,18 @@ departures:
     endDate: 2026-03-26
     priceFrom: 760
     status: limited
+destinations:
+  [
+    altyn-arashan,
+    barskoon,
+    cholpon-ata,
+    chon-kemin,
+    issyk-kul,
+    jeti-oguz,
+    karakol,
+    skazka,
+    tamga,
+  ]
 places:
   [
     bishkek,

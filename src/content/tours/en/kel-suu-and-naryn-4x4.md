@@ -295,6 +295,7 @@ departures:
     endDate: 2026-08-28
     priceFrom: 1095
     status: full
+destinations: [kel-suu, song-kul, tash-rabat]
 places: [bishkek, kochkor, naryn, tash-rabat, kel-suu, song-kul]
 draft: true
 order: 1

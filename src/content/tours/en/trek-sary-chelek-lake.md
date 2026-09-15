@@ -247,6 +247,7 @@ departures:
     endDate: 2026-09-03
     priceFrom: 1615
     status: limited
+destinations: [sary-chelek]
 places: [bishkek, sary-chelek]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/trek-k-ozeru-sary-chelek

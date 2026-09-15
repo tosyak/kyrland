@@ -358,6 +358,46 @@ const destinations = defineCollection({
         /** Flat list — there are deliberately no destination sub-categories. */
         nearbyDestinations: z.array(slugSchema).default([]),
 
+        /**
+         * Where the numbers on this page came from. At least two independent
+         * sources are required so any figure can be re-verified later — this
+         * is the whole reason the page can claim to be factual rather than
+         * marketing. Our own site does not count as a source.
+         */
+        sources: z
+          .array(
+            z.object({
+              label: z.string().min(1),
+              url: z.string().url(),
+              /** What this source was used to confirm. */
+              confirms: z.string().min(1).optional(),
+              retrieved: z.coerce.date().optional(),
+            }),
+          )
+          .min(2, 'Every destination needs at least two independent sources'),
+
+        /**
+         * Things we know because we have been guiding here, attributed to the
+         * guide who knows them. This is the part no desk-written page can
+         * copy, so it is a first-class field rather than a line of prose.
+         */
+        firstHand: z
+          .array(z.object({ note: z.string().min(1), guide: slugSchema.optional() }))
+          .default([]),
+
+        /**
+         * One honest drawback, required. Every destination has one — the road,
+         * the altitude, the cold, the August crowds, the lake that runs low —
+         * and a page without it is an advert.
+         */
+        caveat: z.string().min(1),
+
+        /** What there is to do, and what you can sleep in. */
+        activities: z.array(z.enum(ACTIVITIES)).default([]),
+        sleeping: z.array(z.enum(ACCOMMODATION)).default([]),
+        /** Free text where "nothing" is the honest answer. */
+        sleepingNote: z.string().min(1).optional(),
+
         gallery: gallerySchema(context).default([]),
         heroImage: context.image(),
         featured: z.boolean().default(false),

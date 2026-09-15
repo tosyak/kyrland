@@ -220,6 +220,20 @@ departures:
     endDate: 2026-08-30
     priceFrom: 1135
     status: limited
+destinations:
+  [
+    ala-archa,
+    altyn-arashan,
+    arabel,
+    barskoon,
+    burana,
+    cholpon-ata,
+    jeti-oguz,
+    karakol,
+    skazka,
+    song-kul,
+    tamga,
+  ]
 places:
   [
     bishkek,

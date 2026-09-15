@@ -16,6 +16,10 @@ export interface Props {
   summary: string;
   tourCount: number;
   bestTime: string;
+  /** Metres above sea level — the first thing that decides whether you can go. */
+  elevationM?: number;
+  /** Localised oblast name, shown as text so the card never encodes it in colour alone. */
+  region?: string;
   coordinates?: string;
   image?: ImageMetadata;
   class?: string;
@@ -28,6 +32,8 @@ const {
   summary,
   tourCount,
   bestTime,
+  elevationM,
+  region,
   coordinates,
   image,
   class: className,
@@ -67,7 +73,13 @@ const nf = new Intl.NumberFormat(localeTags[locale]);
       </a>
     </h3>
 
-    {coordinates && <p class="text-ink-faint font-mono text-xs">{coordinates}</p>}
+    {(region || coordinates) && (
+      <p class="text-ink-faint font-mono text-xs">
+        {region}
+        {region && coordinates && <span aria-hidden="true"> · </span>}
+        {coordinates}
+      </p>
+    )}
 
     <p class="text-ink-muted flex-1 text-sm leading-relaxed">{summary}</p>
 
@@ -79,6 +91,16 @@ const nf = new Intl.NumberFormat(localeTags[locale]);
         icon="route"
       />
       <StatPair label={t(locale, 'season.label')} value={bestTime} size="sm" icon="calendar" />
+      {elevationM !== undefined && (
+        <StatPair
+          label={t(locale, 'stat.altitude')}
+          value={nf.format(elevationM)}
+          unit={t(locale, 'units.m')}
+          size="sm"
+          icon="peak"
+          tone="accent"
+        />
+      )}
     </dl>
   </div>
 </article>

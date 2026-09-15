@@ -1,4 +1,5 @@
 ---
+import type { FilmMedium } from '../content/_schemas';
 import { t, localeTags, type Locale } from '../i18n';
 
 /**
@@ -18,7 +19,9 @@ import { t, localeTags, type Locale } from '../i18n';
  *   - The media is letterboxed onto a dark archive ground at its true aspect
  *     ratio. It is never cropped or stretched to match modern neighbours; the
  *     pillarbox bars are part of the frame and carry the format tab.
- *   - A format tab (VHS / HI8 / 35MM) naming the capture medium.
+ *   - A format tab (VHS / Hi8 / MiniDV / Super 8 / 35 mm) naming the capture
+ *     medium. The set is the films collection's own FILM_MEDIA, so a medium the
+ *     schema accepts can always be rendered.
  *   - A fixed caption convention: date and place in the body face, then
  *     coordinates and altitude in mono, exactly as a survey slip would run.
  *
@@ -33,7 +36,7 @@ export interface Props {
   /** Catalogue reference, e.g. "KG-1998-014". */
   reference?: string;
   /** Capture medium. Anything other than `digital` gets the analogue grade. */
-  format?: 'vhs' | 'hi8' | '35mm' | 'digital';
+  format?: FilmMedium;
   caption: string;
   place?: string;
   /** Decimal or DMS coordinates, rendered in mono. */
@@ -68,7 +71,14 @@ const year = new Date(date).getUTCFullYear();
 
 const isAnalogue = format !== 'digital';
 const isTape = format === 'vhs' || format === 'hi8';
-const formatLabel = { vhs: 'VHS', hi8: 'Hi8', '35mm': '35 mm', digital: 'Digital' }[format];
+const formatLabel: Record<FilmMedium, string> = {
+  vhs: 'VHS',
+  hi8: 'Hi8',
+  minidv: 'MiniDV',
+  super8: 'Super 8',
+  '35mm': '35 mm',
+  digital: 'Digital',
+};
 
 const frameRatio = {
   '16/9': 'aspect-[16/9]',
@@ -123,7 +133,7 @@ const mediaRatio = {
 
     <!-- Format tab, sitting in the pillarbox rather than over the picture -->
     <span class="bg-archive-tab text-ink absolute bottom-0 left-0 px-2 py-[2px] font-mono text-xs font-semibold">
-      {formatLabel}
+      {formatLabel[format]}
     </span>
     <span class="text-archive-ink absolute right-0 bottom-0 px-2 py-[2px] font-mono text-xs opacity-80">
       {year}

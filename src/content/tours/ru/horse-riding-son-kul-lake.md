@@ -168,6 +168,8 @@ departures:
     priceFrom: 765
     status: full
 places: [bishkek, kochkor, song-kul]
+featured: true
+order: 4
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/konnyy-trek-k-ozeru-son-kul
 seo:

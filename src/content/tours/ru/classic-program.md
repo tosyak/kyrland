@@ -234,6 +234,8 @@ places:
     skazka,
     turkestan-range,
   ]
+featured: true
+order: 5
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/klassicheskiy-tur
 seo:

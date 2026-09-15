@@ -1,0 +1,224 @@
+---
+import Icon from './Icon.astro';
+import { t, localeTags, type Locale } from '../i18n';
+import { localizePath } from '../i18n/routing';
+import { getAllTours } from '../lib/content';
+import type { CategoryEntry } from '../lib/content';
+
+/**
+ * What runs now, and what to book for the coming months.
+ *
+ * The months come from the tours themselves — the union of every programme's
+ * `seasonMonths` per category — rather than from a hand-kept table that would
+ * be wrong the first time a programme's window changed. Draft tours are
+ * included on purpose: a draft is unpriced, not unreal, and the question this
+ * answers is "is the pass open in June", not "what does it cost".
+ *
+ * Rendered for the build month so it is correct with no JavaScript, then
+ * recalculated client-side from a small month map in case the site has not
+ * been redeployed since the season turned.
+ */
+export interface Props {
+  locale: Locale;
+  categories: CategoryEntry[];
+  class?: string;
+}
+
+const { locale, categories, class: className } = Astro.props;
+const tag = localeTags[locale];
+const monthFormat = new Intl.DateTimeFormat(tag, { month: 'long' });
+const monthName = (m: number) =>
+  monthFormat.format(new Date(Date.UTC(2024, (m - 1 + 12) % 12, 1)));
+
+const tours = await getAllTours(locale);
+
+/* category slug -> the months any of its programmes run */
+const monthsByCategory = new Map<string, Set<number>>();
+for (const tour of tours) {
+  const set = monthsByCategory.get(tour.data.category) ?? new Set<number>();
+  for (const month of tour.data.seasonMonths) set.add(month);
+  monthsByCategory.set(tour.data.category, set);
+}
+
+const buildMonth = new Date().getUTCMonth() + 1;
+const runsIn = (slug: string, month: number) => monthsByCategory.get(slug)?.has(month) ?? false;
+
+/*
+ * The second row answers "what should I be booking?", and that is a different
+ * question in different months.
+ *
+ * Four months ahead is the window: long enough that ski touring shows up in
+ * September, when it actually needs booking, and short enough to be a fact
+ * rather than a forecast. If something opens in that window, that is the
+ * answer. If nothing does — high summer, when everything is already running —
+ * the useful answer is the opposite one: which seasons are about to close.
+ */
+const LOOKAHEAD = 4;
+const upcoming = Array.from({ length: LOOKAHEAD }, (_, i) => ((buildMonth + i) % 12) + 1);
+
+const named = categories.filter(
+  (category) => (monthsByCategory.get(category.data.slug)?.size ?? 0) > 0,
+);
+
+/* The whole map, small enough to ship, so the script can redo this for the
+   real month without another request. */
+const monthMap = Object.fromEntries(
+  named.map((category) => [
+    category.data.slug,
+    [...(monthsByCategory.get(category.data.slug) ?? [])],
+  ]),
+);
+const labels = Object.fromEntries(
+  named.map((category) => [category.data.slug, category.data.name]),
+);
+const hrefs = Object.fromEntries(
+  named.map((category) => [
+    category.data.slug,
+    localizePath(`/tours/${category.data.slug}/`, locale),
+  ]),
+);
+const monthNames = Array.from({ length: 12 }, (_, i) => monthName(i + 1));
+
+const now = named.filter((category) => runsIn(category.data.slug, buildMonth));
+const opening = named.filter(
+  (category) =>
+    !runsIn(category.data.slug, buildMonth) &&
+    upcoming.some((month) => runsIn(category.data.slug, month)),
+);
+/* Closing = runs now, but not in every one of the next four months, and not
+   all year round. A year-round category never closes and saying so is noise. */
+const closing = named.filter((category) => {
+  const months = monthsByCategory.get(category.data.slug);
+  if (!months || months.size === 12) return false;
+  return runsIn(category.data.slug, buildMonth) && !upcoming.every((m) => months.has(m));
+});
+const second = opening.length > 0 ? opening : closing;
+const secondLabel = opening.length > 0 ? 'home.openingNext' : 'home.lastChance';
+---
+
+<div
+  class={className}
+  data-season-strip
+  data-months={JSON.stringify(monthMap)}
+  data-labels={JSON.stringify(labels)}
+  data-hrefs={JSON.stringify(hrefs)}
+  data-monthnames={JSON.stringify(monthNames)}
+  data-openinglabel={t(locale, 'home.openingNext')}
+  data-closinglabel={t(locale, 'home.lastChance')}
+>
+  <p class="caps text-ink-faint">
+    <Icon name="calendar" size={13} class="mr-1 translate-y-0.5" />
+    {t(locale, 'home.runningNow')}
+    <span class="text-accent-text" data-season-thismonth>
+      {monthName(buildMonth)}
+    </span>
+  </p>
+  <ul role="list" class="mt-3 flex flex-wrap gap-2" data-season-now>
+    {now.map((category) => (
+      <li>
+        <a
+          href={localizePath(`/tours/${category.data.slug}/`, locale)}
+          class="border-accent bg-accent-soft text-accent-text hover:border-rule-strong inline-flex rounded-sm border px-3 py-1 text-sm font-medium no-underline transition-colors"
+        >
+          {category.data.name}
+        </a>
+      </li>
+    ))}
+  </ul>
+
+  {second.length > 0 && (
+    <p class="caps text-ink-faint mt-6" data-season-secondlabel>
+      {t(locale, secondLabel)}
+      <span class="text-ink" data-season-nextmonths>
+        {[monthName(upcoming[0]!), monthName(upcoming.at(-1)!)].join(' – ')}
+      </span>
+    </p>
+  )}
+  <ul role="list" class="mt-3 flex flex-wrap gap-2" data-season-next>
+    {second.map((category) => (
+      <li>
+        <a
+          href={localizePath(`/tours/${category.data.slug}/`, locale)}
+          class="border-rule bg-surface text-ink hover:border-rule-strong hover:text-accent-text inline-flex rounded-sm border px-3 py-1 text-sm no-underline transition-colors"
+        >
+          {category.data.name}
+        </a>
+      </li>
+    ))}
+  </ul>
+</div>
+
+<script is:inline>
+  /* The markup above is correct for the month the site was built in. If it has
+     not been redeployed since the season turned, redo it here from the map. */
+  (function () {
+    const root = document.querySelector('[data-season-strip]');
+    if (!root) return;
+    const months = JSON.parse(root.dataset.months);
+    const labels = JSON.parse(root.dataset.labels);
+    const hrefs = JSON.parse(root.dataset.hrefs);
+    const names = JSON.parse(root.dataset.monthnames);
+    const m = new Date().getMonth() + 1;
+    const soon = [0, 1, 2, 3].map(function (i) {
+      return ((m + i) % 12) + 1;
+    });
+
+    const runs = function (slug, month) {
+      return months[slug].indexOf(month) !== -1;
+    };
+    const fill = function (list, slugs, className) {
+      list.textContent = '';
+      slugs.forEach(function (slug) {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = hrefs[slug];
+        a.textContent = labels[slug];
+        a.className = className;
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+    };
+
+    const slugs = Object.keys(months);
+    root.querySelector('[data-season-thismonth]').textContent = names[m - 1];
+    const monthsEl = root.querySelector('[data-season-nextmonths]');
+    if (monthsEl) {
+      monthsEl.textContent = names[soon[0] - 1] + ' – ' + names[soon[soon.length - 1] - 1];
+    }
+
+    fill(
+      root.querySelector('[data-season-now]'),
+      slugs.filter(function (s) {
+        return runs(s, m);
+      }),
+      'border-accent bg-accent-soft text-accent-text hover:border-rule-strong inline-flex rounded-sm border px-3 py-1 text-sm font-medium no-underline transition-colors',
+    );
+    const opening = slugs.filter(function (s) {
+      return (
+        !runs(s, m) &&
+        soon.some(function (x) {
+          return runs(s, x);
+        })
+      );
+    });
+    const closing = slugs.filter(function (s) {
+      return (
+        months[s].length < 12 &&
+        runs(s, m) &&
+        !soon.every(function (x) {
+          return runs(s, x);
+        })
+      );
+    });
+    const labelEl = root.querySelector('[data-season-secondlabel]');
+    if (labelEl && labelEl.firstChild) {
+      labelEl.firstChild.textContent =
+        (opening.length > 0 ? root.dataset.openinglabel : root.dataset.closinglabel) + ' ';
+    }
+    fill(
+      root.querySelector('[data-season-next]'),
+      opening.length > 0 ? opening : closing,
+      'border-rule bg-surface text-ink hover:border-rule-strong hover:text-accent-text inline-flex rounded-sm border px-3 py-1 text-sm no-underline transition-colors',
+    );
+  })();
+</script>

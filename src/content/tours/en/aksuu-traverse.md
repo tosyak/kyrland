@@ -208,6 +208,8 @@ departures:
     status: open
 destinations: [altyn-arashan, jyrgalan, karakol]
 places: [karakol, bishkek, jyrgalan, altyn-arashan, turkestan-range]
+featured: true
+order: 6
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/aksuu-traverse
 seo:

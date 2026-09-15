@@ -292,8 +292,9 @@ departures:
     priceFrom: 1095
     status: full
 places: [bishkek, kochkor, naryn, tash-rabat, kel-suu, song-kul]
+featured: true
+order: 2
 draft: true
-order: 1
 seo:
   title: Кел-Суу и Нарын на джипах - 8 дней
   description: >-

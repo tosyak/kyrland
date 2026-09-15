@@ -5,110 +5,295 @@ import Button from '../../components/Button.astro';
 import Picture from '../../components/Picture.astro';
 import TourCard from '../../components/TourCard.astro';
 import DestinationCard from '../../components/DestinationCard.astro';
-import ArticleCard from '../../components/ArticleCard.astro';
-import TrustStrip from '../../components/TrustStrip.astro';
+import ArchiveFrame from '../../components/ArchiveFrame.astro';
+import GuideBadge from '../../components/GuideBadge.astro';
 import ShyrdakRule from '../../components/ShyrdakRule.astro';
-import { t, localeTags } from '../../i18n';
+import Icon from '../../components/Icon.astro';
+import type { IconName } from '../../components/icons';
+import SeasonStrip from '../../components/SeasonStrip.astro';
+import { t, localeTags, type UIKey } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
 import { heroImage, seasonWindow } from '../../lib/tour';
 import {
   getCategories,
-  getDestinations,
-  getTours,
+  getDestination,
+  getFeaturedDestinations,
+  getFeaturedTours,
+  getFilms,
+  getGuides,
+  getPractical,
+  getReviews,
   getToursByDestination,
 } from '../../lib/content';
-import { guides, posts } from '../../data/catalog';
-import { postImages, pass } from '../../data/images';
+import { archiveImages, guidePortraits } from '../../data/images';
+import homeHero from '../../assets/gallery/ala-kul/ala-kul-walker-on-moraine-above-lake.jpg';
 
+/**
+ * Homepage.
+ *
+ * Ten sections at most, and two of them only appear when there is something
+ * real to put in them — the featured programmes are gated on a published,
+ * priced tour existing, and the reviews block is gated on a review existing.
+ * An empty flagship section is worse than no section, and a fabricated one is
+ * worse than both.
+ *
+ * Everything above the fold is static markup and an eager image with explicit
+ * dimensions. No script runs up there, nothing is measured at runtime, and the
+ * only client-side code on the page corrects the season strip if the build is
+ * older than the month — far below the fold.
+ */
 export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
-const nf = new Intl.NumberFormat(localeTags[locale]);
+const tag = localeTags[locale];
+const nf = new Intl.NumberFormat(tag);
 
-/* Tours come from the content collections now. Drafts are excluded, so while
-   pricing is being confirmed this returns nothing and the section falls back to
-   the categories, which are real published content. */
-const featuredTours = (await getTours(locale)).slice(0, 3);
-const allCategories = await getCategories(locale);
-const featuredCategories = allCategories.slice(0, 3);
-const featuredDestinations = (await getDestinations(locale)).slice(0, 3);
+const FOUNDED = 1997;
+/* Years as digits, never through Intl — grouping turns 1997 into "1,997". */
+const seasons = new Date().getFullYear() - FOUNDED;
+
+const categories = await getCategories(locale);
+const featuredTours = await getFeaturedTours(locale, 6);
+const destinations = await getFeaturedDestinations(locale, 4);
 const destinationTourCounts = await Promise.all(
-  featuredDestinations.map(
-    async (entry) => (await getToursByDestination(entry.data.slug, locale)).length,
-  ),
+  destinations.map(async (d) => (await getToursByDestination(d.data.slug, locale)).length),
 );
-const latestPosts = posts.slice(0, 3);
-const categoryName = (slug: string) =>
-  allCategories.find((entry) => entry.data.slug === slug)?.data.name ?? slug;
+const guides = await getGuides();
+const films = (await getFilms()).slice(0, 4);
+const reviews = (await getReviews()).slice(0, 3);
+const practical = await getPractical(locale);
 
-const trust = [
+const categoryName = (slug: string) =>
+  categories.find((entry) => entry.data.slug === slug)?.data.name ?? slug;
+
+/* The three categories that are the reason to choose us rather than anyone
+   else get the large cells. The rest are a compact list — a considered grid,
+   not eight identical cards. */
+const LEAD = ['trekking', 'ski-touring', 'jeep-tours'];
+const leadCategories = LEAD.map((slug) =>
+  categories.find((entry) => entry.data.slug === slug),
+).filter((entry): entry is NonNullable<typeof entry> => entry !== undefined);
+const restCategories = categories.filter((entry) => !LEAD.includes(entry.data.slug));
+
+/* Destination pages are English-only for now, so a proof that points at one
+   has to fall back to the hub in the other locales rather than to a 404. */
+const tamgaHref = (await getDestination('tamga', locale))
+  ? '/destinations/tamga/'
+  : '/destinations/';
+
+/* The four proofs. Each is a fact that can be checked against a page on this
+   site, which is the only kind worth putting here. */
+const proofs: {
+  figure?: string;
+  unit?: string;
+  icon: IconName;
+  key: UIKey;
+  body: UIKey;
+  href: string;
+}[] = [
   {
-    value: String(new Date().getFullYear() - 1997),
-    label: t(locale, 'trust.years'),
-    icon: 'calendar' as const,
+    figure: String(seasons),
+    unit: t(locale, 'home.seasons'),
+    icon: 'calendar',
+    key: 'home.why1',
+    body: 'home.why1Body',
+    href: '/about/',
   },
-  { value: '6–12', label: t(locale, 'stat.groupSize'), icon: 'route' as const },
-  { value: nf.format(3860), label: t(locale, 'trust.highest'), icon: 'peak' as const },
-  { value: String(guides.length), label: t(locale, 'trust.guides'), icon: 'pin' as const },
+  { icon: 'check', key: 'home.why2', body: 'home.why2Body', href: '/guides/' },
+  { icon: 'pin', key: 'home.why3', body: 'home.why3Body', href: tamgaHref },
+  { icon: 'peak', key: 'home.why4', body: 'home.why4Body', href: '/guides/' },
 ];
+
+/* Practical entry points: visa, when to come, what it costs. Linked only if
+   the entry exists, so a deleted one leaves a gap rather than a dead link. */
+const entryPoints = ['visa-free-entry', 'when-to-come', 'what-a-trip-costs']
+  .map((slug) => practical.find((entry) => entry.data.slug === slug))
+  .filter((entry): entry is NonNullable<typeof entry> => entry !== undefined);
+
+const dateFormat = new Intl.DateTimeFormat(tag, { dateStyle: 'medium' });
+const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
 ---
 
 <BaseLayout
   locale={locale}
   title={t(locale, 'home.title')}
   description={t(locale, 'home.description')}
-  ogImage={pass}
+  ogImage={homeHero}
   bare
 >
-  {/* Opening: a measured two-column statement, not a full-bleed hero. */}
-  <section class="mx-auto grid max-w-6xl gap-8 px-4 py-12 lg:grid-cols-[1.05fr_1fr] lg:items-end">
+  {/* 1 — The opening. One image, one claim, one action, and 1997 as a datum. */}
+  <section class="mx-auto grid max-w-6xl gap-8 px-4 pt-10 pb-12 lg:grid-cols-[1fr_1.1fr] lg:items-center">
     <div>
       <p class="caps text-accent-text mb-4">{t(locale, 'site.tagline')}</p>
-      <h1 class="text-5xl">{t(locale, 'home.heroHeading')}</h1>
-      <p class="text-ink-muted measure mt-6 text-lg">{t(locale, 'home.heroLead')}</p>
+      <h1 class="text-5xl text-balance">{t(locale, 'home.claim')}</h1>
+      <p class="text-ink-muted measure mt-5 text-lg">{t(locale, 'home.claimSub')}</p>
 
-      <div class="mt-8 flex flex-wrap gap-4">
+      {/* 1997 set as a survey datum rather than decoration: mono, tabular,
+          ungrouped, on a drawn rule with the season count beside it. */}
+      <div class="border-rule mt-8 flex items-end gap-5 border-t pt-5">
+        <p class="leading-none">
+          <span class="caps text-ink-faint block">{t(locale, 'home.since')}</span>
+          <span class="num text-accent-text mt-1 block font-mono text-5xl font-semibold">
+            {String(FOUNDED)}
+          </span>
+        </p>
+        <p class="text-ink-faint border-rule border-l pb-1 pl-5 font-mono text-sm leading-tight">
+          <span class="num text-ink text-2xl font-semibold">{String(seasons)}</span>
+          <br />
+          {t(locale, 'home.seasons')}
+        </p>
+      </div>
+
+      <div class="mt-8 flex flex-wrap gap-3">
         <Button variant="primary" href={localizePath('/tours/', locale)} iconEnd="arrow-right">
-          {t(locale, 'nav.tours')}
+          {t(locale, 'home.planTrip')}
         </Button>
-        <Button variant="secondary" href={localizePath('/about/', locale)}>
-          {t(locale, 'nav.about')}
+        <Button variant="secondary" href={localizePath('/guides/', locale)}>
+          {t(locale, 'nav.guides')}
         </Button>
       </div>
     </div>
 
     <figure class="m-0">
       <Picture
-        src={pass}
-        alt={t(locale, 'home.heroLead')}
+        src={homeHero}
+        alt="A walker in a red jacket standing on a boulder on the grey moraine above Ala-Kul, with the turquoise lake below and a line of glaciated peaks across the far side."
         priority
-        widths={[560, 860, 1160]}
-        sizes="(min-width: 64rem) 34rem, 92vw"
+        widths={[560, 860, 1160, 1400]}
+        sizes="(min-width: 64rem) 38rem, 92vw"
         class="horn border-rule w-full border object-cover"
         pictureClass="block"
       />
       <figcaption class="text-ink-faint mt-2 flex flex-wrap gap-x-4 gap-y-1 font-mono text-xs">
-        <span>Ala-Kul pass</span>
+        <span>Ala-Kul</span>
         <span aria-hidden="true">·</span>
-        <span>42.4083° N 78.5389° E</span>
+        <span>42.408° N 78.539° E</span>
         <span aria-hidden="true">·</span>
         <span class="text-accent-text font-semibold">
-          {nf.format(3860)} {t(locale, 'units.m')}
+          {nf.format(3532)}&nbsp;{t(locale, 'units.m')}
         </span>
       </figcaption>
     </figure>
   </section>
 
-  <TrustStrip locale={locale} label={t(locale, 'trust.label')} items={trust} />
+  {/* 2 — The archive. Proof of the sentence above, at the size of proof. */}
+  {films.length > 0 && (
+    <section aria-labelledby="archive-heading" class="border-rule bg-sunk border-y">
+      <div class="mx-auto max-w-6xl px-4 py-12">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 id="archive-heading" class="text-2xl">
+              {t(locale, 'home.archiveHeading')}
+            </h2>
+            <p class="text-ink-muted measure mt-2 text-sm leading-relaxed">
+              {t(locale, 'home.archiveLead')}
+            </p>
+          </div>
+          <a
+            href={localizePath('/heritage/', locale)}
+            class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm whitespace-nowrap"
+          >
+            {t(locale, 'home.archiveLink')}
+            <Icon name="arrow-right" size={14} />
+          </a>
+        </div>
 
-  <section class="mx-auto max-w-6xl px-4 py-12">
-    <h2 class="text-2xl mb-6">
-      {featuredTours.length > 0
-        ? t(locale, 'home.featuredTours')
-        : t(locale, 'tours.categories')}
+        <ul role="list" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {films.map((film) => (
+            <li>
+              <ArchiveFrame
+                locale={locale}
+                date={`${film.data.sourceFormat.year}-07-01`}
+                reference={`KG-${film.data.sourceFormat.year}-${film.data.slug.slice(0, 3).toUpperCase()}`}
+                format={film.data.sourceFormat.medium}
+                caption={film.data.title}
+                frameAspect="4/3"
+                mediaAspect="4/3"
+              >
+                <Picture
+                  src={archiveImages[film.data.slug] ?? film.data.posterImage}
+                  alt={film.data.description}
+                  widths={[320, 640]}
+                  sizes="(min-width: 64rem) 20rem, 45vw"
+                  class="h-full w-full object-cover"
+                  pictureClass="block h-full"
+                />
+              </ArchiveFrame>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {/* 3 — What we run. Three weighted, five compact. */}
+  <section aria-labelledby="categories-heading" class="mx-auto max-w-6xl px-4 py-12">
+    <h2 id="categories-heading" class="text-2xl">
+      {t(locale, 'home.categoriesHeading')}
     </h2>
-    {featuredTours.length > 0 ? (
+    <p class="text-ink-muted measure mt-2 text-sm leading-relaxed">
+      {t(locale, 'home.categoriesLead')}
+    </p>
+
+    <ul role="list" class="mt-8 grid gap-6 md:grid-cols-3">
+      {leadCategories.map((category) => (
+        <li class="group border-rule bg-surface horn hover:border-rule-strong hover:shadow-raised focus-within:border-rule-strong relative flex flex-col overflow-hidden border transition-[box-shadow,border-color]">
+          <div class="bg-sunk aspect-[3/2] overflow-hidden">
+            <Picture
+              src={category.data.heroImage}
+              alt=""
+              widths={[400, 720]}
+              sizes="(min-width: 48rem) 22rem, 92vw"
+              class="h-full w-full object-cover"
+              pictureClass="block h-full"
+            />
+          </div>
+          <div class="flex flex-1 flex-col p-5">
+            <h3 class="text-xl">
+              <a
+                href={localizePath(`/tours/${category.data.slug}/`, locale)}
+                class="hover:text-accent-text no-underline transition-colors after:absolute after:inset-0 after:content-['']"
+              >
+                {category.data.name}
+              </a>
+            </h3>
+            <p class="text-ink-muted mt-2 flex-1 text-sm leading-relaxed">
+              {category.data.intro}
+            </p>
+          </div>
+        </li>
+      ))}
+    </ul>
+
+    {/* The other five, as a list rather than five more cards. Two columns so
+        the rules meet: an odd count in three columns leaves a ragged last row. */}
+    <ul role="list" class="mt-8 grid sm:grid-cols-2 sm:gap-x-10">
+      {restCategories.map((category) => (
+        <li class="border-rule border-b">
+          <a
+            href={localizePath(`/tours/${category.data.slug}/`, locale)}
+            class="text-ink hover:text-accent-text group flex items-baseline justify-between gap-3 py-3 text-sm no-underline transition-colors"
+          >
+            <span>{category.data.name}</span>
+            <Icon
+              name="arrow-right"
+              size={13}
+              class="text-ink-faint group-hover:text-accent-text shrink-0 translate-y-0.5 transition-colors"
+            />
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  {/* 4 — Featured programmes. Only when a published, priced tour exists: the
+       publish gate applies to the homepage exactly as it does to a listing. */}
+  {featuredTours.length > 0 && (
+    <section aria-labelledby="featured-heading" class="mx-auto max-w-6xl px-4 py-12">
+      <h2 id="featured-heading" class="text-2xl mb-6">
+        {t(locale, 'home.featuredTours')}
+      </h2>
       <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {featuredTours.map((tour) => (
           <li class="contents">
@@ -119,48 +304,126 @@ const trust = [
               title={tour.data.title}
               summary={tour.data.summary}
               category={categoryName(tour.data.category)}
+              difficulty={tour.data.difficulty}
               days={tour.data.durationDays}
               maxAltitudeM={tour.data.maxElevationM}
               priceFrom={tour.data.priceFrom}
               currency={tour.data.currency}
-              difficulty={tour.data.difficulty}
-              season={seasonWindow(tour.data.seasonMonths, localeTags[locale])}
+              season={seasonWindow(tour.data.seasonMonths, tag)}
               groupMax={tour.data.groupSizeMax}
               places={tour.data.places}
               image={heroImage(
                 tour,
-                allCategories.find((c) => c.data.slug === tour.data.category),
+                categories.find((c) => c.data.slug === tour.data.category),
               )}
               provisional={tour.data.priceProvisional}
             />
           </li>
         ))}
       </ul>
-    ) : (
-      <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {featuredCategories.map((category) => (
-          <li class="group border-rule bg-surface horn hover:border-rule-strong hover:shadow-raised focus-within:border-rule-strong relative border p-5 transition-[box-shadow,border-color]">
-            <h3 class="text-lg">
-              <a
-                href={localizePath(`/tours/${category.data.slug}/`, locale)}
-                class="hover:text-accent-text no-underline transition-colors after:absolute after:inset-0 after:content-['']"
-              >
-                {category.data.name}
-              </a>
-            </h3>
-            <p class="text-ink-muted mt-2 text-sm leading-relaxed">{category.data.intro}</p>
-          </li>
-        ))}
-      </ul>
-    )}
-  </section>
+    </section>
+  )}
 
   <ShyrdakRule variant="contour" />
 
-  <section class="mx-auto max-w-6xl px-4 py-12">
-    <h2 class="text-2xl mb-6">{t(locale, 'home.popularDestinations')}</h2>
-    <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      {featuredDestinations.map((destination, index) => (
+  {/* 5 — Four proofs, each a fact rather than an adjective. */}
+  <section aria-labelledby="why-heading" class="mx-auto max-w-6xl px-4 py-12">
+    <h2 id="why-heading" class="text-2xl mb-8">
+      {t(locale, 'home.whyHeading')}
+    </h2>
+    <ul role="list" class="grid gap-x-8 gap-y-10 sm:grid-cols-2">
+      {proofs.map((proof) => (
+        <li class="border-rule border-t pt-5">
+          <div class="text-accent-text mb-3 flex items-center gap-2">
+            {proof.figure ? (
+              <p class="num font-mono text-3xl leading-none font-semibold">
+                {proof.figure}
+                <span class="text-ink-faint ml-1 font-sans text-sm font-normal">
+                  {proof.unit}
+                </span>
+              </p>
+            ) : (
+              <Icon name={proof.icon} size={22} />
+            )}
+          </div>
+          <h3 class="text-lg">
+            <a
+              href={localizePath(proof.href, locale)}
+              class="hover:text-accent-text no-underline transition-colors"
+            >
+              {t(locale, proof.key)}
+            </a>
+          </h3>
+          <p class="text-ink-muted measure mt-2 text-sm leading-relaxed">
+            {t(locale, proof.body)}
+          </p>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  {/* 6 — The guides. Faces, credentials, and what each one actually knows. */}
+  <section aria-labelledby="guides-heading" class="border-rule bg-sunk border-y">
+    <div class="mx-auto max-w-6xl px-4 py-12">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h2 id="guides-heading" class="text-2xl">
+            {t(locale, 'home.guidesHeading')}
+          </h2>
+          <p class="text-ink-muted measure mt-2 text-sm leading-relaxed">
+            {t(locale, 'home.guidesLead')}
+          </p>
+        </div>
+        <a
+          href={localizePath('/guides/', locale)}
+          class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm whitespace-nowrap"
+        >
+          {t(locale, 'nav.guides')}
+          <Icon name="arrow-right" size={14} />
+        </a>
+      </div>
+
+      <ul role="list" class="mt-8 grid gap-6 md:grid-cols-3">
+        {guides.map((guide) => (
+          <li class="border-rule bg-surface horn flex flex-col border p-5">
+            <GuideBadge
+              locale={locale}
+              name={guide.data.name}
+              role={guide.data.role}
+              since={guide.data.yearsActive.from}
+              languages={guide.data.languages}
+              certifications={guide.data.certifications}
+              portrait={guidePortraits[guide.data.slug] ?? guide.data.photo}
+            />
+            <p class="text-ink-muted mt-4 flex-1 text-sm leading-relaxed">{guide.data.bio}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  {/* 7 — Where the routes go. */}
+  <section aria-labelledby="destinations-heading" class="mx-auto max-w-6xl px-4 py-12">
+    <div class="mb-8 flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <h2 id="destinations-heading" class="text-2xl">
+          {t(locale, 'home.destinationsHeading')}
+        </h2>
+        <p class="text-ink-muted measure mt-2 text-sm leading-relaxed">
+          {t(locale, 'home.destinationsLead')}
+        </p>
+      </div>
+      <a
+        href={localizePath('/destinations/', locale)}
+        class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm whitespace-nowrap"
+      >
+        {t(locale, 'home.allDestinations')}
+        <Icon name="arrow-right" size={14} />
+      </a>
+    </div>
+
+    <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      {destinations.map((destination, index) => (
         <li class="contents">
           <DestinationCard
             locale={locale}
@@ -168,8 +431,9 @@ const trust = [
             name={destination.data.name}
             summary={destination.data.intro}
             tourCount={destinationTourCounts[index] ?? 0}
-            bestTime={destination.data.bestMonths.join(', ')}
-            coordinates={`${destination.data.coordinates.lat}° N ${destination.data.coordinates.lng}° E`}
+            bestTime={seasonWindow([...destination.data.bestMonths], tag) ?? '—'}
+            elevationM={destination.data.elevationM}
+            region={t(locale, `region.${destination.data.region}` as UIKey)}
             image={destination.data.heroImage}
           />
         </li>
@@ -177,23 +441,121 @@ const trust = [
     </ul>
   </section>
 
-  <section class="mx-auto max-w-6xl px-4 py-12">
-    <h2 class="text-2xl mb-6">{t(locale, 'home.fromTheJournal')}</h2>
-    <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      {latestPosts.map((post) => (
-        <li class="contents">
-          <ArticleCard
-            locale={locale}
-            href={localizePath(`/blog/${post.slug}/`, locale)}
-            title={post.title[locale]}
-            excerpt={post.excerpt[locale]}
-            date={post.date}
-            readingMinutes={post.readingMinutes}
-            fromArchive={post.fromArchive}
-            image={postImages[post.slug]}
+  {/* 8 — Reviews. Only when there are real ones, with their source named. */}
+  {reviews.length > 0 && (
+    <section aria-labelledby="reviews-heading" class="mx-auto max-w-6xl px-4 py-12">
+      <h2 id="reviews-heading" class="text-2xl mb-6">
+        {t(locale, 'home.reviewsHeading')}
+      </h2>
+      <ul role="list" class="grid gap-6 md:grid-cols-3">
+        {reviews.map((review) => (
+          <li>
+            <figure class="border-rule bg-surface horn m-0 h-full border p-5">
+              <blockquote
+                lang={localeTags[review.data.language]}
+                class="text-ink text-sm leading-relaxed"
+              >
+                {review.data.text}
+              </blockquote>
+              <figcaption class="text-ink-faint mt-4 font-mono text-xs">
+                {review.data.author}
+                <span aria-hidden="true"> · </span>
+                {regionNames.of(review.data.country) ?? review.data.country}
+                <span aria-hidden="true"> · </span>
+                <span aria-label={`${review.data.rating} / 5`}>{review.data.rating}/5</span>
+                <span aria-hidden="true"> · </span>
+                {t(locale, `reviewSource.${review.data.source}` as UIKey)}
+                <span aria-hidden="true"> · </span>
+                {dateFormat.format(review.data.date)}
+              </figcaption>
+            </figure>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  {/* 9 — Planning. The season strip and the three practical entry points, as
+       one band: both answer "can I go, and when". Two sections here would be
+       one more than the page can carry. */}
+  <section aria-labelledby="planning-heading" class="border-rule bg-sunk border-y">
+    <div class="mx-auto grid max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[1.3fr_1fr]">
+      <div>
+        <h2 id="planning-heading" class="text-2xl mb-4">
+          {t(locale, 'home.planningHeading')}
+        </h2>
+        <SeasonStrip locale={locale} categories={categories} />
+      </div>
+
+      <div>
+        <ul role="list" class="border-rule border-t">
+          {entryPoints.map((entry) => (
+            <li class="border-rule border-b">
+              <a
+                href={`${localizePath('/practical/', locale)}#${entry.data.slug}`}
+                class="group hover:bg-surface block px-1 py-4 no-underline transition-colors"
+              >
+                <span class="text-ink group-hover:text-accent-text flex items-baseline justify-between gap-3 font-medium transition-colors">
+                  {entry.data.title}
+                  <Icon name="arrow-right" size={13} class="shrink-0 translate-y-0.5" />
+                </span>
+                <span class="text-ink-muted mt-1 block text-sm leading-relaxed">
+                  {entry.data.question}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  {/* 10 — Closing. A named person and a response time we already promise. */}
+  <section aria-labelledby="closing-heading" class="mx-auto max-w-6xl px-4 py-12">
+    <div class="border-rule bg-surface horn grid gap-8 border p-6 sm:grid-cols-[auto_1fr] sm:items-start sm:p-8">
+      {guides[0] && (
+        <div class="max-w-[8rem]">
+          <Picture
+            src={guidePortraits[guides[0].data.slug] ?? guides[0].data.photo}
+            alt={`${guides[0].data.name} — ${guides[0].data.role}`}
+            widths={[128, 256]}
+            sizes="8rem"
+            class="horn border-rule w-full border object-cover"
+            pictureClass="block"
           />
-        </li>
-      ))}
-    </ul>
+        </div>
+      )}
+      <div>
+        <h2 id="closing-heading" class="text-2xl">
+          {t(locale, 'home.closingHeading')}
+        </h2>
+        <p class="text-ink-muted measure mt-3 leading-relaxed">
+          {t(locale, 'home.closingBody')}
+        </p>
+        {guides[0] && (
+          <p class="text-ink-faint mt-4 font-mono text-sm">
+            <span class="text-ink font-semibold">{guides[0].data.name}</span>
+            {' — '}
+            {guides[0].data.role}
+            <span aria-hidden="true"> · </span>
+            {t(locale, 'home.writesBack')}
+            <span aria-hidden="true"> · </span>
+            {t(locale, 'contact.lead')}
+          </p>
+        )}
+        <div class="mt-6 flex flex-wrap gap-3">
+          <Button
+            variant="primary"
+            href={localizePath('/contact/', locale)}
+            iconEnd="arrow-right"
+          >
+            {t(locale, 'form.enquiry')}
+          </Button>
+          <Button variant="secondary" href={localizePath('/faq/', locale)}>
+            {t(locale, 'nav.faq')}
+          </Button>
+        </div>
+      </div>
+    </div>
   </section>
 </BaseLayout>

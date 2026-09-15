@@ -145,6 +145,8 @@ departures:
     priceFrom: 1035
     status: limited
 places: [bishkek, issyk-kul, karakol]
+featured: true
+order: 3
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/skitur-v-issyk-kulskoy-oblasti
 seo:

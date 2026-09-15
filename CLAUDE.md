@@ -319,6 +319,49 @@ first load, on a throttled mid-range Android profile. Note that Chrome's network
 throttling does not apply to loopback — measure against the LAN address, or the
 numbers are meaningless.
 
+### Fonts and layout shift
+
+The three faces load from Google Fonts with `display=swap`, so the page paints
+in a fallback and repaints in the real face. `global.css` declares three
+metric-matched fallback families (`Bitter Fallback`, `Plex Sans Fallback`,
+`Plex Mono Fallback`) that re-shape a local font to occupy the same space as
+the webfont it stands in for, so the swap changes letterforms and nothing else.
+
+Without them the homepage measured **CLS 0.029 on a throttled phone**, entirely
+from one shift as Bitter replaced the serif fallback in the `h1`. With them it
+is 0.
+
+The `size-adjust` and ascent/descent numbers are measured, not guessed — a
+100px sample string rendered in both faces, width ratio to `size-adjust`,
+normal line-height ratio to the overrides. **Re-measure if a face is ever
+changed.** Note that a layout-shift measurement against `localhost` will not
+show this at all: fonts arrive instantly and there is no swap. Measure over the
+LAN address with network throttling, or the number is meaningless.
+
+### The homepage
+
+Ten sections at most, and two of them render only when there is something real
+to put in them:
+
+- **Featured programmes** are gated on `getFeaturedTours()`, which is built on
+  `getTours()` and therefore excludes drafts. The publish gate applies to the
+  homepage exactly as it applies to a listing — a featured slot is a sales
+  position, and an unpriced tour is not for sale.
+- **Reviews** are gated on a review existing. An empty flagship section is worse
+  than no section; a fabricated one is worse than both.
+
+`SeasonStrip.astro` derives its months from the tours' own `seasonMonths` rather
+than a hand-kept table, and includes drafts on purpose: a draft is unpriced, not
+unreal, and "is the pass open in June" is not a question about price. It renders
+for the build month so it is right with no JavaScript, then recalculates
+client-side from a small month map in case the site has not been redeployed
+since the season turned. The second row shows what _opens_ in the next four
+months, or — in high summer, when everything is already running — what is about
+to close.
+
+Everything above the fold is static markup and an eager image with explicit
+dimensions. No script runs there.
+
 ### Image sitemap
 
 `src/pages/sitemap-images.xml.ts` emits one, and `src/integrations/image-sitemap.mjs`

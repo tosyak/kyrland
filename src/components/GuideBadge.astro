@@ -81,7 +81,9 @@ const portraitSize = compact ? 'h-10 w-10' : 'h-16 w-16';
       <ul class="mt-2 flex flex-wrap gap-1" role="list">
         {certifications.map((item) => (
           <li>
-            <Tag size="sm">{item}</Tag>
+            <Tag size="sm" wrap>
+              {item}
+            </Tag>
           </li>
         ))}
       </ul>

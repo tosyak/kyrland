@@ -40,6 +40,7 @@ const {
 } = Astro.props;
 
 const nf = new Intl.NumberFormat(localeTags[locale]);
+const showRegion = Boolean(region) && region !== name;
 ---
 
 <article
@@ -73,10 +74,11 @@ const nf = new Intl.NumberFormat(localeTags[locale]);
       </a>
     </h3>
 
-    {(region || coordinates) && (
+    {/* A region that just repeats the place name tells a reader nothing. */}
+    {(showRegion || coordinates) && (
       <p class="text-ink-faint font-mono text-xs">
-        {region}
-        {region && coordinates && <span aria-hidden="true"> · </span>}
+        {showRegion && region}
+        {showRegion && coordinates && <span aria-hidden="true"> · </span>}
         {coordinates}
       </p>
     )}
@@ -84,12 +86,16 @@ const nf = new Intl.NumberFormat(localeTags[locale]);
     <p class="text-ink-muted flex-1 text-sm leading-relaxed">{summary}</p>
 
     <dl class="border-rule mt-2 grid grid-cols-2 gap-x-4 gap-y-2 border-t pt-2">
-      <StatPair
-        label={t(locale, 'nav.tours')}
-        value={nf.format(tourCount)}
-        size="sm"
-        icon="route"
-      />
+      {/* Zero is not a fact worth printing on a card: a place we do not yet
+          run a published programme to still has a page worth reading. */}
+      {tourCount > 0 && (
+        <StatPair
+          label={t(locale, 'nav.tours')}
+          value={nf.format(tourCount)}
+          size="sm"
+          icon="route"
+        />
+      )}
       <StatPair label={t(locale, 'season.label')} value={bestTime} size="sm" icon="calendar" />
       {elevationM !== undefined && (
         <StatPair

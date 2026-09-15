@@ -384,6 +384,32 @@ export async function getReviews(tourSlug?: string): Promise<ReviewEntry[]> {
 
 /* --------------------------------------------------------------- queries */
 
+/**
+ * Tours marked for the homepage.
+ *
+ * Deliberately built on `getTours`, which excludes drafts — so the publish gate
+ * applies here too. While the catalogue is unpriced this returns nothing and
+ * the homepage section does not render at all, which is the correct behaviour:
+ * a featured slot is a sales position, and an unpriced tour is not for sale.
+ */
+export async function getFeaturedTours(locale: Locale, limit = 6): Promise<TourEntry[]> {
+  const tours = await getTours(locale);
+  return tours
+    .filter((tour) => tour.data.featured)
+    .sort((a, b) => a.data.order - b.data.order)
+    .slice(0, limit);
+}
+
+/** Destinations marked for the homepage, in their own order. */
+export async function getFeaturedDestinations(
+  locale: Locale,
+  limit = 4,
+): Promise<DestinationEntry[]> {
+  const destinations = await getDestinations(locale);
+  const featured = destinations.filter((entry) => entry.data.featured);
+  return (featured.length > 0 ? featured : destinations).slice(0, limit);
+}
+
 export async function getToursByCategory(
   category: Category,
   locale: Locale,

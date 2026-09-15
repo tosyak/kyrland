@@ -132,6 +132,8 @@ departures:
     status: limited
 destinations: [ala-kul, altyn-arashan, karakol]
 places: [karakol, altyn-arashan, ala-kul]
+featured: true
+order: 1
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/ala-kul-lake-trekking-and-ascent
 seo:

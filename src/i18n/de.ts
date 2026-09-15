@@ -420,6 +420,53 @@ const de: UIStrings = {
   'gallery.licence': 'Lizenz',
   'gallery.takenOn': 'Aufgenommen auf',
   'gallery.fullSize': 'Volle Größe',
+
+  // Homepage
+  'home.claim': 'Eine kirgisische Familie, die Bergreisen führt',
+  'home.claimSub':
+    'UIMLA-zertifizierte Bergwanderführer, ein eigenes Gästehaus am Südufer des Issyk-Kul und neunundzwanzig Saisons auf denselben Pässen.',
+  'home.since': 'Wir führen seit',
+  'home.seasons': 'Saisons',
+  'home.planTrip': 'Reise planen',
+  'home.archiveHeading': 'Wir haben es gefilmt',
+  'home.archiveLead':
+    'Jede Saison seit der ersten wurde gefilmt — erst auf VHS, dann Hi8, dann digital. Die Bänder werden katalogisiert und restauriert.',
+  'home.archiveLink': 'Das Archiv',
+  'home.categoriesHeading': 'Was wir anbieten',
+  'home.categoriesLead':
+    'Acht Arten von Programmen. Drei davon sind der Grund, warum man zu uns kommt und nicht zu anderen.',
+  'home.whyHeading': 'Vier Dinge, die Sie prüfen können',
+  'home.why1': '29 Jahre, eine Familie',
+  'home.why1Body':
+    'Baktybek führte im August 1997 die erste Gruppe über den Ala-Kul. Aisuluu kam 2009 dazu, Emil 2016. Derselbe Nachname, dasselbe Tal, jede Saison.',
+  'home.why2': 'UIMLA-zertifizierte Bergwanderführer',
+  'home.why2Body':
+    'International-Mountain-Leader-Ausweise, dazu Wilderness First Responder im gesamten Team. Die Zertifizierung steht auf der Seite jedes Guides, prüfbar.',
+  'home.why3': 'Unser eigenes Gästehaus in Tamga',
+  'home.why3Body':
+    'Am Südufer des Issyk-Kul. Barskoon, Arabel auf 3 800 m und Skazka sind Tagesausflüge von der Haustür — eine Woche dort heißt ein Bett, nicht fünf.',
+  'home.why4': 'Unterhalb des Passes geboren',
+  'home.why4Body':
+    'Baktybek wuchs in Ak-Suu unterhalb des Ala-Kul auf und weiß, welche der drei Furten in einem warmen Juli zuerst geht. Das kann ein für die Saison eingeflogener Guide nicht sagen.',
+  'home.guidesHeading': 'Wer Sie führt',
+  'home.guidesLead':
+    'Drei Menschen. Wer Sie führt, lernen Sie kennen, bevor es von der Straße weggeht.',
+  'home.destinationsHeading': 'Wohin die Routen führen',
+  'home.destinationsLead':
+    'Neunundzwanzig Orte, jeder mit Höhe, Saison, Anfahrt und einem ehrlichen Nachteil.',
+  'home.allDestinations': 'Alle Reiseziele',
+  'home.reviewsHeading': 'Was Gäste hinterher sagten',
+  'home.planningHeading': 'Planung',
+  'home.runningNow': 'Läuft jetzt',
+  'home.bookNext': 'Jetzt buchen für',
+  'home.closingHeading': 'Fragen Sie uns etwas Konkretes',
+  'home.closingBody':
+    'Nicht „erzählen Sie mir von Kirgistan“ — fragen Sie, ob der Pass in der zweiten Juniwoche offen ist, oder ob Ihre Knie den Abstieg nach Altyn-Araschan schaffen. Das können wir richtig beantworten.',
+  'home.writesBack': 'antwortet selbst',
+
+  // Season strip
+  'home.openingNext': 'Öffnet als Nächstes — jetzt buchen für',
+  'home.lastChance': 'Schließt für dieses Jahr — letzte Monate',
 };
 
 export default de;

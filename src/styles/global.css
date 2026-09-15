@@ -16,6 +16,52 @@
    undyed felt) and `dusk` runs cold (h≈258, night at altitude). Neither is
    ever pure grey.
    ======================================================================== */
+/*
+ * Metric-matched fallbacks.
+ *
+ * The three faces load from Google Fonts with `display=swap`, which means the
+ * page paints in a fallback and then re-paints in the real face. If the two
+ * occupy different space, everything below the swapped text jumps — on a
+ * throttled phone the homepage measured CLS 0.029, entirely from one shift as
+ * Bitter replaced the serif fallback in the h1.
+ *
+ * Each block below re-shapes a locally installed font so it occupies the same
+ * space as the webfont it stands in for, so the swap changes the letterforms
+ * and nothing else. The numbers are measured, not guessed: a 100px sample
+ * string rendered in both faces, width ratio -> size-adjust, normal line-height
+ * ratio -> ascent/descent overrides. Re-measure with
+ * scratchpad/fontmetrics.mjs if a face is ever changed.
+ *
+ * If none of the named locals exist, the @font-face simply fails and the next
+ * family in the stack is used unadjusted — the old behaviour, not a worse one.
+ */
+@font-face {
+  font-family: 'Bitter Fallback';
+  src: local('Times New Roman'), local('Liberation Serif'), local('DejaVu Serif');
+  size-adjust: 110%;
+  ascent-override: 87%;
+  descent-override: 21%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Plex Sans Fallback';
+  src: local('Arial'), local('Liberation Sans'), local('DejaVu Sans');
+  size-adjust: 101%;
+  ascent-override: 101%;
+  descent-override: 27%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Plex Mono Fallback';
+  src: local('Courier New'), local('Liberation Mono'), local('DejaVu Sans Mono');
+  size-adjust: 100%;
+  ascent-override: 101%;
+  descent-override: 28%;
+  line-gap-override: 0%;
+}
+
 :root {
   /* -- Neutral: wool (warm, h≈80) — light theme surfaces ------------------ */
   --wool-50: oklch(0.985 0.006 85);
@@ -161,12 +207,16 @@
   --color-focus: var(--indigo-500);
 
   /* -- Type ------------------------------------------------------------- */
-  --font-display: 'Bitter', 'Roboto Slab', Georgia, Cambria, 'Times New Roman', serif;
+  /* The *Fallback families are metric-matched to the webfont ahead of them,
+     so the swap costs no layout shift. See the @font-face blocks above. */
+  --font-display:
+    'Bitter', 'Bitter Fallback', 'Roboto Slab', Georgia, Cambria, 'Times New Roman', serif;
   --font-body:
-    'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
-    'Helvetica Neue', Arial, sans-serif;
+    'IBM Plex Sans', 'Plex Sans Fallback', ui-sans-serif, system-ui, -apple-system, 'Segoe UI',
+    Roboto, 'Helvetica Neue', Arial, sans-serif;
   --font-mono:
-    'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+    'IBM Plex Mono', 'Plex Mono Fallback', ui-monospace, SFMono-Regular, Menlo, Consolas,
+    'Liberation Mono', monospace;
 
   /* Modular scale, ratio 1.25 (major third), base 1rem.
      The three display steps go fluid so headings hold at 360px. */

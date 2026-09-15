@@ -423,6 +423,53 @@ const fr: UIStrings = {
   'gallery.licence': 'Licence',
   'gallery.takenOn': 'Prise lors de',
   'gallery.fullSize': 'Taille réelle',
+
+  // Homepage
+  'home.claim': 'Une famille kirghize qui mène des voyages en montagne',
+  'home.claimSub':
+    'Accompagnateurs en montagne certifiés UIMLA, notre propre maison d’hôtes sur la rive sud de l’Issyk-Koul, et vingt-neuf saisons sur les mêmes cols.',
+  'home.since': 'Nous guidons depuis',
+  'home.seasons': 'saisons',
+  'home.planTrip': 'Planifier un voyage',
+  'home.archiveHeading': 'Nous l’avons filmé',
+  'home.archiveLead':
+    'Chaque saison depuis la première a été filmée — en VHS, puis en Hi8, puis en numérique. Les bandes sont en cours de catalogage et de restauration.',
+  'home.archiveLink': 'Les archives',
+  'home.categoriesHeading': 'Ce que nous proposons',
+  'home.categoriesLead':
+    'Huit types de programmes. Trois d’entre eux sont la raison pour laquelle on vient chez nous plutôt qu’ailleurs.',
+  'home.whyHeading': 'Quatre choses vérifiables',
+  'home.why1': '29 ans, une famille',
+  'home.why1Body':
+    'Baktybek a mené le premier groupe au-dessus d’Ala-Koul en août 1997. Aisuluu l’a rejoint en 2009, Emil en 2016. Même nom, même vallée, chaque saison.',
+  'home.why2': 'Accompagnateurs certifiés UIMLA',
+  'home.why2Body':
+    'Carnets d’accompagnateur en montagne international, plus Wilderness First Responder dans toute l’équipe. La certification figure sur la page de chaque guide.',
+  'home.why3': 'Notre propre maison d’hôtes à Tamga',
+  'home.why3Body':
+    'Sur la rive sud de l’Issyk-Koul. Barskoon, Arabel à 3 800 m et Skazka sont des excursions à la journée depuis la porte : une semaine là-bas, c’est un lit et non cinq.',
+  'home.why4': 'Nés sous le col',
+  'home.why4Body':
+    'Baktybek a grandi à Ak-Suu, sous l’Ala-Koul, et sait laquelle des trois traversées de rivière lâche en premier lors d’un juillet chaud. Un guide venu pour la saison ne le sait pas.',
+  'home.guidesHeading': 'Qui vous accompagne',
+  'home.guidesLead':
+    'Trois personnes. Vous aurez rencontré celui ou celle qui vous accompagne avant de quitter la route.',
+  'home.destinationsHeading': 'Où mènent les itinéraires',
+  'home.destinationsLead':
+    'Vingt-neuf lieux, chacun avec son altitude, sa saison, sa route et un inconvénient assumé.',
+  'home.allDestinations': 'Toutes les destinations',
+  'home.reviewsHeading': 'Ce qu’ils ont dit ensuite',
+  'home.planningHeading': 'Préparer',
+  'home.runningNow': 'En cours',
+  'home.bookNext': 'Réserver pour',
+  'home.closingHeading': 'Posez-nous une question précise',
+  'home.closingBody':
+    'Pas « parlez-moi du Kirghizstan » — demandez si le col sera ouvert la deuxième semaine de juin, ou si vos genoux tiendront la descente vers Altyn-Arachan. À cela nous répondons vraiment.',
+  'home.writesBack': 'répond en personne',
+
+  // Season strip
+  'home.openingNext': 'Ouvre bientôt — réservez pour',
+  'home.lastChance': 'Se referme pour l’année — derniers mois',
 };
 
 export default fr;

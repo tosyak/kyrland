@@ -105,6 +105,7 @@ export const PRACTICAL_CATEGORIES = [
 
 /** Capture medium for archive film, which drives ArchiveFrame's format tab. */
 export const FILM_MEDIA = ['vhs', 'hi8', 'minidv', 'super8', '35mm', 'digital'] as const;
+export type FilmMedium = (typeof FILM_MEDIA)[number];
 
 export const REVIEW_SOURCES = ['direct', 'google', 'tripadvisor', 'email'] as const;
 

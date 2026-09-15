@@ -596,3 +596,74 @@ In rough order of what it would buy us:
 For each, `docs/photo-guide.md` lists the six kinds of frame worth coming back
 with — and the two nobody ever takes are the approach road and the inside of
 where you sleep.
+
+---
+
+# Homepage — what is not on it, and why
+
+The homepage is built for ten sections. **Eight render today.** Two are wired,
+tested and waiting on content, and both are held back by a rule rather than by
+an oversight.
+
+## Featured programmes — waiting on prices
+
+`getFeaturedTours()` is built on `getTours()`, which excludes drafts, so the
+publish gate set during the pricing task applies to the homepage exactly as it
+applies to a listing. Every one of the 30 tours is still `draft: true` and
+`priceProvisional: true`, so nothing qualifies and the section does not render.
+
+Six tours are already flagged and ordered for it:
+
+| Order | Tour                               | Why it is there                                                 |
+| ----- | ---------------------------------- | --------------------------------------------------------------- |
+| 1     | `ala-kul-lake-trekking-and-ascent` | trekking — the signature route                                  |
+| 2     | `kel-suu-and-naryn-4x4`            | jeep tours — the hardest logistics, the clearest differentiator |
+| 3     | `issyk-kul-area-ski-tour`          | ski touring — the winter category nobody else leads with        |
+| 4     | `horse-riding-son-kul-lake`        | horse riding — the cultural one                                 |
+| 5     | `classic-program`                  | classic — the broad first-visit trip                            |
+| 6     | `aksuu-traverse`                   | trekking — the long one                                         |
+
+**To light the section up**, confirm the prices on those six with the office and
+set `draft: false` and `priceProvisional: false` on each. No code changes. The
+schema will refuse the change while `priceFrom` or `priceTiers` is empty, which
+is the point.
+
+## Reviews — waiting on reviews
+
+The `reviews` collection is empty. The homepage block is written and gated on
+`reviews.length > 0`, so it renders the moment a real one is added, with author,
+country, rating, source and date attributed.
+
+Nothing was invented to fill it, and nothing should be. A fabricated review is
+not a placeholder, it is a false statement about a customer who does not exist.
+Export the real ones from wherever they live — the schema takes `direct`,
+`google`, `tripadvisor` and `email` as sources.
+
+## Two claims from the brief that the content does not support
+
+- **IFMGA.** The homepage brief asked for "IFMGA-certified guides". No guide
+  record contains that qualification: Baktybek and Aisuluu hold **UIMLA
+  International Mountain Leader**, and Emil holds Wilderness First Responder.
+  The page says UIMLA, because the two are different carnets and the difference
+  is exactly what a client is judging — IFMGA covers glaciated and technical
+  terrain, UIMLA does not, and the catalogue contains mountaineering programmes.
+  Claiming it would also be the kind of statement that voids a liability policy.
+  **If somebody in the family does hold an IFMGA carnet, add it to their guide
+  record and the homepage will say so**; if the plan is for somebody to sit it,
+  that is worth knowing as a roadmap item rather than a homepage line.
+- **"Routes we opened ourselves."** Nothing in the content supports a first
+  ascent or a new route. The fourth proof is _Born below the pass_ instead —
+  Baktybek grew up in Ak-Suu under Ala-Kul and knows which of the three river
+  crossings goes first in a warm July, which is in his guide record and does the
+  same job honestly.
+
+## Archive strip
+
+Three to four 1997 stills were asked for. The films collection holds two reels —
+VHS 1998 and Hi8 2003 — and both are shown with their real year and format on
+the frame. There is nothing dated 1997 in the repository and nothing was
+relabelled to look like it. Both frames also use the shared placeholder images
+rather than real tape stills; see the photography section above.
+
+Adding a third and fourth reel is a content job: a film record plus a still.
+The strip takes up to four and will fill out as they arrive.

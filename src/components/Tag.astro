@@ -8,10 +8,16 @@
 export interface Props {
   href?: string;
   size?: 'sm' | 'md';
+  /**
+   * Allow the label to wrap. Off by default — a tag is normally a word and a
+   * wrapped one looks broken — but a long certification name ("UIMLA
+   * International Mountain Leader") overflows its card without it.
+   */
+  wrap?: boolean;
   class?: string;
 }
 
-const { href, size = 'md', class: className } = Astro.props;
+const { href, size = 'md', wrap = false, class: className } = Astro.props;
 
 const sizes = {
   sm: 'px-1 py-[1px] text-xs',
@@ -19,13 +25,21 @@ const sizes = {
 };
 
 const base =
-  'inline-flex items-center caps border border-rule text-ink-muted bg-sunk rounded-sm ' +
-  'whitespace-nowrap';
+  'inline-flex items-center caps border border-rule text-ink-muted bg-sunk rounded-sm';
 
 const interactive = 'hover:border-rule-strong hover:text-ink transition-colors no-underline';
 const Tag = href ? 'a' : 'span';
 ---
 
-<Tag class:list={[base, sizes[size], href && interactive, className]} href={href}>
+<Tag
+  class:list={[
+    base,
+    sizes[size],
+    wrap ? 'max-w-full text-balance' : 'whitespace-nowrap',
+    href && interactive,
+    className,
+  ]}
+  href={href}
+>
   <slot />
 </Tag>

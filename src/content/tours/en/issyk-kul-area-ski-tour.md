@@ -146,6 +146,8 @@ departures:
     status: limited
 destinations: [burana, issyk-kul, karakol]
 places: [bishkek, issyk-kul, karakol]
+featured: true
+order: 3
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/issyk-kul-area-ski-tour
 seo:

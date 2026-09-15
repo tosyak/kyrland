@@ -426,6 +426,53 @@ const en = {
   'gallery.licence': 'Licence',
   'gallery.takenOn': 'Taken on',
   'gallery.fullSize': 'Full size',
+
+  // Homepage
+  'home.claim': 'A Kyrgyz family running mountain journeys',
+  'home.claimSub':
+    'UIMLA-certified mountain leaders, our own guesthouse on the Issyk-Kul south shore, and twenty-nine seasons of walking the same passes.',
+  'home.since': 'Guiding since',
+  'home.seasons': 'seasons',
+  'home.planTrip': 'Plan a trip',
+  'home.archiveHeading': 'We filmed it',
+  'home.archiveLead':
+    'Every season since the first has been filmed — on VHS, then Hi8, then digitally. The tapes are being catalogued and restored.',
+  'home.archiveLink': 'The archive',
+  'home.categoriesHeading': 'What we run',
+  'home.categoriesLead':
+    'Eight kinds of programme. Three of them are the reason people come to us rather than to somebody else.',
+  'home.whyHeading': 'Four things you can check',
+  'home.why1': '29 years, one family',
+  'home.why1Body':
+    'Baktybek took the first group over Ala-Kul in August 1997. Aisuluu joined in 2009, Emil in 2016. Same surname, same valley, every season since.',
+  'home.why2': 'UIMLA-certified mountain leaders',
+  'home.why2Body':
+    'International Mountain Leader carnets, plus Wilderness First Responder across the team. The certification is named on each guide’s page so you can check it.',
+  'home.why3': 'Our own guesthouse in Tamga',
+  'home.why3Body':
+    'On the Issyk-Kul south shore. Barskoon, Arabel at 3 800 m and Skazka are all day trips from the front door, so a week there is one bed and not five.',
+  'home.why4': 'Born below the pass',
+  'home.why4Body':
+    'Baktybek grew up in Ak-Suu, under Ala-Kul, and knows which of the three river crossings goes first in a warm July. That is not something a guide flown in for the season can tell you.',
+  'home.guidesHeading': 'Who takes you',
+  'home.guidesLead':
+    'Three people. You will have met whoever is taking you before you leave the road.',
+  'home.destinationsHeading': 'Where the routes go',
+  'home.destinationsLead':
+    'Twenty-nine places, each with its elevation, its season, its road, and one honest drawback.',
+  'home.allDestinations': 'All destinations',
+  'home.reviewsHeading': 'What people said afterwards',
+  'home.planningHeading': 'Planning',
+  'home.runningNow': 'Running now',
+  'home.bookNext': 'Book now for',
+  'home.closingHeading': 'Ask us something specific',
+  'home.closingBody':
+    'Not “tell me about Kyrgyzstan” — ask whether the pass will be open in the second week of June, or whether your knees will manage the descent to Altyn-Arashan. Those we can answer properly.',
+  'home.writesBack': 'writes back',
+
+  // Season strip
+  'home.openingNext': 'Opens next — book now for',
+  'home.lastChance': 'Closing for the year — last months',
 } as const;
 
 export default en;

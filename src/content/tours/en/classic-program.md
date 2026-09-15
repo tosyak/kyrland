@@ -250,6 +250,8 @@ places:
     skazka,
     turkestan-range,
   ]
+featured: true
+order: 5
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/classic-program
 seo:

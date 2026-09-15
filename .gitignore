@@ -25,3 +25,7 @@ pnpm-debug.log*
 .vscode/*
 !.vscode/extensions.json
 .idea/
+
+# Photo originals. Masters in src/assets/gallery/ are what gets committed;
+# see scripts/prepare-photos.mjs and docs/photo-guide.md.
+/photos/

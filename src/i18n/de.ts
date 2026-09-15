@@ -405,6 +405,21 @@ const de: UIStrings = {
   'dest.onlyEnglish':
     'Die einzelnen Ortsseiten entstehen zuerst auf Englisch. Die vollständige Liste finden Sie hier:',
   'dest.onlyEnglishLink': 'Alle Reiseziele (English)',
+
+  // Photo gallery
+  'gallery.heading': 'Fotografien',
+  'gallery.showRest': 'Weitere {n} Fotografien anzeigen',
+  'gallery.restNote': 'Zurückgehalten, damit die Seite auf dem Handy schnell lädt.',
+  'gallery.open': 'Größer ansehen',
+  'gallery.viewer': 'Fotoansicht',
+  'gallery.previous': 'Vorheriges Foto',
+  'gallery.next': 'Nächstes Foto',
+  'gallery.close': 'Schließen',
+  'gallery.counter': 'von',
+  'gallery.credit': 'Foto',
+  'gallery.licence': 'Lizenz',
+  'gallery.takenOn': 'Aufgenommen auf',
+  'gallery.fullSize': 'Volle Größe',
 };
 
 export default de;

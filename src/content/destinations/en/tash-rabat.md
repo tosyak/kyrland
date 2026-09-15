@@ -73,7 +73,27 @@ sources:
       Location in the Kara-Koyun valley, roughly 90 km from Naryn and 60 km from At-Bashy
       village; Nestorian-monastery hypothesis
     retrieved: 2026-09-15
-heroImage: ../../../assets/archive-pass.jpg
+gallery:
+  - src: ../../../assets/gallery/tash-rabat/tash-rabat-valley-south-of-the-caravanserai.jpg
+    alt: >-
+      A narrow grassy valley seen from high on its side, a stream winding along the floor
+      between smooth golden-brown slopes, with a rocky ridge and pale mountains closing the
+      head of it.
+    caption: >-
+      The Kara-Koyun valley south of Tash Rabat, about 3 400 m, September — the pass at the
+      head of it stands at 3 968 m and drops toward Chatyr-Kul on the far side.
+    location: Above the Kara-Koyun valley
+    elevationM: 3400
+    monthTaken: 9
+    yearTaken: 2016
+    photographer: Laurent de Walick
+    source: wikimedia
+    credit: Laurent de Walick / Wikimedia Commons
+    licence: CC BY 2.0
+    licenceUrl: https://creativecommons.org/licenses/by/2.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Landscape_near_Tash_Rabat_Kyrgyzstan.jpg
+    tourSlug: kel-suu-and-naryn-4x4
+heroImage: ../../../assets/gallery/tash-rabat/tash-rabat-valley-south-of-the-caravanserai.jpg
 featured: true
 order: 9
 seo:

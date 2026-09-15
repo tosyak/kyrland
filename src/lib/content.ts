@@ -28,6 +28,13 @@ export type ReviewEntry = CollectionEntry<'reviews'>;
 
 export type Departure = TourEntry['data']['departures'][number];
 
+/**
+ * One gallery photograph, as the schema validated it. Taken from the
+ * destination collection because both collections share `gallerySchema`, so
+ * this is the same record either way.
+ */
+export type GalleryImage = DestinationEntry['data']['gallery'][number];
+
 /** A departure with the tour it belongs to, which is how they are always shown. */
 export interface UpcomingDeparture {
   tour: TourEntry;

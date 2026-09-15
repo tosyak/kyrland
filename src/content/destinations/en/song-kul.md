@@ -72,7 +72,151 @@ sources:
       Pass elevations: Kalmak-Ashuu 3 447 m, Moldo-Ashuu 3 346 m, Kara-Keche 3 384 m, Terskey
       Torpok 3 132 m
     retrieved: 2026-09-15
-heroImage: ../../../assets/jailoo.jpg
+gallery:
+  - src: ../../../assets/gallery/song-kul/song-kul-yurt-camp-summer-grass-lake-behind.jpg
+    alt: >-
+      A large white felt yurt in the foreground on short green grass, with a line of smaller
+      yurts and a wooden bench running away towards a pale strip of lake under a wide cloudy
+      sky.
+    caption: >-
+      A yurt camp on the Song-Kul shore, 3 016 m, July — camps stand only while the pasture is
+      occupied, roughly late June to early September, and there is no permanent building
+      anywhere on the lake.
+    location: Northern shore
+    elevationM: 3016
+    monthTaken: 7
+    yearTaken: 2026
+    photographer: AseinMad
+    source: wikimedia
+    credit: AseinMad / Wikimedia Commons
+    licence: CC BY-SA 4.0
+    licenceUrl: https://creativecommons.org/licenses/by-sa/4.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Yurt_camp_near_Song-Kul_lake_2026_01.jpg
+    tourSlug: trek-son-kul-lake
+  - src: ../../../assets/gallery/song-kul/song-kul-riders-on-shore-track-panorama.jpg
+    alt: >-
+      A wide panorama with a gravel track curving along flat grassland, two riders on
+      horseback in the middle distance, and the lake and a long snow-topped range filling the
+      horizon.
+    caption: >-
+      Riders on the shore track at Song-Kul, 3 016 m, August — the plateau is riding country
+      and the families grazing it keep working horses rather than trekking ponies.
+    location: Northern shore
+    elevationM: 3016
+    monthTaken: 8
+    yearTaken: 2017
+    photographer: Kondephy
+    source: wikimedia
+    credit: Kondephy / Wikimedia Commons
+    licence: CC BY-SA 4.0
+    licenceUrl: https://creativecommons.org/licenses/by-sa/4.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Riding_at_Song_Kol_lake.jpg
+    tourSlug: horse-riding-son-kul-lake
+  - src: ../../../assets/gallery/song-kul/song-kul-descent-road-from-kalmak-ashuu-pass.jpg
+    alt: >-
+      A gravel road cutting in long diagonals down a bare brown hillside towards a stream in
+      the valley floor, with a snow-dusted range standing behind.
+    caption: >-
+      The unsurfaced descent onto the Song-Kul plateau — four passes reach the lake, all of
+      them like this, and none of them is reliably open before June.
+    location: Approach road
+    photographer: Thomas Depenbusch
+    source: wikimedia
+    credit: Thomas Depenbusch / Wikimedia Commons
+    licence: CC BY 2.0
+    licenceUrl: https://creativecommons.org/licenses/by/2.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Hills_around_Song_K%C3%B6l_lake,_Kyrgyzstan;_Thomas_Depenbusch;_June_2012.jpg
+    tourSlug: trek-son-kul-lake
+  - src: ../../../assets/gallery/song-kul/song-kul-plateau-yurts-late-season-brown-pasture.jpg
+    alt: >-
+      A vast flat plain of brown, grazed-down grass with a handful of tiny white yurts
+      scattered across it, the lake as a thin silver band beyond and a long snow range on the
+      horizon.
+    caption: >-
+      The Song-Kul plateau late in the season, 3 016 m, end of August — the grass has gone
+      brown, the camps are thinning out, and by the third week of September most families have
+      driven down.
+    location: Southern shore
+    elevationM: 3016
+    monthTaken: 8
+    yearTaken: 2015
+    photographer: Thomas Holbach
+    source: wikimedia
+    credit: Thomas Holbach / Wikimedia Commons
+    licence: CC BY 4.0
+    licenceUrl: https://creativecommons.org/licenses/by/4.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Song-Kul_2015_01.jpg
+  - src: ../../../assets/gallery/song-kul/song-kul-fresh-snow-on-range-single-rider.jpg
+    alt: >-
+      A lone rider crossing dark foreground grassland beside the lake, with fresh snow lying
+      across the whole of the range on the far shore under heavy cloud.
+    caption: >-
+      Fresh snow on the far shore of Song-Kul, 3 016 m, end of August — it drops below
+      freezing at night here in every month of the season, August included.
+    location: Southern shore
+    elevationM: 3016
+    monthTaken: 8
+    yearTaken: 2015
+    photographer: Thomas Holbach
+    source: wikimedia
+    credit: Thomas Holbach / Wikimedia Commons
+    licence: CC BY 4.0
+    licenceUrl: https://creativecommons.org/licenses/by/4.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Song-Kul_2015_02.jpg
+  - src: ../../../assets/gallery/song-kul/song-kul-yurt-camp-with-wooden-swing.jpg
+    alt: >-
+      A tall wooden swing frame of lashed poles standing on green grass, with a row of white
+      yurts and low buildings behind it under a blue sky of scattered cloud.
+    caption: >-
+      A camp swing — an altybakan — at Song-Kul, 3 016 m, July. It goes up with the camp in
+      summer and comes down with it, like everything else on the plateau.
+    location: Northern shore
+    elevationM: 3016
+    monthTaken: 7
+    yearTaken: 2026
+    photographer: AseinMad
+    source: wikimedia
+    credit: AseinMad / Wikimedia Commons
+    licence: CC BY-SA 4.0
+    licenceUrl: https://creativecommons.org/licenses/by-sa/4.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Yurt_camp_with_traditional_swing_near_Song-Kul_lake_2026_02.jpg
+  - src: ../../../assets/gallery/song-kul/song-kul-yurt-camp-and-horses-in-green-bowl.jpg
+    alt: >-
+      A small cluster of white yurts with horses tethered beside them, tiny against a long
+      smooth green ridge that fills most of the frame.
+    caption: >-
+      A camp about ten kilometres back from the lake, August — the walking and riding approach
+      from Kilemche takes two to three days and is the version worth doing if the pasture is
+      the point.
+    location: Kilemche side
+    elevationM: 3000
+    monthTaken: 8
+    yearTaken: 2017
+    photographer: Kondephy
+    source: wikimedia
+    credit: Kondephy / Wikimedia Commons
+    licence: CC BY-SA 4.0
+    licenceUrl: https://creativecommons.org/licenses/by-sa/4.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Yurt_Camp_in_Song_kol_region.jpg
+    tourSlug: horse-riding-son-kul-lake
+  - src: ../../../assets/gallery/song-kul/song-kul-shoreline-summer-blue-water.jpg
+    alt: >-
+      A curving shoreline of brown and green turf dropping to bright blue water, with low
+      hills on the far side and tall summer cloud above.
+    caption: >-
+      The Song-Kul shore in June, 3 016 m — the lake covers about 270 km² and is shallow and
+      very cold; people swim in it once.
+    location: Karatal-Japyryk reserve
+    elevationM: 3016
+    monthTaken: 6
+    yearTaken: 2025
+    photographer: Vilya Shoni
+    source: wikimedia
+    credit: Vilya Shoni / Wikimedia Commons
+    licence: CC BY-SA 4.0
+    licenceUrl: https://creativecommons.org/licenses/by-sa/4.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D2%A3-%D0%9A%D3%A9%D0%BB,_%D0%9A%D0%B0%D1%80%D0%B0%D1%82%D0%B0%D0%BB-%D0%96%D0%B0%D0%BF%D1%8B%D1%80%D1%8B%D0%BA%D1%81%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA,_%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD_01.jpg
+heroImage: ../../../assets/gallery/song-kul/song-kul-plateau-yurts-late-season-brown-pasture.jpg
 featured: true
 order: 3
 seo:

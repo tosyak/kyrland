@@ -1,6 +1,7 @@
 ---
 import type { InferGetStaticPropsType } from 'astro';
 import { render } from 'astro:content';
+import { getImage } from 'astro:assets';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumb from '../../../components/Breadcrumb.astro';
 import Picture from '../../../components/Picture.astro';
@@ -8,7 +9,7 @@ import StatPair from '../../../components/StatPair.astro';
 import Badge from '../../../components/Badge.astro';
 import Icon from '../../../components/Icon.astro';
 import TourCard from '../../../components/TourCard.astro';
-import Gallery from '../../../components/Gallery.astro';
+import PhotoGallery from '../../../components/PhotoGallery.astro';
 import GuideBadge from '../../../components/GuideBadge.astro';
 import ShyrdakRule from '../../../components/ShyrdakRule.astro';
 import JsonLd from '../../../components/JsonLd.astro';
@@ -16,6 +17,7 @@ import Link from '../../../components/Link.astro';
 import { t, localeTags, locales, type UIKey } from '../../../i18n';
 import { langParam, localizePath } from '../../../i18n/routing';
 import {
+  getAllTours,
   getAvailableLocales,
   getCategories,
   getDestination,
@@ -24,7 +26,7 @@ import {
   getToursByDestination,
 } from '../../../lib/content';
 import { heroImage, seasonWindow } from '../../../lib/tour';
-import { breadcrumbList, touristDestination } from '../../../lib/schema-org';
+import { breadcrumbList, imageObject, touristDestination } from '../../../lib/schema-org';
 import { guidePortraits } from '../../../data/images';
 
 /**
@@ -79,8 +81,46 @@ const firstHandGuides = await Promise.all(
   })),
 );
 
+/* Every tour this place's photographs were taken on, so a caption can link
+   back to it. Drafts included: a photograph taken on a programme that is not
+   yet priced still came from that programme. */
+const tourLinks = Object.fromEntries(
+  (await getAllTours(locale))
+    .filter((tour) => d.gallery.some((image) => image.tourSlug === tour.data.slug))
+    .map((tour) => [
+      tour.data.slug,
+      {
+        href: localizePath(`/tours/${tour.data.category}/${tour.data.slug}/`, locale),
+        title: tour.data.title,
+      },
+    ]),
+);
+
 const site = Astro.site ?? new URL(Astro.url.origin);
 const here = localizePath(`/destinations/${d.slug}/`, locale);
+
+/* One ImageObject per photograph, pointing at the same derivative the gallery
+   renders — a URL in the graph that the page does not actually serve is worse
+   than no graph at all. */
+const galleryJsonLd = await Promise.all(
+  d.gallery.map(async (image) => {
+    const width = Math.min(1600, image.src.width);
+    const built = await getImage({ src: image.src, format: 'avif', width });
+    return imageObject(image, {
+      site,
+      contentUrl: built.src,
+      pageUrl: here,
+      width,
+      height: Math.round((width * image.src.height) / image.src.width),
+      place: {
+        name: d.name,
+        lat: d.coordinates.lat,
+        lng: d.coordinates.lng,
+        elevationM: d.elevationM,
+      },
+    });
+  }),
+);
 const crumbs = [
   { name: t(locale, 'nav.home'), url: localizePath('/', locale) },
   { name: t(locale, 'destinations.heading'), url: localizePath('/destinations/', locale) },
@@ -99,6 +139,7 @@ const dateFormat = new Intl.DateTimeFormat(tag, { dateStyle: 'medium' });
   <JsonLd
     data={[
       ...touristDestination(destination, { site, url: here, tours, localeTag: tag }),
+      ...galleryJsonLd,
       breadcrumbList(crumbs, site),
     ]}
   />
@@ -146,9 +187,11 @@ const dateFormat = new Intl.DateTimeFormat(tag, { dateStyle: 'medium' });
     />
   </dl>
 
+  {/* The hero is the LCP element on this page, so it loads eagerly. */}
   <Picture
     src={d.heroImage}
     alt={`${d.name} — ${d.intro}`}
+    priority
     widths={[640, 960, 1280]}
     sizes="(min-width: 64rem) 64rem, 100vw"
     class="horn border-rule mt-8 aspect-[16/9] w-full border object-cover"
@@ -248,36 +291,13 @@ const dateFormat = new Intl.DateTimeFormat(tag, { dateStyle: 'medium' });
 
       {/* Gallery */}
       {d.gallery.length > 0 && (
-        <section class="mt-12">
-          <h2 class="text-2xl mb-6">{t(locale, 'dest.gallery')}</h2>
-          <Gallery label={t(locale, 'dest.gallery')} columns={2}>
-            {d.gallery.map((image) => (
-              <li>
-                <figure class="border-rule horn m-0 overflow-hidden border">
-                  <div class="bg-sunk aspect-[3/2] overflow-hidden">
-                    <Picture
-                      src={image.src}
-                      alt={image.alt}
-                      widths={[400, 800]}
-                      sizes="(min-width: 40rem) 24rem, 92vw"
-                      class="h-full w-full object-cover"
-                      pictureClass="block h-full"
-                    />
-                  </div>
-                  <figcaption class="px-2 py-3">
-                    <p class="text-ink text-sm">{image.caption}</p>
-                    {image.elevationM !== undefined && (
-                      <p class="text-ink-faint mt-1 font-mono text-xs">
-                        {image.location} · {nf.format(image.elevationM)}&nbsp;
-                        {t(locale, 'units.m')}
-                      </p>
-                    )}
-                  </figcaption>
-                </figure>
-              </li>
-            ))}
-          </Gallery>
-        </section>
+        <PhotoGallery
+          locale={locale}
+          images={d.gallery}
+          placeName={d.name}
+          tourLinks={tourLinks}
+          class="mt-12"
+        />
       )}
 
       {/* Neighbouring places — the flat graph, not a hierarchy */}

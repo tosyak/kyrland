@@ -411,6 +411,21 @@ const en = {
   'dest.onlyEnglish':
     'The individual place pages are being written in English first. The full list is here:',
   'dest.onlyEnglishLink': 'All destinations',
+
+  // Photo gallery
+  'gallery.heading': 'Photographs',
+  'gallery.showRest': 'Show the remaining {n} photographs',
+  'gallery.restNote': 'Held back so the page loads fast on a phone.',
+  'gallery.open': 'View larger',
+  'gallery.viewer': 'Photograph viewer',
+  'gallery.previous': 'Previous photograph',
+  'gallery.next': 'Next photograph',
+  'gallery.close': 'Close',
+  'gallery.counter': 'of',
+  'gallery.credit': 'Photograph',
+  'gallery.licence': 'Licence',
+  'gallery.takenOn': 'Taken on',
+  'gallery.fullSize': 'Full size',
 } as const;
 
 export default en;

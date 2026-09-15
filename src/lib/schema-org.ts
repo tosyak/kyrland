@@ -1,4 +1,4 @@
-import type { DestinationEntry, TourEntry } from './content';
+import type { DestinationEntry, GalleryImage, TourEntry } from './content';
 
 /**
  * schema.org builders.
@@ -110,5 +110,58 @@ export function destinationItemList(
         },
       },
     })),
+  };
+}
+
+/**
+ * One photograph as an ImageObject.
+ *
+ * `contentUrl` has to be the built derivative, not the source asset, so the
+ * caller passes the URL it actually rendered. `contentLocation` is the place
+ * the photograph is filed under, which is what makes a destination gallery
+ * worth indexing: an image of Kel-Suu that says so, with coordinates, is a
+ * different object from a JPEG on a page about Kel-Suu.
+ */
+export function imageObject(
+  image: GalleryImage,
+  options: {
+    site: URL | string;
+    contentUrl: string;
+    pageUrl: string;
+    width: number;
+    height: number;
+    place: { name: string; lat: number; lng: number; elevationM: number };
+  },
+) {
+  const { site, contentUrl, pageUrl, width, height, place } = options;
+  const absolute = new URL(contentUrl, site).href;
+  return {
+    '@type': 'ImageObject',
+    '@id': `${absolute}#image`,
+    contentUrl: absolute,
+    url: absolute,
+    width,
+    height,
+    caption: image.caption,
+    /* `description` is the accessible description; `caption` is the visible
+       one. They are different strings here on purpose. */
+    description: image.alt,
+    representativeOfPage: false,
+    isPartOf: new URL(pageUrl, site).href,
+    creator: { '@type': 'Person', name: image.photographer ?? image.credit },
+    creditText: image.credit,
+    copyrightNotice: image.credit,
+    license: image.licenceUrl,
+    acquireLicensePage: image.sourceUrl,
+    contentLocation: {
+      '@type': 'Place',
+      name: image.location ?? place.name,
+      geo: {
+        '@type': 'GeoCoordinates',
+        latitude: place.lat,
+        longitude: place.lng,
+        elevation: `${image.elevationM ?? place.elevationM} m`,
+      },
+    },
   };
 }

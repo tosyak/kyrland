@@ -408,6 +408,21 @@ const fr: UIStrings = {
   'dest.onlyEnglish':
     'Les pages de lieux sont d’abord rédigées en anglais. La liste complète se trouve ici :',
   'dest.onlyEnglishLink': 'Toutes les destinations (English)',
+
+  // Photo gallery
+  'gallery.heading': 'Photographies',
+  'gallery.showRest': 'Afficher les {n} photographies restantes',
+  'gallery.restNote': 'Différées pour que la page se charge vite sur un téléphone.',
+  'gallery.open': 'Voir en grand',
+  'gallery.viewer': 'Visionneuse de photographies',
+  'gallery.previous': 'Photographie précédente',
+  'gallery.next': 'Photographie suivante',
+  'gallery.close': 'Fermer',
+  'gallery.counter': 'sur',
+  'gallery.credit': 'Photographie',
+  'gallery.licence': 'Licence',
+  'gallery.takenOn': 'Prise lors de',
+  'gallery.fullSize': 'Taille réelle',
 };
 
 export default fr;

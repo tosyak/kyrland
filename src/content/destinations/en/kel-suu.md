@@ -81,7 +81,154 @@ sources:
     confirms: >-
       Lake elevation about 3 514 m; landslide-dammed and subject to substantial changes in level
     retrieved: 2026-09-15
-heroImage: ../../../assets/pass.jpg
+gallery:
+  - src: ../../../assets/gallery/kel-suu/kel-suu-lake-full-granite-walls-september.jpg
+    alt: >-
+      Deep green water filling the floor of a canyon from wall to wall, with grey granite
+      ridges rising steeply on both sides and snow lying on the peaks at the far end.
+    caption: >-
+      Kel-Suu from the western shore, 3 514 m, September — where the canyon is deep the water
+      reaches the foot of the walls on both sides and there is no beach at all.
+    location: Western shore
+    elevationM: 3514
+    monthTaken: 9
+    yearTaken: 2013
+    photographer: Калачев Сергей
+    source: wikimedia
+    credit: Калачев Сергей / Wikimedia Commons
+    licence: CC BY 3.0
+    licenceUrl: https://creativecommons.org/licenses/by/3.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B5%D0%BB%D1%8C-%D0%A1%D1%83%D1%83_-_panoramio.jpg
+    tourSlug: kel-suu-and-naryn-4x4
+  - src: ../../../assets/gallery/kel-suu/kel-suu-looking-down-lake-between-buttresses.jpg
+    alt: >-
+      The long axis of the lake seen between two tall rock buttresses in the foreground, the
+      water narrowing into the distance towards snow-streaked peaks.
+    caption: >-
+      Looking down the length of Kel-Suu between the buttresses, 3 514 m, September — you
+      cannot see the far end of the lake from the shore, which is why people underestimate the
+      walk.
+    location: Western shore
+    elevationM: 3514
+    monthTaken: 9
+    yearTaken: 2013
+    photographer: Калачев Сергей
+    source: wikimedia
+    credit: Калачев Сергей / Wikimedia Commons
+    licence: CC BY 3.0
+    licenceUrl: https://creativecommons.org/licenses/by/3.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B5%D0%BB%D1%8C-%D0%A1%D1%83%D1%83_-_panoramio_(1).jpg
+    tourSlug: kel-suu-and-naryn-4x4
+  - src: ../../../assets/gallery/kel-suu/kel-suu-low-water-rock-arch-east-bank.jpg
+    alt: >-
+      A bend in the lake with a wide band of bare pale rock between the waterline and the dry
+      grass above it, and a dark cave mouth opening in the cliff on the left.
+    caption: >-
+      The shallow eastern end of Kel-Suu, 3 514 m, late September — the pale band above the
+      waterline is rock the lake covers when it is full. The dam is soil and pebbles and it
+      leaks.
+    location: Eastern end
+    elevationM: 3514
+    monthTaken: 9
+    yearTaken: 2013
+    photographer: Калачев Сергей
+    source: wikimedia
+    credit: Калачев Сергей / Wikimedia Commons
+    licence: CC BY 3.0
+    licenceUrl: https://creativecommons.org/licenses/by/3.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B5%D0%BB%D1%8C-%D0%A1%D1%83%D1%83_-_panoramio_(2).jpg
+    tourSlug: kel-suu-and-naryn-4x4
+  - src: ../../../assets/gallery/kel-suu/kel-suu-low-water-from-moraine-above.jpg
+    alt: >-
+      The lake seen from high on a moraine slope, reduced at this end to a narrow green
+      channel, with dry autumn grass in the foreground and an arch worn through the cliff
+      behind.
+    caption: >-
+      Kel-Suu from the moraine above the outflow, 3 514 m, late September — this end drains
+      first, and in a bad year the walk in ends at a stream rather than a lake.
+    location: Moraine above the outflow
+    elevationM: 3514
+    monthTaken: 9
+    yearTaken: 2013
+    photographer: Калачев Сергей
+    source: wikimedia
+    credit: Калачев Сергей / Wikimedia Commons
+    licence: CC BY 3.0
+    licenceUrl: https://creativecommons.org/licenses/by/3.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B5%D0%BB%D1%8C-%D0%A1%D1%83%D1%83_-_panoramio_(3).jpg
+    tourSlug: kel-suu-and-naryn-4x4
+  - src: ../../../assets/gallery/kel-suu/kel-suu-canyon-walls-autumn-grass-foreground.jpg
+    alt: >-
+      Grey rock walls standing on both sides of dark blue-grey water, with dry yellow grass
+      and scattered boulders across the foreground under a sky of broken cloud.
+    caption: >-
+      The Kel-Suu canyon from the eastern approach, 3 514 m, September — the walk in from the
+      yurt camps at Kok-Kiya is 8 to 12 km and takes two to three hours each way.
+    location: Eastern approach
+    elevationM: 3514
+    monthTaken: 9
+    yearTaken: 2013
+    photographer: Калачев Сергей
+    source: wikimedia
+    credit: Калачев Сергей / Wikimedia Commons
+    licence: CC BY 3.0
+    licenceUrl: https://creativecommons.org/licenses/by/3.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B5%D0%BB%D1%8C-%D0%A1%D1%83%D1%83_-_panoramio_(4).jpg
+    tourSlug: kel-suu-and-naryn-4x4
+  - src: ../../../assets/gallery/kel-suu/kel-suu-brimming-still-water-overcast.jpg
+    alt: >-
+      The lake completely still and pale turquoise, mirroring the rock walls on both sides,
+      under a flat white overcast sky.
+    caption: >-
+      Kel-Suu brimming and dead calm, 3 514 m, mid-July — the level peaks with the snowmelt in
+      July, which is the only part of the season you can count on finding it like this.
+    location: Northern shore
+    elevationM: 3514
+    monthTaken: 7
+    yearTaken: 2017
+    photographer: Eventyrlys
+    source: wikimedia
+    credit: Eventyrlys / Wikimedia Commons
+    licence: CC BY-SA 4.0
+    licenceUrl: https://creativecommons.org/licenses/by-sa/4.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Kol-Suu.jpg
+  - src: ../../../assets/gallery/kel-suu/ak-say-valley-through-rock-arch-above-kel-suu.jpg
+    alt: >-
+      A natural rock arch in the foreground framing a wide golden valley floor far below, with
+      a river winding across it and low brown mountains beyond.
+    caption: >-
+      The Ak-Say valley through the arch above Kel-Suu, about 3 200 m, September — roughly 100
+      km of unsurfaced track crosses this valley, and everyone entering it needs a border
+      permit.
+    location: Ridge above the Ak-Say valley
+    elevationM: 3200
+    monthTaken: 9
+    yearTaken: 2013
+    photographer: Калачев Сергей
+    source: wikimedia
+    credit: Калачев Сергей / Wikimedia Commons
+    licence: CC BY 3.0
+    licenceUrl: https://creativecommons.org/licenses/by/3.0
+    sourceUrl: https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B5%D0%BB%D1%8C-%D0%A1%D1%83%D1%83_-_panoramio_(5).jpg
+    tourSlug: kel-suu-and-naryn-4x4
+  - src: ../../../assets/gallery/kel-suu/kel-suu-from-green-shoulder-storm-cloud.jpg
+    alt: >-
+      The lake seen from a steep green and rocky shoulder above it, dark cliffs closing in on
+      both sides and heavy grey cloud building over the ridge.
+    caption: >-
+      Kel-Suu from the shoulder above the eastern shore, 3 514 m, July — the weather turns
+      within the hour up here and there is no shelter of any kind at the lake.
+    location: Eastern shoulder
+    elevationM: 3514
+    monthTaken: 7
+    yearTaken: 2024
+    photographer: Mamatkazy
+    source: wikimedia
+    credit: Mamatkazy / Wikimedia Commons
+    licence: CC0 1.0
+    licenceUrl: https://creativecommons.org/publicdomain/zero/1.0/
+    sourceUrl: https://commons.wikimedia.org/wiki/File:Kel-Suu.jpg
+heroImage: ../../../assets/gallery/kel-suu/kel-suu-lake-full-granite-walls-september.jpg
 featured: true
 order: 10
 seo:

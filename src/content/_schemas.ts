@@ -144,27 +144,108 @@ export const seoSchema = z.object({
 });
 
 /**
- * One gallery image.
+ * Where a photograph came from, in the order we prefer to use them.
+ *
+ * The family has filmed and photographed every season since 1997, so `archive`
+ * should be the overwhelming majority. `guide` and `client` are contributed
+ * images we hold written permission for. `wikimedia` and `unsplash` are the
+ * last resort, for places we genuinely have nothing on — licence checked and
+ * attributed. A search-result image is not a source and has no value here.
+ */
+export const PHOTO_SOURCES = ['archive', 'guide', 'client', 'wikimedia', 'unsplash'] as const;
+export type PhotoSource = (typeof PHOTO_SOURCES)[number];
+
+/** Sources whose licence lives somewhere else and must stay traceable. */
+const EXTERNAL_SOURCES: readonly PhotoSource[] = ['wikimedia', 'unsplash'];
+
+/**
+ * One gallery image, as a content record rather than a file.
  *
  * `alt` and `caption` are both required and both non-empty. They are not the
  * same thing and neither substitutes for the other: `alt` describes the
- * picture for someone who cannot see it, `caption` says what it *is* — where,
- * when, who. A missing one fails the build.
+ * picture for someone who cannot see it, `caption` is visible, indexable text
+ * saying what it *is* — where, how high, which month, and one concrete thing
+ * worth knowing. A missing one fails the build.
+ *
+ * `credit` and `licence` are required on every entry, including our own, so
+ * provenance can never be lost by omission. An archive photograph records
+ * "Ala-Too Guides archive" and our own terms exactly as an external one records
+ * its author and CC licence.
  */
 export const galleryEntrySchema = ({ image }: SchemaContext) =>
-  z.object({
-    src: image(),
-    alt: z.string().min(1, 'alt is required: describe the image for a screen reader'),
-    caption: z.string().min(1, 'caption is required: say where and when this was taken'),
-    location: z.string().min(1).optional(),
-    elevationM: z.number().int().optional(),
-    monthTaken: monthSchema.optional(),
-    photographer: z.string().min(1).optional(),
-    credit: z.string().min(1).optional(),
-    licence: z.string().min(1).optional(),
-    /** Links the image back to the tour it was taken on. */
-    tourSlug: slugSchema.optional(),
-  });
+  z
+    .object({
+      src: image(),
+      /**
+       * What is in the frame, for someone who cannot see it. Never the
+       * filename, never a list of keywords.
+       */
+      alt: z
+        .string()
+        .min(1, 'alt is required: describe what is in the frame for a screen reader')
+        .max(300)
+        .refine((value) => !/\.(jpe?g|png|webp|avif|gif|tiff?)\b/i.test(value), {
+          message: 'alt looks like a filename. Describe the picture instead.',
+        })
+        /*
+         * A keyword list is several short comma-separated fragments with no
+         * sentence anywhere in it. A real description of a photograph has
+         * commas too, so the test is the shape of the fragments rather than
+         * the presence of a comma.
+         */
+        .refine(
+          (value) => {
+            const parts = value.trim().split(',');
+            if (parts.length < 4) return true;
+            const longest = Math.max(...parts.map((part) => part.trim().split(/\s+/).length));
+            return longest > 4;
+          },
+          {
+            message:
+              'alt looks like a keyword list. Describe the picture in a sentence instead.',
+          },
+        ),
+      /**
+       * Visible on the page and indexed. Long enough to carry the place, the
+       * altitude, the month and one fact — which is the whole reason a gallery
+       * earns its place on a page rather than decorating it.
+       */
+      caption: z
+        .string()
+        .min(
+          40,
+          'caption is too short to be worth having: name the place, the elevation, the month, and one concrete thing worth knowing',
+        )
+        .max(400),
+      /** Where the photographer was standing, in words. */
+      location: z.string().min(1).optional(),
+      elevationM: z.number().int().min(0).max(9000).optional(),
+      monthTaken: monthSchema.optional(),
+      yearTaken: z.number().int().min(1900).max(2100).optional(),
+      photographer: z.string().min(1).optional(),
+
+      source: z.enum(PHOTO_SOURCES).default('archive'),
+      /** Attribution line, rendered wherever the image is. Always required. */
+      credit: z.string().min(1, 'credit is required so provenance is never lost'),
+      /** Licence name, e.g. "CC BY-SA 4.0" or "© Ala-Too Guides, all rights reserved". */
+      licence: z.string().min(1, 'licence is required so provenance is never lost'),
+      licenceUrl: z.string().url().optional(),
+      /** The page the file came from, so the licence can be re-checked. */
+      sourceUrl: z.string().url().optional(),
+
+      /** Links the image back to the tour it was taken on. */
+      tourSlug: slugSchema.optional(),
+    })
+    .refine((entry) => !EXTERNAL_SOURCES.includes(entry.source) || Boolean(entry.sourceUrl), {
+      message:
+        'an image from outside our own archive needs a sourceUrl so the licence can be re-checked',
+      path: ['sourceUrl'],
+    })
+    .refine((entry) => !EXTERNAL_SOURCES.includes(entry.source) || Boolean(entry.licenceUrl), {
+      message:
+        'an image from outside our own archive needs a licenceUrl naming the exact licence',
+      path: ['licenceUrl'],
+    });
 
 export const gallerySchema = (context: SchemaContext) => z.array(galleryEntrySchema(context));
 

@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
+import imageSitemap from './src/integrations/image-sitemap.mjs';
 
 /**
  * Canonical origin. Required by @astrojs/sitemap and by the absolute URLs the
@@ -47,7 +48,9 @@ export default defineConfig({
   },
 
   image: {
-    // Sharp handles the AVIF/WebP derivatives that <Picture> requests.
+    // Sharp handles the AVIF/WebP derivatives that <Picture> and PhotoGallery
+    // request. Masters come from scripts/prepare-photos.mjs; originals never
+    // enter the repository. See docs/photo-guide.md.
     service: {
       entrypoint: 'astro/assets/services/sharp',
     },
@@ -73,6 +76,8 @@ export default defineConfig({
         !page.includes('/styleguide') &&
         !page.includes('/content-check'),
     }),
+    // Must run after sitemap(): it edits the index that integration writes.
+    imageSitemap(),
   ],
 
   vite: {

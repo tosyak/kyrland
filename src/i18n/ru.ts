@@ -403,6 +403,21 @@ const ru: UIStrings = {
   'dest.onlyEnglish':
     'Отдельные страницы мест пока пишутся на английском. Полный список здесь:',
   'dest.onlyEnglishLink': 'Все направления (English)',
+
+  // Photo gallery
+  'gallery.heading': 'Фотографии',
+  'gallery.showRest': 'Показать ещё {n} фотографий',
+  'gallery.restNote': 'Отложены, чтобы страница быстро грузилась на телефоне.',
+  'gallery.open': 'Открыть крупнее',
+  'gallery.viewer': 'Просмотр фотографии',
+  'gallery.previous': 'Предыдущая фотография',
+  'gallery.next': 'Следующая фотография',
+  'gallery.close': 'Закрыть',
+  'gallery.counter': 'из',
+  'gallery.credit': 'Фотография',
+  'gallery.licence': 'Лицензия',
+  'gallery.takenOn': 'Снято в туре',
+  'gallery.fullSize': 'Полный размер',
 };
 
 export default ru;

@@ -280,6 +280,53 @@ it to `eager` + `fetchpriority="high"`.
 Images must be imported local assets (`src/assets/`) so Astro can fingerprint and
 transform them.
 
+### Photographs and the gallery
+
+Gallery photographs are **content records, not files**: `alt`, `caption`,
+`credit` and `licence` are all required and the build refuses an entry missing
+any of them. Anything sourced outside our own archive additionally needs
+`sourceUrl` and `licenceUrl`, so a licence can be re-checked years later.
+`docs/photo-guide.md` is the editor-facing reference — send that to whoever is
+adding photographs, not this file.
+
+Originals live in `photos/<slug>/` and are **gitignored**. `pnpm photos:prepare`
+turns them into committed masters in `src/assets/gallery/<slug>/`: long edge
+capped at 1600 px, metadata stripped except copyright, named from
+`photos/<slug>/names.json`. Astro generates AVIF/WebP at 400/800/1200/1600 from
+those masters at build time, and the descriptive name survives into the
+derivative — which is most of what Google Images has to go on.
+
+`PhotoGallery.astro` holds three structural guarantees:
+
+- **Every cell reserves its own space** from the photograph's real aspect ratio,
+  so nothing is normalised to a square and CLS is zero by construction.
+- **Past the twelfth photograph, images sit inside a closed `<details>`.** A
+  closed `<details>` is `display: none` and a lazy image inside one is never
+  fetched, so a forty-picture gallery costs what a twelve-picture one costs. The
+  control is native, so it works with no JavaScript.
+- **The lightbox is a native `<dialog>`.** `showModal()` provides the focus
+  trap, Escape, the inert background and focus return; only the arrow keys are
+  ours. Every thumbnail is a plain link to the full-size file underneath, so with
+  JavaScript off the gallery is a list of pictures you can click, and the
+  captions are on the page either way.
+
+Gallery images are deliberately `fetchpriority="low"`. A gallery is never above
+the fold, and letting its first frames race the hero cost 1.2 s of LCP when they
+were not.
+
+**Budget, measured rather than assumed**: LCP under 2 s and under 1.5 MB on
+first load, on a throttled mid-range Android profile. Note that Chrome's network
+throttling does not apply to loopback — measure against the LAN address, or the
+numbers are meaningless.
+
+### Image sitemap
+
+`src/pages/sitemap-images.xml.ts` emits one, and `src/integrations/image-sitemap.mjs`
+adds it to the index `@astrojs/sitemap` writes — that integration only knows
+about HTML pages, so an XML endpoint is invisible to it. Only `<image:loc>` is
+emitted; Google deprecated the other tags in 2022, and that information reaches
+the crawler through the page and the `ImageObject` JSON-LD instead.
+
 ## Design system
 
 Everything below is rendered, with every state, at **`/styleguide`** (noindex,

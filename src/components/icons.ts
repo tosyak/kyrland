@@ -9,6 +9,7 @@
  * rather than a UI sticker — and means no emoji anywhere in the system.
  */
 export type IconName =
+  | 'arrow-left'
   | 'arrow-right'
   | 'arrow-up-right'
   | 'calendar'
@@ -31,6 +32,7 @@ export type IconName =
   | 'tape';
 
 export const iconPaths: Record<IconName, string> = {
+  'arrow-left': '<path d="M20 12H5"/><path d="M11 6l-6 6 6 6"/>',
   'arrow-right': '<path d="M4 12h15"/><path d="M13 6l6 6-6 6"/>',
   'arrow-up-right': '<path d="M7 17L17 7"/><path d="M8 7h9v9"/>',
   calendar:

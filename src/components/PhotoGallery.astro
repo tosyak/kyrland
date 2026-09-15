@@ -1,0 +1,492 @@
+---
+import { getImage } from 'astro:assets';
+import Icon from './Icon.astro';
+import { t, localeTags, type Locale } from '../i18n';
+import type { GalleryImage } from '../lib/content';
+
+/**
+ * Photograph grid with a lightbox.
+ *
+ * Three things hold the budget and the accessibility together, and all three
+ * are structural rather than scripted:
+ *
+ * 1. **Every cell reserves its own space** from the photograph's real aspect
+ *    ratio, so the grid does not normalise anything to a square and nothing
+ *    moves as images decode. Cumulative layout shift is zero by construction,
+ *    not by measurement.
+ * 2. **Anything past `EAGER` is lazy, and anything past `VISIBLE` sits inside a
+ *    closed `<details>`.** A closed `<details>` is `display: none`, and a lazy
+ *    image inside one is never fetched — so a forty-picture gallery costs the
+ *    same on first load as a twelve-picture one. Opening it is a native
+ *    control that works with no JavaScript at all.
+ * 3. **The lightbox is a native `<dialog>`.** `showModal()` gives the focus
+ *    trap, the Escape handling, the inert background and the focus return for
+ *    free; we add only the arrow keys. Every thumbnail is a plain link to the
+ *    full-size file underneath, so with JavaScript off the gallery degrades to
+ *    exactly what it is — a list of pictures you can click through — and the
+ *    captions are on the page either way.
+ */
+export interface Props {
+  locale: Locale;
+  images: GalleryImage[];
+  /** Used in the lightbox label and to name the tour links. */
+  placeName: string;
+  /**
+   * Resolved tour links, keyed by slug. A photograph that records the tour it
+   * was taken on links back to it — the same bidirectional graph the rest of
+   * the section runs on, at the level of a single frame.
+   */
+  tourLinks?: Record<string, { href: string; title: string }>;
+  class?: string;
+}
+
+/**
+ * Fetched without waiting for the viewport, so the top of the gallery is
+ * already there when a reader scrolls to it — but at *low* priority.
+ *
+ * A gallery is never the first thing on a page, and marking its first frames
+ * `fetchpriority="high"` puts them in direct competition with whatever is
+ * actually above the fold. That cost 1.2 s of LCP on a throttled phone when
+ * they were high: the hero and three gallery images were racing for the same
+ * bandwidth and the hero lost.
+ */
+const EAGER = 3;
+/** Shown without asking. Beyond this the weight goes behind a native control. */
+const VISIBLE = 12;
+
+const { locale, images, placeName, tourLinks = {}, class: className } = Astro.props;
+const tag = localeTags[locale];
+const nf = new Intl.NumberFormat(tag);
+const monthFormat = new Intl.DateTimeFormat(tag, { month: 'long' });
+
+/* The lightbox needs one large derivative per format per photograph. Built
+   here rather than in the script so the URLs are static and the browser can
+   start fetching the moment a thumbnail is clicked. */
+const items = await Promise.all(
+  images.map(async (image, index) => {
+    const widths = [400, 800, 1200, 1600].filter((w) => w <= image.src.width);
+    if (widths.length === 0) widths.push(image.src.width);
+    const large = Math.max(...widths);
+    const [avif, webp, jpg] = await Promise.all([
+      getImage({ src: image.src, format: 'avif', width: large }),
+      getImage({ src: image.src, format: 'webp', width: large }),
+      getImage({ src: image.src, format: 'jpeg', width: large }),
+    ]);
+    const thumbs = await Promise.all(
+      (['avif', 'webp', 'jpeg'] as const).map(async (format) => [
+        format,
+        (
+          await Promise.all(
+            widths.map(async (w) => {
+              const built = await getImage({ src: image.src, format, width: w });
+              return `${built.src} ${w}w`;
+            }),
+          )
+        ).join(', '),
+      ]),
+    );
+    return {
+      image,
+      index,
+      widths,
+      srcset: Object.fromEntries(thumbs) as Record<'avif' | 'webp' | 'jpeg', string>,
+      fallbackWidth: Math.min(800, image.src.width),
+      ratio: `${image.src.width} / ${image.src.height}`,
+      full: { avif: avif.src, webp: webp.src, jpg: jpg.src, width: large },
+    };
+  }),
+);
+
+const shown = items.slice(0, VISIBLE);
+const held = items.slice(VISIBLE);
+
+/* A phone never needs a 1600px file for a grid cell two-up on a 390px screen. */
+const SIZES = '(min-width: 64rem) 20rem, (min-width: 40rem) 45vw, 92vw';
+
+const meta = (image: GalleryImage) =>
+  [
+    image.location,
+    image.elevationM === undefined
+      ? undefined
+      : `${nf.format(image.elevationM)} ${t(locale, 'units.m')}`,
+    image.monthTaken === undefined
+      ? undefined
+      : `${monthFormat.format(new Date(Date.UTC(2024, image.monthTaken - 1, 1)))}${image.yearTaken ? ` ${image.yearTaken}` : ''}`,
+  ]
+    .filter(Boolean)
+    .join(' · ');
+
+const galleryId = `gallery-${Math.abs(
+  [...placeName].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7),
+).toString(36)}`;
+---
+
+<section aria-labelledby={`${galleryId}-heading`} class={className} data-gallery id={galleryId}>
+  <h2 id={`${galleryId}-heading`} class="text-2xl mb-6">
+    {t(locale, 'gallery.heading')}
+  </h2>
+
+  <ul role="list" class="grid items-start gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    {shown.map((item) => (
+      <li>
+        <figure class="border-rule horn m-0 overflow-hidden border">
+          <a
+            href={item.full.jpg}
+            class="group bg-sunk focus-visible:outline-accent block overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2"
+            style={`aspect-ratio: ${item.ratio}`}
+            data-lightbox={item.index}
+            data-avif={item.full.avif}
+            data-webp={item.full.webp}
+            data-w={item.full.width}
+            data-h={Math.round(
+              (item.full.width * item.image.src.height) / item.image.src.width,
+            )}
+            aria-label={`${t(locale, 'gallery.open')}: ${item.image.alt}`}
+          >
+            <picture class="block h-full">
+              <source type="image/avif" srcset={item.srcset.avif} sizes={SIZES} />
+              <source type="image/webp" srcset={item.srcset.webp} sizes={SIZES} />
+              <img
+                src={item.srcset.jpeg.split(', ')[0]?.split(' ')[0]}
+                srcset={item.srcset.jpeg}
+                sizes={SIZES}
+                width={item.image.src.width}
+                height={item.image.src.height}
+                alt={item.image.alt}
+                loading={item.index < EAGER ? 'eager' : 'lazy'}
+                decoding="async"
+                fetchpriority="low"
+                class="h-full w-full object-cover"
+              />
+            </picture>
+          </a>
+          <figcaption class="px-3 py-3">
+            <p class="text-ink text-sm leading-relaxed" data-cap>
+              {item.image.caption}
+            </p>
+            {meta(item.image) && (
+              <p class="text-ink-faint mt-1 font-mono text-xs" data-meta>
+                {meta(item.image)}
+              </p>
+            )}
+            <p class="text-ink-faint mt-1 text-xs" data-credit>
+              {t(locale, 'gallery.credit')}: {item.image.credit}
+              <span aria-hidden="true"> · </span>
+              {item.image.licenceUrl ? (
+                <a
+                  href={item.image.licenceUrl}
+                  rel="license nofollow noopener"
+                  class="text-ink-faint"
+                >
+                  {item.image.licence}
+                </a>
+              ) : (
+                <span>{item.image.licence}</span>
+              )}
+            </p>
+            {item.image.tourSlug && tourLinks[item.image.tourSlug] && (
+              <p class="mt-1 text-xs">
+                {t(locale, 'gallery.takenOn')}:{' '}
+                <a href={tourLinks[item.image.tourSlug]!.href} class="text-ink-muted">
+                  {tourLinks[item.image.tourSlug]!.title}
+                </a>
+              </p>
+            )}
+          </figcaption>
+        </figure>
+      </li>
+    ))}
+  </ul>
+
+  {held.length > 0 && (
+    <details class="border-rule mt-6 border-t pt-6" data-gallery-rest>
+      <summary class="text-ink hover:text-accent-text marker:text-rule-strong cursor-pointer text-sm font-medium">
+        {t(locale, 'gallery.showRest').replace('{n}', nf.format(held.length))}
+      </summary>
+      <p class="text-ink-faint mt-1 mb-6 text-xs">{t(locale, 'gallery.restNote')}</p>
+      <ul role="list" class="grid items-start gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {held.map((item) => (
+          <li>
+            <figure class="border-rule horn m-0 overflow-hidden border">
+              <a
+                href={item.full.jpg}
+                class="bg-sunk focus-visible:outline-accent block overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2"
+                style={`aspect-ratio: ${item.ratio}`}
+                data-lightbox={item.index}
+                data-avif={item.full.avif}
+                data-webp={item.full.webp}
+                data-w={item.full.width}
+                data-h={Math.round(
+                  (item.full.width * item.image.src.height) / item.image.src.width,
+                )}
+                aria-label={`${t(locale, 'gallery.open')}: ${item.image.alt}`}
+              >
+                <picture class="block h-full">
+                  <source type="image/avif" srcset={item.srcset.avif} sizes={SIZES} />
+                  <source type="image/webp" srcset={item.srcset.webp} sizes={SIZES} />
+                  <img
+                    src={item.srcset.jpeg.split(', ')[0]?.split(' ')[0]}
+                    srcset={item.srcset.jpeg}
+                    sizes={SIZES}
+                    width={item.image.src.width}
+                    height={item.image.src.height}
+                    alt={item.image.alt}
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                  />
+                </picture>
+              </a>
+              <figcaption class="px-3 py-3">
+                <p class="text-ink text-sm leading-relaxed" data-cap>
+                  {item.image.caption}
+                </p>
+                {meta(item.image) && (
+                  <p class="text-ink-faint mt-1 font-mono text-xs" data-meta>
+                    {meta(item.image)}
+                  </p>
+                )}
+                <p class="text-ink-faint mt-1 text-xs" data-credit>
+                  {t(locale, 'gallery.credit')}: {item.image.credit}
+                  <span aria-hidden="true"> · </span>
+                  {item.image.licenceUrl ? (
+                    <a
+                      href={item.image.licenceUrl}
+                      rel="license nofollow noopener"
+                      class="text-ink-faint"
+                    >
+                      {item.image.licence}
+                    </a>
+                  ) : (
+                    <span>{item.image.licence}</span>
+                  )}
+                </p>
+                {item.image.tourSlug && tourLinks[item.image.tourSlug] && (
+                  <p class="mt-1 text-xs">
+                    {t(locale, 'gallery.takenOn')}:{' '}
+                    <a href={tourLinks[item.image.tourSlug]!.href} class="text-ink-muted">
+                      {tourLinks[item.image.tourSlug]!.title}
+                    </a>
+                  </p>
+                )}
+              </figcaption>
+            </figure>
+          </li>
+        ))}
+      </ul>
+    </details>
+  )}
+
+  {/* Closed and display:none until a script opens it, so no-JS never sees it. */}
+  <dialog
+    data-lightbox-dialog
+    aria-label={`${t(locale, 'gallery.viewer')} — ${placeName}`}
+    class="bg-canvas text-ink border-rule-strong m-auto max-h-[92dvh] w-[min(96vw,80rem)] border p-0 backdrop:bg-black/80"
+  >
+    <div class="flex max-h-[92dvh] flex-col">
+      <div class="border-rule flex items-center justify-between gap-3 border-b px-3 py-2">
+        <p class="text-ink-faint font-mono text-xs">
+          <span data-lightbox-index>1</span> {t(locale, 'gallery.counter')}
+          <span>{nf.format(items.length)}</span>
+        </p>
+        <div class="flex items-center gap-1">
+          <button
+            type="button"
+            data-lightbox-prev
+            class="border-rule text-ink hover:border-rule-strong hover:text-accent-text rounded-sm border p-2 transition-colors"
+            aria-label={t(locale, 'gallery.previous')}
+          >
+            <Icon name="arrow-left" size={16} />
+          </button>
+          <button
+            type="button"
+            data-lightbox-next
+            class="border-rule text-ink hover:border-rule-strong hover:text-accent-text rounded-sm border p-2 transition-colors"
+            aria-label={t(locale, 'gallery.next')}
+          >
+            <Icon name="arrow-right" size={16} />
+          </button>
+          <button
+            type="button"
+            data-lightbox-close
+            class="border-rule text-ink hover:border-rule-strong hover:text-accent-text ml-2 rounded-sm border p-2 transition-colors"
+            aria-label={t(locale, 'gallery.close')}
+          >
+            <Icon name="close" size={16} />
+          </button>
+        </div>
+      </div>
+
+      <div class="bg-sunk flex min-h-0 flex-1 items-center justify-center">
+        <picture class="block">
+          <source type="image/avif" data-lightbox-avif />
+          <source type="image/webp" data-lightbox-webp />
+          <img
+            data-lightbox-img
+            alt=""
+            class="max-h-[68dvh] w-auto max-w-full object-contain"
+          />
+        </picture>
+      </div>
+
+      <figcaption class="border-rule border-t px-4 py-3">
+        <p class="text-ink measure text-sm leading-relaxed" data-lightbox-caption></p>
+        <p class="text-ink-faint mt-1 font-mono text-xs" data-lightbox-meta></p>
+        <p class="text-ink-faint mt-1 text-xs" data-lightbox-credit></p>
+      </figcaption>
+    </div>
+  </dialog>
+</section>
+
+<style>
+  /* The dialog is the only thing here that animates, and only when the reader
+     has not asked us not to. */
+  dialog[data-lightbox-dialog] {
+    opacity: 0;
+    transition:
+      opacity 120ms ease-out,
+      overlay 120ms allow-discrete,
+      display 120ms allow-discrete;
+  }
+  dialog[data-lightbox-dialog][open] {
+    opacity: 1;
+  }
+  @starting-style {
+    dialog[data-lightbox-dialog][open] {
+      opacity: 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    dialog[data-lightbox-dialog],
+    dialog[data-lightbox-dialog][open] {
+      transition: none;
+      opacity: 1;
+    }
+  }
+  /* Nothing in the grid transitions on load; only the hover affordance does. */
+  @media (prefers-reduced-motion: no-preference) {
+    [data-gallery] a[data-lightbox] img {
+      transition: transform 200ms ease-out;
+    }
+    [data-gallery] a[data-lightbox]:hover img {
+      transform: scale(1.02);
+    }
+  }
+</style>
+
+<script>
+  /* Progressive enhancement only. Every thumbnail is already a working link to
+     the full-size file; this upgrades that link to an in-page viewer where the
+     browser supports <dialog>. Where it does not, the link still works. */
+  for (const gallery of document.querySelectorAll<HTMLElement>('[data-gallery]')) {
+    const dialog = gallery.querySelector<HTMLDialogElement>('[data-lightbox-dialog]');
+    const links = [...gallery.querySelectorAll<HTMLAnchorElement>('a[data-lightbox]')];
+    if (!dialog || typeof dialog.showModal !== 'function' || links.length === 0) continue;
+
+    const img = dialog.querySelector<HTMLImageElement>('[data-lightbox-img]');
+    const avif = dialog.querySelector<HTMLSourceElement>('[data-lightbox-avif]');
+    const webp = dialog.querySelector<HTMLSourceElement>('[data-lightbox-webp]');
+    const caption = dialog.querySelector<HTMLElement>('[data-lightbox-caption]');
+    const metaLine = dialog.querySelector<HTMLElement>('[data-lightbox-meta]');
+    const credit = dialog.querySelector<HTMLElement>('[data-lightbox-credit]');
+    const counter = dialog.querySelector<HTMLElement>('[data-lightbox-index]');
+    if (!img || !avif || !webp || !caption || !metaLine || !credit || !counter) continue;
+
+    /* Read everything the viewer needs off the figure that is already on the
+       page, so the two can never disagree and there is no second payload. */
+    const read = (link: HTMLAnchorElement) => {
+      const figure = link.closest('figure');
+      const text = (selector: string) =>
+        figure?.querySelector<HTMLElement>(selector)?.textContent?.trim() ?? '';
+      return {
+        jpg: link.getAttribute('href') ?? '',
+        avif: link.dataset.avif ?? '',
+        webp: link.dataset.webp ?? '',
+        w: link.dataset.w ?? '',
+        h: link.dataset.h ?? '',
+        alt: link.querySelector('img')?.alt ?? '',
+        caption: text('[data-cap]'),
+        meta: text('[data-meta]'),
+        credit: text('[data-credit]'),
+      };
+    };
+
+    let current = 0;
+
+    const show = (index: number) => {
+      current = (index + links.length) % links.length;
+      const link = links[current];
+      if (!link) return;
+      const data = read(link);
+      avif.srcset = data.avif;
+      webp.srcset = data.webp;
+      /* Dimensions before src, so the viewer reserves the right box and the
+         caption below it does not jump as each photograph decodes. */
+      img.width = Number(data.w);
+      img.height = Number(data.h);
+      img.src = data.jpg;
+      img.alt = data.alt;
+      caption.textContent = data.caption;
+      metaLine.textContent = data.meta;
+      metaLine.hidden = data.meta === '';
+      credit.textContent = data.credit;
+      counter.textContent = String(current + 1);
+    };
+
+    for (const [index, link] of links.entries()) {
+      link.addEventListener('click', (event) => {
+        /* Let a modified click do what the reader asked — open in a new tab,
+           download, whatever. Only a plain click becomes a viewer. */
+        if (
+          event.metaKey ||
+          event.ctrlKey ||
+          event.shiftKey ||
+          event.altKey ||
+          event.button !== 0
+        ) {
+          return;
+        }
+        event.preventDefault();
+        show(index);
+        dialog.showModal();
+      });
+    }
+
+    dialog
+      .querySelector('[data-lightbox-prev]')
+      ?.addEventListener('click', () => show(current - 1));
+    dialog
+      .querySelector('[data-lightbox-next]')
+      ?.addEventListener('click', () => show(current + 1));
+    dialog
+      .querySelector('[data-lightbox-close]')
+      ?.addEventListener('click', () => dialog.close());
+
+    dialog.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        show(current + 1);
+      } else if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        show(current - 1);
+      }
+      /* Escape is the dialog's own; do not reimplement it. */
+    });
+
+    /* Clicking the backdrop closes. The dialog's box is the whole element, so
+       a click that lands on the element itself rather than its contents is a
+       backdrop click. */
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+
+    /* Returning focus to the thumbnail that opened the viewer is native, but
+       only if that thumbnail is still focusable — if the reader arrowed into
+       the held-back set, open the <details> so focus has somewhere to land. */
+    dialog.addEventListener('close', () => {
+      const link = links[current];
+      link?.closest('details')?.setAttribute('open', '');
+      link?.focus({ preventScroll: false });
+    });
+  }
+</script>

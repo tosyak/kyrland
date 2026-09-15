@@ -507,3 +507,92 @@ kyrgyzland.com counts as unconfirmed.
 - **`firstHand` notes are ours to stand behind.** Each one is attributed to Baktybek, Emil or
   Aisuluu by name. They should read them and confirm the attribution before this goes live —
   that block is the whole competitive claim of the section and a wrong attribution undoes it.
+
+---
+
+# Photography — what exists and what is missing
+
+The gallery system is built and enforced: a photograph is a content record with
+`alt`, `caption`, `credit` and `licence` all required, and the build refuses an
+entry missing any of them. What is missing is photographs. `docs/photo-guide.md`
+is the instructions for adding them.
+
+**4 of 29 destinations have a gallery. 25 have none**, and 25 still use one of
+the eleven shared placeholder images as their hero.
+
+## The bigger point, before the table
+
+Every photograph on the site today is from Wikimedia Commons, under CC licences,
+credited and linked. That is the **third** tier of the source order and it was
+only ever meant to cover "the few places we have nothing on".
+
+It is currently covering everything, and that is a positioning problem rather
+than a legal one. The whole argument of this site is that we have been in these
+valleys since 1997 and other operators have not. A page that makes that argument
+over a stock photograph somebody else took is making it badly, and the visitor
+who reverse-image-searches one frame finds out. **Replacing these with our own
+archive is worth more than any other single piece of work on the site.**
+
+Two practical notes on what is here now:
+
+- Sourcing from Wikimedia Commons at any volume runs into their robot policy,
+  which asks for a real contact address in the request. Anyone doing more of it
+  should read <https://w.wiki/4wJS> first and go slowly.
+- Where a Commons file's stated date disagreed with its filename, the date was
+  left off the record rather than picked — see `song-kul-descent-road-from-kalmak-ashuu-pass`,
+  which carries no `monthTaken` for exactly this reason.
+
+## Per destination
+
+| Destination                               | Photographs | Hero                                        |
+| ----------------------------------------- | ----------- | ------------------------------------------- |
+| Ala-Archa (`ala-archa`)                   | **none**    | **shared placeholder** (`ridge-now.jpg`)    |
+| Ala-Kul (`ala-kul`)                       | 6           | own                                         |
+| Alay valley (`alay-valley`)               | **none**    | **shared placeholder** (`ridge-now.jpg`)    |
+| Altyn-Arashan (`altyn-arashan`)           | **none**    | **shared placeholder** (`pass.jpg`)         |
+| Arabel plateau (`arabel`)                 | **none**    | **shared placeholder** (`pass.jpg`)         |
+| Arslanbob (`arslanbob`)                   | **none**    | **shared placeholder** (`hero.jpg`)         |
+| Barskoon (`barskoon`)                     | **none**    | **shared placeholder** (`pass.jpg`)         |
+| Bokonbayevo (`bokonbayevo`)               | **none**    | **shared placeholder** (`felt.jpg`)         |
+| Burana (`burana`)                         | **none**    | **shared placeholder** (`archive-felt.jpg`) |
+| Chatyr-Kul and Torugart (`chatyr-kul`)    | **none**    | **shared placeholder** (`lake.jpg`)         |
+| Cholpon-Ata (`cholpon-ata`)               | **none**    | **shared placeholder** (`lake.jpg`)         |
+| Chon-Kemin (`chon-kemin`)                 | **none**    | **shared placeholder** (`jailoo.jpg`)       |
+| Inylchek and Lake Merzbacher (`inylchek`) | **none**    | **shared placeholder** (`ridge-now.jpg`)    |
+| Issyk-Kul (`issyk-kul`)                   | **none**    | **shared placeholder** (`lake.jpg`)         |
+| Jeti-Oguz (`jeti-oguz`)                   | **none**    | **shared placeholder** (`hero.jpg`)         |
+| Jyrgalan (`jyrgalan`)                     | **none**    | **shared placeholder** (`ridge-now.jpg`)    |
+| Karakol (`karakol`)                       | **none**    | **shared placeholder** (`pass.jpg`)         |
+| Kazarman (`kazarman`)                     | **none**    | **shared placeholder** (`archive-pass.jpg`) |
+| Kel-Suu (`kel-suu`)                       | 8           | own                                         |
+| Kol-Ukok (`kol-ukok`)                     | **none**    | **shared placeholder** (`lake.jpg`)         |
+| Kyzyl-Oi (`kyzyl-oi`)                     | **none**    | **shared placeholder** (`hero.jpg`)         |
+| Osh (`osh`)                               | **none**    | **shared placeholder** (`archive-felt.jpg`) |
+| Saimaluu-Tash (`saimaluu-tash`)           | **none**    | **shared placeholder** (`archive-felt.jpg`) |
+| Sary-Chelek (`sary-chelek`)               | **none**    | **shared placeholder** (`lake.jpg`)         |
+| Skazka canyon (`skazka`)                  | **none**    | **shared placeholder** (`felt.jpg`)         |
+| Song-Kul (`song-kul`)                     | 8           | own                                         |
+| Suusamyr (`suusamyr`)                     | **none**    | **shared placeholder** (`jailoo.jpg`)       |
+| Tamga (`tamga`)                           | **none**    | **shared placeholder** (`felt.jpg`)         |
+| Tash-Rabat (`tash-rabat`)                 | 1           | own                                         |
+
+## What to shoot first
+
+In rough order of what it would buy us:
+
+1. **Issyk-Kul, Karakol, Tamga, Barskoon, Jeti-Oguz, Skazka** — the south-shore
+   week is what we actually sell most of, we are there every season, and it has
+   no photographs at all.
+2. **Altyn-Arashan and Ala-Archa** — the two most-searched names on the site
+   after the lake.
+3. **Bokonbayevo** — the eagle hunters and the felt workshops are the two things
+   on this site that most need a photograph and least need a stock one. These
+   are named families we work with every year.
+4. **Arabel, Kol-Ukok, Kyzyl-Oi, Kazarman, Bokonbayevo** — no free-licence
+   images of usable resolution exist for these at all, so there is no fallback:
+   either we shoot them or those pages stay without pictures.
+5. **Everything else**, as seasons allow.
+
+For each, `docs/photo-guide.md` lists the six kinds of frame worth coming back
+with — and the two nobody ever takes are the approach road and the inside of
+where you sleep.

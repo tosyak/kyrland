@@ -160,6 +160,7 @@ departures:
     status: open
 destinations: [burana, cholpon-ata, issyk-kul, karakol, tamga]
 places: [bishkek, cholpon-ata, karakol, tamga, issyk-kul, turkestan-range]
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/issyk-kul-area-ski-tour-stay-yurt-camp
 seo:

@@ -11,7 +11,7 @@
 const en = {
   // Site
   'site.name': 'Ala-Too Guides',
-  'site.tagline': 'Three generations on the high passes',
+  'site.tagline': 'On the high passes since 1997',
   'site.description':
     'A family guiding outfit in the Kyrgyz Tien Shan. High passes, summer pasture and felt workshops, led by the people who live there. Since 1997.',
 
@@ -87,7 +87,7 @@ const en = {
   'about.title': 'About us',
   'about.description': 'Who we are, how we work, and why we keep our groups small.',
   'about.heading': 'About us',
-  'about.lead': 'Three generations, one valley, and a filing cabinet of tapes.',
+  'about.lead': 'One family, the same valleys, and a filing cabinet of tapes.',
 
   // Page: heritage
   'heritage.title': 'Heritage',
@@ -100,7 +100,7 @@ const en = {
   'guides.title': 'Our guides',
   'guides.description': 'Meet the local guides who lead our tours.',
   'guides.heading': 'Our guides',
-  'guides.lead': 'Certified, local, and related to each other.',
+  'guides.lead': 'Four people. Three of them are related, and all four live here.',
 
   // Page: practical
   'practical.title': 'Practical information',
@@ -245,16 +245,16 @@ const en = {
   'about.timelineLabel': 'How we got here',
   'about.y1997': 'The first season',
   'about.y1997Body':
-    'Baktybek takes four Dutch clients over Ala-Kul with a borrowed tent. Someone brings a camcorder; we still have the tape.',
+    'Mikhail takes four Dutch clients over Ala-Kul with a borrowed tent, the year he finishes his IFMGA carnet. Someone brings a camcorder; we still have the tape.',
   'about.y2003': 'The felt workshops begin',
   'about.y2003Body':
     'Gulnara apa agrees to teach the interlocking cut to visitors in Kochkor. Twenty-three years later her granddaughter runs the same course.',
   'about.y2011': 'Kel-Suu opens to visitors',
   'about.y2011Body':
     'The border zone permit becomes obtainable. We run the first crossing that August and lose two days to weather.',
-  'about.y2019': 'The second generation takes the lead',
+  'about.y2019': 'The office takes over the planning',
   'about.y2019Body':
-    'Aisuluu and Emil take over route planning. Baktybek still walks the Ala-Kul traverse every season.',
+    'Anastasia takes over the itineraries and the permits. Mikhail still walks the Ala-Kul traverse every season.',
   'archive.sectionLabel': 'From the archive',
   'archive.sectionLead':
     'We have filmed and photographed every season since 1997. The early material is 4:3, soft and colour-shifted — we frame it as the record it is rather than cropping it to match.',
@@ -428,9 +428,9 @@ const en = {
   'gallery.fullSize': 'Full size',
 
   // Homepage
-  'home.claim': 'A Kyrgyz family running mountain journeys',
+  'home.claim': 'A family from Kyrgyzstan running mountain journeys',
   'home.claimSub':
-    'UIMLA-certified mountain leaders, our own guesthouse on the Issyk-Kul south shore, and twenty-nine seasons of walking the same passes.',
+    'An IFMGA mountain guide, our own guesthouse on the Issyk-Kul south shore, and twenty-nine seasons of walking the same passes.',
   'home.since': 'Guiding since',
   'home.seasons': 'seasons',
   'home.planTrip': 'Plan a trip',
@@ -444,16 +444,16 @@ const en = {
   'home.whyHeading': 'Four things you can check',
   'home.why1': '29 years, one family',
   'home.why1Body':
-    'Baktybek took the first group over Ala-Kul in August 1997. Aisuluu joined in 2009, Emil in 2016. Same surname, same valley, every season since.',
-  'home.why2': 'UIMLA-certified mountain leaders',
+    'Mikhail took the first group over Ala-Kul in August 1997. Lyubov joined in 1999, Anastasia in 2002. Same family, same valleys, every season since.',
+  'home.why2': 'An IFMGA guide, since 1997',
   'home.why2Body':
     'International Mountain Leader carnets, plus Wilderness First Responder across the team. The certification is named on each guide’s page so you can check it.',
   'home.why3': 'Our own guesthouse in Tamga',
   'home.why3Body':
     'On the Issyk-Kul south shore. Barskoon, Arabel at 3 800 m and Skazka are all day trips from the front door, so a week there is one bed and not five.',
-  'home.why4': 'Born below the pass',
+  'home.why4': 'The same guide, every season',
   'home.why4Body':
-    'Baktybek grew up in Ak-Suu, under Ala-Kul, and knows which of the three river crossings goes first in a warm July. That is not something a guide flown in for the season can tell you.',
+    'Mikhail knows which of the three river crossings below Ala-Kul goes first in a warm July, because he has walked it every season since 1997. That is not something a guide flown in for the season can tell you.',
   'home.guidesHeading': 'Who takes you',
   'home.guidesLead':
     'Three people. You will have met whoever is taking you before you leave the road.',
@@ -473,6 +473,57 @@ const en = {
   // Season strip
   'home.openingNext': 'Opens next — book now for',
   'home.lastChance': 'Closing for the year — last months',
+
+  // About, guides and the guesthouse
+  'about.storyHeading': 'How this happened',
+  'about.p1':
+    'We started in 1997 with one guide, a borrowed tent and four clients who had found a handwritten note on a board in Karakol. Mikhail had finished his IFMGA carnet that spring. The first trip was the Ala-Kul traverse, which is still the route we run most often, and someone brought a camcorder — we still have the tape.',
+  'about.p2':
+    'What changed after that was scale rather than direction. Lyubov joined in 1999 and took the ground above 3 500 m. Alexander, who had been climbing at national level since the Soviet period, came in on the technical routes and in 2004 drew and built the house at Tamga. Anastasia joined in 2002 from an agency in Bishkek and took over the itineraries and the permits. Four people, one company, and the same valleys.',
+  'about.p3':
+    'We now run programmes across Kyrgyzstan, and expeditions into Kazakhstan and Uzbekistan where a route asks for it — the Central Tien Shan does not stop at the border, and a Silk Road itinerary that ends at Osh is half an itinerary. Kyrgyzstan is still where almost everything we do happens, and where all four of us live.',
+  'about.principlesHeading': 'Four things we actually do',
+  'about.pr1': 'Safety is a decision, not a policy',
+  'about.pr1Body':
+    'Mikhail turns groups round. He did it on K2 in winter and he does it on Ala-Kul in July. The practical version: we publish season windows as narrow as they really are rather than as wide as we could sell, because a group that arrives in the second week of June for a pass that opens in the third week is a safety problem, not a scheduling one.',
+  'about.pr2': 'Itineraries change on the day',
+  'about.pr2Body':
+    'Before a Kel-Suu trip we phone the yurt camps in Kok-Kiya and ask what the water is doing, because the lake is dammed by soil and pebbles and can be half empty. We have turned that trip around at the road-head. The itinerary you are sent is what we intend; the itinerary you walk is what the mountain allows that week.',
+  'about.pr3': 'We pay the households directly',
+  'about.pr3Body':
+    'The yurt camps, the horsemen and the felt families are booked by us and paid by us, not through an agency in the capital. The felt programme has used the same two households in Bokonbayevo since 2003. We carry rubbish out of the syrts because there is nobody up there to carry it out for us, and we do not camp on the Kel-Suu shore, which is inside a border zone and grazed.',
+  'about.pr4': 'The person who answers is the person who goes',
+  'about.pr4Body':
+    'There is no sales team. Anastasia writes the itineraries and answers the email; Mikhail, Lyubov or Alexander is on the trip. Our groups are small enough that we have met you before the vehicle leaves the asphalt, and we would rather lose a booking than send a group out under a guide who has not walked the route.',
+  'about.teamHeading': 'The four of us',
+  'about.companyHeading': 'Company details',
+  'about.legalName': 'Registered name',
+  'about.registration': 'Registration',
+  'about.address': 'Address',
+  'about.licences': 'Licences',
+  'about.memberships': 'Memberships',
+  'about.heritageLink': 'The full timeline and the archive films',
+  'guide.certifications': 'Certifications',
+  'guide.ranges': 'Ranges',
+  'guide.peaks': 'Summits',
+  'guide.leads': 'Programmes led',
+  'guide.basedIn': 'Based in',
+  'guide.profile': 'Profile',
+  'guide.noTours':
+    'Programme list is being priced; ask us what this guide is running this season.',
+  'house.title': 'The house at Tamga',
+  'house.rooms': 'Rooms',
+  'house.facilities': 'In the house',
+  'house.meals': 'Meals',
+  'house.nearby': 'From the gate',
+  'house.staying': 'Tours that stay here',
+  'house.booking': 'Booking it on its own',
+  'house.designedBy': 'Designed and built by',
+  'house.sleeps': 'sleeps',
+  'house.ensuite': 'own bathroom',
+  'house.shared': 'shared bathroom',
+  'house.minutes': 'min',
+  'house.openAllYear': 'Open all year',
 } as const;
 
 export default en;

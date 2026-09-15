@@ -49,12 +49,12 @@ firstHand:
       plateau, and we do not do Arabel on the first two days of a trip. People think of it as a
       drive rather than a climb because they are sitting down for all of it, and then wonder why
       they feel terrible.
-    guide: emil
+    guide: lyubov
   - note: >-
       The weather turns here faster than anywhere else we drive. It can be clear at the pass and
       sleeting on the plateau forty minutes later in any month of the summer, and the ground is
       peat and gravel that goes soft in an afternoon. Snow has closed the road in July.
-    guide: baktybek
+    guide: mikhail
 sources:
   - label: Destination Karakol — Arabel plateau
     url: https://destinationkarakol.com/tours/off-road/arabel-tour/

@@ -45,17 +45,17 @@ caveat: >-
   Cholpon-Ata instead.
 firstHand:
   - note: >-
-      Our guesthouse is in Tamga and has been in the family since the beginning. It is the reason
-      the south-shore itineraries work the way they do: Barskoon and Arabel are a day trip from
-      the front door rather than a relocation, and people come back to the same room rather than
-      repacking every night.
-    guide: baktybek
+      Our guesthouse is in Tamga. Alexander drew it, laid it out on the plot in 2004 and built it
+      over three seasons, and it is the reason the south-shore itineraries work the way they do:
+      Barskoon and Arabel are a day trip from the front door rather than a relocation, and people
+      come back to the same room rather than repacking every night.
+    guide: alexander
   - note: >-
       Tamga Tash is the thing nobody stops for. A granite boulder above the village with a
       Tibetan Buddhist inscription cut into it — om mani padme hum — from a period when this was
       Oirat and Dzungar country. It is a twenty-minute walk up the valley behind the sanatorium
       and there is no sign.
-    guide: aisuluu
+    guide: anastasia
 sources:
   - label: Wikivoyage — Tamga
     url: https://en.wikivoyage.org/wiki/Tamga
@@ -135,7 +135,7 @@ shore is unusual.
 Family guesthouses in the village, and the sanatorium, which still takes guests and which is a
 plain, cheap and thoroughly Soviet experience. Our own guesthouse is here. It is the reason our
 south-shore weeks are built the way they are: the same room for four or five nights, day trips
-out in every direction, the archive projector set up in the yard, and Aisuluu's felt workshop in
+out in every direction, the archive projector set up in the yard, and Anastasia's felt workshop in
 the room off the courtyard rather than in a hall somewhere that has been booked for the
 occasion.
 

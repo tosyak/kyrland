@@ -6,7 +6,7 @@ excerpt: >-
   Pourquoi notre itinéraire d’Ala-Köl prévoit une nuit à 2 540 m dont il pourrait se passer.
 publishDate: 2026-08-11
 updatedDate: 2026-08-19
-author: baktybek
+author: mikhail
 category: practical
 heroImage: ../../../assets/pass.jpg
 order: 1

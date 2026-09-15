@@ -14,7 +14,7 @@ transcript: >-
   Full transcript held with the tape. Replace this with the verbatim transcript
   before the film is published; it is required, and the build fails without it.
 people:
-  - aisuluu
+  - anastasia
 destinations:
   - karakol
 sourceFormat:

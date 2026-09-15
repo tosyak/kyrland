@@ -197,6 +197,7 @@ departures:
     priceFrom: 1050
     status: open
 places: [osh, jalal-abad, bishkek, ala-archa, sary-chelek, arslanbob]
+guides: [anastasia, mikhail]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/vostochnyy-kolorit-kyrgyzstana
 seo:

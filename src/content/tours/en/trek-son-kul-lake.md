@@ -143,6 +143,7 @@ departures:
     status: limited
 destinations: [song-kul]
 places: [kochkor, song-kul]
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/trek-son-kul-lake
 seo:

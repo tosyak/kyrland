@@ -232,6 +232,7 @@ departures:
     status: open
 destinations: [osh]
 places: [bishkek, osh, turkestan-range]
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/asian-patagonia
 seo:

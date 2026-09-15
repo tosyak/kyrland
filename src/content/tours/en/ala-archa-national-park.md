@@ -101,6 +101,7 @@ departures:
     status: open
 destinations: [ala-archa]
 places: [bishkek, ala-archa]
+guides: [anastasia, alexander]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/ala-archa-national-park
 seo:

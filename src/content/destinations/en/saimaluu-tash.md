@@ -48,13 +48,13 @@ firstHand:
       Go with a guide from Kazarman, not with a map. The petroglyphs are spread over a moraine
       field with no paths and no signs, and without somebody who knows the ground you will walk
       past ninety per cent of them. The good panels are not the ones nearest the camp.
-    guide: baktybek
+    guide: mikhail
   - note: >-
       Two nights up there, not one. The images need low light to read — the pecking is shallow
       and at midday the boulders are flat grey — and that means being in the field early and
       late. A one-night trip gives you a single evening and that is not enough for a two-day
       approach.
-    guide: emil
+    guide: lyubov
 sources:
   - label: Wikipedia — Saymaluu-Tash
     url: https://en.wikipedia.org/wiki/Saymaluu-Tash

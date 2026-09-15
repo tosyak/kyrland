@@ -207,6 +207,7 @@ departures:
 places: [karakol, bishkek, jyrgalan, altyn-arashan, turkestan-range]
 featured: true
 order: 6
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/travers-aksuu
 seo:

@@ -162,6 +162,7 @@ departures:
     priceFrom: 1480
     status: open
 places: [suusamyr, arslanbob, bishkek]
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/skitur-v-suusamyrskoy-doline-i-arslanbobe
 seo:

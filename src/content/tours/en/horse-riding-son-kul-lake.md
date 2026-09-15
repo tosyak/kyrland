@@ -181,6 +181,7 @@ destinations: [burana, song-kul]
 places: [bishkek, kochkor, song-kul]
 featured: true
 order: 4
+guides: [anastasia, mikhail]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/horse-riding-son-kul-lake
 seo:

@@ -49,12 +49,12 @@ firstHand:
       the trip starts. Two hours from the airport, 1 600 m so nobody gets a headache, a real
       valley with real mountains, and a homestay bed at the end of it. We use it far more often
       than we advertise it.
-    guide: baktybek
+    guide: mikhail
   - note: >-
       The old road over the Kok-Airyk pass at about 3 900 m links Chon-Kemin to the Issyk-Kul
       north shore and is one of the best two-day walks close to Bishkek. It is a pass, not a
       path, and it holds snow until July.
-    guide: emil
+    guide: lyubov
 sources:
   - label: Wikipedia — Chong-Kemin Nature Park
     url: https://en.wikipedia.org/wiki/Chong-Kemin_Nature_Park

@@ -170,6 +170,7 @@ departures:
 places: [bishkek, kochkor, song-kul]
 featured: true
 order: 4
+guides: [anastasia, mikhail]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/konnyy-trek-k-ozeru-son-kul
 seo:

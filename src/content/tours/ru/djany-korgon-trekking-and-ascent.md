@@ -144,6 +144,7 @@ departures:
     priceFrom: 620
     status: full
 places: [tamga, barskoon]
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/dzhany-korgon-trek-i-voshozhdenie
 seo:

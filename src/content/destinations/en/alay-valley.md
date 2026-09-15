@@ -49,12 +49,12 @@ firstHand:
       Sleep one night in Sary-Mogol before going up to Tulpar-Kul, always. It costs a day and it
       is the difference between a group that walks to the Traveller's Pass and a group that spends
       the next morning lying down. Nobody thanks you for it in advance.
-    guide: emil
+    guide: lyubov
   - note: >-
       The Alay is a border valley — Tajikistan is over the Kyzyl-Art pass and China is east past
       Irkeshtam — and the roads carry freight. There is a checkpoint at Sary-Tash and a military
       presence, and passports are checked. It is routine, but arrive with the originals.
-    guide: baktybek
+    guide: mikhail
 sources:
   - label: Wikipedia — Alay Valley
     url: https://en.wikipedia.org/wiki/Alay_Valley

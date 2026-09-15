@@ -128,6 +128,7 @@ departures:
 places: [karakol, altyn-arashan, ala-kul]
 featured: true
 order: 1
+guides: [lyubov, alexander]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/ozero-ala-kul-trek-i-voshozhdenie
 seo:

@@ -47,12 +47,12 @@ firstHand:
       Take horses for the ascent and walk down. It costs very little in Kochkor, it turns five
       hours into three and a half, and it means you reach the lake with the afternoon still in
       front of you rather than at the end of your legs.
-    guide: baktybek
+    guide: mikhail
   - note: >-
       There is a second lake, Kol-Tor, about two hours further up and 300 m higher, and almost
       nobody goes to it. If you are staying two nights at Kol-Ukok that is what the second day
       is for.
-    guide: emil
+    guide: lyubov
 sources:
   - label: Central Asia Guide — Kol-Ukok lake
     url: https://central-asia.guide/kyrgyzstan/destinations-kg/naryn/kol-ukok-lake/

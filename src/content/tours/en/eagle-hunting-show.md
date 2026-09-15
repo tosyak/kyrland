@@ -40,6 +40,7 @@ priceTiers:
     pricePerPerson: 25
 destinations: []
 places: []
+guides: [anastasia, alexander]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/eagle-hunting-show
 seo:

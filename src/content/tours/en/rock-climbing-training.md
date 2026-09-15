@@ -39,6 +39,7 @@ priceTiers:
     pricePerPerson: 48
 destinations: []
 places: []
+guides: [anastasia, alexander]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/rock-climbing-training
 seo:

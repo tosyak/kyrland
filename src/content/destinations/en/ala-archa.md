@@ -46,12 +46,12 @@ firstHand:
       unsurfaced, steep in places, and in a low saloon car in wet weather it is a genuine
       problem — every winter someone leaves a hire car halfway up. We drive it, and in March we
       check it the day before.
-    guide: baktybek
+    guide: mikhail
   - note: >-
       Ala-Archa is where we take people to find out how they go at altitude before a longer
       trek. The Ak-Sai waterfall path gains about 800 m in three hours and tells you more about
       a group than any questionnaire.
-    guide: emil
+    guide: lyubov
 sources:
   - label: Wikipedia — Ala Archa National Park
     url: https://en.wikipedia.org/wiki/Ala_Archa_National_Park

@@ -154,6 +154,7 @@ departures:
     status: full
 destinations: [barskoon, tamga]
 places: [tamga, barskoon]
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/djany-korgon-trekking-and-ascent
 seo:

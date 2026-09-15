@@ -49,13 +49,13 @@ firstHand:
       kilometres long, unlit in stretches, badly ventilated, and it can close without notice for
       repairs or snow. When it closes, the alternative is the old road over the top of the pass,
       which is considerably higher, and in winter that means it is closed too.
-    guide: baktybek
+    guide: mikhail
   - note: >-
       Suusamyr in February is the best ski touring in the country that nobody skis. The basin
       floor is at 2 200 m, the ranges on both sides go to 4 000 m, the snow is dry, and the
       access is an asphalt road. The reason nobody does it is that there is no infrastructure
       whatsoever, which is also the reason to do it.
-    guide: emil
+    guide: lyubov
 sources:
   - label: Wikipedia — Suusamyr Valley
     url: https://en.wikipedia.org/wiki/Suusamyr_Valley

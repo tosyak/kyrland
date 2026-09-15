@@ -42,12 +42,12 @@ firstHand:
       Published elevations for the lake disagree — 3 532 m and 3 560 m are both widely cited. We
       use 3 532 m because it is the figure that appears in the mapping sources rather than the
       trekking blogs, but treat either as approximate.
-    guide: emil
+    guide: lyubov
   - note: >-
       Our itinerary sleeps at 2 540 m on the first night, which the route does not strictly
       need. We added that night in 2004 after too many groups reached the lake with headaches.
       It costs a day and it is the reason our clients enjoy the second one.
-    guide: baktybek
+    guide: mikhail
 sources:
   - label: Visit Kyrgyzstan — Ala-Kul trek
     url: https://www.visitkyrgyzstan.org/ala-kul-trek/

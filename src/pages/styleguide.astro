@@ -841,7 +841,7 @@ const contents = [
           role={guide.role[locale]}
           since={guide.since}
           languages={guide.languages}
-          certifications={guide.certifications}
+          certifications={guide.certifications.map((name) => ({ name }))}
           portrait={guidePortraits[guide.slug]}
         />
         <div class="border-rule border p-4">
@@ -1057,13 +1057,13 @@ const contents = [
     <Specimen label="TimelineEntry">
       <ol role="list" class="m-0 list-none p-0">
         <TimelineEntry year={1997} title="The first season">
-          Baktybek takes four Dutch clients over Ala-Kul with a borrowed tent.
+          Mikhail takes four Dutch clients over Ala-Kul with a borrowed tent.
         </TimelineEntry>
         <TimelineEntry year={2003} title="The felt workshops begin">
           Gulnara apa agrees to teach the interlocking cut to visitors in Kochkor.
         </TimelineEntry>
-        <TimelineEntry year={2019} title="The second generation takes the lead" last>
-          Aisuluu and Emil take over route planning.
+        <TimelineEntry year={2019} title="The office takes over the planning" last>
+          Anastasia takes over the itineraries and the permits.
         </TimelineEntry>
       </ol>
     </Specimen>

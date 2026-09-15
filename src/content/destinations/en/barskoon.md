@@ -48,12 +48,12 @@ firstHand:
       Four waterfalls, and the names matter because they tell you the effort. Tears of the
       Leopard is five minutes from the car. Bowl of Manas and Champagne Splashes are twenty to
       forty. The Beard of the Aksakal is an hour up and the one worth the walk.
-    guide: emil
+    guide: lyubov
   - note: >-
       Gagarin came here after the flight — the monument in the gorge is a plain bust and a stone
       with a Russian inscription, and it gets driven past. It is fifty metres off the road. If
       you are going to Tamga, where the cosmonauts stayed, see the two together or neither.
-    guide: baktybek
+    guide: mikhail
 sources:
   - label: Central Asia Guide — Barskoon valley and waterfall
     url: https://central-asia.guide/kyrgyzstan/destinations-kg/issyk-kul/barskoon-valley/

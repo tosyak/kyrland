@@ -319,6 +319,38 @@ first load, on a throttled mid-range Android profile. Note that Chrome's network
 throttling does not apply to loopback — measure against the LAN address, or the
 numbers are meaningless.
 
+### Guides, the guesthouse and company details
+
+`guides` are locale-agnostic records — a carnet is the same document in every
+language — so `/guides/[slug]` builds all four locales from one file.
+
+**Certifications are structured, not strings.** Each carries a name, the
+awarding body, the year and optionally a URL, because IFMGA and UIMLA are
+different carnets covering different terrain and a reader is entitled to see
+which one is being claimed. `person()` in `src/lib/schema-org.ts` emits them as
+`hasCredential` with `recognizedBy`.
+
+`getToursByGuide()` excludes drafts by default: a guide's page is a listing, and
+the publish gate applies to listings.
+
+The `guesthouse` collection is a product, not page copy — rooms, meals,
+facilities, a season and a price basis, all under the same validation as a tour.
+`lodging()` emits it as `LodgingBusiness`. Tours that sleep there are found by
+matching each itinerary day's `overnightName`, not by a hand-kept list.
+
+The `company` collection holds registered details, licences and memberships.
+**Every field is optional and the About block renders only when something real
+is in it.** That is deliberate: an invented registration number on a real
+trading company is a fabricated business record, so the schema is built to ship
+empty rather than to invite a placeholder.
+
+### Compiler note
+
+The Astro compiler rejects a `\u` escape inside a template literal in a ternary
+arrow body in frontmatter — it reports `Unexpected "export"` pointing at an
+unrelated line. The same escape in a block-bodied function is fine. See
+`travelTime` in `guesthouse.astro`.
+
 ### Fonts and layout shift
 
 The three faces load from Google Fonts with `display=swap`, so the page paints

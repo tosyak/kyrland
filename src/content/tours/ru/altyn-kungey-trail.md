@@ -170,6 +170,7 @@ departures:
     priceFrom: 495
     status: open
 places: [tamga]
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/altyn-kyungey
 seo:

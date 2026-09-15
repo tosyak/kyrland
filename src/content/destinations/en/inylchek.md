@@ -57,13 +57,13 @@ firstHand:
       the Inylchek river below can rise within hours. Anybody walking the lower valley in that
       window needs to know when the operators think it will go, and needs to camp above the
       floodplain rather than on it.
-    guide: emil
+    guide: lyubov
   - note: >-
       The helicopter from Maida-Adyr is the only realistic way in for most people, it flies in
       July and August only, and it flies when the weather allows rather than when the schedule
       says. Groups sit at the road-head for two or three days waiting. Build that into the plan
       or do not go.
-    guide: baktybek
+    guide: mikhail
 sources:
   - label: Wikipedia — Inylchek Glacier
     url: https://en.wikipedia.org/wiki/Inylchek_Glacier

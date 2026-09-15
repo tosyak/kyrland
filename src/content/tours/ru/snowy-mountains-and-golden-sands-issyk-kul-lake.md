@@ -188,6 +188,7 @@ departures:
     priceFrom: 945
     status: limited
 places: [issyk-kul, bishkek, tamga, barskoon, arabel, jeti-oguz, karakol]
+guides: [anastasia, mikhail]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/snezhnye-gory-i-zolotye-peski-issyk-kulya
 seo:

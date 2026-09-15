@@ -41,6 +41,7 @@ priceTiers:
     maxPeople: 12
     pricePerPerson: 15
 places: []
+guides: [anastasia, alexander]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/master-klass-po-valyaniyu
 seo:

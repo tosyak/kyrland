@@ -49,13 +49,13 @@ firstHand:
       Song-Kul in a day is eight hours including a 3 400 m pass and it wrecks the first day of a
       trip. Breaking it here costs one night and turns the drive into the best road in the
       country.
-    guide: baktybek
+    guide: mikhail
   - note: >-
       The Kokomeren is one of the serious whitewater rivers of Central Asia and expedition
       kayakers come specifically for it. If you are staying in the village in June, walk down to
       the confluence and watch the water — the volume coming out of Suusamyr at peak melt is
       hard to believe from the photographs.
-    guide: emil
+    guide: lyubov
 sources:
   - label: Wikivoyage — Kyzyl-Oy
     url: https://en.wikivoyage.org/wiki/Kyzyl-Oy

@@ -10,6 +10,7 @@ import archiveFelt from '../assets/archive-felt.jpg';
 import portrait1 from '../assets/portrait-1.jpg';
 import portrait2 from '../assets/portrait-2.jpg';
 import portrait3 from '../assets/portrait-3.jpg';
+import portrait4 from '../assets/portrait-4.jpg';
 
 /**
  * Slug-to-asset mapping, kept out of catalog.ts so that module stays plain
@@ -41,9 +42,10 @@ export const postImages: Record<string, ImageMetadata> = {
 };
 
 export const guidePortraits: Record<string, ImageMetadata> = {
-  baktybek: portrait1,
-  aisuluu: portrait2,
-  emil: portrait3,
+  mikhail: portrait1,
+  lyubov: portrait2,
+  alexander: portrait3,
+  anastasia: portrait4,
 };
 
 /** 4:3 holdings — these are letterboxed by ArchiveFrame, never cropped. */

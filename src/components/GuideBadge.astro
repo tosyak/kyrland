@@ -18,7 +18,8 @@ export interface Props {
   role: string;
   since: number;
   languages?: string[];
-  certifications?: string[];
+  /** Structured so the awarding body and the year can be shown, not just a name. */
+  certifications?: { name: string; body?: string; since?: number; url?: string }[];
   portrait?: ImageMetadata;
   compact?: boolean;
   class?: string;

@@ -299,6 +299,7 @@ destinations: [kel-suu, song-kul, tash-rabat]
 places: [bishkek, kochkor, naryn, tash-rabat, kel-suu, song-kul]
 featured: true
 order: 2
+guides: [mikhail]
 draft: true
 seo:
   title: Kel-Suu and Naryn by 4x4 - 8 days, Kyrgyzstan

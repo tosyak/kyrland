@@ -42,6 +42,7 @@ priceTiers:
     pricePerPerson: 15
 destinations: []
 places: []
+guides: [anastasia, alexander]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/felt-workshop
 seo:

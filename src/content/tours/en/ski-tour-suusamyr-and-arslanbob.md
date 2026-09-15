@@ -152,6 +152,7 @@ departures:
     status: open
 destinations: [arslanbob, suusamyr]
 places: [suusamyr, arslanbob, bishkek]
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/ski-tour-suusamyr-and-arslanbob
 seo:

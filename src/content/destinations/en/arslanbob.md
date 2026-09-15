@@ -51,12 +51,12 @@ firstHand:
       village is in the forest — families camping under their own trees, nets, poles, donkeys,
       sacks. It is not staged for anybody and it is the most interesting time to be here by a
       wide margin.
-    guide: aisuluu
+    guide: anastasia
   - note: >-
       There are two waterfalls and they are very different. The small one, about 23 m, is a
       twenty-minute walk from the village and gets the crowds. The big one, around 80 m, is two
       to three hours up through the forest and is worth every minute of it.
-    guide: emil
+    guide: lyubov
 sources:
   - label: Wikipedia — Arslanbob
     url: https://en.wikipedia.org/wiki/Arslanbob

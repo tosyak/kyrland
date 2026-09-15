@@ -64,6 +64,7 @@ departures:
     priceFrom: 65
     status: open
 places: [bishkek, ala-archa]
+guides: [anastasia, alexander]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/prirodnyy-park-ala-archa
 seo:

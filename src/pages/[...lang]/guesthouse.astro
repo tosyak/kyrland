@@ -1,0 +1,362 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import Picture from '../../components/Picture.astro';
+import Button from '../../components/Button.astro';
+import Icon from '../../components/Icon.astro';
+import StatPair from '../../components/StatPair.astro';
+import TourCard from '../../components/TourCard.astro';
+import PhotoGallery from '../../components/PhotoGallery.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import ShyrdakRule from '../../components/ShyrdakRule.astro';
+import { t, localeTags, type UIKey } from '../../i18n';
+import { localePaths, localizePath } from '../../i18n/routing';
+import {
+  getAllTours,
+  getCategories,
+  getDestination,
+  getGuesthouse,
+  getGuide,
+} from '../../lib/content';
+import { heroImage, seasonWindow } from '../../lib/tour';
+import { lodging } from '../../lib/schema-org';
+
+/**
+ * The Tamga house.
+ *
+ * Treated as a product rather than a line on the About page: it has rooms, a
+ * season, a location and a booking route, and no competitor in this market owns
+ * their accommodation. Everything on this page comes from the guesthouse
+ * collection, so the rooms and the facilities are under the same validation as
+ * a tour rather than being prose somebody has to keep in step.
+ */
+export const getStaticPaths = localePaths;
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale } = Astro.props;
+const tag = localeTags[locale];
+const nf = new Intl.NumberFormat(tag);
+
+const house = await getGuesthouse(locale);
+const categories = await getCategories(locale);
+
+/* Tours that actually sleep here, read from the itineraries rather than kept
+   in a list by hand: a day whose overnightName names the house is the fact. */
+const HOUSE_NAMES = /tamga/i;
+const staying = house
+  ? (await getAllTours(locale)).filter((tour) =>
+      tour.data.itinerary.some(
+        (day) => day.overnightName !== undefined && HOUSE_NAMES.test(day.overnightName),
+      ),
+    )
+  : [];
+
+const designer = house?.data.designedBy ? await getGuide(house.data.designedBy) : undefined;
+const place = house ? await getDestination(house.data.destination, locale) : undefined;
+
+const site = Astro.site ?? new URL(Astro.url.origin);
+const here = localizePath('/guesthouse/', locale);
+const monthFormat = new Intl.DateTimeFormat(tag, { month: 'long' });
+const monthName = (m: number) => monthFormat.format(new Date(Date.UTC(2024, m - 1, 1)));
+const allYear = house ? house.data.seasonOpen === 1 && house.data.seasonClose === 12 : false;
+
+const rendered = house ? await render(house) : undefined;
+const Body = rendered?.Content;
+const beds = house
+  ? house.data.rooms.reduce((total, room) => total + room.sleeps * room.count, 0)
+  : 0;
+const roomCount = house ? house.data.rooms.reduce((total, room) => total + room.count, 0) : 0;
+
+/* "150 min" is a number nobody converts in their head; past an hour and a half
+   it becomes hours, which is how anyone actually plans a day. */
+function travelTime(minutes: number): string {
+  if (minutes < 90) {
+    return nf.format(minutes) + '\u00a0' + t(locale, 'house.minutes');
+  }
+  const hours = Math.round((minutes / 60) * 2) / 2;
+  return nf.format(hours) + '\u00a0' + t(locale, 'units.hours');
+}
+---
+
+<BaseLayout
+  locale={locale}
+  title={house?.data.seo.title ?? t(locale, 'house.title')}
+  description={house?.data.seo.description ?? t(locale, 'site.tagline')}
+  ogImage={house?.data.heroImage}
+>
+  {house && (
+    <JsonLd
+      data={lodging(house, { site, url: here, placeName: place?.data.name ?? 'Tamga' })}
+    />
+  )}
+
+  <PageHeader
+    locale={locale}
+    heading={house?.data.name ?? t(locale, 'house.title')}
+    lead={house?.data.intro ?? ''}
+    breadcrumb={[
+      { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
+      { label: house?.data.name ?? t(locale, 'house.title') },
+    ]}
+  />
+
+  {!house ? (
+    <p class="border-rule bg-sunk text-ink-muted measure border p-6 text-sm">
+      {t(locale, 'dest.onlyEnglish')}{' '}
+      <a href="/guesthouse/" hreflang="en" lang="en" class="text-ink">
+        {t(locale, 'house.title')}
+      </a>
+    </p>
+  ) : (
+    <>
+      <Picture
+        src={house.data.heroImage}
+        alt={`${house.data.name} — ${house.data.intro}`}
+        priority
+        widths={[640, 960, 1280]}
+        sizes="(min-width: 64rem) 64rem, 100vw"
+        class="horn border-rule aspect-[16/9] w-full border object-cover"
+        pictureClass="block"
+      />
+
+      <dl class="border-rule mt-8 grid grid-cols-2 gap-6 border-y py-6 sm:grid-cols-4">
+        <StatPair
+          label={t(locale, 'house.rooms')}
+          value={nf.format(roomCount)}
+          icon="route"
+          tone="accent"
+          size="sm"
+        />
+        <StatPair
+          label={t(locale, 'house.sleeps')}
+          value={nf.format(beds)}
+          unit={t(locale, 'units.people')}
+          icon="pin"
+          size="sm"
+        />
+        <StatPair
+          label={t(locale, 'stat.altitude')}
+          value={nf.format(house.data.elevationM)}
+          unit={t(locale, 'units.m')}
+          icon="peak"
+          size="sm"
+        />
+        <StatPair
+          label={t(locale, 'season.label')}
+          value={
+            allYear
+              ? t(locale, 'house.openAllYear')
+              : `${monthName(house.data.seasonOpen)} – ${monthName(house.data.seasonClose)}`
+          }
+          icon="calendar"
+          size="sm"
+        />
+      </dl>
+
+      {designer && (
+        <p class="text-ink-faint mt-4 font-mono text-sm">
+          {t(locale, 'house.designedBy')}{' '}
+          <a
+            href={localizePath(`/guides/${designer.data.slug}/`, locale)}
+            class="text-ink font-semibold"
+          >
+            {designer.data.name}
+          </a>
+          {house.data.builtYear !== undefined && (
+            <span class="text-accent-text"> · {String(house.data.builtYear)}</span>
+          )}
+        </p>
+      )}
+
+      {Body && (
+        <div class="text-ink-muted measure mt-8 space-y-4 leading-relaxed [&>h2]:text-ink [&>h2]:mt-8 [&>h2]:text-xl">
+          <Body />
+        </div>
+      )}
+
+      <ShyrdakRule variant="contour" class="my-12" />
+
+      <div class="grid gap-10 lg:grid-cols-2">
+        <section aria-labelledby="rooms">
+          <h2 id="rooms" class="text-2xl mb-4">
+            {t(locale, 'house.rooms')}
+          </h2>
+          <ul role="list" class="border-rule border-t">
+            {house.data.rooms.map((room) => (
+              <li class="border-rule border-b py-3">
+                <p class="flex flex-wrap items-baseline justify-between gap-x-4">
+                  <span class="text-ink font-medium">
+                    {room.count > 1 && (
+                      <span class="text-accent-text font-mono">{nf.format(room.count)}× </span>
+                    )}
+                    {room.name}
+                  </span>
+                  <span class="text-ink-faint font-mono text-xs">
+                    {t(locale, 'house.sleeps')} {nf.format(room.sleeps)}
+                    <span aria-hidden="true"> · </span>
+                    {t(locale, room.ensuite ? 'house.ensuite' : 'house.shared')}
+                  </span>
+                </p>
+                {room.beds && <p class="text-ink-faint mt-1 text-xs">{room.beds}</p>}
+                {room.note && (
+                  <p class="text-ink-muted mt-1 text-sm leading-relaxed">{room.note}</p>
+                )}
+              </li>
+            ))}
+          </ul>
+
+          {house.data.meals.length > 0 && (
+            <div class="mt-6">
+              <h3 class="caps text-ink-faint">{t(locale, 'house.meals')}</h3>
+              <p class="text-ink mt-1 text-sm">
+                {house.data.meals
+                  .map((meal) => t(locale, `meals.${meal}` as UIKey))
+                  .join(' · ')}
+              </p>
+              {house.data.mealsNote && (
+                <p class="text-ink-muted measure mt-1 text-sm leading-relaxed">
+                  {house.data.mealsNote}
+                </p>
+              )}
+            </div>
+          )}
+        </section>
+
+        <section aria-labelledby="facilities">
+          <h2 id="facilities" class="text-2xl mb-4">
+            {t(locale, 'house.facilities')}
+          </h2>
+          <ul role="list" class="text-ink-muted space-y-2 text-sm">
+            {house.data.facilities.map((item) => (
+              <li class="flex gap-2">
+                <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+
+          <h2 class="text-2xl mt-8 mb-4">{t(locale, 'house.nearby')}</h2>
+          <ul role="list" class="border-rule border-t">
+            {house.data.nearby.map((spot) => (
+              <li class="border-rule border-b py-3">
+                <p class="flex flex-wrap items-baseline justify-between gap-x-4">
+                  <span class="text-ink font-medium">
+                    {spot.destination ? (
+                      <a
+                        href={localizePath(`/destinations/${spot.destination}/`, locale)}
+                        class="text-ink hover:text-accent-text"
+                      >
+                        {spot.name}
+                      </a>
+                    ) : (
+                      spot.name
+                    )}
+                  </span>
+                  {spot.minutes !== undefined && (
+                    <span class="text-accent-text font-mono text-xs font-semibold">
+                      {travelTime(spot.minutes)}
+                    </span>
+                  )}
+                </p>
+                {spot.note && (
+                  <p class="text-ink-muted mt-1 text-sm leading-relaxed">{spot.note}</p>
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      </div>
+
+      {/* The one honest drawback, same rule as a destination page. */}
+      <section
+        aria-labelledby="house-caveat"
+        class="border-accent bg-accent-soft mt-12 border-l-4 p-5"
+      >
+        <h2 id="house-caveat" class="caps text-accent-text">
+          {t(locale, 'dest.caveat')}
+        </h2>
+        <p class="text-ink measure mt-2 text-sm leading-relaxed">{house.data.caveat}</p>
+      </section>
+
+      {house.data.gallery.length > 0 && (
+        <PhotoGallery
+          locale={locale}
+          images={house.data.gallery}
+          placeName={house.data.name}
+          class="mt-12"
+        />
+      )}
+
+      {staying.length > 0 && (
+        <section aria-labelledby="staying" class="mt-12">
+          <h2 id="staying" class="text-2xl mb-6">
+            {t(locale, 'house.staying')}
+          </h2>
+          <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {staying.slice(0, 6).map((tour) => (
+              <li class="contents">
+                <TourCard
+                  locale={locale}
+                  href={localizePath(`/tours/${tour.data.category}/${tour.data.slug}/`, locale)}
+                  categoryHref={localizePath(`/tours/${tour.data.category}/`, locale)}
+                  title={tour.data.title}
+                  summary={tour.data.summary}
+                  category={
+                    categories.find((c) => c.data.slug === tour.data.category)?.data.name ??
+                    tour.data.category
+                  }
+                  difficulty={tour.data.difficulty}
+                  days={tour.data.durationDays}
+                  maxAltitudeM={tour.data.maxElevationM}
+                  priceFrom={tour.data.priceFrom}
+                  currency={tour.data.currency}
+                  season={seasonWindow(tour.data.seasonMonths, tag)}
+                  groupMax={tour.data.groupSizeMax}
+                  places={tour.data.places}
+                  image={heroImage(
+                    tour,
+                    categories.find((c) => c.data.slug === tour.data.category),
+                  )}
+                  provisional={tour.data.priceProvisional}
+                />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {house.data.standalone && (
+        <section
+          aria-labelledby="house-booking"
+          class="border-rule bg-surface horn mt-12 border p-6 sm:p-8"
+        >
+          <h2 id="house-booking" class="text-2xl">
+            {t(locale, 'house.booking')}
+          </h2>
+          {house.data.priceNote && (
+            <p class="text-ink-muted measure mt-3 leading-relaxed">{house.data.priceNote}</p>
+          )}
+          <div class="mt-6 flex flex-wrap gap-3">
+            <Button
+              variant="primary"
+              href={localizePath('/contact/', locale)}
+              iconEnd="arrow-right"
+            >
+              {t(locale, 'form.enquiry')}
+            </Button>
+            {place && (
+              <Button
+                variant="secondary"
+                href={localizePath(`/destinations/${place.data.slug}/`, locale)}
+              >
+                {place.data.name}
+              </Button>
+            )}
+          </div>
+        </section>
+      )}
+    </>
+  )}
+</BaseLayout>

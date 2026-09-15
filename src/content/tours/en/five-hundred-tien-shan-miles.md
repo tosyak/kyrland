@@ -199,6 +199,7 @@ departures:
     status: open
 destinations: [issyk-kul, jeti-oguz, karakol, song-kul, suusamyr, tamga]
 places: [bishkek, suusamyr, song-kul, tosor, issyk-kul, tamga, jeti-oguz, karakol]
+guides: [anastasia]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/five-hundred-tien-shan-miles
 seo:

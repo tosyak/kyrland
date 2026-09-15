@@ -197,6 +197,7 @@ departures:
     priceFrom: 2070
     status: open
 places: [bishkek, ala-archa, issyk-kul, tamga, arabel]
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/skitur-v-ala-arche-i-doline-arabel
 seo:

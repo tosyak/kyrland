@@ -252,6 +252,7 @@ places:
   ]
 featured: true
 order: 5
+guides: [anastasia, mikhail]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/classic-program
 seo:

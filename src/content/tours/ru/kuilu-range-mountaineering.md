@@ -137,6 +137,7 @@ departures:
     priceFrom: 2565
     status: limited
 places: [bishkek, karakol, kuilu, tamga, issyk-kul]
+guides: [lyubov, alexander]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/voshozhdeniya-v-rayone-hrebta-kuylyu
 seo:

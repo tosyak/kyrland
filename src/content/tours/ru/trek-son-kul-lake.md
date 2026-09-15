@@ -141,6 +141,7 @@ departures:
     priceFrom: 375
     status: limited
 places: [kochkor, song-kul]
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/trek-k-ozeru-son-kul
 seo:

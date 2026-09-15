@@ -6,7 +6,7 @@ excerpt: >-
   Почему на Ала-Көл мы ночуем на 2 540 м, хотя строго говоря могли бы не ночевать.
 publishDate: 2026-08-11
 updatedDate: 2026-08-19
-author: baktybek
+author: mikhail
 category: practical
 heroImage: ../../../assets/pass.jpg
 order: 1

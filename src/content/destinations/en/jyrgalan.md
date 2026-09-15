@@ -49,12 +49,12 @@ firstHand:
       The snow is dry because it is continental and it is 2 200 m at the village, the tours start
       from the door rather than from a lift, and there is no queue for anything because there is
       no lift.
-    guide: emil
+    guide: lyubov
   - note: >-
       Summer is underrated here. The Boz-Uchuk lakes, the Tulpar-Kul valley and the crossing to
       Turgen-Aksuu are all day walks from the village on marked trails, and in July you will
       meet more herders than walkers.
-    guide: baktybek
+    guide: mikhail
 sources:
   - label: Visit Kyrgyzstan — Jyrgalan
     url: https://www.visitkyrgyzstan.org/destinations/jyrgalan/

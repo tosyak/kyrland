@@ -39,6 +39,7 @@ priceTiers:
     pricePerPerson: 88
 destinations: []
 places: []
+guides: [anastasia, alexander]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/one-day-ascent-zelenkovoy-peak
 seo:

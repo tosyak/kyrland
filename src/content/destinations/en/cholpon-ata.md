@@ -49,12 +49,12 @@ firstHand:
       centre on the way to the mountains, 42 hectares of glacial boulders with carvings on them
       from roughly 2000 BC to 800 AD, and in August there will be four people in it while ten
       thousand are on the beach below.
-    guide: aisuluu
+    guide: anastasia
   - note: >-
       The lake is not warm. Issyk-Kul does not freeze, which is where the name comes from, but
       it is a 1 600-metre lake and in June it is around 15 °C. It gets to something like 20 °C
       in August and that is as good as it becomes.
-    guide: baktybek
+    guide: mikhail
 sources:
   - label: Wikipedia — Cholpon-Ata
     url: https://en.wikipedia.org/wiki/Cholpon-Ata

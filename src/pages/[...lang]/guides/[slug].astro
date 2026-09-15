@@ -1,0 +1,250 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import { render } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../../components/Breadcrumb.astro';
+import Picture from '../../../components/Picture.astro';
+import Tag from '../../../components/Tag.astro';
+import TourCard from '../../../components/TourCard.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import StatPair from '../../../components/StatPair.astro';
+import ShyrdakRule from '../../../components/ShyrdakRule.astro';
+import Button from '../../../components/Button.astro';
+import { t, localeTags, locales } from '../../../i18n';
+import { langParam, localizePath } from '../../../i18n/routing';
+import { getCategories, getGuides, getToursByGuide } from '../../../lib/content';
+import { heroImage, seasonWindow } from '../../../lib/tour';
+import { person } from '../../../lib/schema-org';
+import { guidePortraits } from '../../../data/images';
+
+/**
+ * A guide's own page.
+ *
+ * Guides are locale-agnostic records — a carnet is the same document in every
+ * language — so the page is built for all four locales from one file.
+ */
+export async function getStaticPaths() {
+  const guides = await getGuides();
+  return locales.flatMap((locale) =>
+    guides.map((guide) => ({
+      params: { lang: langParam(locale), slug: guide.data.slug },
+      props: { locale, guide },
+    })),
+  );
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale, guide } = Astro.props;
+const d = guide.data;
+const tag = localeTags[locale];
+const nf = new Intl.NumberFormat(tag);
+const { Content } = await render(guide);
+
+const tours = await getToursByGuide(d.slug, locale);
+const categories = await getCategories(locale);
+const year = new Date().getFullYear();
+
+const site = Astro.site ?? new URL(Astro.url.origin);
+const here = localizePath(`/guides/${d.slug}/`, locale);
+const crumbs = [
+  { name: t(locale, 'nav.home'), url: localizePath('/', locale) },
+  { name: t(locale, 'guides.heading'), url: localizePath('/guides/', locale) },
+  { name: d.name, url: here },
+];
+---
+
+<BaseLayout
+  locale={locale}
+  title={d.seo.title}
+  description={d.seo.description}
+  ogImage={guidePortraits[d.slug] ?? d.photo}
+>
+  <JsonLd data={person(guide, { site, url: here })} />
+
+  <Breadcrumb
+    locale={locale}
+    items={crumbs.map((crumb, index) => ({
+      label: crumb.name,
+      href: index < crumbs.length - 1 ? crumb.url : undefined,
+    }))}
+    class="mb-4"
+  />
+
+  <div class="grid gap-8 sm:grid-cols-[10rem_1fr] sm:gap-10">
+    <div class="max-w-[10rem]">
+      <Picture
+        src={guidePortraits[d.slug] ?? d.photo}
+        alt={`${d.name} — ${d.role}`}
+        priority
+        widths={[160, 320]}
+        sizes="10rem"
+        class="horn border-rule w-full border object-cover"
+        pictureClass="block"
+      />
+    </div>
+
+    <div class="min-w-0">
+      <h1 class="text-4xl">{d.name}</h1>
+      <p class="text-ink-muted mt-2 text-lg">{d.role}</p>
+
+      <dl class="border-rule mt-6 grid grid-cols-2 gap-6 border-y py-6 sm:grid-cols-4">
+        <StatPair
+          label={t(locale, 'guide.since')}
+          value={String(d.yearsActive.from)}
+          icon="calendar"
+          tone="accent"
+          size="sm"
+        />
+        <StatPair
+          label={t(locale, 'home.seasons')}
+          value={String(year - d.yearsActive.from)}
+          icon="route"
+          size="sm"
+        />
+        {d.basedIn && (
+          <StatPair label={t(locale, 'guide.basedIn')} value={d.basedIn} icon="pin" size="sm" />
+        )}
+        <StatPair
+          label={t(locale, 'guide.languages')}
+          value={d.languages.join(' · ')}
+          icon="globe"
+          size="sm"
+        />
+      </dl>
+
+      <div class="text-ink-muted measure mt-6 leading-relaxed">
+        <Content />
+      </div>
+    </div>
+  </div>
+
+  {d.certifications.length > 0 && (
+    <section aria-labelledby="certs" class="mt-12">
+      <h2 id="certs" class="text-2xl mb-4">
+        {t(locale, 'guide.certifications')}
+      </h2>
+      <ul role="list" class="border-rule border-t">
+        {d.certifications.map((cert) => (
+          <li class="border-rule flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-b py-3">
+            <span class="text-ink font-medium">
+              {cert.url ? (
+                <a href={cert.url} rel="noopener" class="text-ink hover:text-accent-text">
+                  {cert.name}
+                </a>
+              ) : (
+                cert.name
+              )}
+            </span>
+            <span class="text-ink-faint font-mono text-xs">
+              {cert.body}
+              {cert.body && cert.since !== undefined && <span aria-hidden="true"> · </span>}
+              {cert.since !== undefined && (
+                <span class="text-accent-text">{String(cert.since)}</span>
+              )}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  {(d.ranges.length > 0 || d.peaks.length > 0) && (
+    <section aria-labelledby="ground" class="mt-12">
+      <h2 id="ground" class="text-2xl mb-4">
+        {t(locale, 'guide.peaks')}
+      </h2>
+
+      {d.ranges.length > 0 && (
+        <ul role="list" class="mb-6 flex flex-wrap gap-2">
+          {d.ranges.map((range) => (
+            <li>
+              <Tag size="md" wrap>
+                {range}
+              </Tag>
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {d.peaks.length > 0 && (
+        <ul role="list" class="border-rule border-t">
+          {d.peaks.map((peak) => (
+            <li class="border-rule border-b py-3">
+              <p class="flex flex-wrap items-baseline justify-between gap-x-4">
+                <span class="text-ink font-medium">{peak.name}</span>
+                <span class="text-ink-faint font-mono text-xs">
+                  {peak.where}
+                  {peak.where && peak.elevationM !== undefined && (
+                    <span aria-hidden="true"> · </span>
+                  )}
+                  {peak.elevationM !== undefined && (
+                    <span class="text-accent-text font-semibold">
+                      {nf.format(peak.elevationM)}&nbsp;{t(locale, 'units.m')}
+                    </span>
+                  )}
+                </span>
+              </p>
+              {peak.note && (
+                <p class="text-ink-muted measure mt-1 text-sm leading-relaxed">{peak.note}</p>
+              )}
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
+  )}
+
+  <ShyrdakRule variant="contour" class="my-12" />
+
+  <section aria-labelledby="leads">
+    <h2 id="leads" class="text-2xl mb-6">
+      {t(locale, 'guide.leads')}
+    </h2>
+    {tours.length === 0 ? (
+      <p class="border-rule bg-sunk text-ink-muted measure border p-6 text-sm">
+        {t(locale, 'guide.noTours')}
+      </p>
+    ) : (
+      <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {tours.map((tour) => (
+          <li class="contents">
+            <TourCard
+              locale={locale}
+              href={localizePath(`/tours/${tour.data.category}/${tour.data.slug}/`, locale)}
+              categoryHref={localizePath(`/tours/${tour.data.category}/`, locale)}
+              title={tour.data.title}
+              summary={tour.data.summary}
+              category={
+                categories.find((c) => c.data.slug === tour.data.category)?.data.name ??
+                tour.data.category
+              }
+              difficulty={tour.data.difficulty}
+              days={tour.data.durationDays}
+              maxAltitudeM={tour.data.maxElevationM}
+              priceFrom={tour.data.priceFrom}
+              currency={tour.data.currency}
+              season={seasonWindow(tour.data.seasonMonths, tag)}
+              groupMax={tour.data.groupSizeMax}
+              places={tour.data.places}
+              image={heroImage(
+                tour,
+                categories.find((c) => c.data.slug === tour.data.category),
+              )}
+              provisional={tour.data.priceProvisional}
+            />
+          </li>
+        ))}
+      </ul>
+    )}
+    <div class="mt-8">
+      <Button
+        variant="secondary"
+        href={localizePath('/contact/', locale)}
+        iconEnd="arrow-right"
+      >
+        {t(locale, 'form.enquiry')}
+      </Button>
+    </div>
+  </section>
+</BaseLayout>

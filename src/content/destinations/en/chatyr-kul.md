@@ -57,13 +57,13 @@ firstHand:
       only, both sides require the vehicle and the passengers to be pre-arranged, and being
       collected on the Chinese side has to be booked weeks ahead. People who arrive hoping to
       hitch through are turned back, and the nearest bed is three hours away.
-    guide: baktybek
+    guide: mikhail
   - note: >-
       The reason to stop rather than drive past is the birds. Chatyr-Kul is a Ramsar site and in
       July the shallows hold bar-headed geese, ruddy shelduck and Indian goose in numbers you
       will not see anywhere else in the country. Bring binoculars and half a day, or do not
       bother getting out.
-    guide: emil
+    guide: lyubov
 sources:
   - label: Eurasia Travel — Chatyr-Kul Lake
     url: https://eurasia.travel/kyrgyzstan/nature/lakes/chatyr-kul-lake/

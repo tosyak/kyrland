@@ -49,13 +49,13 @@ firstHand:
       forty minutes people assume from the distance. It is not a road that a modern soft-roader
       should be on — the vehicles that do it every day are UAZ 452s and the odd 4WD pickup, and
       there is a reason for that.
-    guide: baktybek
+    guide: mikhail
   - note: >-
       Most people come over the pass from Ala-Kul and walk down into the valley in the
       afternoon. If you are coming up from Ak-Suu instead, walk rather than drive: the track
       follows the river through spruce forest for the first two hours and it is much better on
       foot than through a windscreen.
-    guide: emil
+    guide: lyubov
 sources:
   - label: Wikipedia — Altyn Arashan
     url: https://en.wikipedia.org/wiki/Altyn_Arashan

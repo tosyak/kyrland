@@ -49,12 +49,12 @@ firstHand:
       the Kara-Koyun valley is gravel that washes out after heavy rain. It is fine for a normal
       car in dry weather and it is not fine in July after a storm. We check with the yurt camps
       the day before, because they are the ones driving it.
-    guide: baktybek
+    guide: mikhail
   - note: >-
       Stay the night. The site takes an hour, but the valley at 3 200 m after the day visitors
       have gone back down to Naryn is the reason to come, and the pass behind the building at
       3 968 m gives you a morning walk with the whole At-Bashy range in front of you.
-    guide: emil
+    guide: lyubov
 sources:
   - label: Wikipedia — Tash Rabat
     url: https://en.wikipedia.org/wiki/Tash_Rabat

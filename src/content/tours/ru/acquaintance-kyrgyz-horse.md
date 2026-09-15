@@ -169,6 +169,7 @@ departures:
     priceFrom: 1020
     status: full
 places: [bishkek, tamga, tosor, osh]
+guides: [anastasia, mikhail]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/znakomstvo-s-kirgizskoy-loshadyu
 seo:

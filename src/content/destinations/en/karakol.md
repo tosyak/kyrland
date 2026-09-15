@@ -44,12 +44,12 @@ firstHand:
   - note: >-
       The Sunday livestock market starts before dawn and is effectively over by nine. Guidebooks
       say 'morning', which sends people there at ten to find an empty field. Go at six.
-    guide: baktybek
+    guide: mikhail
   - note: >-
       Karakol is where every route we run is provisioned. If a client forgets a sleeping bag or
       blows a boot sole, this is the last place it can be replaced — there is nothing in the
       valleys above.
-    guide: emil
+    guide: lyubov
 sources:
   - label: Wikipedia — Karakol
     url: https://en.wikipedia.org/wiki/Karakol

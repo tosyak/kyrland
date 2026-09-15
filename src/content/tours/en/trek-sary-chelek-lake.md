@@ -249,6 +249,7 @@ departures:
     status: limited
 destinations: [sary-chelek]
 places: [bishkek, sary-chelek]
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/trek-k-ozeru-sary-chelek
 seo:

@@ -25,6 +25,8 @@ export type GuideEntry = CollectionEntry<'guides'>;
 export type ArticleEntry = CollectionEntry<'articles'>;
 export type PracticalEntry = CollectionEntry<'practical'>;
 export type ReviewEntry = CollectionEntry<'reviews'>;
+export type GuesthouseEntry = CollectionEntry<'guesthouse'>;
+export type CompanyEntry = CollectionEntry<'company'>;
 
 export type Departure = TourEntry['data']['departures'][number];
 
@@ -50,6 +52,8 @@ interface ContentStore {
   articles: ArticleEntry[];
   practical: PracticalEntry[];
   reviews: ReviewEntry[];
+  guesthouse: GuesthouseEntry[];
+  company: CompanyEntry[];
 }
 
 /* ------------------------------------------------------------ integrity */
@@ -143,6 +147,26 @@ function assertReferentialIntegrity(store: ContentStore): void {
     }
   }
 
+  for (const house of store.guesthouse) {
+    const where = `guesthouse/${house.data.locale}/${house.data.slug}`;
+    if (!destinationsByLocale.get(house.data.locale)?.has(house.data.destination)) {
+      problems.push(
+        `${where}: destination "${house.data.destination}" has no entry in this locale`,
+      );
+    }
+    if (house.data.designedBy && !guideSlugs.has(house.data.designedBy)) {
+      problems.push(`${where}: designedBy "${house.data.designedBy}" is not a guide`);
+    }
+    for (const place of house.data.nearby) {
+      if (
+        place.destination &&
+        !destinationsByLocale.get(house.data.locale)?.has(place.destination)
+      ) {
+        problems.push(`${where}: nearby "${place.destination}" has no entry in this locale`);
+      }
+    }
+  }
+
   for (const review of store.reviews) {
     if (!tourSlugs.has(review.data.tourSlug)) {
       problems.push(
@@ -203,17 +227,29 @@ export function load(): Promise<ContentStore> {
   cached ??= (async () => {
     assertLocalesInSync();
 
-    const [tours, categories, destinations, films, guides, articles, practical, reviews] =
-      await Promise.all([
-        getCollection('tours'),
-        getCollection('categories'),
-        getCollection('destinations'),
-        getCollection('films'),
-        getCollection('guides'),
-        getCollection('articles'),
-        getCollection('practical'),
-        getCollection('reviews'),
-      ]);
+    const [
+      tours,
+      categories,
+      destinations,
+      films,
+      guides,
+      articles,
+      practical,
+      reviews,
+      guesthouse,
+      company,
+    ] = await Promise.all([
+      getCollection('tours'),
+      getCollection('categories'),
+      getCollection('destinations'),
+      getCollection('films'),
+      getCollection('guides'),
+      getCollection('articles'),
+      getCollection('practical'),
+      getCollection('reviews'),
+      getCollection('guesthouse'),
+      getCollection('company'),
+    ]);
 
     const store: ContentStore = {
       tours,
@@ -224,6 +260,8 @@ export function load(): Promise<ContentStore> {
       articles,
       practical,
       reviews,
+      guesthouse,
+      company,
     };
 
     assertFilesMatchFrontmatter(store);
@@ -408,6 +446,39 @@ export async function getFeaturedDestinations(
   const destinations = await getDestinations(locale);
   const featured = destinations.filter((entry) => entry.data.featured);
   return (featured.length > 0 ? featured : destinations).slice(0, limit);
+}
+
+/** The guesthouse entry for a locale, if one has been written in it. */
+export async function getGuesthouse(locale: Locale): Promise<GuesthouseEntry | undefined> {
+  const store = await load();
+  return store.guesthouse.find((house) => house.data.locale === locale);
+}
+
+/**
+ * The registered company details.
+ *
+ * Every field is optional, so this can return an entry that is almost empty —
+ * which is the point. The About page renders only what is filled in rather than
+ * printing a placeholder where a registration number should be.
+ */
+export async function getCompany(): Promise<CompanyEntry | undefined> {
+  const store = await load();
+  return store.company[0];
+}
+
+/**
+ * Tours a guide leads.
+ *
+ * Drafts are excluded by default, because a guide's page is a listing and the
+ * publish gate applies to listings. Pass `includeDrafts` for an editorial view.
+ */
+export async function getToursByGuide(
+  guideSlug: string,
+  locale: Locale,
+  options: { includeDrafts?: boolean } = {},
+): Promise<TourEntry[]> {
+  const tours = options.includeDrafts ? await getAllTours(locale) : await getTours(locale);
+  return tours.filter((tour) => tour.data.guides.includes(guideSlug));
 }
 
 export async function getToursByCategory(

@@ -461,7 +461,23 @@ const guides = defineCollection({
         slug: slugSchema,
         name: z.string().min(1).max(60),
         role: z.string().min(1).max(80),
-        certifications: z.array(z.string().min(1)).default([]),
+        /**
+         * Named exactly as the awarding body writes them, because the
+         * difference between carnets is the whole point of listing one. IFMGA
+         * and UIMLA are not interchangeable: one covers glaciated and technical
+         * ground, the other does not.
+         */
+        certifications: z
+          .array(
+            z.object({
+              name: z.string().min(1),
+              /** Awarding body, so a reader can check it. */
+              body: z.string().min(1).optional(),
+              since: yearSchema.optional(),
+              url: z.string().url().optional(),
+            }),
+          )
+          .default([]),
         yearsActive: z.object({
           from: yearSchema,
           /** Omitted while still guiding. */
@@ -469,6 +485,27 @@ const guides = defineCollection({
         }),
         bio: z.string().min(1),
         languages: z.array(z.string().min(1)).min(1),
+
+        /** Ranges this guide works in, as they are named on a map. */
+        ranges: z.array(z.string().min(1)).default([]),
+        /** Summits climbed, with the altitude, because that is the fact. */
+        peaks: z
+          .array(
+            z.object({
+              name: z.string().min(1),
+              elevationM: z.number().int().min(0).max(9000).optional(),
+              /** Country or range, where the name alone is ambiguous. */
+              where: z.string().min(1).optional(),
+              /** One line on what the ascent was, if it is worth saying. */
+              note: z.string().min(1).optional(),
+            }),
+          )
+          .default([]),
+        /** Clubs, federations and associations, for the About page. */
+        memberships: z.array(z.string().min(1)).default([]),
+        /** Where this guide is based, in words. */
+        basedIn: z.string().min(1).optional(),
+
         photo: image(),
         order: z.number().int().default(0),
         seo: seoSchema,
@@ -532,6 +569,138 @@ const practical = defineCollection({
     }),
 });
 
+/* ------------------------------------------------------------- guesthouse */
+
+/**
+ * The Tamga house. One entry per locale.
+ *
+ * A collection rather than page copy because it is a product: it has rooms, a
+ * season, a location and a price basis, and every one of those is a fact that
+ * belongs under the same validation as a tour. No competitor in this market
+ * owns their accommodation, so it is not a footnote on the About page.
+ */
+const guesthouse = defineCollection({
+  loader: glob({
+    pattern: '**/*.md',
+    base: './src/content/guesthouse',
+    generateId: localizedId,
+  }),
+  schema: (context) =>
+    z
+      .object({
+        slug: slugSchema,
+        locale: localeSchema,
+        name: z.string().min(1).max(80),
+        /** The place it stands in, as a destination slug, so the two link up. */
+        destination: slugSchema,
+        coordinates: coordinatesSchema,
+        elevationM: z.number().int().min(0).max(9000),
+
+        intro: z.string().min(1).max(200),
+
+        /** Guide slug of whoever designed or built it. */
+        designedBy: slugSchema.optional(),
+        builtYear: yearSchema.optional(),
+
+        rooms: z
+          .array(
+            z.object({
+              name: z.string().min(1),
+              sleeps: z.number().int().min(1).max(12),
+              /** How many rooms of this kind there are. */
+              count: z.number().int().min(1).default(1),
+              beds: z.string().min(1).optional(),
+              ensuite: z.boolean().default(false),
+              note: z.string().min(1).optional(),
+            }),
+          )
+          .min(1),
+
+        facilities: z.array(z.string().min(1)).default([]),
+        meals: z.array(z.enum(MEALS)).default([]),
+        mealsNote: z.string().min(1).optional(),
+
+        /** What is within reach, with how long it takes to get there. */
+        nearby: z
+          .array(
+            z.object({
+              name: z.string().min(1),
+              /** Destination slug where one exists, so the card can link. */
+              destination: slugSchema.optional(),
+              minutes: z.number().int().min(0).optional(),
+              note: z.string().min(1).optional(),
+            }),
+          )
+          .default([]),
+
+        seasonOpen: monthSchema,
+        seasonClose: monthSchema,
+
+        /** Standalone booking, separate from any tour. */
+        standalone: z.boolean().default(true),
+        priceNote: z.string().min(1).optional(),
+
+        /** The one honest drawback, same rule as a destination page. */
+        caveat: z.string().min(1),
+
+        gallery: gallerySchema(context).default([]),
+        heroImage: context.image(),
+        seo: seoSchema,
+      })
+      .refine((house) => house.rooms.length > 0, {
+        message: 'a guesthouse needs at least one room',
+        path: ['rooms'],
+      }),
+});
+
+/* ---------------------------------------------------------------- company */
+
+/**
+ * Registered company details, licences and memberships. One entry, no locale —
+ * a registration number is the same in every language.
+ *
+ * Every field is optional and the About page renders only what is filled in.
+ * An invented registration number on a real trading company is a fabricated
+ * business record, so the schema is built to let the block ship empty and be
+ * completed later rather than to invite a placeholder.
+ */
+const company = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/company', generateId: flatId }),
+  schema: () =>
+    z.object({
+      slug: slugSchema,
+      /** Registered legal name, which is not the trading name. */
+      legalName: z.string().min(1).optional(),
+      tradingName: z.string().min(1).optional(),
+      registrationNumber: z.string().min(1).optional(),
+      registeredIn: z.string().min(1).optional(),
+      address: z.array(z.string().min(1)).default([]),
+      phone: z.string().min(1).optional(),
+      email: z.string().email().optional(),
+      /** Operating licences, each with the body that issued it. */
+      licences: z
+        .array(
+          z.object({
+            name: z.string().min(1),
+            body: z.string().min(1).optional(),
+            number: z.string().min(1).optional(),
+            since: yearSchema.optional(),
+          }),
+        )
+        .default([]),
+      memberships: z
+        .array(
+          z.object({
+            name: z.string().min(1),
+            body: z.string().min(1).optional(),
+            since: yearSchema.optional(),
+            url: z.string().url().optional(),
+          }),
+        )
+        .default([]),
+    }),
+});
+
 /* ---------------------------------------------------------------- reviews */
 
 const reviews = defineCollection({
@@ -558,6 +727,8 @@ export const collections = {
   tours,
   categories,
   destinations,
+  guesthouse,
+  company,
   films,
   guides,
   articles,

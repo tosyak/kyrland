@@ -332,6 +332,7 @@ departures:
     status: limited
 places:
   [bishkek, suusamyr, song-kul, kazarman, saimaluu-tash, jalal-abad, arslanbob, uzgen, osh]
+guides: [mikhail]
 draft: true
 order: 3
 seo:

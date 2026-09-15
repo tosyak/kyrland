@@ -338,6 +338,7 @@ departures:
 destinations: [arslanbob, kazarman, osh, saimaluu-tash, song-kul, suusamyr]
 places:
   [bishkek, suusamyr, song-kul, kazarman, saimaluu-tash, jalal-abad, arslanbob, uzgen, osh]
+guides: [mikhail]
 draft: true
 order: 3
 seo:

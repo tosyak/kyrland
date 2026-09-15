@@ -294,6 +294,7 @@ departures:
 places: [bishkek, kochkor, naryn, tash-rabat, kel-suu, song-kul]
 featured: true
 order: 2
+guides: [mikhail]
 draft: true
 seo:
   title: Кел-Суу и Нарын на джипах - 8 дней

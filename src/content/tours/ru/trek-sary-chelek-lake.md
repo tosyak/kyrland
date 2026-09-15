@@ -257,6 +257,7 @@ departures:
     priceFrom: 1615
     status: limited
 places: [bishkek, sary-chelek]
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/trek-k-ozeru-sary-chelek
 seo:

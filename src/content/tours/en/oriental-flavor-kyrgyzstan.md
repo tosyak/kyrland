@@ -200,6 +200,7 @@ departures:
     status: open
 destinations: [ala-archa, arslanbob, osh, sary-chelek]
 places: [osh, jalal-abad, bishkek, ala-archa, sary-chelek, arslanbob]
+guides: [anastasia, mikhail]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/oriental-flavor-kyrgyzstan
 seo:

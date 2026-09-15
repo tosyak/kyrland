@@ -48,12 +48,12 @@ firstHand:
       The internal staircase is dark, steep and slippery in wet weather, and the top is a small
       open platform with a low rail. It is fine, but it is not a handrail-and-lighting
       situation, and we say so before people start up it rather than halfway.
-    guide: aisuluu
+    guide: anastasia
   - note: >-
       We stop at Burana on the drive from Bishkek to Issyk-Kul, not as a destination. Adding it
       to the transfer costs an hour and a half and turns a dull four-hour drive into the point
       at which the Chuy valley starts making sense.
-    guide: baktybek
+    guide: mikhail
 sources:
   - label: Wikipedia — Burana Tower
     url: https://en.wikipedia.org/wiki/Burana_Tower

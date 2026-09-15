@@ -48,12 +48,12 @@ firstHand:
       ridge and leaves. Go up the left-hand side valley instead — it is ten minutes further,
       there is nobody in it, and the colour on the western walls in the last hour of light is
       the thing people come for and mostly miss.
-    guide: emil
+    guide: lyubov
   - note: >-
       The turn-off is marked by a small board and a track leading south off the A363. In wet
       weather the last few hundred metres to the car park turns to red clay and a two-wheel-drive
       car will sit down in it. It dries within a day.
-    guide: baktybek
+    guide: mikhail
 sources:
   - label: Visit Kyrgyzstan — Skazka Canyon
     url: https://www.visitkyrgyzstan.org/skazka-canyon/

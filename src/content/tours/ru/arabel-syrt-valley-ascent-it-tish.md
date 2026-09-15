@@ -62,6 +62,7 @@ priceTiers:
     maxPeople: 12
     pricePerPerson: 130
 places: [tamga, arabel]
+guides: [lyubov, alexander]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/voshozhdeniya-v-doline-arabel-voshozhdenie-na-it-tish
 seo:

@@ -49,12 +49,12 @@ firstHand:
       river, it has been trading on roughly that spot for two millennia, and it is a Fergana
       valley bazaar rather than a tourist one — knives from Uzgen, hats, dried apricots, pomegranates
       and live chickens.
-    guide: aisuluu
+    guide: anastasia
   - note: >-
       Osh is where the Alay trips start. It is a one-hour flight from Bishkek, which means a
       group can be at Sary-Mogol under Lenin Peak by the evening of the day they land. Driving
       from Bishkek costs eleven hours and a day and a half of the trip.
-    guide: baktybek
+    guide: mikhail
 sources:
   - label: Wikipedia — Osh
     url: https://en.wikipedia.org/wiki/Osh

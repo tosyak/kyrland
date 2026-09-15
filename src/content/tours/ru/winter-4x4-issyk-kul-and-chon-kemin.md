@@ -262,6 +262,7 @@ places:
     barskoon,
     issyk-kul,
   ]
+guides: [mikhail]
 draft: true
 order: 4
 seo:

@@ -57,12 +57,12 @@ firstHand:
       is doing. They can see it. Nobody else can — there is no gauge, no website and no signal
       at the lake — and it is the difference between a trip people talk about for years and one
       they resent.
-    guide: baktybek
+    guide: mikhail
   - note: >-
       The permit covers the whole Ak-Say zone and the checkpoint keeps the originals in a ledger.
       The driver needs one too, which catches out people who arrange their own permit and then
       hire a car locally. Get the driver's name onto the application at the same time as yours.
-    guide: emil
+    guide: lyubov
 sources:
   - label: Trvlland — Kyrgyzstan border permit
     url: https://bp.trvlland.com/

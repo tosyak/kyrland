@@ -48,13 +48,13 @@ firstHand:
       The Kaldama pass road from Jalal-Abad is the one that surprises people. It is unsurfaced,
       it climbs to just over 3 000 m, and after rain the descent on the northern side is clay.
       Five hours is the honest figure in good conditions and it can be eight.
-    guide: baktybek
+    guide: mikhail
   - note: >-
       Nobody comes to Kazarman for Kazarman. But if you are here for Saimaluu-Tash you will spend
       a night either side of the walk, and the town is worth an evening — it sits on the Naryn
       river in a dry brown basin between two mountain walls and the light at the end of the day
       is extraordinary.
-    guide: emil
+    guide: lyubov
 sources:
   - label: Wikipedia — Kazarman
     url: https://en.wikipedia.org/wiki/Kazarman

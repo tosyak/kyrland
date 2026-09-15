@@ -68,6 +68,7 @@ priceTiers:
     pricePerPerson: 130
 destinations: [arabel, tamga]
 places: [tamga, arabel]
+guides: [lyubov, alexander]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/arabel-syrt-valley-ascent-it-tish
 seo:

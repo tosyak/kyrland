@@ -42,7 +42,7 @@ firstHand:
       shore disappears below the horizon on a clear day. People routinely underestimate the
       drive around it: Cholpon-Ata to Tamga is about 200 km even though the map makes it look
       like a short hop across.
-    guide: baktybek
+    guide: mikhail
 sources:
   - label: Wikipedia — Issyk-Kul
     url: https://en.wikipedia.org/wiki/Issyk-Kul

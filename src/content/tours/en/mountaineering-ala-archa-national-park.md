@@ -164,6 +164,7 @@ departures:
     status: open
 destinations: [ala-archa]
 places: [bishkek, ala-archa]
+guides: [lyubov, alexander]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/mountaineering-ala-archa-national-park
 seo:

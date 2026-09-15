@@ -169,6 +169,7 @@ departures:
     status: full
 destinations: [osh, tamga]
 places: [bishkek, tamga, tosor, osh]
+guides: [anastasia, mikhail]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/acquaintance-kyrgyz-horse
 seo:

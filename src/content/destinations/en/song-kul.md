@@ -49,12 +49,12 @@ firstHand:
       the highest and usually the last to clear; Kara-Keche on the north-west side often goes a
       fortnight earlier. If a client is fixed on late June we route via Kara-Keche and tell them
       why.
-    guide: baktybek
+    guide: mikhail
   - note: >-
       The camps come down faster than people expect. By the third week of September most
       families have gone, and a booking made for early October is a booking for an empty
       plateau.
-    guide: aisuluu
+    guide: anastasia
 sources:
   - label: Wikipedia — Song-Köl
     url: https://en.wikipedia.org/wiki/Song-K%C3%B6l

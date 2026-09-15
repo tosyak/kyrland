@@ -239,6 +239,7 @@ departures:
     priceFrom: 820
     status: open
 places: [bishkek, cholpon-ata, tamga, barskoon, arabel, tosor, skazka, jeti-oguz, issyk-kul]
+guides: [mikhail]
 draft: true
 order: 2
 seo:

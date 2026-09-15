@@ -6,7 +6,7 @@ excerpt: >-
   Warum unsere Ala-Köl-Route eine Nacht auf 2 540 m einlegt, die sie streng genommen nicht bräuchte.
 publishDate: 2026-08-11
 updatedDate: 2026-08-19
-author: baktybek
+author: mikhail
 category: practical
 heroImage: ../../../assets/pass.jpg
 order: 1

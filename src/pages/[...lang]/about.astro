@@ -3,19 +3,34 @@ import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import TimelineEntry from '../../components/TimelineEntry.astro';
-import ArchiveFrame from '../../components/ArchiveFrame.astro';
-import ThenAndNow from '../../components/ThenAndNow.astro';
 import Picture from '../../components/Picture.astro';
 import ShyrdakRule from '../../components/ShyrdakRule.astro';
+import Icon from '../../components/Icon.astro';
+import Tag from '../../components/Tag.astro';
+import Button from '../../components/Button.astro';
 import { t, type UIKey } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
-import { archive } from '../../data/catalog';
-import { archiveImages, ridgeNow } from '../../data/images';
+import { getCompany, getDestination, getGuesthouse, getGuides } from '../../lib/content';
+import { guidePortraits, ridgeNow } from '../../data/images';
 
+/**
+ * About.
+ *
+ * The summary, not the evidence: the full timeline and the archive films live
+ * on /heritage and this page links to them rather than duplicating them. The
+ * four principles are each tied to something the site can be checked against,
+ * because a philosophy section that only makes claims is worth nothing.
+ */
 export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
+const FOUNDED = 1997;
+const seasons = new Date().getFullYear() - FOUNDED;
+
+const guides = await getGuides();
+const company = await getCompany();
+const house = await getGuesthouse(locale);
 
 const milestones: { year: number; title: UIKey; body: UIKey }[] = [
   { year: 1997, title: 'about.y1997', body: 'about.y1997Body' },
@@ -24,7 +39,40 @@ const milestones: { year: number; title: UIKey; body: UIKey }[] = [
   { year: 2019, title: 'about.y2019', body: 'about.y2019Body' },
 ];
 
-const passItem = archive.find((item) => item.id === 'ala-kul-1998');
+/*
+ * Each principle points at the page that shows it happening. A claim with
+ * nowhere to check it is an adjective.
+ *
+ * Destination pages are English-only for now, so those two fall back to the
+ * hub rather than to a 404 in the other three locales.
+ */
+const place = async (slug: string) =>
+  (await getDestination(slug, locale)) ? `/destinations/${slug}/` : '/destinations/';
+
+const principles: {
+  key: UIKey;
+  body: UIKey;
+  href: string;
+  icon: 'check' | 'route' | 'pin' | 'peak';
+}[] = [
+  { key: 'about.pr1', body: 'about.pr1Body', href: '/guides/mikhail/', icon: 'check' },
+  { key: 'about.pr2', body: 'about.pr2Body', href: await place('kel-suu'), icon: 'route' },
+  { key: 'about.pr3', body: 'about.pr3Body', href: await place('bokonbayevo'), icon: 'pin' },
+  { key: 'about.pr4', body: 'about.pr4Body', href: '/contact/', icon: 'peak' },
+];
+
+const d = company?.data;
+/* Nothing in this block renders unless it has a real value in it. */
+const hasCompanyDetails = Boolean(
+  d &&
+  (d.legalName ||
+    d.registrationNumber ||
+    d.address.length > 0 ||
+    d.phone ||
+    d.email ||
+    d.licences.length > 0 ||
+    d.memberships.length > 0),
+);
 ---
 
 <BaseLayout
@@ -42,81 +90,292 @@ const passItem = archive.find((item) => item.id === 'ala-kul-1998');
     ]}
   />
 
-  <section aria-labelledby="timeline-heading">
-    <h2 id="timeline-heading" class="text-2xl mb-8">
+  {/* The story, in three paragraphs, beside the year. */}
+  <section aria-labelledby="story" class="grid gap-8 lg:grid-cols-[1fr_20rem] lg:items-start">
+    <div>
+      <h2 id="story" class="text-2xl">
+        {t(locale, 'about.storyHeading')}
+      </h2>
+      <div class="text-ink-muted measure mt-4 space-y-4 leading-relaxed">
+        <p>{t(locale, 'about.p1')}</p>
+        <p>{t(locale, 'about.p2')}</p>
+        <p>{t(locale, 'about.p3')}</p>
+      </div>
+    </div>
+
+    <figure class="m-0">
+      <Picture
+        src={ridgeNow}
+        alt="A snow ridge in the Terskey Ala-Too under a clear sky, the kind of ground the company has worked since 1997."
+        widths={[320, 640]}
+        sizes="(min-width: 64rem) 20rem, 92vw"
+        class="horn border-rule w-full border object-cover"
+        pictureClass="block"
+      />
+      <figcaption class="border-rule mt-4 flex items-end gap-5 border-t pt-4">
+        <p class="leading-none">
+          <span class="caps text-ink-faint block">{t(locale, 'home.since')}</span>
+          <span class="num text-accent-text mt-1 block font-mono text-4xl font-semibold">
+            {String(FOUNDED)}
+          </span>
+        </p>
+        <p class="text-ink-faint border-rule border-l pb-1 pl-5 font-mono text-sm leading-tight">
+          <span class="num text-ink text-xl font-semibold">{String(seasons)}</span>
+          <br />
+          {t(locale, 'home.seasons')}
+        </p>
+      </figcaption>
+    </figure>
+  </section>
+
+  <ShyrdakRule variant="contour" class="my-12" />
+
+  {/* What the philosophy looks like in practice, each with somewhere to check it. */}
+  <section aria-labelledby="principles">
+    <h2 id="principles" class="text-2xl mb-8">
+      {t(locale, 'about.principlesHeading')}
+    </h2>
+    <ul role="list" class="grid gap-x-8 gap-y-10 sm:grid-cols-2">
+      {principles.map((principle) => (
+        <li class="border-rule border-t pt-5">
+          <Icon name={principle.icon} size={20} class="text-accent-text mb-3" />
+          <h3 class="text-lg">
+            <a
+              href={localizePath(principle.href, locale)}
+              class="hover:text-accent-text no-underline transition-colors"
+            >
+              {t(locale, principle.key)}
+            </a>
+          </h3>
+          <p class="text-ink-muted measure mt-2 text-sm leading-relaxed">
+            {t(locale, principle.body)}
+          </p>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  {/* Timeline: four marks, then the link to where the evidence is. */}
+  <section aria-labelledby="timeline" class="mt-12">
+    <h2 id="timeline" class="text-2xl mb-6">
       {t(locale, 'about.timelineLabel')}
     </h2>
-    <ol role="list" class="m-0 list-none p-0">
-      {milestones.map((entry, index) => (
+    <ol role="list" class="border-rule border-l pl-0">
+      {milestones.map((milestone, index) => (
         <TimelineEntry
-          year={entry.year}
-          title={t(locale, entry.title)}
+          year={milestone.year}
+          title={t(locale, milestone.title)}
           last={index === milestones.length - 1}
         >
-          {t(locale, entry.body)}
+          {t(locale, milestone.body)}
         </TimelineEntry>
       ))}
     </ol>
+    <p class="mt-6">
+      <a
+        href={localizePath('/heritage/', locale)}
+        class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm"
+      >
+        {t(locale, 'about.heritageLink')}
+        <Icon name="arrow-right" size={14} />
+      </a>
+    </p>
   </section>
 
-  <ShyrdakRule variant="horn" class="my-12" />
-
-  {passItem && (
-    <section aria-labelledby="archive-heading" class="mt-12">
-      <h2 id="archive-heading" class="text-2xl">
-        {t(locale, 'archive.sectionLabel')}
+  {/* The team. Profiles are on /guides; this is who they are. */}
+  <section aria-labelledby="team" class="mt-12">
+    <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
+      <h2 id="team" class="text-2xl">
+        {t(locale, 'about.teamHeading')}
       </h2>
-      <p class="text-ink-muted measure mt-2 mb-8">{t(locale, 'archive.sectionLead')}</p>
-
-      <ThenAndNow
-        locale={locale}
-        thenYear={1998}
-        nowYear={2024}
-        subject={t(locale, 'heritage.sameSlope')}
+      <a
+        href={localizePath('/guides/', locale)}
+        class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm whitespace-nowrap"
       >
-        <Fragment slot="then">
-          <ArchiveFrame
-            locale={locale}
-            date={passItem.date}
-            reference={passItem.reference}
-            format={passItem.format}
-            caption={passItem.caption[locale]}
-            place={passItem.place}
-            coordinates={passItem.coordinates}
-            altitudeM={passItem.altitudeM}
-            frameAspect="16/9"
-            mediaAspect="4/3"
-          >
+        {t(locale, 'guides.heading')}
+        <Icon name="arrow-right" size={14} />
+      </a>
+    </div>
+    <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      {guides.map((guide) => (
+        <li class="border-rule bg-surface horn border p-4">
+          <div class="max-w-[5rem]">
             <Picture
-              src={archiveImages[passItem.id]!}
-              alt={passItem.caption[locale]}
-              widths={[420, 840]}
-              sizes="(min-width: 40rem) 24rem, 90vw"
-              class="h-full w-full object-cover"
-              pictureClass="block h-full"
+              src={guidePortraits[guide.data.slug] ?? guide.data.photo}
+              alt={`${guide.data.name} — ${guide.data.role}`}
+              widths={[80, 160]}
+              sizes="5rem"
+              class="horn border-rule w-full border object-cover"
+              pictureClass="block"
             />
-          </ArchiveFrame>
-        </Fragment>
+          </div>
+          <h3 class="mt-3 text-lg">
+            <a
+              href={localizePath(`/guides/${guide.data.slug}/`, locale)}
+              class="hover:text-accent-text no-underline transition-colors"
+            >
+              {guide.data.name}
+            </a>
+          </h3>
+          <p class="text-ink-muted mt-1 text-sm">{guide.data.role}</p>
+          <p class="text-ink-faint mt-2 font-mono text-xs">
+            {t(locale, 'guide.since')}{' '}
+            <span class="text-accent-text font-semibold">
+              {String(guide.data.yearsActive.from)}
+            </span>
+          </p>
+          {guide.data.certifications.length > 0 && (
+            <ul role="list" class="mt-2 flex flex-wrap gap-1">
+              {guide.data.certifications.slice(0, 2).map((cert) => (
+                <li>
+                  <Tag size="sm" wrap>
+                    {cert.name}
+                  </Tag>
+                </li>
+              ))}
+            </ul>
+          )}
+        </li>
+      ))}
+    </ul>
+  </section>
 
-        <Fragment slot="now">
-          <figure class="border-rule m-0 border">
-            <div class="bg-sunk aspect-[16/9] overflow-hidden">
-              <Picture
-                src={ridgeNow}
-                alt={t(locale, 'heritage.sameSlope')}
-                widths={[420, 840]}
-                sizes="(min-width: 40rem) 24rem, 90vw"
-                class="h-full w-full object-cover"
-                pictureClass="block h-full"
-              />
+  {/* The house, which is a product and has its own page. */}
+  {house && (
+    <section
+      aria-labelledby="about-house"
+      class="border-rule bg-sunk horn mt-12 grid gap-6 border p-6 sm:grid-cols-[1fr_16rem] sm:items-center sm:p-8"
+    >
+      <div>
+        <h2 id="about-house" class="text-2xl">
+          {house.data.name}
+        </h2>
+        <p class="text-ink-muted measure mt-3 leading-relaxed">{house.data.intro}</p>
+        <div class="mt-5">
+          <Button
+            variant="secondary"
+            href={localizePath('/guesthouse/', locale)}
+            iconEnd="arrow-right"
+          >
+            {t(locale, 'house.title')}
+          </Button>
+        </div>
+      </div>
+      <Picture
+        src={house.data.heroImage}
+        alt={house.data.intro}
+        widths={[256, 512]}
+        sizes="16rem"
+        class="horn border-rule w-full border object-cover"
+        pictureClass="block"
+      />
+    </section>
+  )}
+
+  {/* Licences, memberships and registered details. Renders only when real. */}
+  {hasCompanyDetails && d && (
+    <section aria-labelledby="company" class="border-rule mt-12 border-t pt-8">
+      <h2 id="company" class="text-2xl mb-6">
+        {t(locale, 'about.companyHeading')}
+      </h2>
+
+      <div class="grid gap-8 sm:grid-cols-2">
+        <dl class="text-sm">
+          {d.legalName && (
+            <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
+              <dt class="caps text-ink-faint">{t(locale, 'about.legalName')}</dt>
+              <dd class="text-ink font-medium">{d.legalName}</dd>
             </div>
-            <figcaption class="px-2 py-3">
-              <p class="text-ink text-sm leading-snug">{t(locale, 'heritage.sameSlope')}</p>
-              <p class="text-ink-faint mt-1 font-mono text-xs">2024 · {passItem.coordinates}</p>
-            </figcaption>
-          </figure>
-        </Fragment>
-      </ThenAndNow>
+          )}
+          {d.registrationNumber && (
+            <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
+              <dt class="caps text-ink-faint">{t(locale, 'about.registration')}</dt>
+              <dd class="text-ink font-mono">
+                {d.registrationNumber}
+                {d.registeredIn && <span class="text-ink-faint"> · {d.registeredIn}</span>}
+              </dd>
+            </div>
+          )}
+          {d.address.length > 0 && (
+            <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
+              <dt class="caps text-ink-faint">{t(locale, 'about.address')}</dt>
+              <dd class="text-ink text-right">
+                {d.address.map((line) => (
+                  <span class="block">{line}</span>
+                ))}
+              </dd>
+            </div>
+          )}
+          {d.phone && (
+            <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
+              <dt class="caps text-ink-faint">{t(locale, 'form.phone')}</dt>
+              <dd>
+                <a href={`tel:${d.phone.replace(/[^+\d]/g, '')}`} class="text-ink font-mono">
+                  {d.phone}
+                </a>
+              </dd>
+            </div>
+          )}
+          {d.email && (
+            <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
+              <dt class="caps text-ink-faint">{t(locale, 'form.email')}</dt>
+              <dd>
+                <a href={`mailto:${d.email}`} class="text-ink font-mono">
+                  {d.email}
+                </a>
+              </dd>
+            </div>
+          )}
+        </dl>
+
+        <div>
+          {d.licences.length > 0 && (
+            <>
+              <h3 class="caps text-ink-faint">{t(locale, 'about.licences')}</h3>
+              <ul role="list" class="border-rule mt-2 border-t text-sm">
+                {d.licences.map((licence) => (
+                  <li class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
+                    <span class="text-ink">{licence.name}</span>
+                    <span class="text-ink-faint font-mono text-xs">
+                      {licence.number}
+                      {licence.number && licence.since !== undefined && (
+                        <span aria-hidden="true"> · </span>
+                      )}
+                      {licence.since !== undefined && String(licence.since)}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+
+          {d.memberships.length > 0 && (
+            <>
+              <h3 class="caps text-ink-faint mt-6">{t(locale, 'about.memberships')}</h3>
+              <ul role="list" class="border-rule mt-2 border-t text-sm">
+                {d.memberships.map((membership) => (
+                  <li class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
+                    <span class="text-ink">
+                      {membership.url ? (
+                        <a href={membership.url} rel="noopener" class="text-ink">
+                          {membership.name}
+                        </a>
+                      ) : (
+                        membership.name
+                      )}
+                    </span>
+                    {membership.since !== undefined && (
+                      <span class="text-ink-faint font-mono text-xs">
+                        {String(membership.since)}
+                      </span>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+        </div>
+      </div>
     </section>
   )}
 </BaseLayout>

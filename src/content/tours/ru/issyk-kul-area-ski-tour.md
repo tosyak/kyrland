@@ -147,6 +147,7 @@ departures:
 places: [bishkek, issyk-kul, karakol]
 featured: true
 order: 3
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/skitur-v-issyk-kulskoy-oblasti
 seo:

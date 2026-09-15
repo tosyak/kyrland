@@ -48,13 +48,13 @@ firstHand:
       The road is asphalt as far as the sanatorium and then becomes a dirt track up to the
       Kok-Jayik meadow. In June, after the melt, that last stretch is soft and we take the UAZ
       rather than the minibus. By August it is fine for anything with clearance.
-    guide: baktybek
+    guide: mikhail
   - note: >-
       Kok-Jayik — "green pasture" — at about 2 300 m is where the valley opens out, and it is
       the point at which people stop taking photographs of rocks and start looking at the
       mountains. It is a forty-minute drive or a three-hour walk from the sanatorium, and the
       walk is the better of the two.
-    guide: emil
+    guide: lyubov
 sources:
   - label: Wikipedia — Jeti-Ögüz Rocks
     url: https://en.wikipedia.org/wiki/Jeti-%C3%96g%C3%BCz_Rocks

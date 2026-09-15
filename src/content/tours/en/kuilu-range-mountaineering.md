@@ -138,6 +138,7 @@ departures:
     status: limited
 destinations: [issyk-kul, karakol, tamga]
 places: [bishkek, karakol, kuilu, tamga, issyk-kul]
+guides: [lyubov, alexander]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/kuilu-range-mountaineering
 seo:

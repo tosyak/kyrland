@@ -1,4 +1,10 @@
-import type { DestinationEntry, GalleryImage, TourEntry } from './content';
+import type {
+  DestinationEntry,
+  GalleryImage,
+  GuesthouseEntry,
+  GuideEntry,
+  TourEntry,
+} from './content';
 
 /**
  * schema.org builders.
@@ -163,5 +169,101 @@ export function imageObject(
         elevation: `${image.elevationM ?? place.elevationM} m`,
       },
     },
+  };
+}
+
+/**
+ * A guide as a Person, with the carnets as `hasCredential`.
+ *
+ * `EducationalOccupationalCredential` is the type search engines read for a
+ * professional qualification, and `recognizedBy` carries the awarding body —
+ * which is the part that matters here, because IFMGA and UIMLA are different
+ * documents covering different terrain and a reader is entitled to see which
+ * one is being claimed.
+ */
+export function person(guide: GuideEntry, options: { site: URL | string; url: string }) {
+  const { site, url } = options;
+  const d = guide.data;
+  const absolute = new URL(url, site).href;
+
+  return {
+    '@type': 'Person',
+    '@id': `${absolute}#person`,
+    name: d.name,
+    jobTitle: d.role,
+    description: d.bio,
+    url: absolute,
+    ...(d.basedIn ? { homeLocation: { '@type': 'Place', name: d.basedIn } } : {}),
+    knowsLanguage: d.languages,
+    worksFor: {
+      '@type': 'Organization',
+      name: 'Ala-Too Guides',
+      url: new URL('/', site).href,
+    },
+    ...(d.certifications.length > 0
+      ? {
+          hasCredential: d.certifications.map((cert) => ({
+            '@type': 'EducationalOccupationalCredential',
+            name: cert.name,
+            credentialCategory: 'certification',
+            ...(cert.body
+              ? { recognizedBy: { '@type': 'Organization', name: cert.body } }
+              : {}),
+            ...(cert.since ? { dateCreated: String(cert.since) } : {}),
+            ...(cert.url ? { url: cert.url } : {}),
+          })),
+        }
+      : {}),
+    ...(d.memberships.length > 0
+      ? {
+          memberOf: d.memberships.map((name) => ({ '@type': 'Organization', name })),
+        }
+      : {}),
+    /* Summits are the closest schema.org gets to "ground this person knows". */
+    ...(d.peaks.length > 0
+      ? {
+          knowsAbout: d.peaks.map((peak) => ({
+            '@type': 'Place',
+            name: peak.name,
+            ...(peak.elevationM !== undefined
+              ? { geo: { '@type': 'GeoCoordinates', elevation: `${peak.elevationM} m` } }
+              : {}),
+          })),
+        }
+      : {}),
+  };
+}
+
+/** The guesthouse as a LodgingBusiness — it is a product, not a page section. */
+export function lodging(
+  house: GuesthouseEntry,
+  options: { site: URL | string; url: string; placeName: string },
+) {
+  const { site, url, placeName } = options;
+  const d = house.data;
+  const absolute = new URL(url, site).href;
+  const beds = d.rooms.reduce((total, room) => total + room.sleeps * room.count, 0);
+
+  return {
+    '@type': 'LodgingBusiness',
+    '@id': `${absolute}#lodging`,
+    name: d.name,
+    description: d.intro,
+    url: absolute,
+    address: { '@type': 'PostalAddress', addressLocality: placeName, addressCountry: 'KG' },
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: d.coordinates.lat,
+      longitude: d.coordinates.lng,
+      elevation: `${d.elevationM} m`,
+    },
+    numberOfRooms: d.rooms.reduce((total, room) => total + room.count, 0),
+    occupancy: { '@type': 'QuantitativeValue', maxValue: beds, unitText: 'guests' },
+    amenityFeature: d.facilities.map((name) => ({
+      '@type': 'LocationFeatureSpecification',
+      name,
+      value: true,
+    })),
+    petsAllowed: false,
   };
 }

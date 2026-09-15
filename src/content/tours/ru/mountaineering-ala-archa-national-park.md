@@ -158,6 +158,7 @@ departures:
     priceFrom: 790
     status: open
 places: [bishkek, ala-archa]
+guides: [lyubov, alexander]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/voshozhdeniya-v-prirodnom-parke-ala-archa
 seo:

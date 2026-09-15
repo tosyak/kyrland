@@ -161,6 +161,7 @@ departures:
     status: open
 destinations: [tamga]
 places: [tamga]
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/altyn-kungey-trail
 seo:

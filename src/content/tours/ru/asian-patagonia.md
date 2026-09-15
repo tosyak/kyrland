@@ -224,6 +224,7 @@ departures:
     priceFrom: 1615
     status: open
 places: [bishkek, osh, turkestan-range]
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/aziatskaya-patagoniya
 seo:

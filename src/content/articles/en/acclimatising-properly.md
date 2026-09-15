@@ -6,7 +6,7 @@ excerpt: >-
   Why our Ala-Kul itinerary spends a night at 2 540 m that it does not strictly need.
 publishDate: 2026-08-11
 updatedDate: 2026-08-19
-author: baktybek
+author: mikhail
 category: practical
 heroImage: ../../../assets/pass.jpg
 order: 1

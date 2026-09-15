@@ -219,6 +219,7 @@ departures:
     priceFrom: 1890
     status: open
 places: [bishkek, suusamyr, song-kul, tosor, issyk-kul, tamga, jeti-oguz, karakol]
+guides: [anastasia]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/pyat-soten-mil-po-tyan-shanyu
 seo:

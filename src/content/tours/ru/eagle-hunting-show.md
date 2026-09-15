@@ -39,6 +39,7 @@ priceTiers:
     maxPeople: 12
     pricePerPerson: 25
 places: []
+guides: [anastasia, alexander]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/shou-sokolinoy-ohoty
 seo:

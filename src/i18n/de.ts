@@ -3,7 +3,7 @@ import type { UIStrings } from './types';
 const de: UIStrings = {
   // Site
   'site.name': 'Ala-Too Guides',
-  'site.tagline': 'Drei Generationen auf den hohen Pässen',
+  'site.tagline': 'Auf den hohen Pässen seit 1997',
   'site.description':
     'Ein Familienbetrieb im kirgisischen Tienschan. Hohe Pässe, Sommerweiden und Filzwerkstätten, geführt von Einheimischen. Seit 1997.',
 
@@ -79,7 +79,7 @@ const de: UIStrings = {
   'about.title': 'Über uns',
   'about.description': 'Wer wir sind, wie wir arbeiten und warum unsere Gruppen klein bleiben.',
   'about.heading': 'Über uns',
-  'about.lead': 'Drei Generationen, ein Tal und ein Schrank voller Kassetten.',
+  'about.lead': 'Eine Familie, dieselben Täler und ein Schrank voller Kassetten.',
 
   // Page: heritage
   'heritage.title': 'Kulturerbe',
@@ -93,7 +93,7 @@ const de: UIStrings = {
   'guides.title': 'Unsere Guides',
   'guides.description': 'Lernen Sie die lokalen Guides kennen, die unsere Reisen leiten.',
   'guides.heading': 'Unsere Guides',
-  'guides.lead': 'Zertifiziert, ortskundig und miteinander verwandt.',
+  'guides.lead': 'Vier Menschen. Drei davon verwandt, und alle vier leben hier.',
 
   // Page: practical
   'practical.title': 'Praktische Hinweise',
@@ -239,16 +239,16 @@ const de: UIStrings = {
   'about.timelineLabel': 'Wie es dazu kam',
   'about.y1997': 'Die erste Saison',
   'about.y1997Body':
-    'Baktybek führt vier niederländische Gäste mit geliehenem Zelt über den Ala-Köl. Jemand bringt einen Camcorder mit; die Kassette haben wir noch.',
+    'Michail führt vier niederländische Gäste mit geliehenem Zelt über den Ala-Köl — im selben Jahr schließt er sein IFMGA-Carnet ab. Jemand bringt einen Camcorder mit; die Kassette haben wir noch.',
   'about.y2003': 'Die Filzwerkstätten beginnen',
   'about.y2003Body':
     'Gulnara apa bringt Besuchern in Kotschkor den ineinandergreifenden Schnitt bei. 23 Jahre später leitet ihre Enkelin denselben Kurs.',
   'about.y2011': 'Kel-Suu öffnet für Besucher',
   'about.y2011Body':
     'Die Genehmigung für die Grenzzone wird erhältlich. Im August gehen wir die Route erstmals und verlieren zwei Tage an das Wetter.',
-  'about.y2019': 'Die zweite Generation übernimmt',
+  'about.y2019': 'Das Büro übernimmt die Planung',
   'about.y2019Body':
-    'Aisuluu und Emil übernehmen die Routenplanung. Baktybek geht weiterhin jede Saison den Ala-Köl-Traverse.',
+    'Anastasia übernimmt Reiseplanung und Genehmigungen. Michail geht weiterhin jede Saison den Ala-Köl-Traverse.',
   'archive.sectionLabel': 'Aus dem Archiv',
   'archive.sectionLead':
     'Seit 1997 filmen und fotografieren wir jede Saison. Das frühe Material ist 4:3, weich und farbverschoben — wir rahmen es als Dokument, statt es zuzuschneiden.',
@@ -422,9 +422,9 @@ const de: UIStrings = {
   'gallery.fullSize': 'Volle Größe',
 
   // Homepage
-  'home.claim': 'Eine kirgisische Familie, die Bergreisen führt',
+  'home.claim': 'Eine Familie aus Kirgistan, die Bergreisen führt',
   'home.claimSub':
-    'UIMLA-zertifizierte Bergwanderführer, ein eigenes Gästehaus am Südufer des Issyk-Kul und neunundzwanzig Saisons auf denselben Pässen.',
+    'Ein IFMGA-Bergführer, ein eigenes Gästehaus am Südufer des Issyk-Kul und neunundzwanzig Saisons auf denselben Pässen.',
   'home.since': 'Wir führen seit',
   'home.seasons': 'Saisons',
   'home.planTrip': 'Reise planen',
@@ -438,16 +438,16 @@ const de: UIStrings = {
   'home.whyHeading': 'Vier Dinge, die Sie prüfen können',
   'home.why1': '29 Jahre, eine Familie',
   'home.why1Body':
-    'Baktybek führte im August 1997 die erste Gruppe über den Ala-Kul. Aisuluu kam 2009 dazu, Emil 2016. Derselbe Nachname, dasselbe Tal, jede Saison.',
-  'home.why2': 'UIMLA-zertifizierte Bergwanderführer',
+    'Michail führte im August 1997 die erste Gruppe über den Ala-Kul. Ljubow kam 1999 dazu, Anastasia 2002. Dieselbe Familie, dieselben Täler, jede Saison.',
+  'home.why2': 'Ein IFMGA-Bergführer, seit 1997',
   'home.why2Body':
     'International-Mountain-Leader-Ausweise, dazu Wilderness First Responder im gesamten Team. Die Zertifizierung steht auf der Seite jedes Guides, prüfbar.',
   'home.why3': 'Unser eigenes Gästehaus in Tamga',
   'home.why3Body':
     'Am Südufer des Issyk-Kul. Barskoon, Arabel auf 3 800 m und Skazka sind Tagesausflüge von der Haustür — eine Woche dort heißt ein Bett, nicht fünf.',
-  'home.why4': 'Unterhalb des Passes geboren',
+  'home.why4': 'Derselbe Guide, jede Saison',
   'home.why4Body':
-    'Baktybek wuchs in Ak-Suu unterhalb des Ala-Kul auf und weiß, welche der drei Furten in einem warmen Juli zuerst geht. Das kann ein für die Saison eingeflogener Guide nicht sagen.',
+    'Michail weiß, welche der drei Furten unterhalb des Ala-Kul in einem warmen Juli zuerst geht, weil er sie seit 1997 jede Saison geht. Das kann ein für die Saison eingeflogener Guide nicht sagen.',
   'home.guidesHeading': 'Wer Sie führt',
   'home.guidesLead':
     'Drei Menschen. Wer Sie führt, lernen Sie kennen, bevor es von der Straße weggeht.',
@@ -467,6 +467,57 @@ const de: UIStrings = {
   // Season strip
   'home.openingNext': 'Öffnet als Nächstes — jetzt buchen für',
   'home.lastChance': 'Schließt für dieses Jahr — letzte Monate',
+
+  // About, guides and the guesthouse
+  'about.storyHeading': 'Wie es dazu kam',
+  'about.p1':
+    'Wir haben 1997 angefangen: ein Guide, ein geliehenes Zelt und vier Gäste, die einen handgeschriebenen Zettel an einem Brett in Karakol gefunden hatten. Michail hatte im Frühjahr sein IFMGA-Carnet abgeschlossen. Die erste Tour war der Ala-Kul-Traverse, die wir bis heute am häufigsten führen, und jemand brachte einen Camcorder mit — die Kassette haben wir noch.',
+  'about.p2':
+    'Danach änderte sich der Maßstab, nicht die Richtung. Ljubow kam 1999 dazu und übernahm alles oberhalb von 3 500 m. Alexander, der seit der Sowjetzeit auf nationalem Niveau kletterte, übernahm die technischen Routen und entwarf und baute 2004 das Haus in Tamga. Anastasia kam 2002 von einer Agentur in Bischkek und übernahm Reiseplanung und Genehmigungen. Vier Menschen, eine Firma, dieselben Täler.',
+  'about.p3':
+    'Heute führen wir Programme in ganz Kirgistan und Expeditionen nach Kasachstan und Usbekistan, wo eine Route es verlangt — der Zentrale Tienschan endet nicht an der Grenze, und eine Seidenstraßen-Route, die in Osch aufhört, ist eine halbe Route. Fast alles, was wir tun, findet weiterhin in Kirgistan statt, und alle vier leben hier.',
+  'about.principlesHeading': 'Vier Dinge, die wir tatsächlich tun',
+  'about.pr1': 'Sicherheit ist eine Entscheidung, keine Richtlinie',
+  'about.pr1Body':
+    'Michail dreht Gruppen um. Er hat es im Winter am K2 getan und tut es im Juli am Ala-Kul. Praktisch heißt das: Wir veröffentlichen Saisonfenster so eng, wie sie wirklich sind, und nicht so weit, wie wir sie verkaufen könnten — eine Gruppe, die in der zweiten Juniwoche zu einem Pass anreist, der in der dritten öffnet, ist ein Sicherheitsproblem und kein Planungsproblem.',
+  'about.pr2': 'Routen ändern sich am Tag selbst',
+  'about.pr2Body':
+    'Vor einer Kel-Suu-Reise rufen wir die Jurtenlager in Kok-Kija an und fragen, was das Wasser macht — der See wird von Erde und Geröll gestaut und kann halb leer sein. Wir haben diese Reise schon am Straßenende abgebrochen. Die Route, die Sie bekommen, ist unsere Absicht; die Route, die Sie gehen, ist das, was der Berg in dieser Woche zulässt.',
+  'about.pr3': 'Wir zahlen die Haushalte direkt',
+  'about.pr3Body':
+    'Die Jurtenlager, die Pferdeleute und die Filzfamilien buchen und bezahlen wir selbst, nicht über eine Agentur in der Hauptstadt. Das Filzprogramm arbeitet seit 2003 mit denselben zwei Haushalten in Bokonbajewo. Müll tragen wir aus den Syrten heraus, weil es dort oben niemanden gibt, der das für uns tut, und wir campen nicht am Ufer des Kel-Suu, das in einer Grenzzone liegt und beweidet wird.',
+  'about.pr4': 'Wer antwortet, geht auch mit',
+  'about.pr4Body':
+    'Es gibt kein Vertriebsteam. Anastasia schreibt die Routen und beantwortet die E-Mails; auf der Reise sind Michail, Ljubow oder Alexander. Unsere Gruppen sind klein genug, dass wir Sie kennengelernt haben, bevor das Fahrzeug den Asphalt verlässt — und wir verzichten lieber auf eine Buchung, als eine Gruppe mit einem Guide loszuschicken, der die Route nicht selbst gegangen ist.',
+  'about.teamHeading': 'Wir vier',
+  'about.companyHeading': 'Firmenangaben',
+  'about.legalName': 'Eingetragener Name',
+  'about.registration': 'Registernummer',
+  'about.address': 'Adresse',
+  'about.licences': 'Lizenzen',
+  'about.memberships': 'Mitgliedschaften',
+  'about.heritageLink': 'Die vollständige Chronik und die Archivfilme',
+  'guide.certifications': 'Zertifizierungen',
+  'guide.ranges': 'Gebirgszüge',
+  'guide.peaks': 'Gipfel',
+  'guide.leads': 'Geführte Programme',
+  'guide.basedIn': 'Basis',
+  'guide.profile': 'Profil',
+  'guide.noTours':
+    'Die Programmliste wird gerade kalkuliert — fragen Sie, was dieser Guide in dieser Saison führt.',
+  'house.title': 'Das Haus in Tamga',
+  'house.rooms': 'Zimmer',
+  'house.facilities': 'Im Haus',
+  'house.meals': 'Verpflegung',
+  'house.nearby': 'Ab dem Tor',
+  'house.staying': 'Reisen, die hier übernachten',
+  'house.booking': 'Einzeln buchen',
+  'house.designedBy': 'Entworfen und gebaut von',
+  'house.sleeps': 'Betten',
+  'house.ensuite': 'eigenes Bad',
+  'house.shared': 'Gemeinschaftsbad',
+  'house.minutes': 'Min.',
+  'house.openAllYear': 'Ganzjährig geöffnet',
 };
 
 export default de;

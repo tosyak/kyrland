@@ -173,6 +173,7 @@ departures:
     status: limited
 destinations: [arabel, barskoon, burana, issyk-kul, jeti-oguz, karakol, tamga]
 places: [issyk-kul, bishkek, tamga, barskoon, arabel, jeti-oguz, karakol]
+guides: [anastasia, mikhail]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/snowy-mountains-and-golden-sands-issyk-kul-lake
 seo:

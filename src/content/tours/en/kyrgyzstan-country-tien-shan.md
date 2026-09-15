@@ -196,6 +196,7 @@ departures:
 destinations: [barskoon, burana, issyk-kul, jeti-oguz, karakol, skazka, song-kul, tamga]
 places:
   [issyk-kul, naryn, bishkek, karakol, jeti-oguz, tamga, barskoon, skazka, kochkor, song-kul]
+guides: [anastasia, mikhail]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/kyrgyzstan-country-tien-shan
 seo:

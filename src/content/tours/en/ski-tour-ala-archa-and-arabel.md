@@ -204,6 +204,7 @@ departures:
     status: open
 destinations: [ala-archa, arabel, burana, issyk-kul, tamga]
 places: [bishkek, ala-archa, issyk-kul, tamga, arabel]
+guides: [mikhail, lyubov]
 draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/ski-tour-ala-archa-and-arabel
 seo:

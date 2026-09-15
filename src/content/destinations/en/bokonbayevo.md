@@ -46,16 +46,16 @@ caveat: >-
   a dead fox.
 firstHand:
   - note: >-
-      Aisuluu's felt workshops are with the same two families in Bokonbayevo every time, and they
+      Anastasia's felt workshops are with the same two families in Bokonbayevo every time, and they
       take three hours rather than forty minutes. Rolling a shyrdak is physical work and the
       point is to do it badly for an afternoon, not to be shown a finished one and sold it.
-    guide: aisuluu
+    guide: anastasia
   - note: >-
       Salburun, the hunting festival, moves — it is usually held in a valley outside the town in
       late summer or early autumn and the date is announced a few weeks ahead, not a year. If a
       trip is being sold to you around a fixed Salburun date twelve months out, the date is a
       guess.
-    guide: baktybek
+    guide: mikhail
 sources:
   - label: Wikipedia — Bökönbaev
     url: https://en.wikipedia.org/wiki/B%C3%B6k%C3%B6nbaev

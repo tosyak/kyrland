@@ -198,6 +198,7 @@ departures:
     status: full
 places:
   [issyk-kul, naryn, bishkek, karakol, jeti-oguz, tamga, barskoon, skazka, kochkor, song-kul]
+guides: [anastasia, mikhail]
 draft: true
 sourceUrl: https://kyrgyzland.com/ru/tours/kyrgyzstan-strana-tyan-shanya
 seo:

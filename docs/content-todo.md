@@ -667,3 +667,93 @@ rather than real tape stills; see the photography section above.
 
 Adding a third and fourth reel is a content job: a film record plus a still.
 The strip takes up to four and will fill out as they arrive.
+
+---
+
+# The team, the company details, and the guesthouse
+
+## The team records were replaced
+
+The site previously carried three placeholder guides — Baktybek, Aisuluu and
+Emil Sarybaev, "a Kyrgyz family". They have been replaced by the four real
+people, and every reference migrated:
+
+| Was        | Is now      | Why                                                                                                                           |
+| ---------- | ----------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| `baktybek` | `mikhail`   | Founder, IFMGA since 1997. Took the passes, roads, permits and logistics notes.                                               |
+| `emil`     | `lyubov`    | Candidate Master of Sport in mountaineering. Took the high-route and altitude notes.                                          |
+| `aisuluu`  | `anastasia` | In travel since 2002. Took the camps, culture and felt notes.                                                                 |
+| —          | `alexander` | Master of Sports in climbing, former USSR champion. New record; holds the Tamga house note, because he designed the building. |
+
+57 first-hand notes across the 29 destination pages, 4 article files, 2 film
+records, the homepage, the timeline and the styleguide fixtures were all
+re-pointed. There is no reference to the retired slugs left anywhere in `src/`.
+
+**Three claims were corrected as a consequence**, because they were true of the
+placeholder team and are not true of this one:
+
+- **"A Kyrgyz family"** → _"A family from Kyrgyzstan"_. Danichkin is a Russian
+  surname and Kyrgyzstan has a large ethnic-Russian population; the old wording
+  stated an ethnicity the content does not support.
+- **"Three generations on the high passes"** (the site tagline, the About lead
+  and the 2019 milestone) → the four people are one working generation, and
+  Anastasia is not a Danichkin. The tagline is now _"On the high passes since
+  1997"_, which is a fact.
+- **UIMLA → IFMGA.** The last task flagged that no guide record held an IFMGA
+  carnet and the homepage therefore could not claim one. Mikhail holds it, since
+  1997, so **the claim is now true and the site makes it** — on the homepage, in
+  his profile, and in the `hasCredential` JSON-LD with the awarding body named.
+  That flag is closed.
+
+**Still to check with the family**, because these were written to fit the
+brief's facts and the existing prose rather than supplied:
+
+- The relationships between Mikhail, Alexander and Lyubov — the About page says
+  "three of them are related" without specifying how.
+- Lyubov's start year (1999) and Alexander's (1997). Anastasia's 2002 is from
+  the brief. Mikhail's 1997 is from the brief and the founding date.
+- Every summit list. Mikhail's winter K2 is from the brief; Khan Tengri, Pobeda
+  and Lenin Peak are plausible for an IFMGA guide with 29 Tien Shan seasons but
+  were not stated. **Delete any he has not climbed** — a summit list is exactly
+  the kind of claim a client checks.
+- Alexander's Korona, Free Korea Peak, Semenov-Tian-Shansky and Ak-Suu wall, and
+  Lyubov's Karakol Peak and Palatka, on the same basis.
+- Languages and the `basedIn` values.
+- The memberships: "Kyrgyz Mountain Guides Association" and "Kyrgyz
+  Mountaineering Federation" are the plausible bodies, not confirmed ones.
+
+## Company details — nothing supplied
+
+`src/content/company/ala-too-guides.md` exists with only the trading name. Every
+other field is commented out in the file with the exact YAML to fill in, and the
+About page's company block **does not render at all** until at least one real
+value is present. Outstanding:
+
+- legal name as registered (not the trading name)
+- registration number and the registry it is held in
+- registered address
+- phone and email
+- operating licences, with the issuing body and number
+- memberships, with the year joined
+
+An invented registration number on a real trading company is a fabricated
+business record, so none of these were guessed.
+
+## The guesthouse
+
+`/guesthouse` is written in English only. The page renders a note and a link to
+the English version in the other three locales rather than an empty shell.
+
+Also outstanding on it:
+
+- **Photographs.** The hero is a shared placeholder and the gallery is empty.
+  This is the page where photographs matter most — nobody books a room they
+  cannot see, and it is the one thing on this site no competitor can copy.
+  Interior shots of each room type, the courtyard, the drying room and the
+  workshop room. See `docs/photo-guide.md`.
+- **The room list** — eight rooms in four types, sleeping 18 — is written from
+  the brief's description and needs confirming against the actual house.
+- **The build date** (2004, over three seasons) and Alexander's authorship are
+  from the brief. The house's coordinates are Tamga village's, not the plot's.
+- **Rates.** `priceNote` deliberately quotes no figure, consistent with the rest
+  of the site while pricing is unconfirmed.

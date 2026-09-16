@@ -10,9 +10,10 @@ import JsonLd from '../../../components/JsonLd.astro';
 import StatPair from '../../../components/StatPair.astro';
 import ShyrdakRule from '../../../components/ShyrdakRule.astro';
 import Button from '../../../components/Button.astro';
+import Icon from '../../../components/Icon.astro';
 import { t, localeTags, locales } from '../../../i18n';
 import { langParam, localizePath } from '../../../i18n/routing';
-import { getCategories, getGuides, getToursByGuide } from '../../../lib/content';
+import { getCategories, getFilms, getGuides, getToursByGuide } from '../../../lib/content';
 import { heroImage, seasonWindow } from '../../../lib/tour';
 import { person } from '../../../lib/schema-org';
 import { guidePortraits } from '../../../data/images';
@@ -42,6 +43,10 @@ const nf = new Intl.NumberFormat(tag);
 const { Content } = await render(guide);
 
 const tours = await getToursByGuide(d.slug, locale);
+
+/* Archive reels this guide appears in — a link into the timeline rather than a
+   second telling of it. */
+const appearsIn = (await getFilms()).filter((film) => film.data.people.includes(d.slug));
 const categories = await getCategories(locale);
 const year = new Date().getFullYear();
 
@@ -192,6 +197,28 @@ const crumbs = [
           ))}
         </ul>
       )}
+    </section>
+  )}
+
+  {appearsIn.length > 0 && (
+    <section aria-labelledby="in-archive" class="mt-12">
+      <h2 id="in-archive" class="text-2xl mb-4">
+        {t(locale, 'archive.fromArchive')}
+      </h2>
+      <ul role="list" class="flex flex-wrap gap-2">
+        {appearsIn.map((film) => (
+          <li>
+            <a
+              href={localizePath(`/heritage/${film.data.slug}/`, locale)}
+              class="border-rule bg-surface hover:border-rule-strong hover:text-accent-text inline-flex items-baseline gap-2 rounded-sm border px-3 py-1 text-sm no-underline transition-colors"
+            >
+              <Icon name="tape" size={13} class="translate-y-0.5" />
+              {film.data.title}
+              <span class="text-accent-text font-mono text-xs">{String(film.data.year)}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </section>
   )}
 

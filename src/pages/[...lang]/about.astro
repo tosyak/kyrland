@@ -8,6 +8,7 @@ import ShyrdakRule from '../../components/ShyrdakRule.astro';
 import Icon from '../../components/Icon.astro';
 import Tag from '../../components/Tag.astro';
 import Button from '../../components/Button.astro';
+import FoundedMark from '../../components/FoundedMark.astro';
 import { t, type UIKey } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
 import { getCompany, getDestination, getGuesthouse, getGuides } from '../../lib/content';
@@ -25,8 +26,6 @@ export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
-const FOUNDED = 1997;
-const seasons = new Date().getFullYear() - FOUNDED;
 
 const guides = await getGuides();
 const company = await getCompany();
@@ -112,18 +111,8 @@ const hasCompanyDetails = Boolean(
         class="horn border-rule w-full border object-cover"
         pictureClass="block"
       />
-      <figcaption class="border-rule mt-4 flex items-end gap-5 border-t pt-4">
-        <p class="leading-none">
-          <span class="caps text-ink-faint block">{t(locale, 'home.since')}</span>
-          <span class="num text-accent-text mt-1 block font-mono text-4xl font-semibold">
-            {String(FOUNDED)}
-          </span>
-        </p>
-        <p class="text-ink-faint border-rule border-l pb-1 pl-5 font-mono text-sm leading-tight">
-          <span class="num text-ink text-xl font-semibold">{String(seasons)}</span>
-          <br />
-          {t(locale, 'home.seasons')}
-        </p>
+      <figcaption class="border-rule mt-4 border-t pt-4">
+        <FoundedMark locale={locale} size="md" />
       </figcaption>
     </figure>
   </section>

@@ -1,0 +1,47 @@
+---
+import { t, type Locale } from '../i18n';
+
+/**
+ * The founding year, set as a survey datum.
+ *
+ * 1997 appears in the header strip, the footer, the homepage, the About page
+ * and the archive. It is a fact about the company, so it is set the way every
+ * other number on this site is set — mono, tabular, ungrouped — and it is
+ * always paired with the count of seasons it implies, so the figure does work
+ * rather than decorating a corner.
+ *
+ * It is never styled as a logo, a watermark or a badge. If a layout wants a
+ * year for texture, that is the one use this component does not serve.
+ *
+ * Years are printed with `String()`, never through Intl: number formatting
+ * groups thousands and turns 1997 into "1,997".
+ */
+export interface Props {
+  locale: Locale;
+  /** Smaller variant for a sidebar or a caption. */
+  size?: 'md' | 'lg';
+  class?: string;
+}
+
+const FOUNDED = 1997;
+
+const { locale, size = 'lg', class: className } = Astro.props;
+const seasons = new Date().getFullYear() - FOUNDED;
+
+const yearSize = size === 'lg' ? 'text-5xl' : 'text-4xl';
+const countSize = size === 'lg' ? 'text-2xl' : 'text-xl';
+---
+
+<div class:list={['flex items-end gap-5', className]}>
+  <p class="leading-none">
+    <span class="caps text-ink-faint block">{t(locale, 'home.since')}</span>
+    <span class:list={['num text-accent-text mt-1 block font-mono font-semibold', yearSize]}>
+      {String(FOUNDED)}
+    </span>
+  </p>
+  <p class="text-ink-faint border-rule border-l pb-1 pl-5 font-mono text-sm leading-tight">
+    <span class:list={['num text-ink font-semibold', countSize]}>{String(seasons)}</span>
+    <br />
+    {t(locale, 'home.seasons')}
+  </p>
+</div>

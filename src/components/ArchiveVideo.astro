@@ -1,0 +1,120 @@
+---
+import { getImage } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import { t, localeTags, type Locale } from '../i18n';
+
+/**
+ * Self-hosted archive film.
+ *
+ * Deliberately not a YouTube embed. An embed costs several hundred kilobytes
+ * of third-party JavaScript before anyone presses anything, puts a competitor's
+ * recommendations at the end of our own footage, and hands the Core Web Vitals
+ * of our best pages to somebody else's player. Publish to YouTube separately
+ * for reach; this is the copy on our own pages.
+ *
+ * Nothing loads until the visitor asks for it. `preload="none"` means the
+ * browser fetches no part of the video, and the poster is the only initial
+ * payload — which on a page with several films is the difference between a few
+ * kilobytes and several megabytes.
+ *
+ * There is no autoplay, with or without sound.
+ *
+ * The frame keeps the tape's own aspect ratio. A 4:3 reel is shown at 4:3 on a
+ * dark ground with the pillarbox bars visible, because the fact that it
+ * obviously is tape is the reason it is worth showing. It is not cropped to
+ * widescreen and the grain is not cleaned up.
+ */
+export interface Props {
+  locale: Locale;
+  title: string;
+  /** Site-absolute paths under public/, produced by `pnpm films:encode`. */
+  mp4: string;
+  webm: string;
+  poster: ImageMetadata;
+  captionsVtt: string;
+  durationSeconds: number;
+  /** True aspect of the material. Tape is 4:3 and stays 4:3. */
+  aspect?: '4/3' | '16/9' | '3/2';
+  /** Capture medium, shown on the frame. */
+  format?: string;
+  year?: number;
+  class?: string;
+}
+
+const {
+  locale,
+  title,
+  mp4,
+  webm,
+  poster,
+  captionsVtt,
+  durationSeconds,
+  aspect = '4/3',
+  format,
+  year,
+  class: className,
+} = Astro.props;
+
+const tag = localeTags[locale];
+
+/* The poster is the only thing that loads before a click, so it is the only
+   thing worth optimising here. */
+const posterImage = await getImage({ src: poster, format: 'jpeg', width: 960 });
+
+const minutes = Math.floor(durationSeconds / 60);
+const seconds = durationSeconds % 60;
+const runtime = `${minutes}:${String(seconds).padStart(2, '0')}`;
+/* ISO 8601 duration, for the VideoObject on the page around this. */
+const isoDuration = `PT${minutes}M${seconds}S`;
+---
+
+<figure class:list={['border-rule-strong bg-archive-frame m-0 border', className]}>
+  {/* Specimen header: this is filed material, not merely old. */}
+  <div class="border-rule-strong text-ink-faint flex flex-wrap items-baseline justify-between gap-x-4 border-b px-3 py-2 font-mono text-xs">
+    <span class="caps text-accent-text">{t(locale, 'archive.label')}</span>
+    <span>
+      {format && <span class="text-ink">{format}</span>}
+      {format && year !== undefined && <span aria-hidden="true"> · </span>}
+      {year !== undefined && <span class="text-ink">{String(year)}</span>}
+      <span aria-hidden="true"> · </span>
+      <time datetime={isoDuration}>{runtime}</time>
+    </span>
+  </div>
+
+  {/* The media sits letterboxed on the archive ground at its true ratio. */}
+  <div class="bg-archive-ground flex items-center justify-center">
+    <video
+      class="block h-auto w-full"
+      style={`aspect-ratio: ${aspect}; max-height: 70vh;`}
+      controls
+      preload="none"
+      playsinline
+      poster={posterImage.src}
+      width={posterImage.attributes.width}
+      height={posterImage.attributes.height}
+      aria-label={title}
+    >
+      {/* WebM first: a browser takes the first type it can play, and VP9 is
+          the smaller file. H.264 is the fallback that always works. */}
+      <source src={webm} type="video/webm" />
+      <source src={mp4} type="video/mp4" />
+      <track
+        kind="captions"
+        src={captionsVtt}
+        srclang={tag.split('-')[0]}
+        label={title}
+        default
+      />
+      <p class="text-ink p-4 text-sm">
+        {t(locale, 'archive.noVideo')}{' '}
+        <a href={mp4} class="text-accent-text">
+          {t(locale, 'archive.download')}
+        </a>
+      </p>
+    </video>
+  </div>
+
+  <figcaption class="border-rule-strong text-ink-faint border-t px-3 py-2 font-mono text-xs">
+    {t(locale, 'archive.captionsOn')}
+  </figcaption>
+</figure>

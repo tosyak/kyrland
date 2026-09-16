@@ -5,6 +5,7 @@ import { getImage } from 'astro:assets';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumb from '../../../components/Breadcrumb.astro';
 import Picture from '../../../components/Picture.astro';
+import ArchiveFrame from '../../../components/ArchiveFrame.astro';
 import StatPair from '../../../components/StatPair.astro';
 import Badge from '../../../components/Badge.astro';
 import Icon from '../../../components/Icon.astro';
@@ -21,6 +22,7 @@ import {
   getAvailableLocales,
   getCategories,
   getDestination,
+  getFilmsByDestination,
   getDestinations,
   getGuide,
   getToursByDestination,
@@ -66,6 +68,10 @@ const nf = new Intl.NumberFormat(tag);
 const { Content } = await render(destination);
 
 const tours = await getToursByDestination(d.slug, locale);
+
+/* Archive footage shot here. The other half of the film link: every film lists
+   its places, every place lists its films. */
+const films = await getFilmsByDestination(d.slug);
 const categories = await getCategories(locale);
 const monthFormat = new Intl.DateTimeFormat(tag, { month: 'long' });
 const month = (m: number) => monthFormat.format(new Date(Date.UTC(2024, m - 1, 1)));
@@ -298,6 +304,49 @@ const dateFormat = new Intl.DateTimeFormat(tag, { dateStyle: 'medium' });
           tourLinks={tourLinks}
           class="mt-12"
         />
+      )}
+
+      {/* Archive footage of this place, dated. */}
+      {films.length > 0 && (
+        <section aria-labelledby="place-archive" class="mt-12">
+          <h2 id="place-archive" class="text-2xl mb-4">
+            {t(locale, 'archive.fromArchive')}
+          </h2>
+          <ul role="list" class="grid items-start gap-6 sm:grid-cols-2">
+            {films.map((film) =>
+              film.data.stills.slice(0, 1).map((still) => (
+                <li>
+                  <a
+                    href={localizePath(`/heritage/${film.data.slug}/`, locale)}
+                    class="block no-underline"
+                  >
+                    <ArchiveFrame
+                      locale={locale}
+                      date={(film.data.shotOn ?? new Date(film.data.year, 6, 1))
+                        .toISOString()
+                        .slice(0, 10)}
+                      reference={film.data.tapeRef}
+                      format={film.data.sourceFormat.medium}
+                      caption={still.caption}
+                      place={film.data.location}
+                      frameAspect="4/3"
+                      mediaAspect="4/3"
+                    >
+                      <Picture
+                        src={still.src}
+                        alt={still.alt}
+                        widths={[400, 800]}
+                        sizes="(min-width: 40rem) 24rem, 92vw"
+                        class="h-full w-full object-cover"
+                        pictureClass="block h-full"
+                      />
+                    </ArchiveFrame>
+                  </a>
+                </li>
+              )),
+            )}
+          </ul>
+        </section>
       )}
 
       {/* Neighbouring places — the flat graph, not a hierarchy */}

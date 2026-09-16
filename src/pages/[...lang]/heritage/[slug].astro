@@ -1,0 +1,377 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import { getImage } from 'astro:assets';
+import { render } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../../components/Breadcrumb.astro';
+import ArchiveVideo from '../../../components/ArchiveVideo.astro';
+import ArchiveFrame from '../../../components/ArchiveFrame.astro';
+import ThenAndNow from '../../../components/ThenAndNow.astro';
+import Picture from '../../../components/Picture.astro';
+import Badge from '../../../components/Badge.astro';
+import Icon from '../../../components/Icon.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import ShyrdakRule from '../../../components/ShyrdakRule.astro';
+import TourCard from '../../../components/TourCard.astro';
+import { t, localeTags, locales, type UIKey } from '../../../i18n';
+import { langParam, localizePath } from '../../../i18n/routing';
+import {
+  getCategories,
+  getDestination,
+  getFilms,
+  getGuide,
+  getToursByDestination,
+} from '../../../lib/content';
+import { heroImage, seasonWindow } from '../../../lib/tour';
+import { breadcrumbList, videoObject } from '../../../lib/schema-org';
+
+/**
+ * One tape, in full: the log, the film if it has been transferred, the stills,
+ * and the tours that cover the same ground today.
+ */
+export async function getStaticPaths() {
+  const films = await getFilms();
+  return locales.flatMap((locale) =>
+    films.map((film) => ({
+      params: { lang: langParam(locale), slug: film.data.slug },
+      props: { locale, film },
+    })),
+  );
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale, film } = Astro.props as Props;
+const d = film.data;
+const tag = localeTags[locale];
+const dateFormat = new Intl.DateTimeFormat(tag, { dateStyle: 'long' });
+const { Content } = await render(film);
+
+const places = (
+  await Promise.all(d.destinations.map((slug) => getDestination(slug, locale)))
+).filter((entry): entry is NonNullable<typeof entry> => entry !== undefined);
+const people = (await Promise.all(d.people.map((slug) => getGuide(slug)))).filter(
+  (entry): entry is NonNullable<typeof entry> => entry !== undefined,
+);
+const categories = await getCategories(locale);
+
+/* Tours that go where this tape was shot — the reason the archive is on a
+   selling site rather than in a folder. */
+const sameGround = [
+  ...new Map(
+    (await Promise.all(d.destinations.map((slug) => getToursByDestination(slug, locale))))
+      .flat()
+      .map((tour) => [tour.data.slug, tour]),
+  ).values(),
+].slice(0, 3);
+
+const site = Astro.site ?? new URL(Astro.url.origin);
+const here = localizePath(`/heritage/${d.slug}/`, locale);
+const crumbs = [
+  { name: t(locale, 'nav.home'), url: localizePath('/', locale) },
+  { name: t(locale, 'heritage.heading'), url: localizePath('/heritage/', locale) },
+  { name: d.title, url: here },
+];
+
+const thumb = d.posterImage
+  ? (await getImage({ src: d.posterImage, format: 'jpeg', width: 960 })).src
+  : d.stills[0]
+    ? (await getImage({ src: d.stills[0].src, format: 'jpeg', width: 960 })).src
+    : undefined;
+
+const video = thumb ? videoObject(film, { site, url: here, thumbnailUrl: thumb }) : undefined;
+const consentKey = {
+  granted: 'archive.consentGranted',
+  'not-required': 'archive.consentNotRequired',
+  pending: 'archive.consentPending',
+  refused: 'archive.consentRefused',
+} as const;
+const consentTone = {
+  granted: 'success',
+  'not-required': 'neutral',
+  pending: 'info',
+  refused: 'danger',
+} as const;
+const pairs = d.stills.filter((still) => still.nowImage && still.nowYear);
+---
+
+<BaseLayout
+  locale={locale}
+  title={d.seo.title}
+  description={d.seo.description}
+  ogImage={d.posterImage ?? d.stills[0]?.src}
+>
+  <JsonLd data={[...(video ? [video] : []), breadcrumbList(crumbs, site)]} />
+
+  <Breadcrumb
+    locale={locale}
+    jsonLd={false}
+    items={crumbs.map((crumb, index) => ({
+      label: crumb.name,
+      href: index < crumbs.length - 1 ? crumb.url : undefined,
+    }))}
+    class="mb-4"
+  />
+
+  <h1 class="text-4xl">{d.title}</h1>
+  <p class="text-ink-faint mt-2 font-mono text-sm">
+    <span class="text-accent-text text-lg font-semibold">{String(d.year)}</span>
+    <span aria-hidden="true"> · </span>
+    {d.sourceFormat.medium.toUpperCase()}
+    {d.tapeRef && (
+      <>
+        <span aria-hidden="true"> · </span>
+        {d.tapeRef}
+      </>
+    )}
+  </p>
+  <p class="text-ink-muted measure mt-4 text-lg">{d.description}</p>
+
+  {/* The film, if there is one to play. */}
+  {d.status === 'published' &&
+  d.videoSrc &&
+  d.posterImage &&
+  d.durationSeconds &&
+  d.captionsVtt ? (
+    <ArchiveVideo
+      locale={locale}
+      title={d.title}
+      mp4={d.videoSrc.mp4}
+      webm={d.videoSrc.webm}
+      poster={d.posterImage}
+      captionsVtt={d.captionsVtt}
+      durationSeconds={d.durationSeconds}
+      format={d.sourceFormat.medium.toUpperCase()}
+      year={d.year}
+      aspect="4/3"
+      class="mt-8"
+    />
+  ) : (
+    <div class="border-rule bg-sunk mt-8 border-l-4 p-5">
+      <p class="text-ink font-medium">{t(locale, 'archive.notDigitised')}</p>
+      <p class="text-ink-muted measure mt-2 text-sm leading-relaxed">
+        {t(locale, 'archive.notDigitisedBody')}
+      </p>
+    </div>
+  )}
+
+  {/* The tape log. */}
+  <section aria-labelledby="log" class="mt-10">
+    <h2 id="log" class="text-2xl mb-4">
+      {t(locale, 'archive.tapeLog')}
+    </h2>
+    <dl class="border-rule border-t text-sm">
+      {d.shotBy && (
+        <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
+          <dt class="caps text-ink-faint">{t(locale, 'archive.shotBy')}</dt>
+          <dd class="text-ink text-right">{d.shotBy}</dd>
+        </div>
+      )}
+      {d.shotOn && (
+        <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
+          <dt class="caps text-ink-faint">{t(locale, 'archive.shotOn')}</dt>
+          <dd class="text-ink font-mono">{dateFormat.format(d.shotOn)}</dd>
+        </div>
+      )}
+      {d.location && (
+        <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
+          <dt class="caps text-ink-faint">{t(locale, 'archive.location')}</dt>
+          <dd class="text-ink text-right">{d.location}</dd>
+        </div>
+      )}
+      {people.length > 0 && (
+        <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
+          <dt class="caps text-ink-faint">{t(locale, 'archive.appearing')}</dt>
+          <dd class="text-right">
+            {people.map((guide, index) => (
+              <>
+                {index > 0 && <span aria-hidden="true">, </span>}
+                <a href={localizePath(`/guides/${guide.data.slug}/`, locale)} class="text-ink">
+                  {guide.data.name}
+                </a>
+              </>
+            ))}
+          </dd>
+        </div>
+      )}
+      <div class="border-rule flex flex-wrap items-baseline justify-between gap-x-4 border-b py-2">
+        <dt class="caps text-ink-faint">{t(locale, 'archive.consent')}</dt>
+        <dd class="text-right">
+          <Badge tone={consentTone[d.consent.status]}>
+            {t(locale, consentKey[d.consent.status] as UIKey)}
+          </Badge>
+          {d.consent.note && (
+            <p class="text-ink-muted measure mt-2 text-xs leading-relaxed">{d.consent.note}</p>
+          )}
+        </dd>
+      </div>
+      {d.restoredDate && (
+        <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
+          <dt class="caps text-ink-faint">{t(locale, 'archive.label')}</dt>
+          <dd class="text-ink font-mono">{dateFormat.format(d.restoredDate)}</dd>
+        </div>
+      )}
+    </dl>
+  </section>
+
+  <div class="text-ink-muted measure mt-8 space-y-4 leading-relaxed">
+    <Content />
+  </div>
+
+  {/* Transcript — indexable content, and the only way anything can read a film. */}
+  {d.transcript && (
+    <section aria-labelledby="transcript" class="mt-10">
+      <h2 id="transcript" class="text-2xl mb-4">
+        {t(locale, 'archive.transcript')}
+      </h2>
+      <div class="border-rule bg-sunk measure text-ink-muted border p-5 text-sm leading-relaxed whitespace-pre-line">
+        {d.transcript}
+      </div>
+    </section>
+  )}
+
+  {/* Stills, with their then-and-now pairing where one exists. */}
+  {d.stills.length > 0 && (
+    <section aria-labelledby="stills" class="mt-12">
+      <h2 id="stills" class="text-2xl mb-6">
+        {t(locale, 'archive.stills')}
+      </h2>
+      <ul role="list" class="grid items-start gap-6 sm:grid-cols-2">
+        {d.stills.map((still) => (
+          <li>
+            <ArchiveFrame
+              locale={locale}
+              date={(d.shotOn ?? new Date(d.year, 6, 1)).toISOString().slice(0, 10)}
+              reference={
+                still.timecode
+                  ? `${d.tapeRef ?? ''} ${t(locale, 'archive.timecode')} ${still.timecode}`.trim()
+                  : d.tapeRef
+              }
+              format={d.sourceFormat.medium}
+              caption={still.caption}
+              place={d.location}
+              frameAspect="4/3"
+              mediaAspect="4/3"
+            >
+              <Picture
+                src={still.src}
+                alt={still.alt}
+                widths={[400, 800]}
+                sizes="(min-width: 40rem) 24rem, 92vw"
+                class="h-full w-full object-cover"
+                pictureClass="block h-full"
+              />
+            </ArchiveFrame>
+          </li>
+        ))}
+      </ul>
+
+      {pairs.length > 0 && (
+        <div class="mt-10 space-y-10">
+          <h3 class="text-xl">{t(locale, 'archive.thenAndNow')}</h3>
+          {pairs.map((still) => (
+            <ThenAndNow
+              locale={locale}
+              thenYear={d.year}
+              nowYear={still.nowYear!}
+              subject={still.caption}
+            >
+              <Fragment slot="then">
+                <ArchiveFrame
+                  locale={locale}
+                  date={(d.shotOn ?? new Date(d.year, 6, 1)).toISOString().slice(0, 10)}
+                  reference={d.tapeRef}
+                  format={d.sourceFormat.medium}
+                  caption={still.caption}
+                  frameAspect="4/3"
+                  mediaAspect="4/3"
+                >
+                  <Picture
+                    src={still.src}
+                    alt={still.alt}
+                    widths={[400, 800]}
+                    sizes="(min-width: 40rem) 24rem, 92vw"
+                    class="h-full w-full object-cover"
+                    pictureClass="block h-full"
+                  />
+                </ArchiveFrame>
+              </Fragment>
+              <Fragment slot="now">
+                <Picture
+                  src={still.nowImage!}
+                  alt={still.nowAlt ?? still.alt}
+                  widths={[400, 800]}
+                  sizes="(min-width: 40rem) 24rem, 92vw"
+                  class="horn border-rule w-full border object-cover"
+                  pictureClass="block"
+                />
+              </Fragment>
+            </ThenAndNow>
+          ))}
+        </div>
+      )}
+    </section>
+  )}
+
+  <ShyrdakRule variant="contour" class="my-12" />
+
+  {/* The places, and today's tours over the same ground. */}
+  {places.length > 0 && (
+    <section aria-labelledby="featuring">
+      <h2 id="featuring" class="text-2xl mb-4">
+        {t(locale, 'archive.featuring')}
+      </h2>
+      <ul role="list" class="flex flex-wrap gap-2">
+        {places.map((entry) => (
+          <li>
+            <a
+              href={localizePath(`/destinations/${entry.data.slug}/`, locale)}
+              class="border-rule bg-surface hover:border-rule-strong hover:text-accent-text inline-flex items-baseline gap-1 rounded-sm border px-3 py-1 text-sm no-underline transition-colors"
+            >
+              <Icon name="pin" size={13} class="translate-y-0.5" />
+              {entry.data.name}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  {sameGround.length > 0 && (
+    <section aria-labelledby="same-ground" class="mt-10">
+      <h2 id="same-ground" class="text-2xl mb-6">
+        {t(locale, 'archive.sameGround')}
+      </h2>
+      <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {sameGround.map((tour) => (
+          <li class="contents">
+            <TourCard
+              locale={locale}
+              href={localizePath(`/tours/${tour.data.category}/${tour.data.slug}/`, locale)}
+              categoryHref={localizePath(`/tours/${tour.data.category}/`, locale)}
+              title={tour.data.title}
+              summary={tour.data.summary}
+              category={
+                categories.find((c) => c.data.slug === tour.data.category)?.data.name ??
+                tour.data.category
+              }
+              difficulty={tour.data.difficulty}
+              days={tour.data.durationDays}
+              maxAltitudeM={tour.data.maxElevationM}
+              priceFrom={tour.data.priceFrom}
+              currency={tour.data.currency}
+              season={seasonWindow(tour.data.seasonMonths, tag)}
+              groupMax={tour.data.groupSizeMax}
+              places={tour.data.places}
+              image={heroImage(
+                tour,
+                categories.find((c) => c.data.slug === tour.data.category),
+              )}
+              provisional={tour.data.priceProvisional}
+            />
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+</BaseLayout>

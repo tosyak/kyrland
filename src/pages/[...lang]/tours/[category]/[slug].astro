@@ -27,6 +27,7 @@ import {
   getCategory,
   getGuide,
   getDestination,
+  getFilmsForTour,
   getRelatedTours,
   getReviews,
 } from '../../../../lib/content';
@@ -92,6 +93,10 @@ const related = await getRelatedTours(tour, locale, { limit: 3, includeDrafts: d
 const visits = (
   await Promise.all(d.destinations.map((slug) => getDestination(slug, locale)))
 ).filter((place): place is NonNullable<typeof place> => place !== undefined);
+
+/* Archive footage of the same ground. The earliest reel dates the route. */
+const archiveFilms = await getFilmsForTour(tour);
+const firstFilmed = archiveFilms[0];
 
 const reviewDate = new Intl.DateTimeFormat(localeTags[locale], { dateStyle: 'medium' });
 const regionNames = new Intl.DisplayNames([localeTags[locale]], { type: 'region' });
@@ -351,6 +356,26 @@ const regionNames = new Intl.DisplayNames([localeTags[locale]], { type: 'region'
             ))}
           </ul>
         </section>
+      )}
+
+      {/* 12a — The archive marker. Small, factual, and a link rather than a
+           claim: we have footage of this ground and here is the year. */}
+      {firstFilmed && (
+        <p class="border-accent bg-accent-soft mt-10 flex flex-wrap items-baseline gap-x-2 gap-y-1 border-l-4 px-4 py-3 text-sm">
+          <Icon name="tape" size={15} class="text-accent-text translate-y-0.5" />
+          <span class="text-ink">
+            {t(locale, 'archive.firstRan')}{' '}
+            <span class="text-accent-text font-mono font-semibold">
+              {String(firstFilmed.data.year)}
+            </span>
+          </span>
+          <a
+            href={localizePath(`/heritage/${firstFilmed.data.slug}/`, locale)}
+            class="text-ink-muted hover:text-accent-text"
+          >
+            {t(locale, 'archive.watchFilm')}
+          </a>
+        </p>
       )}
 
       {/* 12b — The places this tour visits. The other half of the destination

@@ -524,6 +524,49 @@ const en = {
   'house.shared': 'shared bathroom',
   'house.minutes': 'min',
   'house.openAllYear': 'Open all year',
+
+  // Heritage and the archive
+  'archive.noVideo': 'Your browser cannot play this file.',
+  'archive.download': 'Download the MP4',
+  'archive.captionsOn': 'Captioned. Nothing loads until you press play.',
+  'archive.transcript': 'Transcript',
+  'archive.tapeLog': 'Tape log',
+  'archive.shotBy': 'Shot by',
+  'archive.shotOn': 'Shot on',
+  'archive.location': 'Location',
+  'archive.appearing': 'Appearing',
+  'archive.consent': 'Consent',
+  'archive.consentGranted': 'Permission given',
+  'archive.consentNotRequired': 'Nobody identifiable',
+  'archive.consentPending': 'Permission not yet sought',
+  'archive.consentRefused': 'Permission refused — not for publication',
+  'archive.notDigitised': 'Held on tape, not yet transferred',
+  'archive.notDigitisedBody':
+    'We hold this reel and it is catalogued. It is not online yet — transfers are done one tape at a time from the original, and the master is archived before anything is published.',
+  'archive.sameGround': 'Tours over the same ground',
+  'archive.featuring': 'Places in this film',
+  'archive.films': 'The films',
+  'archive.filmsLead':
+    'We have filmed since the first season. The tapes are being transferred one at a time, from the original, at the best quality the machine will give.',
+  'archive.stills': 'Stills',
+  'archive.thenAndNow': 'Then and now',
+  'archive.timeline': '1997 to now',
+  'archive.timecode': 'at',
+  'archive.firstRan': 'We first ran this route in',
+  'archive.watchFilm': 'Watch the film',
+  'archive.filmFrom': 'Archive film from',
+  'footer.since': 'Guiding the Tien Shan since 1997',
+
+  // Timeline milestones
+  'about.y2004': 'The house at Tamga',
+  'about.y2004Body':
+    'Alexander draws the guesthouse on the plot and starts building. Three seasons later the south-shore weeks stop being four guesthouses and become one bed.',
+  'about.y2008': 'K2 in winter',
+  'about.y2008Body':
+    'Mikhail joins a winter expedition to K2 and comes back without the summit, which is the usual outcome. What he brought back instead is how we decide when to turn a group round.',
+  'about.y2024': 'The tapes start coming back',
+  'about.y2024Body':
+    'We begin transferring the archive one tape at a time, from the originals. Masters are kept off-site; the web versions are derived from them.',
 } as const;
 
 export default en;

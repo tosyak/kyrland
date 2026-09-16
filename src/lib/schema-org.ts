@@ -1,5 +1,6 @@
 import type {
   DestinationEntry,
+  FilmEntry,
   GalleryImage,
   GuesthouseEntry,
   GuideEntry,
@@ -265,5 +266,63 @@ export function lodging(
       value: true,
     })),
     petsAllowed: false,
+  };
+}
+
+/**
+ * A film as a VideoObject.
+ *
+ * `transcript` is the field that makes a silent-looking file legible to a
+ * search engine and to an assistant, so it is emitted in full rather than
+ * truncated. `contentUrl` points at the MP4 because that is the encoding every
+ * consumer can read.
+ *
+ * A film that has not been transferred yet emits no VideoObject at all — there
+ * is no video to describe, and claiming one that 404s is worse than silence.
+ */
+export function videoObject(
+  film: FilmEntry,
+  options: { site: URL | string; url: string; thumbnailUrl: string },
+) {
+  const d = film.data;
+  if (d.status !== 'published' || !d.videoSrc || d.durationSeconds === undefined)
+    return undefined;
+
+  const { site, url, thumbnailUrl } = options;
+  const absolute = new URL(url, site).href;
+  const minutes = Math.floor(d.durationSeconds / 60);
+  const seconds = d.durationSeconds % 60;
+
+  return {
+    '@type': 'VideoObject',
+    '@id': `${absolute}#video`,
+    name: d.title,
+    description: d.description,
+    thumbnailUrl: new URL(thumbnailUrl, site).href,
+    /* The date the transfer was published, not the date the tape was shot —
+       uploadDate means when it became available. `shotOn` is separate. */
+    uploadDate: (d.restoredDate ?? new Date(Date.UTC(d.year, 0, 1))).toISOString(),
+    duration: `PT${minutes}M${seconds}S`,
+    contentUrl: new URL(d.videoSrc.mp4, site).href,
+    encodingFormat: ['video/mp4', 'video/webm'],
+    transcript: d.transcript,
+    inLanguage: 'en',
+    isFamilyFriendly: true,
+    ...(d.shotOn ? { dateCreated: d.shotOn.toISOString().slice(0, 10) } : {}),
+    ...(d.location ? { contentLocation: { '@type': 'Place', name: d.location } } : {}),
+    ...(d.captionsVtt
+      ? {
+          caption: {
+            '@type': 'MediaObject',
+            encodingFormat: 'text/vtt',
+            contentUrl: new URL(d.captionsVtt, site).href,
+          },
+        }
+      : {}),
+    publisher: {
+      '@type': 'Organization',
+      name: 'Ala-Too Guides',
+      url: new URL('/', site).href,
+    },
   };
 }

@@ -1,4 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { locales as uiLocales, type Locale } from '../i18n';
 import {
   CONTENT_LOCALES,
@@ -136,13 +138,43 @@ function assertReferentialIntegrity(store: ContentStore): void {
   }
 
   for (const film of store.films) {
+    const filmWhere = `films/${film.data.slug}`;
     for (const slug of film.data.people) {
-      if (!guideSlugs.has(slug))
-        problems.push(`films/${film.data.slug}: person "${slug}" is not a guide`);
+      if (!guideSlugs.has(slug)) problems.push(`${filmWhere}: person "${slug}" is not a guide`);
     }
     for (const slug of film.data.destinations) {
       if (!destinationSlugs.has(slug)) {
-        problems.push(`films/${film.data.slug}: destination "${slug}" does not exist`);
+        problems.push(`${filmWhere}: destination "${slug}" does not exist`);
+      }
+    }
+
+    /*
+     * A <video> pointing at a file that is not there is a broken player on a
+     * live page, and nothing in the type system can see it: these are public
+     * paths, not imported assets. So check the disk.
+     *
+     * This caught two films shipping src attributes for .mp4 and .webm files
+     * that had never been encoded.
+     */
+    if (film.data.status === 'published') {
+      const media = [
+        film.data.videoSrc?.mp4,
+        film.data.videoSrc?.webm,
+        film.data.captionsVtt,
+      ].filter((path): path is string => typeof path === 'string');
+
+      for (const path of media) {
+        if (!path.startsWith('/')) {
+          problems.push(
+            `${filmWhere}: media path "${path}" must be site-absolute, starting with /`,
+          );
+          continue;
+        }
+        if (!existsSync(join(process.cwd(), 'public', path))) {
+          problems.push(
+            `${filmWhere}: "${path}" is referenced but not in public/. Run pnpm films:encode, or set status: catalogued until the tape is transferred.`,
+          );
+        }
       }
     }
   }
@@ -566,6 +598,24 @@ export async function getUpcomingDepartures(
 }
 
 /** Archive films shot at a given place. Films carry no locale. */
+/**
+ * Films whose route overlaps a tour's.
+ *
+ * Matched on the destinations they share, so a tour through the Karakol valley
+ * finds the 1998 tape shot in it without anyone maintaining a list. This is the
+ * cheapest link on the site and the one nobody else can make: a clip of the
+ * valley in 1998 on the page selling that valley today.
+ */
+export async function getFilmsForTour(tour: TourEntry): Promise<FilmEntry[]> {
+  const store = await load();
+  if (tour.data.destinations.length === 0) return [];
+  return store.films
+    .filter((film) =>
+      film.data.destinations.some((slug) => tour.data.destinations.includes(slug)),
+    )
+    .sort((a, b) => a.data.year - b.data.year);
+}
+
 export async function getFilmsByDestination(destinationSlug: string): Promise<FilmEntry[]> {
   const films = await getFilms();
   return films.filter((film) => film.data.destinations.includes(destinationSlug));

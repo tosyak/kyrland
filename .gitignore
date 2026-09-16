@@ -29,3 +29,7 @@ pnpm-debug.log*
 # Photo originals. Masters in src/assets/gallery/ are what gets committed;
 # see scripts/prepare-photos.mjs and docs/photo-guide.md.
 /photos/
+
+# Preservation masters. Web encodings go to public/media/films/ and posters to
+# src/assets/films/; see scripts/encode-films.mjs and docs/archive-guide.md.
+/films/

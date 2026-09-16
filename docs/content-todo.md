@@ -757,3 +757,59 @@ Also outstanding on it:
   from the brief. The house's coordinates are Tamga village's, not the plot's.
 - **Rates.** `priceNote` deliberately quotes no figure, consistent with the rest
   of the site while pricing is unconfirmed.
+
+---
+
+# The archive — what is held and what is missing
+
+## Both tapes are catalogued, neither is transferred
+
+`ala-kul-1998` (VHS, KG-1998-014) and `kochkor-2003` (Hi8, KG-2003-062) are
+logged with date, location, who shot them, who appears and consent status. The
+pages, the tape logs, the stills and all the cross-links are live. **No footage
+is online**, because no tape has been transferred.
+
+This was also a latent defect: both records previously carried `videoSrc` paths
+for `.mp4` and `.webm` files that had never existed, which would have rendered a
+broken player. The build now refuses that.
+
+Outstanding, in order:
+
+1. **Transfer the tapes.** `docs/archive-guide.md` is the procedure: a lossless
+   master first, archived off-site, and the web versions derived from it.
+   `pnpm films:encode` does the derivation. The encoder was verified end to end
+   on a synthetic 768×576 interlaced master — it produced 720×540 H.264 and VP9
+   plus a poster, preserving 4:3 exactly and deinterlacing to progressive.
+2. **`ala-kul-1998` consent is `pending`** and the film cannot be published until
+   it is resolved. It was shot by a Dutch client in 1998 and three of the four
+   walkers are identifiable. He owns the copyright in the footage as well as
+   appearing in it. If he cannot be reached, the tape stays catalogued.
+   `kochkor-2003` is cleared — Gulnara apa gave permission in 2019.
+3. **Captions and transcripts.** `public/media/films/*.en.vtt` exist as stubs
+   with placeholder cues and must be replaced with real timed captions. The
+   transcripts in frontmatter are absent, which is correct while the films are
+   catalogued and blocking once they are not.
+4. **Archive stills are the two shared placeholder images.** Both films'
+   `stills` point at `archive-pass.jpg` and `archive-felt.jpg`, which are
+   synthetic. Real frames should be pulled from the masters with their timecodes
+   recorded. Until then the then-and-now pairing on `/heritage` compares a
+   placeholder to a real 2019 photograph, which is the weakest thing on the page.
+5. **More reels.** The brief describes VHS footage from the earliest tours. Two
+   records exist. Every additional tape that gets logged gets a page, and every
+   tape that names a destination we have a page for links itself into that page
+   automatically.
+
+## Timeline entries that need confirming
+
+The 1997, 2003, 2011 and 2019 milestones predate this work. Three were added
+from the brief and need checking against what actually happened:
+
+- **2004 — the house at Tamga.** Alexander drawing it and building it over three
+  seasons is from the brief for the guesthouse page.
+- **2008 — K2 in winter.** The brief states the expedition; the year is not
+  stated anywhere and 2008 is a guess. **Correct it or remove the year.**
+- **2024 — the tapes start coming back.** Written to describe work that is
+  planned rather than done. If transfers have not started, move or drop it.
+
+"Routes we opened ourselves" is in the brief for the timeline and still has
+nothing in the content to support it — see the About section above.

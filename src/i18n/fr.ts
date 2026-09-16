@@ -521,6 +521,49 @@ const fr: UIStrings = {
   'house.shared': 'salle de bain partagée',
   'house.minutes': 'min',
   'house.openAllYear': 'Ouvert toute l’année',
+
+  // Heritage and the archive
+  'archive.noVideo': 'Votre navigateur ne peut pas lire ce fichier.',
+  'archive.download': 'Télécharger le MP4',
+  'archive.captionsOn': 'Sous-titré. Rien ne se charge avant que vous ne lanciez la lecture.',
+  'archive.transcript': 'Transcription',
+  'archive.tapeLog': 'Fiche de la bande',
+  'archive.shotBy': 'Filmé par',
+  'archive.shotOn': 'Date de tournage',
+  'archive.location': 'Lieu',
+  'archive.appearing': 'À l’image',
+  'archive.consent': 'Consentement',
+  'archive.consentGranted': 'Autorisation donnée',
+  'archive.consentNotRequired': 'Personne identifiable',
+  'archive.consentPending': 'Autorisation pas encore demandée',
+  'archive.consentRefused': 'Autorisation refusée — non publiable',
+  'archive.notDigitised': 'Sur bande, pas encore numérisée',
+  'archive.notDigitisedBody':
+    'Nous détenons cette bobine et elle est cataloguée. Elle n’est pas encore en ligne : les transferts se font bande par bande depuis l’original, et le master est archivé avant toute publication.',
+  'archive.sameGround': 'Voyages sur le même terrain',
+  'archive.featuring': 'Lieux dans ce film',
+  'archive.films': 'Les films',
+  'archive.filmsLead':
+    'Nous filmons depuis la première saison. Les bandes sont transférées une par une, depuis l’original, à la meilleure qualité que la machine permet.',
+  'archive.stills': 'Photogrammes',
+  'archive.thenAndNow': 'Avant et maintenant',
+  'archive.timeline': 'De 1997 à aujourd’hui',
+  'archive.timecode': 'à',
+  'archive.firstRan': 'Nous avons parcouru cet itinéraire pour la première fois en',
+  'archive.watchFilm': 'Voir le film',
+  'archive.filmFrom': 'Film d’archives de',
+  'footer.since': 'Nous guidons dans le Tian Shan depuis 1997',
+
+  // Timeline milestones
+  'about.y2004': 'La maison de Tamga',
+  'about.y2004Body':
+    'Alexander dessine la maison d’hôtes sur la parcelle et commence à bâtir. Trois saisons plus tard, les semaines de la rive sud cessent d’être quatre maisons d’hôtes pour devenir un seul lit.',
+  'about.y2008': 'Le K2 en hiver',
+  'about.y2008Body':
+    'Mikhaïl participe à une expédition hivernale au K2 et revient sans le sommet, ce qui est l’issue habituelle. Ce qu’il en a ramené, c’est notre façon de décider quand faire demi-tour.',
+  'about.y2024': 'Les bandes reviennent',
+  'about.y2024Body':
+    'Nous commençons à transférer les archives bande par bande, depuis les originaux. Les masters sont conservés hors site ; les versions web en sont dérivées.',
 };
 
 export default fr;

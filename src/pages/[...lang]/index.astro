@@ -2,6 +2,7 @@
 import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Button from '../../components/Button.astro';
+import FoundedMark from '../../components/FoundedMark.astro';
 import Picture from '../../components/Picture.astro';
 import TourCard from '../../components/TourCard.astro';
 import DestinationCard from '../../components/DestinationCard.astro';
@@ -25,7 +26,7 @@ import {
   getReviews,
   getToursByDestination,
 } from '../../lib/content';
-import { archiveImages, guidePortraits } from '../../data/images';
+import { guidePortraits } from '../../data/images';
 import homeHero from '../../assets/gallery/ala-kul/ala-kul-walker-on-moraine-above-lake.jpg';
 
 /**
@@ -60,7 +61,10 @@ const destinationTourCounts = await Promise.all(
   destinations.map(async (d) => (await getToursByDestination(d.data.slug, locale)).length),
 );
 const guides = await getGuides();
-const films = (await getFilms()).slice(0, 4);
+/* The strip shows a still from each reel, not a poster frame: a catalogued tape
+   that has not been transferred has stills and no video yet, and the strip is
+   about the material existing rather than about playing it here. */
+const films = (await getFilms()).filter((film) => film.data.stills.length > 0).slice(0, 4);
 const reviews = (await getReviews()).slice(0, 3);
 const practical = await getPractical(locale);
 
@@ -129,21 +133,8 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
       <h1 class="text-5xl text-balance">{t(locale, 'home.claim')}</h1>
       <p class="text-ink-muted measure mt-5 text-lg">{t(locale, 'home.claimSub')}</p>
 
-      {/* 1997 set as a survey datum rather than decoration: mono, tabular,
-          ungrouped, on a drawn rule with the season count beside it. */}
-      <div class="border-rule mt-8 flex items-end gap-5 border-t pt-5">
-        <p class="leading-none">
-          <span class="caps text-ink-faint block">{t(locale, 'home.since')}</span>
-          <span class="num text-accent-text mt-1 block font-mono text-5xl font-semibold">
-            {String(FOUNDED)}
-          </span>
-        </p>
-        <p class="text-ink-faint border-rule border-l pb-1 pl-5 font-mono text-sm leading-tight">
-          <span class="num text-ink text-2xl font-semibold">{String(seasons)}</span>
-          <br />
-          {t(locale, 'home.seasons')}
-        </p>
-      </div>
+      {/* The founding year, set once, the same way everywhere it appears. */}
+      <FoundedMark locale={locale} class="border-rule mt-8 border-t pt-5" />
 
       <div class="mt-8 flex flex-wrap gap-3">
         <Button variant="primary" href={localizePath('/tours/', locale)} iconEnd="arrow-right">
@@ -204,16 +195,19 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
             <li>
               <ArchiveFrame
                 locale={locale}
-                date={`${film.data.sourceFormat.year}-07-01`}
-                reference={`KG-${film.data.sourceFormat.year}-${film.data.slug.slice(0, 3).toUpperCase()}`}
+                date={(film.data.shotOn ?? new Date(film.data.year, 6, 1))
+                  .toISOString()
+                  .slice(0, 10)}
+                reference={film.data.tapeRef}
                 format={film.data.sourceFormat.medium}
                 caption={film.data.title}
+                place={film.data.location}
                 frameAspect="4/3"
                 mediaAspect="4/3"
               >
                 <Picture
-                  src={archiveImages[film.data.slug] ?? film.data.posterImage}
-                  alt={film.data.description}
+                  src={film.data.stills[0]!.src}
+                  alt={film.data.stills[0]!.alt}
                   widths={[320, 640]}
                   sizes="(min-width: 64rem) 20rem, 45vw"
                   class="h-full w-full object-cover"

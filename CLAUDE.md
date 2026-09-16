@@ -351,6 +351,53 @@ arrow body in frontmatter — it reports `Unexpected "export"` pointing at an
 unrelated line. The same escape in a block-bodied function is fine. See
 `travelTime` in `guesthouse.astro`.
 
+### The archive
+
+`docs/archive-guide.md` is the procedure for whoever does the transfers; this is
+what the code enforces.
+
+A film is a **tape record first and a video second**. `status: catalogued` is the
+honest state for a reel we hold and have logged but not transferred: it gets a
+page, a tape log, its stills and its links, and says the footage is not online.
+`status: published` requires the full media set, and three gates run on every
+build — all negative-tested:
+
+1. A published film needs `videoSrc`, `posterImage`, `durationSeconds`,
+   `captionsVtt` and `transcript`.
+2. Consent must be `granted` or `not-required`. Most of this footage was shot by
+   clients and shows clients.
+3. **Every media path must exist on disk.** These are public paths, not imported
+   assets, so nothing in the type system can see a missing file — the check in
+   `assertReferentialIntegrity` caught two films already shipping `src`
+   attributes for `.mp4` and `.webm` files that had never been encoded.
+
+**Video is self-hosted and never embedded.** A YouTube embed costs several
+hundred kilobytes of third-party JavaScript before anyone presses anything, ends
+our own footage with a competitor's recommendations, and hands the Core Web
+Vitals of our best pages to somebody else. Publish to YouTube separately for
+reach if wanted.
+
+`ArchiveVideo.astro` is `preload="none"` with the poster as the only initial
+payload, no autoplay in any form, captions `default`, and the tape's own aspect
+ratio — 4:3 stays 4:3, letterboxed on the archive ground. Measured: **zero media
+bytes before play, one file after**. Do not crop to widescreen and do not clean
+up the grain; looking like 1997 tape is the reason to show it.
+
+`pnpm films:encode` derives the web versions from a preservation master in
+`films/` (gitignored): H.264 MP4 and VP9 WebM capped at 720 px on the long edge,
+plus a poster from a nominated frame. It deinterlaces and does nothing else.
+
+### The thread
+
+The archive is not one page. `getFilmsForTour()` matches films to tours on
+shared destinations, so a tour through the Karakol valley surfaces the 1998 tape
+shot in it with nobody maintaining a list; destination pages carry the stills
+shot there; guide pages link to the reels they appear in. `FoundedMark.astro` is
+the only place 1997 is set — header strip, footer, homepage, About and the
+archive all use it, always paired with the season count so the figure does work
+rather than decorating a corner. Years print through `String()`, never Intl,
+which groups them into "1,997".
+
 ### Fonts and layout shift
 
 The three faces load from Google Fonts with `display=swap`, so the page paints

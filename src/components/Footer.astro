@@ -68,6 +68,10 @@ const year = new Date().getFullYear();
             {t(locale, 'site.name')}
           </p>
           <p class="text-ink-muted measure-tight mt-2 text-sm">{t(locale, 'site.tagline')}</p>
+          {/* Permanent, site-wide, and stated once. The year is a fact about
+              the company, so it is set in the figure face like every other
+              number on this site rather than styled as decoration. */}
+          <p class="text-ink-faint mt-3 font-mono text-xs">{t(locale, 'footer.since')}</p>
           <p class="text-ink-faint mt-4 font-mono text-xs">
             {coordinates}
             <br />

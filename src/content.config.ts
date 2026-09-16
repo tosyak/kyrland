@@ -419,36 +419,147 @@ const destinations = defineCollection({
 const films = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/films', generateId: flatId }),
   schema: ({ image }) =>
-    z.object({
-      slug: slugSchema,
-      title: z.string().min(1).max(80),
-      year: yearSchema,
-      description: z.string().min(1).max(300),
-
-      /** Both encodings are required: one format is not a fallback strategy. */
-      videoSrc: z.object({
-        mp4: z.string().min(1),
-        webm: z.string().min(1),
-      }),
-      posterImage: image(),
-      durationSeconds: z.number().int().positive(),
-
-      /** Captions and a transcript are required — this is archive material
-          people rely on, and a film without either is not publishable. */
-      captionsVtt: z.string().min(1),
-      transcript: z.string().min(1),
-
-      people: z.array(slugSchema).default([]),
-      destinations: z.array(slugSchema).default([]),
-
-      /** Drives ArchiveFrame's format tab, hence a closed set plus a year. */
-      sourceFormat: z.object({
-        medium: z.enum(FILM_MEDIA),
+    z
+      .object({
+        slug: slugSchema,
+        title: z.string().min(1).max(80),
         year: yearSchema,
+        description: z.string().min(1).max(300),
+
+        /**
+         * A tape is catalogued long before it is on the web.
+         *
+         * `catalogued` is the honest state for a reel we hold and have logged
+         * but not yet transferred: the record is real, the footage is not
+         * online, and the page says so. `published` requires the full media
+         * set, and the build refuses it without one — see the media check in
+         * `src/lib/content.ts`, which also confirms the files exist on disk.
+         */
+        status: z.enum(['catalogued', 'published']).default('catalogued'),
+
+        /* -- The tape log -------------------------------------------------
+           Everything here is about the physical reel rather than the web
+           version. docs/archive-guide.md is the procedure; this is where its
+           output lands. A tape with no log is a tape nobody can publish. */
+
+        /** Shelf reference for the physical tape. */
+        tapeRef: z.string().min(1).optional(),
+        /** Who held the camera. Often a client, which is why consent matters. */
+        shotBy: z.string().min(1).optional(),
+        /** Capture date, where the tape or the log records one. */
+        shotOn: z.coerce.date().optional(),
+        /** Where it was shot, in words. */
+        location: z.string().min(1).optional(),
+
+        /**
+         * Consent to publish.
+         *
+         * Much of this footage was shot by clients and shows clients. Nothing
+         * identifiable goes online without permission, and `published` requires
+         * this to be resolved — either permission given, or nobody in the frame
+         * is identifiable.
+         */
+        consent: z
+          .object({
+            status: z.enum(['granted', 'not-required', 'pending', 'refused']),
+            /** Who gave it, or why it is not required. */
+            note: z.string().min(1).optional(),
+            obtainedOn: z.coerce.date().optional(),
+          })
+          .default({ status: 'pending' }),
+
+        /* -- The web versions --------------------------------------------- */
+
+        /**
+         * Both encodings, because one format is not a fallback strategy.
+         * Produced by `pnpm films:encode` from the preservation master; never
+         * hand-made, never a YouTube embed.
+         */
+        videoSrc: z
+          .object({
+            mp4: z.string().min(1),
+            webm: z.string().min(1),
+          })
+          .optional(),
+        posterImage: image().optional(),
+        durationSeconds: z.number().int().positive().optional(),
+
+        /**
+         * Captions and a transcript. The transcript is the indexable content —
+         * it is how a search engine and an assistant know what is in a file
+         * that is otherwise opaque to both — so a published film cannot ship
+         * without one.
+         */
+        captionsVtt: z.string().min(1).optional(),
+        transcript: z.string().min(1).optional(),
+
+        people: z.array(slugSchema).default([]),
+        destinations: z.array(slugSchema).default([]),
+
+        /**
+         * Archive stills pulled from this tape, each optionally paired with a
+         * modern photograph of the same place. The pairing is the point: a
+         * valley in 1998 beside the same valley now.
+         */
+        stills: z
+          .array(
+            z.object({
+              src: image(),
+              alt: z.string().min(1),
+              caption: z.string().min(1),
+              /** Timecode into the tape, where the still came from a frame. */
+              timecode: z
+                .string()
+                .regex(/^\d{1,2}:\d{2}(:\d{2})?$/, 'Use m:ss or h:mm:ss')
+                .optional(),
+              /** The modern counterpart, for a then-and-now pairing. */
+              nowImage: image().optional(),
+              nowYear: yearSchema.optional(),
+              nowAlt: z.string().min(1).optional(),
+            }),
+          )
+          .default([]),
+
+        /** Drives ArchiveFrame's format tab, hence a closed set plus a year. */
+        sourceFormat: z.object({
+          medium: z.enum(FILM_MEDIA),
+          year: yearSchema,
+        }),
+        restoredDate: z.coerce.date().optional(),
+        seo: seoSchema,
+      })
+      /* A published film needs every part of the media set. Half a player is
+         worse than a record that says the tape is not transferred yet. */
+      .refine(
+        (film) =>
+          film.status !== 'published' ||
+          (film.videoSrc !== undefined &&
+            film.posterImage !== undefined &&
+            film.durationSeconds !== undefined &&
+            film.captionsVtt !== undefined &&
+            film.transcript !== undefined),
+        {
+          message:
+            'A published film needs videoSrc, posterImage, durationSeconds, captionsVtt and a transcript. Leave status as "catalogued" until the tape has been transferred.',
+          path: ['status'],
+        },
+      )
+      /* Nothing identifiable goes online without permission. */
+      .refine(
+        (film) =>
+          film.status !== 'published' ||
+          film.consent.status === 'granted' ||
+          film.consent.status === 'not-required',
+        {
+          message:
+            'This film cannot be published until consent is granted or recorded as not required. See docs/archive-guide.md.',
+          path: ['consent'],
+        },
+      )
+      .refine((film) => film.stills.every((still) => !still.nowImage || still.nowYear), {
+        message: 'a then-and-now pairing needs nowYear so the interval can be stated',
+        path: ['stills'],
       }),
-      restoredDate: z.coerce.date().optional(),
-      seo: seoSchema,
-    }),
 });
 
 /* ----------------------------------------------------------------- guides */

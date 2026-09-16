@@ -518,6 +518,49 @@ const de: UIStrings = {
   'house.shared': 'Gemeinschaftsbad',
   'house.minutes': 'Min.',
   'house.openAllYear': 'Ganzjährig geöffnet',
+
+  // Heritage and the archive
+  'archive.noVideo': 'Ihr Browser kann diese Datei nicht abspielen.',
+  'archive.download': 'MP4 herunterladen',
+  'archive.captionsOn': 'Untertitelt. Nichts lädt, bevor Sie auf Wiedergabe drücken.',
+  'archive.transcript': 'Transkript',
+  'archive.tapeLog': 'Bandprotokoll',
+  'archive.shotBy': 'Gefilmt von',
+  'archive.shotOn': 'Aufgenommen am',
+  'archive.location': 'Ort',
+  'archive.appearing': 'Zu sehen',
+  'archive.consent': 'Einwilligung',
+  'archive.consentGranted': 'Erlaubnis erteilt',
+  'archive.consentNotRequired': 'Niemand erkennbar',
+  'archive.consentPending': 'Erlaubnis noch nicht eingeholt',
+  'archive.consentRefused': 'Erlaubnis verweigert — nicht zur Veröffentlichung',
+  'archive.notDigitised': 'Auf Band, noch nicht überspielt',
+  'archive.notDigitisedBody':
+    'Dieses Band liegt bei uns und ist katalogisiert. Online ist es noch nicht — überspielt wird Kassette für Kassette vom Original, und der Master wird archiviert, bevor etwas veröffentlicht wird.',
+  'archive.sameGround': 'Reisen über dasselbe Gelände',
+  'archive.featuring': 'Orte in diesem Film',
+  'archive.films': 'Die Filme',
+  'archive.filmsLead':
+    'Wir filmen seit der ersten Saison. Die Bänder werden einzeln überspielt, vom Original, in der besten Qualität, die das Gerät hergibt.',
+  'archive.stills': 'Standbilder',
+  'archive.thenAndNow': 'Damals und heute',
+  'archive.timeline': '1997 bis heute',
+  'archive.timecode': 'bei',
+  'archive.firstRan': 'Diese Route sind wir zuerst gegangen',
+  'archive.watchFilm': 'Film ansehen',
+  'archive.filmFrom': 'Archivfilm von',
+  'footer.since': 'Wir führen durch den Tienschan seit 1997',
+
+  // Timeline milestones
+  'about.y2004': 'Das Haus in Tamga',
+  'about.y2004Body':
+    'Alexander zeichnet das Gästehaus auf dem Grundstück und beginnt zu bauen. Drei Saisons später sind die Wochen am Südufer nicht mehr vier Gästehäuser, sondern ein Bett.',
+  'about.y2008': 'K2 im Winter',
+  'about.y2008Body':
+    'Michail nimmt an einer Winterexpedition zum K2 teil und kommt ohne Gipfel zurück, was der übliche Ausgang ist. Mitgebracht hat er stattdessen, wie wir entscheiden, wann eine Gruppe umkehrt.',
+  'about.y2024': 'Die Bänder kommen zurück',
+  'about.y2024Body':
+    'Wir beginnen, das Archiv Band für Band von den Originalen zu überspielen. Die Master liegen außer Haus; die Webfassungen werden daraus abgeleitet.',
 };
 
 export default de;

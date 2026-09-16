@@ -29,6 +29,8 @@ export function getStaticPaths() {
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
+/* de and fr carry no tour content yet, so their catalogue renders an honest
+   empty state — a page with nothing in it to index, hence `noindex` below. */
 const tours = await getAllTours(locale);
 const categories = await getCategories(locale);
 
@@ -62,6 +64,7 @@ const categoryLabel = (slug: string) =>
   locale={locale}
   title={t(locale, 'tours.title')}
   description={t(locale, 'tours.description')}
+  noindex={tours.length === 0}
 >
   <PageHeader
     locale={locale}

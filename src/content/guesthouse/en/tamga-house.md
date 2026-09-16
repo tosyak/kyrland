@@ -81,7 +81,7 @@ priceNote: >-
   room and the month; write to us with dates and we will quote. We do not list a headline rate
   because the honest number depends on whether you want dinner and how long you are staying.
 caveat: >-
-  It is a village house, not a hotel. The hot water comes from a roof tank, so a run of guests
+  The guesthouse is a village house, not a hotel. The hot water comes from a roof tank, so a run of guests
   showering at six o'clock will empty it and it takes an hour to come back. There is no
   restaurant in Tamga and no shop worth the walk after seven. If you want room service and a
   lobby, the north shore has both and we will happily book you in there instead.

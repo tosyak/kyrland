@@ -210,7 +210,7 @@ Tour “Kyrgyzstan – the country of Tien-Shan” gives a great opportunity to 
 
 During the tour you will visit two great lakes of Kyrgyzstan – Issyk Kul and Son Kul.
 
-Issyk Kul is an endorheic lake in the northern Tian Shan mountains in eastern Kyrgyzstan. It is the tenth-largest lake in the world by volume (though not in surface area), and the second-largest saline lake after the Caspian Sea. Issyk-Kul means "warm lake" in the Kyrgyz language; although it is surrounded by snow-capped peaks, it never freezes.
+Issyk Kul is an endorheic lake in the northern Tien Shan mountains in eastern Kyrgyzstan. It is the tenth-largest lake in the world by volume (though not in surface area), and the second-largest saline lake after the Caspian Sea. Issyk-Kul means "warm lake" in the Kyrgyz language; although it is surrounded by snow-capped peaks, it never freezes.
 
 Song Kul is an alpine lake in northern Naryn Province, Kyrgyzstan. It lies at an altitude of 3016 m. It is the second-largest lake after Issyk Kul Lake, and the largest freshwater lake in Kyrgyzstan. Its name, meaning "following lake", is popularly considered to refer to this relation. It is surrounded by a broad summer pasture and then mountains. Its beauty is greatly praised, but it is rather inaccessible. There are no facilities on the lake, but local herders will provide supplies and rent yurts. The area is inhabited and safely accessible only from June to September.
 

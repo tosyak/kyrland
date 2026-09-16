@@ -2,6 +2,7 @@
 slug: jeti-oguz
 locale: en
 name: Jeti-Oguz
+altNames: ['Jety-Oguz', 'Jeti-Ögüz', 'Djety-Oguz', 'Жети-Өгүз', 'Джеты-Огуз']
 region: issyk-kul
 elevationM: 2200
 coordinates:

@@ -2,6 +2,7 @@
 slug: kel-suu
 locale: en
 name: Kel-Suu
+altNames: ['Kel Suu', 'Köl-Suu', 'Kelsuu', 'Көл-Суу', 'Кель-Суу']
 region: naryn
 elevationM: 3514
 coordinates:

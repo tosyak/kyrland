@@ -1,0 +1,106 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../components/PageHeader.astro';
+import Icon from '../../../components/Icon.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import { t, localeTags } from '../../../i18n';
+import { localePaths, localizePath } from '../../../i18n/routing';
+import { getCompare } from '../../../lib/content';
+import { breadcrumbList, faqPage } from '../../../lib/schema-org';
+
+/**
+ * The decision pages.
+ *
+ * Every card shows the whole verdict, not a teaser. Somebody who reads only
+ * this page should already have been answered — the same rule the practical hub
+ * follows, and for the same reason: an answer split across a click is not an
+ * answer.
+ */
+export const getStaticPaths = localePaths;
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale } = Astro.props;
+const dateFormat = new Intl.DateTimeFormat(localeTags[locale], { dateStyle: 'medium' });
+
+const entries = await getCompare(locale);
+const fallback = entries.length === 0 ? await getCompare('en') : [];
+const shown = entries.length > 0 ? entries : fallback;
+const isFallback = entries.length === 0 && fallback.length > 0;
+
+const site = Astro.site ?? new URL(Astro.url.origin);
+const crumbs = [
+  { name: t(locale, 'nav.home'), url: localizePath('/', locale) },
+  { name: t(locale, 'compare.heading'), url: localizePath('/compare/', locale) },
+];
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'compare.title')}
+  description={t(locale, 'compare.description')}
+>
+  <JsonLd
+    data={[
+      breadcrumbList(crumbs, site),
+      faqPage(
+        shown.map((entry) => ({ question: entry.data.question, answer: entry.data.verdict })),
+      ),
+    ]}
+  />
+
+  <PageHeader
+    locale={locale}
+    heading={t(locale, 'compare.heading')}
+    lead={t(locale, 'compare.lead')}
+    breadcrumb={[
+      { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
+      { label: t(locale, 'compare.heading') },
+    ]}
+  />
+
+  {isFallback && (
+    <p class="border-rule bg-sunk text-ink-muted measure mb-8 border p-4 text-sm">
+      {t(locale, 'compare.englishOnly')}
+    </p>
+  )}
+
+  <ul role="list" class="space-y-10">
+    {shown.map((entry) => (
+      <li class="border-rule border-b pb-10 last:border-b-0">
+        <h2 class="text-2xl text-balance">
+          <a
+            href={localizePath(`/compare/${entry.data.slug}/`, locale)}
+            class="hover:text-accent-text no-underline transition-colors"
+          >
+            {entry.data.question}
+          </a>
+        </h2>
+
+        {/* The whole verdict. */}
+        <p class="text-ink measure mt-3 leading-relaxed">{entry.data.verdict}</p>
+
+        <p class="text-ink-faint mt-3 font-mono text-xs">
+          {entry.data.options.map((option) => option.name).join('  ·  ')}
+        </p>
+
+        <p class="mt-3 flex flex-wrap items-baseline gap-x-5 gap-y-1">
+          <a
+            href={localizePath(`/compare/${entry.data.slug}/`, locale)}
+            class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm"
+          >
+            {t(locale, 'compare.readFull')}
+            <Icon name="arrow-right" size={13} />
+          </a>
+          <span class="text-ink-faint font-mono text-xs">
+            {t(locale, 'compare.checked')} {dateFormat.format(entry.data.lastChecked)}
+          </span>
+        </p>
+      </li>
+    ))}
+  </ul>
+
+  <p class="text-ink-muted measure border-rule mt-12 border-t pt-6 text-sm leading-relaxed">
+    {t(locale, 'compare.disclosure')}
+  </p>
+</BaseLayout>

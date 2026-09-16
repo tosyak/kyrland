@@ -2,6 +2,7 @@
 slug: suusamyr
 locale: en
 name: Suusamyr
+altNames: ['Susamyr', 'Suusamyr valley', 'Суусамыр']
 region: chuy
 elevationM: 2200
 coordinates:
@@ -39,7 +40,7 @@ sleepingNote: >-
   Summer yurt camps along the road and in the side valleys from June to September, a handful of
   roadside guesthouses at Suusamyr village, and free camping anywhere on the basin floor.
 caveat: >-
-  It is a road corridor as much as a place. The M41 runs the length of the valley carrying every
+  Suusamyr is a road corridor as much as a place. The M41 runs the length of the valley carrying every
   truck between Bishkek and Osh, the roadside is lined with kymyz sellers and tyre-repair huts,
   and a yurt camp within earshot of that is not the silence people have in mind. Get off the main
   road — two kilometres up any side valley is a different country.

@@ -2,6 +2,7 @@
 slug: tamga
 locale: en
 name: Tamga
+altNames: ['Tamga village', 'Тамга']
 region: issyk-kul
 elevationM: 1620
 coordinates:

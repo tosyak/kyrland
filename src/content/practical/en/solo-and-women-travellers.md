@@ -92,7 +92,7 @@ uncommon here.
 
 ## Practical precautions
 
-These are ordinary and they are the same ones you would use in most countries.
+The precautions worth taking in Kyrgyzstan are ordinary, and the same ones you would use in most countries.
 
 - **Use ride apps** — Yandex Go or Namba — rather than flagging a street taxi, especially at
   night. The car and driver are logged.

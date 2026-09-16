@@ -1,6 +1,7 @@
 import type {
   CategoryEntry,
   CompanyEntry,
+  CompareEntry,
   DestinationEntry,
   FilmEntry,
   GalleryImage,
@@ -64,6 +65,9 @@ export function touristDestination(
       '@type': 'TouristDestination',
       '@id': `${id}#destination`,
       name: d.name,
+      /* The other spellings the same place is searched and written under, so
+         the entity resolves whichever one a reader or an assistant holds. */
+      ...(d.altNames.length > 0 ? { alternateName: d.altNames } : {}),
       description: d.intro,
       url: id,
       inLanguage: options.localeTag,
@@ -91,6 +95,7 @@ export function touristDestination(
       '@type': 'Place',
       '@id': `${id}#place`,
       name: d.name,
+      ...(d.altNames.length > 0 ? { alternateName: d.altNames } : {}),
       url: id,
       geo,
       ...(d.elevationM ? { elevation: `${d.elevationM} m` } : {}),
@@ -339,13 +344,21 @@ export function videoObject(
  * trust it needs to know when it was last checked rather than when it was
  * first written.
  */
+/**
+ * Article for a practical page or a decision page.
+ *
+ * Both carry a standalone answer — `answer` on practical, `verdict` on compare
+ * — and that answer is what `abstract` exists for: the sentence worth quoting
+ * without the page around it.
+ */
 export function article(
-  entry: PracticalEntry,
+  entry: PracticalEntry | CompareEntry,
   options: { site: URL | string; url: string; author: GuideEntry | undefined },
 ) {
   const { site, url, author } = options;
   const d = entry.data;
   const absolute = new URL(url, site).href;
+  const standalone = 'answer' in d ? d.answer : d.verdict;
 
   return {
     '@type': 'Article',
@@ -354,7 +367,7 @@ export function article(
     name: d.seo.title,
     description: d.seo.description,
     /* The standalone answer, which is the part worth quoting. */
-    abstract: d.answer,
+    abstract: standalone,
     url: absolute,
     mainEntityOfPage: absolute,
     datePublished: d.publishDate.toISOString().slice(0, 10),

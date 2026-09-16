@@ -4,17 +4,28 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import { t } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
+import { getReviews } from '../../lib/content';
 
 export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
+
+/**
+ * No reviews yet, and none invented — so there is nothing here to index.
+ *
+ * A reviews page carrying no reviews is thin content that promises something it
+ * does not deliver. It stays reachable and honest about being empty; it just
+ * does not ask to be listed. The moment a real review lands, this flips itself.
+ */
+const reviews = await getReviews();
 ---
 
 <BaseLayout
   locale={locale}
   title={t(locale, 'reviews.title')}
   description={t(locale, 'reviews.description')}
+  noindex={reviews.length === 0}
 >
   <PageHeader
     locale={locale}

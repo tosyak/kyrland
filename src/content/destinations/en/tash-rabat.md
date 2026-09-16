@@ -2,6 +2,7 @@
 slug: tash-rabat
 locale: en
 name: Tash-Rabat
+altNames: ['Tash Rabat', 'Таш-Рабат']
 region: naryn
 elevationM: 3200
 coordinates:

@@ -534,3 +534,55 @@ collection has and which translations are missing. If that page renders at all,
 every cross-entry check passed — broken references and misfiled locales included.
 
 `/styleguide` shows how each field is rendered.
+
+## Decision pages (`compare`)
+
+A decision page answers "should I do X or Y" and lives in
+`src/content/compare/<locale>/<slug>.md`. There are four; they exist because a
+reader choosing between two things is further from booking than one reading a
+tour page, and because an assistant looking for a comparison will not quote a
+brochure.
+
+The frontmatter enforces the part that makes them worth reading.
+
+- **`verdict`** (120–700 chars) — the answer, complete. Somebody who reads only
+  this sentence and nothing else should have been answered. Do not restate the
+  question; resolve it. Lead with the recommendation, then the numbers.
+- **`options`** — at least two. Each needs `summary`, `bestFor` **and
+  `notFor`**. `notFor` is not optional: an option with no downside is an
+  advertisement, and the build rejects an empty list. `facts` are checkable
+  figures — elevation, months, hours, permit lead time — not adjectives.
+- **`recommendAgainst`** (80–900 chars) — required. Where the honest answer is
+  "not this" or "not us". Nothing can enforce that it is honest; making it
+  required at least makes skipping it impossible. It renders above the prose,
+  not below it, because it is the part a reader most needs and would otherwise
+  never scroll to.
+- **`lastChecked`** — when the figures were last verified against a source. It
+  becomes the page's `dateModified`, so do not move it unless you checked.
+
+`relatedDestinations` and `relatedPractical` are checked against the real
+collections at build time, so a renamed page cannot leave a dead link behind.
+
+Write these so that they sometimes lose us the booking. "Do not go to Kel-Suu on
+a first visit" and "do not book an eight-day ride as your first time on a horse"
+are both on the site because they are true.
+
+## Alternate place names (`altNames`)
+
+Every destination lists every other spelling a reader might arrive with,
+including the Cyrillic and Kyrgyz forms — they are what is on the road signs.
+
+```yaml
+name: Song-Kul
+altNames: ['Son-Kul', 'Song-Köl', 'Son Kul', 'Songköl', 'Соң-Көл', 'Сон-Куль']
+```
+
+This is not decoration. It feeds `alternateName` in the Place JSON-LD so the
+entity resolves whichever spelling a search holds, it builds the glossary table
+at `/glossary/`, and it is the list the build audit uses to check we are not
+writing two spellings ourselves. A place spelled three ways is three places to a
+machine.
+
+Pick one spelling for the prose and never vary it. Which one is a judgement
+call — Song-Köl is the better Kyrgyz transliteration than the Song-Kul we use —
+but having picked, the alternatives belong in `altNames` and nowhere else.

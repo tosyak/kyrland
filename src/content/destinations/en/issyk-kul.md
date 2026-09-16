@@ -2,6 +2,7 @@
 slug: issyk-kul
 locale: en
 name: Issyk-Kul
+altNames: ['Ysyk-Köl', 'Issyk-Köl', 'Issyk Kul', 'Yssyk-Kul', 'Ысык-Көл', 'Иссык-Куль']
 region: issyk-kul
 elevationM: 1607
 coordinates:

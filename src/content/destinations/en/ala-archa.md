@@ -2,6 +2,7 @@
 slug: ala-archa
 locale: en
 name: Ala-Archa
+altNames: ['Ala Archa', 'Ala-Archa National Park', 'Ала-Арча']
 region: chuy
 elevationM: 2100
 coordinates:
@@ -36,7 +37,7 @@ sleepingNote: >-
   Cottages and a hotel block at the alplager, the Ratsek hut high on the Ak-Sai approach, and wild
   camping anywhere above the treeline. Nothing needs booking except in August.
 caveat: >-
-  It is the easiest mountain in the country to reach and that is exactly the problem. The gorge
+  Ala-Archa is the easiest mountain in the country to reach, and that is exactly the problem. The gorge
   fills on summer weekends, the alplager car park is full by ten, and the Ak-Sai path to the
   waterfall carries a queue. Come on a weekday, or start before seven, or accept that the first
   two hours are shared. The upper valleys empty out entirely.

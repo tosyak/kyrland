@@ -82,7 +82,7 @@ taxis quoting five times the fare. Use the ride apps in the cities.
 
 ## Insurance: what it must actually say
 
-**This is not optional and we check it.** Your policy must cover:
+**Insurance covering mountain rescue is not optional on our trips, and we check it.** Your policy must cover:
 
 - **Trekking or mountaineering to the altitude of your itinerary, stated explicitly.** Most
   standard travel policies stop at 3 000 m as a default. The Ala-Kul pass is 3 860 m, Arabel

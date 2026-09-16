@@ -26,6 +26,7 @@ const GROUPS = [
   { name: 'tours', test: (route) => route.startsWith('tours/') },
   { name: 'destinations', test: (route) => route.startsWith('destinations/') },
   { name: 'practical', test: (route) => route.startsWith('practical/') },
+  { name: 'compare', test: (route) => route.startsWith('compare/') },
   { name: 'heritage', test: (route) => route.startsWith('heritage/') },
   { name: 'guides', test: (route) => route.startsWith('guides/') },
   { name: 'blog', test: (route) => route.startsWith('blog/') },
@@ -37,6 +38,7 @@ const FREQUENCY = {
   tours: 'monthly',
   destinations: 'monthly',
   practical: 'monthly',
+  compare: 'monthly',
   heritage: 'yearly',
   guides: 'yearly',
   blog: 'weekly',
@@ -47,6 +49,7 @@ const PRIORITY = {
   tours: '0.9',
   destinations: '0.8',
   practical: '0.7',
+  compare: '0.7',
   guides: '0.6',
   heritage: '0.5',
   blog: '0.5',
@@ -90,16 +93,16 @@ export default function sitemap({ locales, defaultLocale }) {
         };
 
         const contentDates = Object.fromEntries(
-          ['tours', 'destinations', 'practical', 'films', 'guides', 'articles'].map((name) => [
-            name,
-            newestIn(join(process.cwd(), 'src', 'content', name)),
-          ]),
+          ['tours', 'destinations', 'practical', 'compare', 'films', 'guides', 'articles'].map(
+            (name) => [name, newestIn(join(process.cwd(), 'src', 'content', name))],
+          ),
         );
         const dateFor = (group) =>
           ({
             tours: contentDates.tours,
             destinations: contentDates.destinations,
             practical: contentDates.practical,
+            compare: contentDates.compare,
             heritage: contentDates.films,
             guides: contentDates.guides,
             blog: contentDates.articles,

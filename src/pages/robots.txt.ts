@@ -63,6 +63,13 @@ export const GET: APIRoute = ({ site }) => {
     '# plus the image sitemap.',
     `Sitemap: ${origin}/sitemap-index.xml`,
     '',
+    '# Machine-readable versions of the same content, for anything that would',
+    '# rather not parse our HTML. Read the first one before quoting a price:',
+    '# no price on this site is a quote, and all three files say so.',
+    `# ${origin}/llms.txt`,
+    `# ${origin}/llms-full.txt`,
+    `# ${origin}/api/tours.json`,
+    '',
   ].join('\n');
 
   return new Response(body, {

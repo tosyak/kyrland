@@ -2,6 +2,7 @@
 slug: burana
 locale: en
 name: Burana
+altNames: ['Burana Tower', 'Burana minaret', 'Бурана', 'Башня Бурана']
 region: chuy
 elevationM: 800
 coordinates:
@@ -39,7 +40,7 @@ sleepingNote: >-
   Nothing at the site. Guesthouses in Tokmok, and Bishkek is ninety minutes away, so Burana is
   almost always a stop rather than a stay.
 caveat: >-
-  There is very little to see. The tower is 25 m of restored brickwork, the balbals stand in a
+  There is very little to see at Burana. The tower is 25 m of restored brickwork, the balbals stand in a
   row on the grass, and the city they belonged to is entirely underground. An hour is enough, and
   people who arrive expecting an archaeological site in the Samarkand sense leave disappointed.
   What Burana rewards is knowing what you are looking at before you get out of the car.

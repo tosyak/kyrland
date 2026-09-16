@@ -86,7 +86,7 @@ takes four days in a quiet month can take longer in June.
 
 ## How to verify the current rules
 
-This page was last checked on the date at the top of it, and **we are not the authority**.
+Verify the current rules with the Kyrgyz Ministry of Foreign Affairs, not with this page: it was last checked on the date at the top of it, and **we are not the authority**.
 Rules change without much notice — the visa-free list has both grown and shrunk over the last
 decade. Before booking flights:
 
@@ -112,7 +112,7 @@ final documents.
 
 ## Border-zone permits are a different thing
 
-This is the part people conflate. A **border permit** has nothing to do with your visa: it is
+Border-zone permits and visas are the two things people conflate. A **border permit** has nothing to do with your visa: it is
 an internal document issued by the State Border Service for travel close to the Chinese and
 Tajik frontiers. You need one for Kel-Suu, the Ak-Say valley, Kok-Kiya, Chatyr-Kul, the
 Torugart crossing and the Inylchek glacier.

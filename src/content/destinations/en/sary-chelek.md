@@ -2,6 +2,7 @@
 slug: sary-chelek
 locale: en
 name: Sary-Chelek
+altNames: ['Sarychelek', 'Sary-Chelek Biosphere Reserve', 'Сары-Челек']
 region: jalal-abad
 elevationM: 1878
 coordinates:
@@ -39,7 +40,7 @@ sleepingNote: >-
   Homestays in Arkyt at the reserve gate, and a small number of yurts and camping places near the
   lake. There is no hotel and building inside the reserve is restricted.
 caveat: >-
-  It is a nature reserve first and a destination second. Access is controlled from the gate at
+  Sary-Chelek is a nature reserve first and a destination second. Access is controlled from the gate at
   Arkyt, there is an entry fee, parts of the reserve are closed to visitors entirely, and camping
   and swimming are restricted to designated spots. That is why the forest is still here. Anyone
   who wants to wander freely with a tent should go somewhere else.

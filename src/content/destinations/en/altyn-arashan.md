@@ -2,6 +2,7 @@
 slug: altyn-arashan
 locale: en
 name: Altyn-Arashan
+altNames: ['Altyn Arashan', 'Altyn-Arashaan', 'Алтын-Арашан']
 region: issyk-kul
 elevationM: 2600
 coordinates:

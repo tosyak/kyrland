@@ -97,7 +97,7 @@ On a mountain, nobody cares what you wear.
 
 ## Where the money goes
 
-This is the part of responsible travel that actually changes something, and it is the part
+Where the money goes is the part of responsible travel that actually changes something, and it is the part
 hardest to see from outside.
 
 Ask any operator — us included — **who books and pays the yurt camps, the horsemen, the

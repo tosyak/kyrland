@@ -19,6 +19,11 @@ export interface Props {
   noindex?: boolean;
   /** Locales this page exists in; see Head. Omit for pages built for all four. */
   availableLocales?: readonly Locale[];
+  /**
+   * When this page's facts were last verified. Passed straight to `Head`, which
+   * documents why it is never defaulted to the build date.
+   */
+  dateModified?: Date;
   /** Drop the default max-width wrapper, for pages that manage their own. */
   bare?: boolean;
   /** Error pages exist once, with no locale variants, so offering a switcher
@@ -34,6 +39,7 @@ const {
   ogImage,
   noindex,
   availableLocales,
+  dateModified,
   bare = false,
   hideLanguageSwitcher = false,
 } = Astro.props;
@@ -70,6 +76,7 @@ const organisation = travelAgency(company, {
       noindex={noindex}
       locale={locale}
       availableLocales={availableLocales}
+      dateModified={dateModified}
     />
     <ThemeScript />
     {organisation && <JsonLd data={organisation} />}

@@ -2,6 +2,7 @@
 slug: chon-kemin
 locale: en
 name: Chon-Kemin
+altNames: ['Chong-Kemin', 'Chon Kemin', 'Чоң-Кемин', 'Чон-Кемин']
 region: chuy
 elevationM: 1600
 coordinates:

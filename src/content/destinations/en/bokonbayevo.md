@@ -2,6 +2,7 @@
 slug: bokonbayevo
 locale: en
 name: Bokonbayevo
+altNames: ['Bokonbaevo', 'Bökönbaev', 'Бөкөнбаев', 'Боконбаево']
 region: issyk-kul
 elevationM: 1809
 coordinates:

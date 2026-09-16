@@ -19,6 +19,7 @@ const sorted = [...posts].sort((a, b) => b.date.localeCompare(a.date));
   locale={locale}
   title={t(locale, 'blog.title')}
   description={t(locale, 'blog.description')}
+  noindex
 >
   <PageHeader
     locale={locale}

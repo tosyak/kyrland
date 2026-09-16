@@ -32,7 +32,12 @@ const holding = post.fromArchive
   : undefined;
 ---
 
-<BaseLayout locale={locale} title={post.title[locale]} description={post.excerpt[locale]}>
+<BaseLayout
+  locale={locale}
+  title={post.title[locale]}
+  description={post.excerpt[locale]}
+  noindex
+>
   <PageHeader
     locale={locale}
     heading={post.title[locale]}

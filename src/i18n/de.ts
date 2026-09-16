@@ -571,6 +571,38 @@ const de: UIStrings = {
   'practical.alsoAsked': 'Ebenfalls gefragt',
   'practical.relevantTours': 'Betrifft diese Programme',
   'practical.beforeYouGo': 'Vor dieser Reise lesenswert',
+  'compare.title': 'Die richtige Reise in Kirgisistan wählen',
+  'compare.description':
+    'Ehrliche Vergleiche: Trekking oder Reiten, Song-Kul oder Kel-Suu, wann man kommen sollte und ob Kirgisistan für eine erste Zentralasienreise taugt.',
+  'compare.heading': 'Die passende Reise finden',
+  'compare.lead':
+    'Klare Vergleiche, einschließlich der Fälle, in denen die Antwort Nein lautet.',
+  'compare.readFull': 'Den ganzen Vergleich lesen',
+  'compare.checked': 'Angaben geprüft',
+  'compare.bestFor': 'Geeignet für',
+  'compare.notFor': 'Nicht geeignet für',
+  'compare.against': 'Wann wir abraten',
+  'compare.places': 'Um welche Orte es geht',
+  'compare.reading': 'Als Nächstes lesenswert',
+  'compare.englishOnly': 'Diese Vergleiche entstehen zuerst auf Englisch.',
+  'compare.disclosure':
+    'Wir führen Reisen in allen hier verglichenen Kategorien durch, haben also ein Interesse an Ihrer Buchung. Genau deshalb nennt jede Seite die Fälle, in denen wir eine Anfrage ablehnen würden — ein Vergleich, der nie gegen sich selbst rät, ist nicht lesenswert.',
+  'nav.compare': 'Reise wählen',
+  'glossary.title': 'Glossar kirgisischer Reisebegriffe',
+  'glossary.description':
+    'Kirgisische und alpine Begriffe erklärt, dazu jede alternative Schreibweise der Orte, die wir besuchen — Song-Kul, Issyk-Kul, Kel-Suu und andere.',
+  'glossary.heading': 'Glossar',
+  'glossary.lead':
+    'Die Wörter, die wir verwenden, und die anderen Schreibweisen derselben Orte.',
+  'glossary.placesHeading': 'Ortsnamen und ihre anderen Schreibweisen',
+  'glossary.placesBlurb':
+    'Ein Ort, mehrere Schreibweisen: kirgisische Namen gelangen über das Russische, über die kirgisische Lateinschrift und direkt aus dem Kyrillischen ins Deutsche. In der ersten Spalte steht die Schreibweise, die wir auf der ganzen Website verwenden. Die übrigen bezeichnen denselben Ort.',
+  'glossary.weUse': 'Wir schreiben',
+  'glossary.alsoWritten': 'Auch geschrieben',
+  'glossary.seeAlso': 'Siehe',
+  'glossary.consistency': 'Warum es diese Seite gibt',
+  'glossary.englishOnly': 'Das Glossar ist auf Englisch verfasst.',
+  'nav.glossary': 'Glossar',
   'practical.englishOnly': 'Die vollständigen Seiten entstehen zuerst auf Englisch.',
   'faq.lead2':
     'Kurze Antworten, gruppiert danach, wann Sie sie brauchen. Jede verweist auf die Seite, die es ausführlich behandelt.',

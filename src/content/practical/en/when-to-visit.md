@@ -5,7 +5,8 @@ title: Best time to visit
 question: >-
   When is the best time to visit Kyrgyzstan?
 answer: >-
-  It depends on how high you want to go, and altitude sets the calendar rather than the month.
+  The best time to visit Kyrgyzstan depends on how high you want to go: altitude sets the
+  calendar rather than the month.
   Anything above 3 000 m has a season of roughly ten to twelve weeks, with July and August the
   reliable middle of it; below 2 000 m the year runs from April to October and often longer.
   May and late September are the best travelling of the year almost everywhere — warm, clear

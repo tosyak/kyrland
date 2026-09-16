@@ -2,6 +2,7 @@
 slug: arslanbob
 locale: en
 name: Arslanbob
+altNames: ['Arstanbap', 'Arslanbop', 'Арстанбап', 'Арсланбоб']
 region: jalal-abad
 elevationM: 1600
 coordinates:
@@ -141,7 +142,7 @@ worth asking for.
 
 ## One practical note
 
-This is a devout and conservative village. Alcohol is not sold and not drunk in public, modest
+Arslanbob is a devout and conservative village. Alcohol is not sold and not drunk in public, modest
 dress is expected of visitors of any gender in the village streets, and the rhythm of the day
 follows prayer and work. It is an exceptionally hospitable place to anyone who takes that
 seriously, and a slightly awkward one to anyone who does not.

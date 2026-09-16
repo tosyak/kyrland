@@ -2,6 +2,7 @@
 slug: kazarman
 locale: en
 name: Kazarman
+altNames: ['Kazarman village', 'Казарман']
 region: jalal-abad
 elevationM: 1310
 coordinates:

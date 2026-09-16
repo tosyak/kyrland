@@ -384,6 +384,17 @@ export const destinations: Destination[] = [
   },
 ];
 
+/**
+ * Demo posts, carried over from the first scaffold of this site.
+ *
+ * These are one-paragraph placeholders, not articles, and the real editorial
+ * collection is `articles` in src/content. Until the blog is rewired onto that
+ * collection and the posts are actually written, every blog page renders about
+ * fifty words — thin content, and thin content asking to be indexed is worse
+ * than thin content that is not. The blog pages therefore ship `noindex`; it is
+ * one line in each of the two templates, and it comes off the moment there is
+ * something to read. Logged in docs/content-todo.md.
+ */
 export const posts: Post[] = [
   {
     slug: 'reading-a-shyrdak',

@@ -2,6 +2,7 @@
 slug: osh
 locale: en
 name: Osh
+altNames: ['Osh city', 'Ош']
 region: osh
 elevationM: 963
 coordinates:
@@ -129,7 +130,7 @@ working through it.
 
 ## Where you sleep
 
-This is a city, so: hotels at every price level, a good spread of guesthouses, and no need to
+Osh is a city, so: hotels at every price level, a good spread of guesthouses, and no need to
 book far ahead outside the few days around Nowruz. The area around the bazaar is the interesting
 place to stay and the newer hotels south of the centre are the comfortable one.
 

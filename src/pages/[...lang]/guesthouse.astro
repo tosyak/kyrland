@@ -39,6 +39,9 @@ const { locale } = Astro.props;
 const tag = localeTags[locale];
 const nf = new Intl.NumberFormat(tag);
 
+/* Without the entry this page is a signpost to the English one rather than a
+   page about the house, and a signpost should not compete in an index with
+   what it points at — hence `noindex` below. */
 const house = await getGuesthouse(locale);
 const categories = await getCategories(locale);
 
@@ -85,6 +88,7 @@ function travelTime(minutes: number): string {
   title={house?.data.seo.title ?? t(locale, 'house.title')}
   description={house?.data.seo.description ?? t(locale, 'house.description')}
   ogImage={house?.data.heroImage}
+  noindex={house === undefined}
 >
   {house && (
     <JsonLd

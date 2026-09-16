@@ -698,3 +698,89 @@ broken image, so `ArchiveFrame` **declares** the difference instead of hiding it
 in words. `TimelineEntry` sets the year in a mono gutter on a drawn spine.
 
 Do not "fix" archive material by cropping it to 16:9. The letterbox is the point.
+
+## Answer-engine work
+
+The site is written to be quoted by an assistant that reads one paragraph and
+does not scroll up. Four rules, three of them enforced by the build.
+
+### One spelling per thing
+
+`src/data/glossary.ts` holds `CANONICAL`: for each concept, the spelling we use
+and the spellings that are therefore wrong. `scripts/audit-build.mjs` imports
+that file directly — Node 24 strips the types, so there is no second copy to
+drift — and **fails the build** if a variant reaches a rendered page.
+
+`scope` is load-bearing. `all` means wrong in every language, which is true of a
+surname and of the company name. `en` means wrong in our English prose but
+correct somewhere else: Tian Shan is standard French, Pamir-Alai standard
+German, Bischkek is how German writes Bishkek. Forcing the English spelling onto
+those pages would be worse writing in the name of consistency. **Before adding a
+rule, check it is not somebody's correct spelling** — this list fails builds.
+
+Place names are not in that file. They live on the destination itself, in
+`altNames`, so a place and its spellings cannot separate. That field feeds three
+things: `alternateName` in the Place and TouristDestination JSON-LD, the
+glossary table, and the `llms-full.txt` corpus.
+
+### Answer first, subject named
+
+The first sentence after a heading answers the heading, and **names its own
+subject**. `answer-not-first` warns when that sentence opens with an anaphoric
+pronoun — "It is genuinely cold" under a heading that does not say Song-Kul.
+Existential `there` is fine ("There is nothing at Chatyr-Kul" names its
+subject); `it`, `this`, `these`, `that`, `they` are not.
+
+The check skips `<details>`, because an accordion answer carries its question in
+the `<summary>` beside it and is never read without its subject.
+
+`vague-claim` warns on superlatives that make no checkable claim. The fix is a
+figure, not a synonym.
+
+### No page claims a date it does not have
+
+`BaseLayout` takes `dateModified`, and it is **never defaulted to the build
+time**. A freshness signal that reads "today" on every page of every deploy is
+noise, and anything trusting it has been misled. Pages pass the date their
+content actually carries — `updatedDate` on a practical page, `lastChecked` on a
+comparison, the newest source `retrieved` date on a destination — and pages with
+no such date emit no date.
+
+### Nothing empty asks to be indexed
+
+`thin-content` warns below 120 words in `<main>` with scripts stripped, which is
+also the check that requirement was really about: content that never reached the
+HTML. Pages containing a `<form>` are exempt — their substance is the form.
+
+Where the warning is true, the page gets `noindex` rather than filler: the
+reviews page while there are no reviews, the tour catalogue in locales with no
+tours, the guesthouse page in locales where it is a signpost to the English one,
+and the demo blog until it is rewired onto the `articles` collection.
+
+Two warnings survive a default build, both on `/de/contact/` and `/ru/contact/`,
+and both disappear when `PUBLIC_ENQUIRY_ENDPOINT` is set — without it the form
+does not render and the page really is thin. That is the check reporting a
+misconfigured deploy, so it is left alone.
+
+### Machine-readable endpoints
+
+- `/llms.txt` — index, credentials, and a **What we do not claim** section.
+- `/llms-full.txt` — the full corpus, comparisons and glossary included.
+- `/api/tours.json` — the catalogue as data, linked from `<head>`.
+
+All three state plainly that no price on this site is a quote. That is the most
+useful thing they do: the failure mode worth preventing is an assistant relaying
+a confident figure we never published.
+
+## Cross-locale links: use `contentHref`
+
+Not every collection is translated, and the routes reflect it. Destination pages
+exist in English only; tour-category pages in English and Russian; practical
+pages, guides and hand-written pages in all four. `localizePath()` cannot know
+the difference and will happily emit `/de/destinations/song-kul/`, which has
+never been built.
+
+That shipped four times, each caught by the link crawler rather than by a type.
+**Any href built from a content slug goes through `contentHref(path, locale)`**
+in `src/lib/content.ts`, which falls back to English when the locale has no such
+page. Hrefs to fixed pages can keep using `localizePath` directly.

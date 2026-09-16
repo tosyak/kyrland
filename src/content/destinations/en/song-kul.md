@@ -2,6 +2,7 @@
 slug: song-kul
 locale: en
 name: Song-Kul
+altNames: ['Son-Kul', 'Song-Köl', 'Son Kul', 'Songköl', 'Соң-Көл', 'Сон-Куль']
 region: naryn
 elevationM: 3016
 coordinates:
@@ -39,7 +40,7 @@ sleepingNote: >-
   Yurt camps only, and only while the pasture is occupied. There is no permanent building on the
   lake and no village.
 caveat: >-
-  It is genuinely cold. The lake sits at 3 016 m and nights drop below freezing in any month of
+  Song-Kul is genuinely cold. The lake sits at 3 016 m and nights drop below freezing in any month of
   the season, including August. Yurt camps provide thick quilts and a stove, but the stove goes
   out around midnight and the walk to the long-drop at three in the morning is memorable. People
   who pack for a summer holiday are the ones who do not sleep.

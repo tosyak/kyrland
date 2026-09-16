@@ -2,6 +2,7 @@
 slug: ala-kul
 locale: en
 name: Ala-Kul
+altNames: ['Ala-Köl', 'Ala Kul', 'Alakol', 'Ала-Көл', 'Ала-Куль']
 region: issyk-kul
 elevationM: 3532
 coordinates:

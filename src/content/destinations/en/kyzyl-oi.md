@@ -2,6 +2,7 @@
 slug: kyzyl-oi
 locale: en
 name: Kyzyl-Oi
+altNames: ['Kyzyl-Oy', 'Kyzyl Oi', 'Кызыл-Ой']
 region: naryn
 elevationM: 1800
 coordinates:

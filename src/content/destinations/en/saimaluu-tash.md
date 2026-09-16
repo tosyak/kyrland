@@ -2,6 +2,7 @@
 slug: saimaluu-tash
 locale: en
 name: Saimaluu-Tash
+altNames: ['Saymaluu-Tash', 'Saimaly-Tash', 'Saimaluu Tash', 'Саймалуу-Таш', 'Саймалы-Таш']
 region: jalal-abad
 elevationM: 3200
 coordinates:
@@ -117,7 +118,7 @@ the only two hours of decent light.
 
 ## The window
 
-This is the fact that decides everything. The valley holds snow into July and can be under new
+The season at Saimaluu-Tash is the fact that decides everything. The valley holds snow into July and can be under new
 snow by mid-September, and the usable season is often given as around twenty days. August is the
 month. A late spring or an early autumn shortens it further, and there is no way to know from
 outside the country — the information comes from Kazarman, a week or two ahead, and not before.

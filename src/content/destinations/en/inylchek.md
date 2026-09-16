@@ -2,6 +2,17 @@
 slug: inylchek
 locale: en
 name: Inylchek and Lake Merzbacher
+altNames:
+  [
+    'Engilchek',
+    'Inylchek Glacier',
+    'South Inylchek',
+    'Эңилчек',
+    'Иныльчек',
+    'Lake Merzbacher',
+    'Merzbacher Lake',
+    'озеро Мерцбахера',
+  ]
 region: issyk-kul
 elevationM: 3300
 coordinates:
@@ -45,7 +56,7 @@ sleepingNote: >-
   Expedition base camps on the moraine in July and August, run by the operators, and nothing else
   at any time of year. Maida-Adyr at the road-head has a hut and a helipad.
 caveat: >-
-  This is not a destination for visitors. It is a glacier basin at 3 300 to 4 000 m with no
+  Inylchek is not a destination for visitors. It is a glacier basin at 3 300 to 4 000 m with no
   infrastructure outside a six-week expedition season, a mandatory border permit, crevasse
   terrain from the first hour on the ice, and a lake that releases tens of millions of cubic
   metres of water without warning. Going in means either a helicopter seat bought through an

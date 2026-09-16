@@ -98,7 +98,7 @@ decision rather than an oversight.
 
 ## Charging in the mountains
 
-This is the part people underestimate.
+Charging in the mountains is the part people underestimate.
 
 - **Yurt camps** typically run one small solar panel supporting a light bulb and, if you are
   lucky, one phone charger, shared between everyone in the camp. Assume you cannot charge a

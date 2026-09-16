@@ -16,7 +16,7 @@ moreQuestions:
   - question: >-
       What is the minimum age?
     answer: >-
-      There is none for the low-altitude trips — we have had four-year-olds on the south
+      We set no minimum age for the low-altitude trips — we have had four-year-olds on the south
       shore. Above 3 000 m we set eight as the floor, and above 3 500 m twelve, because
       children show altitude symptoms in ways that are harder to read and they cannot
       always describe what they feel.
@@ -61,7 +61,7 @@ in a restaurant. The practical constraint is not hospitality, it is **altitude**
 
 ## Altitude limits by age
 
-These are our limits and they are firmer than most of what we do.
+The altitude limits below are ours, and they are firmer than most of what we do.
 
 - **Under 5**: stay below about 2 500 m. That still leaves the whole Issyk-Kul shore, Chon-
   Kemin, Arslanbob, Osh, Burana, Skazka and day walks in Ala-Archa.

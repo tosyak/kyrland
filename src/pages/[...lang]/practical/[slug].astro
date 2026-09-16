@@ -66,7 +66,12 @@ const faq = [
 ];
 ---
 
-<BaseLayout locale={locale} title={d.seo.title} description={d.seo.description}>
+<BaseLayout
+  locale={locale}
+  title={d.seo.title}
+  description={d.seo.description}
+  dateModified={d.updatedDate ?? d.publishDate}
+>
   <JsonLd
     data={[
       article(entry, { site, url: here, author }),

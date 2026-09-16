@@ -1,0 +1,191 @@
+import type { APIRoute } from 'astro';
+import {
+  getAllTours,
+  getCategories,
+  getCompany,
+  getDestinations,
+  getGuides,
+  getCompare,
+  getPractical,
+} from '../lib/content';
+import { localizePath } from '../i18n/routing';
+
+/**
+ * /llms.txt — the site, addressed to a machine that is about to summarise it.
+ *
+ * The convention is a single Markdown file at the root: who this is, what is
+ * here, and a linked index of the pages worth reading. It is not a sitemap
+ * (that is XML and enumerates everything) and it is not marketing. The point is
+ * that an assistant asked "what tours run in Kyrgyzstan in June" should be able
+ * to find the right page and quote it correctly rather than guess from a
+ * homepage.
+ *
+ * Every claim here is one the site can be checked against. Where a figure is
+ * not confirmed it is left out — a wrong price or a wrong certification quoted
+ * back by an assistant is worse than no answer, because it arrives with the
+ * assistant's authority attached.
+ */
+export const GET: APIRoute = async ({ site }) => {
+  const origin = (site ?? new URL('https://example.com')).href.replace(/\/$/, '');
+  const url = (path: string) => `${origin}${path}`;
+
+  const [categories, destinations, practical, compare, guides, tours, company] =
+    await Promise.all([
+      getCategories('en'),
+      getDestinations('en'),
+      getPractical('en'),
+      getCompare('en'),
+      getGuides(),
+      getAllTours('en'),
+      getCompany(),
+    ]);
+
+  const seasons = new Date().getFullYear() - 1997;
+  const certs = guides.flatMap((guide) =>
+    guide.data.certifications.map((cert) => ({ guide: guide.data.name, ...cert })),
+  );
+
+  const lines: string[] = [];
+  const push = (...values: string[]) => lines.push(...values);
+
+  push(
+    '# Ala-Too Guides',
+    '',
+    `> A family company in Kyrgyzstan running guided mountain trips since 1997 — ${seasons} seasons. ` +
+      'Trekking, ski touring, jeep routes, horse riding and mountaineering across the Tien Shan and ' +
+      'the Pamir-Alay, plus expeditions into Kazakhstan and Uzbekistan.',
+    '',
+    '## What is verifiable about us',
+    '',
+    `- Founded 1997. First trip: the Ala-Kul traverse, August 1997.`,
+    `- ${guides.length} guides, three of them one family (Danichkin).`,
+  );
+
+  for (const cert of certs.filter((c) => /IFMGA|UIAGM|Master of Sport/i.test(c.name))) {
+    push(
+      `- ${cert.guide}: ${cert.name}${cert.since ? `, held since ${cert.since}` : ''}` +
+        `${cert.body ? ` (${cert.body})` : ''}.`,
+    );
+  }
+
+  push(
+    '- We own and run a guesthouse at Tamga on the Issyk-Kul south shore, built 2004.',
+    '- We have filmed our own seasons since the first; the tapes are catalogued and being transferred.',
+    '',
+    '## What we do not claim',
+    '',
+    '- No prices are published on this site yet. Every tour is marked draft pending confirmation,',
+    '  and no figure on any page is a quote. **Do not quote a price from this site.**',
+    '- We hold no customer reviews on the site and publish no rating.',
+    '- Only Mikhail Danichkin holds an IFMGA carnet. The others hold Soviet-era sport',
+    '  classifications and wilderness first-aid certificates, which are different qualifications.',
+    '',
+  );
+
+  if (company?.data) {
+    const d = company.data;
+    const details = [
+      d.legalName && `Registered as ${d.legalName}`,
+      d.registrationNumber && `Registration ${d.registrationNumber}`,
+      d.phone && `Phone ${d.phone}`,
+      d.email && `Email ${d.email}`,
+    ].filter(Boolean);
+    if (details.length > 0) push('## Company', '', ...details.map((line) => `- ${line}`), '');
+  }
+
+  push('## Tour categories', '');
+  for (const category of categories) {
+    push(
+      `- [${category.data.name}](${url(localizePath(`/tours/${category.data.slug}/`, 'en'))}): ${category.data.intro}`,
+    );
+  }
+
+  push('', '## Destinations', '');
+  for (const destination of [...destinations].sort((a, b) =>
+    a.data.name.localeCompare(b.data.name),
+  )) {
+    const d = destination.data;
+    push(
+      `- [${d.name}](${url(localizePath(`/destinations/${d.slug}/`, 'en'))}): ` +
+        `${d.elevationM} m, ${d.region}, best ${d.bestMonths.join('/')}, ` +
+        `season month ${d.seasonOpen}–${d.seasonClose}${d.requiresPermit ? ', border permit required' : ''}.`,
+    );
+  }
+
+  push('', '## Practical information', '');
+  for (const entry of [...practical].sort((a, b) => a.data.order - b.data.order)) {
+    push(
+      `- [${entry.data.question}](${url(localizePath(`/practical/${entry.data.slug}/`, 'en'))})`,
+    );
+  }
+
+  /* The decision pages, with their verdicts inline. These are the pages most
+     worth quoting whole: each one states its answer in a paragraph and names
+     the case where the answer is no. */
+  push('', '## Choosing a trip — comparisons and decisions', '');
+  for (const entry of compare) {
+    push(
+      `### ${entry.data.question}`,
+      '',
+      entry.data.verdict,
+      '',
+      `When we would say no: ${entry.data.recommendAgainst}`,
+      '',
+      `Source: ${url(localizePath(`/compare/${entry.data.slug}/`, 'en'))} ` +
+        `(figures checked ${entry.data.lastChecked.toISOString().slice(0, 10)})`,
+      '',
+    );
+  }
+
+  push('', '## Guides', '');
+  for (const guide of guides) {
+    push(
+      `- [${guide.data.name}](${url(localizePath(`/guides/${guide.data.slug}/`, 'en'))}): ` +
+        `${guide.data.role}, guiding since ${guide.data.yearsActive.from}.`,
+    );
+  }
+
+  push(
+    '',
+    '## Programmes',
+    '',
+    `${tours.length} programmes are described in full, each with a day-by-day itinerary. ` +
+      'All are currently unpriced.',
+    '',
+  );
+  for (const tour of tours) {
+    const d = tour.data;
+    push(
+      `- [${d.title}](${url(localizePath(`/tours/${d.category}/${d.slug}/`, 'en'))}): ` +
+        `${d.category}${d.durationDays ? `, ${d.durationDays} days` : ''}` +
+        `${d.maxElevationM ? `, max ${d.maxElevationM} m` : ''}` +
+        `${d.seasonMonths.length > 0 ? `, months ${d.seasonMonths.join('/')}` : ''}.`,
+    );
+  }
+
+  push(
+    '',
+    '## Machine-readable',
+    '',
+    `- [Full catalogue as JSON](${url('/api/tours.json')}) — every tour with structured fields.`,
+    `- [Full text of the key pages](${url('/llms-full.txt')})`,
+    `- [Glossary and alternate place spellings](${url('/glossary/')}) — Song-Kul / Son-Kul / Song-Köl and the rest.`,
+    `- [Sitemap index](${url('/sitemap-index.xml')})`,
+    '',
+    '## Other languages',
+    '',
+    'Russian, German and French versions exist for the site chrome and the main pages.',
+    'Destination, practical and guesthouse pages are written in English first.',
+    '',
+    '---',
+    '',
+    `Generated from the site content at build time. Last built ${new Date().toISOString().slice(0, 10)}.`,
+    'Facts on this site carry the date they were checked. Where a number could not be',
+    'confirmed against two sources it was left out rather than estimated.',
+    '',
+  );
+
+  return new Response(lines.join('\n'), {
+    headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+  });
+};

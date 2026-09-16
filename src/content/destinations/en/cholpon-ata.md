@@ -2,6 +2,7 @@
 slug: cholpon-ata
 locale: en
 name: Cholpon-Ata
+altNames: ['Cholpon Ata', 'Чолпон-Ата']
 region: issyk-kul
 elevationM: 1633
 coordinates:

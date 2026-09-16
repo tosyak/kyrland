@@ -1,0 +1,210 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import ShyrdakRule from '../../components/ShyrdakRule.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import Icon from '../../components/Icon.astro';
+import { t } from '../../i18n';
+import { localePaths, localizePath } from '../../i18n/routing';
+import { contentHref, getDestinations } from '../../lib/content';
+import { GLOSSARY_GROUPS, TERMS } from '../../data/glossary';
+import { breadcrumbList } from '../../lib/schema-org';
+
+/**
+ * The glossary.
+ *
+ * Two lists with one purpose: fix one spelling per thing, and say out loud what
+ * the alternatives are. A reader arriving from a guidebook that writes Son-Kul
+ * needs to land on the page that writes Song-Kul, and a machine reading this
+ * site needs to know those are one lake and not two.
+ *
+ * Definitions are written to be extractable — each one answers the term
+ * completely in its first sentence and names its own subject rather than
+ * relying on the heading above it.
+ */
+export const getStaticPaths = localePaths;
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale } = Astro.props;
+
+/* Place names live on the destinations, not in a second list that could drift. */
+const destinations = await getDestinations(locale);
+const fallback = destinations.length === 0 ? await getDestinations('en') : [];
+const places = (destinations.length > 0 ? destinations : fallback)
+  .filter((entry) => entry.data.altNames.length > 0)
+  .sort((a, b) => a.data.name.localeCompare(b.data.name, 'en'));
+const isFallback = destinations.length === 0 && fallback.length > 0;
+/* Every outward link is resolved through contentHref: destination and category
+   pages exist only in the locales that have the content, and a glossary that
+   links to four 404s in German is worse than no glossary. */
+const placeHrefs = await Promise.all(
+  places.map((entry) => contentHref(`/destinations/${entry.data.slug}/`, locale)),
+);
+const termHrefs = await Promise.all(
+  TERMS.map((term) =>
+    Promise.all((term.seeAlso ?? []).map((link) => contentHref(link.href, locale))),
+  ),
+);
+
+const grouped = GLOSSARY_GROUPS.map((group) => ({
+  ...group,
+  terms: TERMS.filter((term) => term.group === group.id),
+})).filter((group) => group.terms.length > 0);
+
+const anchor = (term: string) => term.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+
+/* DefinedTermSet is the honest type for this: a glossary of terms, each with
+   the alternate spellings that resolve to it. */
+const jsonLd = [
+  breadcrumbList(
+    [
+      { name: t(locale, 'nav.home'), url: localizePath('/', locale) },
+      { name: t(locale, 'glossary.heading'), url: localizePath('/glossary/', locale) },
+    ],
+    Astro.site!,
+  ),
+  {
+    '@type': 'DefinedTermSet',
+    '@id': new URL(localizePath('/glossary/', locale), Astro.site!).href + '#glossary',
+    name: t(locale, 'glossary.title'),
+    hasDefinedTerm: [
+      ...TERMS.map((term) => ({
+        '@type': 'DefinedTerm',
+        name: term.term,
+        ...(term.altNames ? { alternateName: term.altNames } : {}),
+        description: term.definition,
+      })),
+      ...places.map((entry, index) => ({
+        '@type': 'DefinedTerm',
+        name: entry.data.name,
+        alternateName: entry.data.altNames,
+        description: entry.data.intro,
+        url: new URL(placeHrefs[index]!, Astro.site!).href,
+      })),
+    ],
+  },
+];
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'glossary.title')}
+  description={t(locale, 'glossary.description')}
+>
+  <JsonLd data={jsonLd} />
+
+  <PageHeader
+    locale={locale}
+    heading={t(locale, 'glossary.heading')}
+    lead={t(locale, 'glossary.lead')}
+    breadcrumb={[
+      { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
+      { label: t(locale, 'glossary.heading') },
+    ]}
+  />
+
+  {isFallback && (
+    <p class="border-rule bg-sunk text-ink-muted measure mb-8 border p-4 text-sm">
+      {t(locale, 'glossary.englishOnly')}
+    </p>
+  )}
+
+  {/* Place names first: it is the list people arrive looking for. */}
+  <section aria-labelledby="places">
+    <h2 id="places" class="caps text-accent-text border-rule border-b pb-2">
+      {t(locale, 'glossary.placesHeading')}
+    </h2>
+    <p class="text-ink-muted measure mt-4 leading-relaxed">
+      {t(locale, 'glossary.placesBlurb')}
+    </p>
+
+    <div class="mt-6 overflow-x-auto">
+      <table class="w-full border-collapse text-left text-sm">
+        <thead>
+          <tr class="border-rule border-b">
+            <th scope="col" class="caps text-ink-muted py-2 pr-4 font-normal">
+              {t(locale, 'glossary.weUse')}
+            </th>
+            <th scope="col" class="caps text-ink-muted py-2 font-normal">
+              {t(locale, 'glossary.alsoWritten')}
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {places.map((entry, placeIndex) => (
+            <tr class="border-rule/50 border-b align-baseline">
+              <th scope="row" class="py-3 pr-4 text-left font-normal whitespace-nowrap">
+                <a href={placeHrefs[placeIndex]!} class="hover:text-accent-text">
+                  {entry.data.name}
+                </a>
+                {entry.data.elevationM && (
+                  <span class="text-ink-faint ml-2 font-mono text-xs">
+                    {entry.data.elevationM.toLocaleString('en-GB')} m
+                  </span>
+                )}
+              </th>
+              <td class="text-ink-muted py-3">{entry.data.altNames.join(' · ')}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <ShyrdakRule />
+
+  {grouped.map((group) => (
+    <section aria-labelledby={`g-${group.id}`} class="mt-12">
+      <h2 id={`g-${group.id}`} class="caps text-accent-text border-rule border-b pb-2">
+        {group.title}
+      </h2>
+      <p class="text-ink-muted measure mt-4 text-sm leading-relaxed">{group.blurb}</p>
+
+      <dl class="mt-6 space-y-8">
+        {group.terms.map((term) => (
+          <div id={anchor(term.term)}>
+            <dt class="text-lg">
+              <strong>{term.term}</strong>
+              {term.altNames && (
+                <span class="text-ink-faint ml-3 text-sm font-normal">
+                  {t(locale, 'glossary.alsoWritten')}: {term.altNames.join(' · ')}
+                </span>
+              )}
+            </dt>
+            <dd class="text-ink-muted measure mt-2 leading-relaxed">
+              {term.definition}
+              {term.seeAlso && (
+                <span class="mt-2 flex flex-wrap items-baseline gap-x-4 text-sm">
+                  <span class="text-ink-faint">{t(locale, 'glossary.seeAlso')}</span>
+                  {term.seeAlso.map((link, linkIndex) => (
+                    <a
+                      href={termHrefs[TERMS.indexOf(term)]![linkIndex]!}
+                      class="text-ink hover:text-accent-text inline-flex items-center gap-1"
+                    >
+                      {link.label}
+                      <Icon name="arrow-right" size={12} />
+                    </a>
+                  ))}
+                </span>
+              )}
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  ))}
+
+  <section aria-labelledby="why" class="border-rule bg-sunk mt-16 border p-6">
+    <h2 id="why" class="caps text-accent-text">
+      {t(locale, 'glossary.consistency')}
+    </h2>
+    <p class="text-ink-muted measure mt-3 leading-relaxed">
+      A place spelled three ways is three places to a search engine and to anything reading this
+      site automatically. We picked one spelling for each and wrote the alternatives down here,
+      and the build fails if a variant reaches a page. The choice is not a claim that the others
+      are wrong — Song-Köl is the better Kyrgyz transliteration than the Song-Kul we use. It is
+      only a claim that we use one.
+    </p>
+  </section>
+</BaseLayout>

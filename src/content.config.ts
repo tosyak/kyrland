@@ -330,6 +330,24 @@ const destinations = defineCollection({
         slug: slugSchema,
         locale: localeSchema,
         name: z.string().min(1).max(60),
+
+        /**
+         * Every other spelling of this place a reader might arrive with.
+         *
+         * Kyrgyz place names reach English through Russian, through the Kyrgyz
+         * Latin conventions and through the Cyrillic directly, so one lake has
+         * four plausible spellings and nobody agrees which is right. We pick one,
+         * use it everywhere, and list the rest here — which does three jobs:
+         * it feeds `alternateName` in the Place JSON-LD so the entity resolves
+         * whichever spelling a search or an assistant holds, it builds the
+         * glossary, and it gives the build audit the list of variants that must
+         * NOT appear in prose. Consistency is only enforceable once the
+         * alternatives are written down.
+         *
+         * Include the Cyrillic and Kyrgyz forms — they are how the name is
+         * written on the road signs.
+         */
+        altNames: z.array(z.string().min(1).max(60)).default([]),
         region: z.enum(REGIONS),
         elevationM: z.number().int().min(0).max(9000),
         coordinates: coordinatesSchema,
@@ -961,6 +979,109 @@ const reviews = defineCollection({
     }),
 });
 
+/* --------------------------------------------------------------- compare */
+
+/**
+ * Decision pages: "X or Y", "is Kyrgyzstan right for this", "when to go".
+ *
+ * These exist because a visitor deciding between two things is further from
+ * booking than one reading a tour page, and because an answer engine looking
+ * for a comparison will not quote a brochure. The schema enforces the part
+ * that makes them worth reading:
+ *
+ * - `verdict` is a standalone answer. It must resolve the question, not
+ *   restate it, and it must survive being lifted out of the page.
+ * - `options` must contain at least two, and each must carry `notFor` — who
+ *   should choose the other thing. A comparison with no downside on either
+ *   side is an advertisement.
+ * - `recommendAgainst` is required and must be non-trivial. It is where the
+ *   page says plainly when the answer is "not us" or "not this". Nothing
+ *   enforces that it is honest; making it required at least makes skipping it
+ *   impossible.
+ * - `lastChecked` dates the facts, because seasons and prices move.
+ */
+const compare = defineCollection({
+  loader: glob({
+    pattern: '**/*.md',
+    base: './src/content/compare',
+    generateId: localizedId,
+  }),
+  schema: () =>
+    z.object({
+      slug: slugSchema,
+      locale: localeSchema,
+      title: z.string().min(1).max(90),
+
+      /** The question as somebody would type it into a search box. */
+      question: z.string().min(1).max(200),
+
+      /** The answer, complete, extractable, and first on the page. */
+      verdict: z
+        .string()
+        .min(120, 'too short to settle anything')
+        .max(700, 'too long to be quoted as one answer — move the detail into the body'),
+
+      /** The things being compared. At least two, or it is not a comparison. */
+      options: z
+        .array(
+          z.object({
+            name: z.string().min(1).max(80),
+            /** One line: what this option actually is. */
+            summary: z.string().min(20).max(300),
+            bestFor: z.array(z.string().min(3).max(160)).min(1),
+            /** Required. Who should not choose this. */
+            notFor: z.array(z.string().min(3).max(160)).min(1),
+            /** Checkable figures: months, altitude, hours, cost band. */
+            facts: z
+              .array(
+                z.object({
+                  label: z.string().min(1).max(40),
+                  value: z.string().min(1).max(120),
+                }),
+              )
+              .default([]),
+            /** Where to read more, if we have a page for it. */
+            href: z.string().startsWith('/').optional(),
+          }),
+        )
+        .min(2, 'a comparison needs at least two options'),
+
+      /**
+       * When the honest answer is "not this" or "not us". Required.
+       */
+      recommendAgainst: z
+        .string()
+        .min(80, 'name a real case where the answer is no — one clause is not an answer')
+        /* Generous, deliberately. This is the field the page exists for, and a
+           cap tight enough to force a summary would produce the hedged
+           one-liner it is here to prevent. */
+        .max(900),
+
+      /** Short related questions, rendered as an FAQ block and as FAQPage. */
+      moreQuestions: z
+        .array(
+          z.object({
+            question: z.string().min(1).max(200),
+            answer: z.string().min(60).max(600),
+          }),
+        )
+        .default([]),
+
+      author: slugSchema,
+      publishDate: z.coerce.date(),
+      updatedDate: z.coerce.date().optional(),
+      /** When the figures on this page were last verified against a source. */
+      lastChecked: z.coerce.date(),
+
+      relatedDestinations: z.array(slugSchema).default([]),
+      relatedCategories: z.array(z.enum(CATEGORIES)).default([]),
+      relatedPractical: z.array(slugSchema).default([]),
+
+      order: z.number().int().default(0),
+      seo: seoSchema,
+    }),
+});
+
 export const collections = {
   tours,
   categories,
@@ -971,5 +1092,6 @@ export const collections = {
   guides,
   articles,
   practical,
+  compare,
   reviews,
 };

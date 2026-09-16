@@ -2,6 +2,7 @@
 slug: kol-ukok
 locale: en
 name: Kol-Ukok
+altNames: ['Köl-Ükök', 'Kol Ukok', 'Kol-Ukok lake', 'Көл-Үкөк', 'Коль-Укок']
 region: naryn
 elevationM: 2970
 coordinates:
@@ -38,7 +39,7 @@ sleepingNote: >-
   Three small yurt camps clustered at the lake, three to five yurts each, July and August only.
   Camping anywhere around the shore.
 caveat: >-
-  It is one long uphill. Roughly 16 km and 1 200 m of ascent from the trailhead, most of it on a
+  Kol-Ukok is one long uphill. Roughly 16 km and 1 200 m of ascent from the trailhead, most of it on a
   herders' track with no shade and no water source in the middle third, and there is nothing at
   the top but the lake and three yurts. People who treat it as a day hike arrive at the lake with
   no time to do anything except turn round and walk back down in the dark.

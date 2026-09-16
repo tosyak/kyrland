@@ -2,6 +2,7 @@
 slug: alay-valley
 locale: en
 name: Alay valley
+altNames: ['Alai valley', 'Alay Valley', 'Алай өрөөнү', 'Алайская долина']
 region: osh
 elevationM: 3000
 coordinates:

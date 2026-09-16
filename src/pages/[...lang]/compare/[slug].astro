@@ -1,0 +1,311 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import { render } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../../components/Breadcrumb.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import Icon from '../../../components/Icon.astro';
+import Accordion from '../../../components/Accordion.astro';
+import AccordionItem from '../../../components/AccordionItem.astro';
+import GuideBadge from '../../../components/GuideBadge.astro';
+import ShyrdakRule from '../../../components/ShyrdakRule.astro';
+import DestinationCard from '../../../components/DestinationCard.astro';
+import { t, localeTags, locales, type UIKey } from '../../../i18n';
+import { langParam, localizePath } from '../../../i18n/routing';
+import {
+  contentHref,
+  getCompare,
+  getDestinations,
+  getPractical,
+  getGuide,
+  getToursByDestination,
+} from '../../../lib/content';
+import { article, breadcrumbList, faqPage } from '../../../lib/schema-org';
+import { guidePortraits } from '../../../data/images';
+
+/**
+ * One decision page.
+ *
+ * Shape, top to bottom: the question as the h1, the verdict in full directly
+ * under it, then the options side by side with what each is *not* for, then the
+ * section where we say when the answer is no, then the body.
+ *
+ * The "when not to" section is above the prose on purpose. It is the part a
+ * reader is least likely to find and most likely to need, and putting it below
+ * a thousand words of explanation would be a way of publishing it without
+ * anyone reading it.
+ */
+export async function getStaticPaths() {
+  const entries = await getCompare('en');
+  return locales.flatMap((locale) =>
+    entries.map((entry) => ({
+      params: { lang: langParam(locale), slug: entry.data.slug },
+      props: { locale, entry },
+    })),
+  );
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale, entry } = Astro.props as Props;
+const d = entry.data;
+const tag = localeTags[locale];
+const dateFormat = new Intl.DateTimeFormat(tag, { dateStyle: 'long' });
+const monthFormat = new Intl.DateTimeFormat(tag, { month: 'short' });
+const monthName = (m: number) => monthFormat.format(new Date(Date.UTC(2024, m - 1, 1)));
+const bestTime = (months: number[]) =>
+  months.length === 0
+    ? '—'
+    : `${monthName(months[0]!)} – ${monthName(months[months.length - 1]!)}`;
+const { Content } = await render(entry);
+
+const author = await getGuide(d.author);
+
+/* Related reading, resolved rather than hand-linked, so a renamed page cannot
+   leave a dead cross-link behind. */
+const allDestinations = await getDestinations(locale);
+const destinationPool =
+  allDestinations.length > 0 ? allDestinations : await getDestinations('en');
+const destinations = d.relatedDestinations
+  .map((slug) => destinationPool.find((place) => place.data.slug === slug))
+  .filter((place): place is NonNullable<typeof place> => place !== undefined);
+const destinationHrefs = await Promise.all(
+  destinations.map((place) => contentHref(`/destinations/${place.data.slug}/`, locale)),
+);
+const tourCounts = await Promise.all(
+  destinations.map(
+    async (place) => (await getToursByDestination(place.data.slug, locale)).length,
+  ),
+);
+
+const allPractical = await getPractical(locale);
+const practicalPool = allPractical.length > 0 ? allPractical : await getPractical('en');
+const practical = d.relatedPractical
+  .map((slug) => practicalPool.find((item) => item.data.slug === slug))
+  .filter((item): item is NonNullable<typeof item> => item !== undefined);
+
+/* Option links point wherever the editor pointed them — a category page, a
+   destination, a hub — so they are resolved through contentHref rather than
+   assumed to exist in this locale. */
+const optionHrefs = await Promise.all(
+  d.options.map(async (option) =>
+    option.href ? await contentHref(option.href, locale) : undefined,
+  ),
+);
+
+const site = Astro.site ?? new URL(Astro.url.origin);
+const here = localizePath(`/compare/${d.slug}/`, locale);
+const crumbs = [
+  { name: t(locale, 'nav.home'), url: localizePath('/', locale) },
+  { name: t(locale, 'compare.heading'), url: localizePath('/compare/', locale) },
+  { name: d.title, url: here },
+];
+
+const faq = [
+  { question: d.question, answer: d.verdict },
+  ...d.moreQuestions.map((q) => ({ question: q.question, answer: q.answer })),
+];
+---
+
+<BaseLayout
+  locale={locale}
+  title={d.seo.title}
+  description={d.seo.description}
+  dateModified={d.lastChecked}
+>
+  <JsonLd
+    data={[
+      article(entry, { site, url: here, author }),
+      faqPage(faq),
+      breadcrumbList(crumbs, site),
+    ]}
+  />
+
+  <Breadcrumb
+    locale={locale}
+    jsonLd={false}
+    items={crumbs.map((crumb, index) => ({
+      label: crumb.name,
+      href: index < crumbs.length - 1 ? crumb.url : undefined,
+    }))}
+    class="mb-4"
+  />
+
+  <article>
+    <h1 class="text-4xl text-balance">{d.question}</h1>
+
+    {/* The verdict, complete, before anything else on the page. */}
+    <p class="text-ink measure mt-5 text-lg leading-relaxed">{d.verdict}</p>
+
+    <p class="text-ink-faint border-rule mt-6 flex flex-wrap items-baseline gap-x-5 gap-y-1 border-y py-3 font-mono text-xs">
+      {author && (
+        <span>
+          {t(locale, 'practical.writtenBy')}{' '}
+          <a
+            href={localizePath(`/guides/${author.data.slug}/`, locale)}
+            class="text-ink font-semibold"
+          >
+            {author.data.name}
+          </a>
+        </span>
+      )}
+      <span>
+        {t(locale, 'compare.checked')}{' '}
+        <time datetime={d.lastChecked.toISOString().slice(0, 10)} class="text-ink">
+          {dateFormat.format(d.lastChecked)}
+        </time>
+      </span>
+    </p>
+
+    {/* The options, each with the case against it. */}
+    <div
+      class="mt-10 grid gap-6"
+      style={`grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));`}
+    >
+      {d.options.map((option, optionIndex) => (
+        <section class="border-rule horn flex flex-col border p-5" aria-label={option.name}>
+          <h2 class="font-display text-xl">
+            {optionHrefs[optionIndex] ? (
+              <a href={optionHrefs[optionIndex]} class="hover:text-accent-text">
+                {option.name}
+              </a>
+            ) : (
+              option.name
+            )}
+          </h2>
+          <p class="text-ink-muted mt-2 text-sm leading-relaxed">{option.summary}</p>
+
+          {option.facts.length > 0 && (
+            <dl class="border-rule/60 mt-4 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 border-t pt-3 text-sm">
+              {option.facts.map((fact) => (
+                <>
+                  <dt class="text-ink-faint">{fact.label}</dt>
+                  <dd class="text-ink font-mono text-xs">{fact.value}</dd>
+                </>
+              ))}
+            </dl>
+          )}
+
+          <h3 class="caps text-accent-text mt-5 text-xs">{t(locale, 'compare.bestFor')}</h3>
+          <ul role="list" class="text-ink-muted mt-2 space-y-1 text-sm">
+            {option.bestFor.map((line) => (
+              <li class="flex gap-2">
+                <Icon name="check" size={14} class="text-accent-text mt-1 shrink-0" />
+                <span>{line}</span>
+              </li>
+            ))}
+          </ul>
+
+          <h3 class="caps text-ink-muted mt-5 text-xs">{t(locale, 'compare.notFor')}</h3>
+          <ul role="list" class="text-ink-muted mt-2 space-y-1 text-sm">
+            {option.notFor.map((line) => (
+              <li class="flex gap-2">
+                <Icon name="close" size={14} class="text-ink-faint mt-1 shrink-0" />
+                <span>{line}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+
+    {/* Above the prose deliberately — see the note at the top of this file. */}
+    <section aria-labelledby="against" class="border-rule bg-sunk mt-10 border p-6">
+      <h2 id="against" class="caps text-accent-text">
+        {t(locale, 'compare.against')}
+      </h2>
+      <p class="text-ink measure mt-3 leading-relaxed">{d.recommendAgainst}</p>
+    </section>
+
+    <div class="text-ink-muted measure mt-10 space-y-4 leading-relaxed [&>h2]:text-ink [&>h2]:mt-10 [&>h2]:text-xl [&>h3]:text-ink [&>h3]:mt-6 [&>h3]:text-lg [&>ul]:list-disc [&>ul]:space-y-1 [&>ul]:pl-5">
+      <Content />
+    </div>
+  </article>
+
+  {d.moreQuestions.length > 0 && (
+    <section aria-labelledby="also-asked" class="mt-12">
+      <h2 id="also-asked" class="mb-4 text-2xl">
+        {t(locale, 'practical.alsoAsked')}
+      </h2>
+      <Accordion>
+        {d.moreQuestions.map((q) => (
+          <AccordionItem summary={q.question}>
+            <p class="text-ink-muted measure leading-relaxed">{q.answer}</p>
+          </AccordionItem>
+        ))}
+      </Accordion>
+    </section>
+  )}
+
+  {author && (
+    <section class="border-rule mt-12 border-t pt-6">
+      <GuideBadge
+        locale={locale}
+        name={author.data.name}
+        role={author.data.role}
+        since={author.data.yearsActive.from}
+        certifications={author.data.certifications}
+        portrait={guidePortraits[author.data.slug] ?? author.data.photo}
+      />
+    </section>
+  )}
+
+  {destinations.length > 0 && (
+    <>
+      <ShyrdakRule variant="contour" class="my-12" />
+      <section aria-labelledby="places">
+        <h2 id="places" class="mb-6 text-2xl">
+          {t(locale, 'compare.places')}
+        </h2>
+        <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {destinations.map((place, index) => (
+            <li class="contents">
+              <DestinationCard
+                locale={locale}
+                href={destinationHrefs[index]!}
+                name={place.data.name}
+                summary={place.data.intro}
+                tourCount={tourCounts[index] ?? 0}
+                bestTime={bestTime(place.data.bestMonths)}
+                elevationM={place.data.elevationM}
+                region={t(locale, `region.${place.data.region}` as UIKey)}
+                image={place.data.heroImage}
+              />
+            </li>
+          ))}
+        </ul>
+      </section>
+    </>
+  )}
+
+  {practical.length > 0 && (
+    <section aria-labelledby="reading" class="border-rule mt-12 border-t pt-6">
+      <h2 id="reading" class="caps text-ink-muted">
+        {t(locale, 'compare.reading')}
+      </h2>
+      <ul role="list" class="mt-4 space-y-2">
+        {practical.map((item) => (
+          <li>
+            <a
+              href={localizePath(`/practical/${item.data.slug}/`, locale)}
+              class="text-ink hover:text-accent-text inline-flex items-center gap-1"
+            >
+              {item.data.question}
+              <Icon name="arrow-right" size={13} />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <p class="border-rule mt-12 border-t pt-6">
+    <a
+      href={localizePath('/compare/', locale)}
+      class="text-ink hover:text-accent-text inline-flex items-center gap-1"
+    >
+      <Icon name="arrow-left" size={14} />
+      {t(locale, 'compare.heading')}
+    </a>
+  </p>
+</BaseLayout>

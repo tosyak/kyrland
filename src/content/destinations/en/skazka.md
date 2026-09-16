@@ -2,6 +2,7 @@
 slug: skazka
 locale: en
 name: Skazka canyon
+altNames: ['Skazka Canyon', 'Fairytale Canyon', 'Fairy Tale Canyon', 'Сказка']
 region: issyk-kul
 elevationM: 1700
 coordinates:
@@ -101,7 +102,7 @@ on the lake.
 
 ## Getting there
 
-It is directly off the A363 south-shore road, roughly 7 km from Tosor and about 30 km from
+Skazka canyon is directly off the A363 south-shore road, roughly 7 km from Tosor and about 30 km from
 Bokonbayevo, and two and a half hours from Karakol. A small sign marks a track heading south to
 a car park; the track is a few hundred metres of packed earth, fine for any car in dry weather
 and genuinely sticky after rain. Marshrutkas along the south shore will drop you at the turning

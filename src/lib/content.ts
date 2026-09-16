@@ -2,6 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { locales as uiLocales, type Locale } from '../i18n';
+import { localizePath } from '../i18n/routing';
 import {
   CONTENT_LOCALES,
   type Category,
@@ -26,6 +27,7 @@ export type FilmEntry = CollectionEntry<'films'>;
 export type GuideEntry = CollectionEntry<'guides'>;
 export type ArticleEntry = CollectionEntry<'articles'>;
 export type PracticalEntry = CollectionEntry<'practical'>;
+export type CompareEntry = CollectionEntry<'compare'>;
 export type ReviewEntry = CollectionEntry<'reviews'>;
 export type GuesthouseEntry = CollectionEntry<'guesthouse'>;
 export type CompanyEntry = CollectionEntry<'company'>;
@@ -53,6 +55,7 @@ interface ContentStore {
   guides: GuideEntry[];
   articles: ArticleEntry[];
   practical: PracticalEntry[];
+  compare: CompareEntry[];
   reviews: ReviewEntry[];
   guesthouse: GuesthouseEntry[];
   company: CompanyEntry[];
@@ -134,6 +137,31 @@ function assertReferentialIntegrity(store: ContentStore): void {
       problems.push(
         `articles/${article.data.locale}/${article.data.slug}: author "${article.data.author}" is not a guide`,
       );
+    }
+  }
+
+  /* A decision page links outward more than any other kind, and a comparison
+     that points at a destination we do not have a page for is worse than one
+     that points nowhere. */
+  for (const entry of store.compare) {
+    const where = `compare/${entry.data.locale}/${entry.data.slug}`;
+    if (!guideSlugs.has(entry.data.author)) {
+      problems.push(`${where}: author "${entry.data.author}" is not a guide`);
+    }
+    for (const slug of entry.data.relatedDestinations) {
+      if (!destinationSlugs.has(slug)) {
+        problems.push(`${where}: relatedDestination "${slug}" does not exist`);
+      }
+    }
+    const practicalSlugs = new Set(
+      store.practical
+        .filter((item) => item.data.locale === entry.data.locale)
+        .map((item) => item.data.slug),
+    );
+    for (const slug of entry.data.relatedPractical) {
+      if (!practicalSlugs.has(slug)) {
+        problems.push(`${where}: relatedPractical "${slug}" has no entry in this locale`);
+      }
     }
   }
 
@@ -267,6 +295,7 @@ export function load(): Promise<ContentStore> {
       guides,
       articles,
       practical,
+      compare,
       reviews,
       guesthouse,
       company,
@@ -278,6 +307,7 @@ export function load(): Promise<ContentStore> {
       getCollection('guides'),
       getCollection('articles'),
       getCollection('practical'),
+      getCollection('compare'),
       getCollection('reviews'),
       getCollection('guesthouse'),
       getCollection('company'),
@@ -291,6 +321,7 @@ export function load(): Promise<ContentStore> {
       guides,
       articles,
       practical,
+      compare,
       reviews,
       guesthouse,
       company,
@@ -443,6 +474,68 @@ export async function getArticles(locale: Locale): Promise<ArticleEntry[]> {
 export async function getPractical(locale: Locale): Promise<PracticalEntry[]> {
   const { practical } = await load();
   return practical.filter((entry) => entry.data.locale === locale).sort(byOrderThenTitle);
+}
+
+/**
+ * Decision pages, in editorial order.
+ *
+ * English-first like `practical` and `destinations`: a comparison that has to
+ * say honestly when the answer is "not us" is worth translating properly or
+ * not at all, so the pages fall back to English rather than shipping machine
+ * prose in the other three.
+ */
+export async function getCompare(locale: Locale): Promise<CompareEntry[]> {
+  const { compare } = await load();
+  return compare.filter((entry) => entry.data.locale === locale).sort(byOrderThenTitle);
+}
+
+export async function getCompareEntry(
+  slug: string,
+  locale: Locale,
+): Promise<CompareEntry | undefined> {
+  const entries = await getCompare(locale);
+  return entries.find((entry) => entry.data.slug === slug);
+}
+
+/**
+ * A link to a content page, in the best locale that actually exists.
+ *
+ * Not every collection is translated, and the routes reflect that. Destination
+ * and tour-category detail pages are generated only for the locales that have
+ * the content — English for destinations, English and Russian for categories —
+ * while practical pages, guides, tours and every hand-written page exist in all
+ * four. `localizePath()` cannot know the difference: it happily produces
+ * `/de/destinations/song-kul/`, which has never been built.
+ *
+ * That has broken the site four separate times, each caught by the link crawler
+ * rather than by a type, so it is now one function. Anything building an href
+ * from a content slug goes through here; anything building an href to a fixed
+ * page can keep using `localizePath` directly.
+ *
+ * Falls back to English rather than to the section hub, because a reader
+ * following a link to Song-Kul wants Song-Kul, and on these pages they are
+ * already reading English prose.
+ */
+export async function contentHref(path: string, locale: Locale): Promise<string> {
+  const store = await load();
+
+  const has = (entries: { data: { slug: string; locale: string } }[], slug: string) =>
+    entries.some((entry) => entry.data.locale === locale && entry.data.slug === slug);
+
+  const destination = /^\/destinations\/([^/]+)\/$/.exec(path);
+  if (destination) {
+    return localizePath(path, has(store.destinations, destination[1]!) ? locale : 'en');
+  }
+
+  /* /tours/<category>/ is a category page; /tours/<category>/<slug>/ is a tour,
+     and tours are translated everywhere the category is, so both cases are
+     answered by the category. */
+  const category = /^\/tours\/([^/]+)\//.exec(path);
+  if (category) {
+    return localizePath(path, has(store.categories, category[1]!) ? locale : 'en');
+  }
+
+  return localizePath(path, locale);
 }
 
 export async function getReviews(tourSlug?: string): Promise<ReviewEntry[]> {

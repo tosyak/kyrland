@@ -133,6 +133,14 @@ const crumbs = [
   { name: d.name, url: here },
 ];
 const dateFormat = new Intl.DateTimeFormat(tag, { dateStyle: 'medium' });
+/* The freshest date we can honestly claim for this page: the most recent time
+   one of its sources was actually retrieved. Undefined if none of them records
+   a date, in which case the page claims no modification date at all rather than
+   claiming the build date. */
+const factsChecked = d.sources
+  .map((source) => source.retrieved)
+  .filter((date): date is Date => date !== undefined)
+  .sort((a, b) => b.getTime() - a.getTime())[0];
 ---
 
 <BaseLayout
@@ -141,6 +149,7 @@ const dateFormat = new Intl.DateTimeFormat(tag, { dateStyle: 'medium' });
   title={d.seo.title}
   description={d.seo.description}
   ogImage={`/og/${locale}/destinations/${d.slug}.png`}
+  dateModified={factsChecked}
 >
   <JsonLd
     data={[

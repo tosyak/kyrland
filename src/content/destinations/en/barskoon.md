@@ -2,6 +2,7 @@
 slug: barskoon
 locale: en
 name: Barskoon
+altNames: ['Barskaun', 'Barskoon gorge', 'Барскоон', 'Барскаун']
 region: issyk-kul
 elevationM: 2500
 coordinates:
@@ -39,7 +40,7 @@ sleepingNote: >-
   Yurt camps in the gorge in summer and guesthouses down in Barskoon and Tamga villages. Camping
   in the upper gorge is unrestricted.
 caveat: >-
-  This is an industrial road. The Kumtor gold mine sits at the top of it and heavy trucks use the
+  The Barskoon gorge road is an industrial road. The Kumtor gold mine sits at the top of it and heavy trucks use the
   gorge all day, every day, all year. They are driven by people who know the road and they are not
   a danger if you expect them, but a photograph of the waterfall with a forty-tonne haul truck
   behind it is a fair description of the place.

@@ -14,6 +14,11 @@
 import { readdirSync, readFileSync, statSync, existsSync } from 'node:fs';
 import { join, relative, posix } from 'node:path';
 
+/* The single source of truth for spelling, read from the same file the pages
+   are built from. Node 24 strips the types, so there is no second copy of this
+   list to drift. */
+const { CANONICAL } = await import('../src/data/glossary.ts');
+
 const DIST = process.argv[2] && !process.argv[2].startsWith('--') ? process.argv[2] : 'dist';
 const asJson = process.argv.includes('--json');
 
@@ -50,6 +55,49 @@ const decode = (value = '') =>
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
     .replace(/&amp;/g, '&');
+
+/** Visible text of <main>, tags removed, entities left alone. */
+function mainText(body) {
+  const main = body.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? '';
+  return main
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&[a-z]+;|&#\d+;/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * Each h2/h3 in <main> paired with the first sentence of the prose that
+ * follows it.
+ *
+ * The rule these feed is the answer-first one: the sentence after a heading
+ * must answer the heading, which means naming its own subject rather than
+ * opening with a pronoun that resolves somewhere further up the page. An
+ * assistant lifting one paragraph gets no "further up the page".
+ */
+function sectionOpenings(body) {
+  const main = (body.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? '')
+    /* An accordion answer carries its own question in the <summary> beside it,
+       so it is never read without its subject. Reading into one makes the first
+       FAQ answer look like the opening of the section above it. */
+    .replace(/<details[\s\S]*?<\/details>/gi, '');
+  const out = [];
+  const pattern = /<h([23])\b[^>]*>([\s\S]*?)<\/h\1>([\s\S]*?)(?=<h[23]\b|<\/main>|$)/gi;
+  for (const match of main.matchAll(pattern)) {
+    const heading = match[2]
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    const first = match[3].match(/<p\b[^>]*>([\s\S]*?)<\/p>/i)?.[1] ?? '';
+    const text = first
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/&[a-z]+;|&#\d+;/gi, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (heading && text) out.push({ heading, text });
+  }
+  return out;
+}
 
 function parse(html, route) {
   const links = [...html.matchAll(/<link\b[^>]*>/gi)].map((m) => m[0]);
@@ -141,6 +189,13 @@ function parse(html, route) {
     anchors,
     jsonLd,
     hasMain: /<main\b/i.test(html),
+    hasForm: /<form\b/i.test(html),
+    /* The readable text of <main>, with every script, style and template
+       removed — i.e. what a crawler that does not run JavaScript sees. */
+    mainText: mainText(body),
+    /* Paragraph openings, paired with the heading they follow. This is what
+       the answer-first check reads. */
+    sections: sectionOpenings(body),
     hasNav: /<nav\b/i.test(html),
     hasFooter: /<footer\b/i.test(html),
   };
@@ -406,7 +461,110 @@ for (const page of pages) {
   if (!page.hasNav) warn(page.route, 'no-nav', 'no <nav> landmark');
 }
 
-/* ------------------------------------------------------- 5. report */
+/* ------------------------------------- 5. answer-engine readiness
+
+   Three rules, all of them about a page surviving being read one paragraph at
+   a time by something that will not scroll up for context.
+
+   These are warnings, not errors, with one exception: entity spelling fails the
+   build. A vague sentence is a quality problem an editor can weigh; a place
+   spelled two ways is a correctness problem with no upside, and the whole
+   purpose of writing the variants down in src/data/glossary.ts was to make it
+   impossible to ship one. */
+
+/** Opening words that answer nothing, and that an extracted paragraph cannot resolve. */
+const THROAT_CLEARING = [
+  /* "There is nothing at Chatyr-Kul" names its subject; "It is cold" does not.
+     Existential `there` is fine, anaphoric pronouns are not. */
+  /^(it|they|this|these|those|that|he|she)\b/i,
+  /^(when it comes to|in this (article|guide|post)|as (we|you) (mentioned|saw)|one of the most)/i,
+  /^(many|most|some) (people|travellers|visitors)\b/i,
+];
+
+/** Words that make a claim without making a checkable one. */
+const VAGUE = [
+  'breathtaking',
+  'stunning',
+  'world-class',
+  'unforgettable',
+  'hidden gem',
+  'pristine',
+  'majestic',
+  'once-in-a-lifetime',
+  'bucket list',
+  'paradise',
+  'must-see',
+  'unparalleled',
+  'unrivalled',
+  'second to none',
+  'jaw-dropping',
+  'awe-inspiring',
+  'nestled in the heart',
+];
+
+/** Below this, a page is not content — it is chrome plus a heading. */
+const MIN_MAIN_WORDS = 120;
+
+const canonicalChecks = CANONICAL.flatMap((rule) =>
+  rule.instead.map((variant) => ({
+    use: rule.use,
+    variant,
+    scope: rule.scope,
+    pattern: new RegExp(
+      `(?<![\\p{L}-])${variant.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}-])`,
+      'iu',
+    ),
+  })),
+);
+
+for (const page of indexable) {
+  /* The glossary is the one page that is allowed to write the variants down,
+     because writing them down is what it is for. */
+  const isGlossary = /\/glossary\/$/.test(page.route);
+
+  /* An English route has no locale segment. `en`-scoped rules only apply
+     there — the other three locales spell several of these differently on
+     purpose. */
+  const isEnglish = !/^\/(ru|de|fr)\//.test(page.route);
+
+  if (!isGlossary) {
+    for (const check of canonicalChecks) {
+      if (check.scope === 'en' && !isEnglish) continue;
+      if (check.pattern.test(page.mainText)) {
+        err(
+          page.route,
+          'entity-spelling',
+          `writes "${check.variant}" — the spelling used everywhere else is "${check.use}"`,
+        );
+      }
+    }
+  }
+
+  /* A page whose substance is a form is not thin because it is short. The rule
+     exists to catch content that never reached the HTML, and a rendered form
+     reached it. */
+  const words = page.mainText ? page.mainText.split(/\s+/).length : 0;
+  if (words < MIN_MAIN_WORDS && !page.hasForm) {
+    warn(page.route, 'thin-content', `${words} words in <main> with scripts stripped`);
+  }
+
+  for (const section of page.sections) {
+    if (THROAT_CLEARING.some((pattern) => pattern.test(section.text))) {
+      warn(
+        page.route,
+        'answer-not-first',
+        `"${section.heading}" is followed by "${section.text.slice(0, 60)}…" — name the subject`,
+      );
+    }
+  }
+
+  const found = VAGUE.filter((word) => page.mainText.toLowerCase().includes(word));
+  if (found.length > 0) {
+    warn(page.route, 'vague-claim', `${found.join(', ')} — replace with a figure`);
+  }
+}
+
+/* ------------------------------------------------------- 6. report */
 
 if (asJson) {
   console.log(JSON.stringify({ pages: pages.length, errors, warnings }, null, 1));

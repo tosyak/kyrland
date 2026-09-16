@@ -2,6 +2,7 @@
 slug: karakol
 locale: en
 name: Karakol
+altNames: ['Przhevalsk', 'Каракол', 'Пржевальск']
 region: issyk-kul
 elevationM: 1770
 coordinates:

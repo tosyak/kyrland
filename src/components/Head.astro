@@ -26,6 +26,19 @@ export interface Props {
    * all four, which is correct because they are generated for every locale.
    */
   availableLocales?: readonly Locale[];
+  /**
+   * When the facts on this page were last verified, as a real date.
+   *
+   * Emitted as `article:modified_time` and as `dateModified` on the page's
+   * WebPage node. Deliberately optional and never defaulted to the build time:
+   * a freshness signal that says "today" on every page of every deploy is not a
+   * freshness signal, it is noise, and a reader or an assistant that trusts it
+   * has been misled. Pages pass the date their content actually carries —
+   * `updatedDate` on an article, `lastChecked` on a comparison, the newest
+   * source retrieval date on a destination — and pages that carry no such date
+   * pass nothing.
+   */
+  dateModified?: Date;
 }
 
 const {
@@ -36,7 +49,11 @@ const {
   noindex = false,
   locale: localeProp,
   availableLocales,
+  dateModified,
 } = Astro.props;
+
+/* ISO date only. A time-of-day on a static page is precision we do not have. */
+const modified = dateModified ? dateModified.toISOString().slice(0, 10) : undefined;
 
 const locale = localeProp ?? toLocale(Astro.currentLocale);
 const site = Astro.site ?? new URL(Astro.url.origin);
@@ -91,6 +108,7 @@ const ogImageUrl = new URL(
 <title>{fullTitle}</title>
 <meta name="description" content={description} />
 <link rel="canonical" href={canonicalUrl.href} />
+{modified && <meta property="article:modified_time" content={modified} />}
 
 {noindex && <meta name="robots" content="noindex, nofollow" />}
 
@@ -125,6 +143,21 @@ const ogImageUrl = new URL(
 
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="sitemap" href="/sitemap-index.xml" />
+
+{/*
+  The catalogue as data, and the site as plain text.
+
+  Advertised in the head so a reader that prefers structured input over prose
+  can find them without guessing a URL — and so that anything about to quote a
+  price has the file that says plainly there are none.
+*/}
+<link rel="alternate" type="application/json" href="/api/tours.json" title="Tour catalogue" />
+<link
+  rel="alternate"
+  type="text/plain"
+  href="/llms.txt"
+  title="Site summary for language models"
+/>
 
 <meta name="theme-color" content="#f2ece0" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#14171f" media="(prefers-color-scheme: dark)" />

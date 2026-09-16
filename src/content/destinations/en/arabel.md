@@ -2,6 +2,7 @@
 slug: arabel
 locale: en
 name: Arabel plateau
+altNames: ['Arabel syrts', 'Arabel Suu', 'Арабель']
 region: issyk-kul
 elevationM: 3800
 coordinates:

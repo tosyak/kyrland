@@ -2,6 +2,17 @@
 slug: chatyr-kul
 locale: en
 name: Chatyr-Kul and Torugart
+altNames:
+  [
+    'Chatyr-Köl',
+    'Chatyrkul',
+    'Chatyr Kul',
+    'Чатыр-Көл',
+    'Чатыр-Куль',
+    'Torugart',
+    'Torugart Pass',
+    'Торугарт',
+  ]
 region: naryn
 elevationM: 3530
 coordinates:
@@ -46,7 +57,7 @@ sleepingNote: >-
   Nothing. No yurt camp, no guesthouse, no building. Camping is possible with the permit and is
   a serious undertaking at 3 530 m. The realistic bases are Tash-Rabat or At-Bashy.
 caveat: >-
-  There is nothing here. No accommodation, no food, no fuel, no signal, no shelter and no reason
+  There is nothing at Chatyr-Kul. No accommodation, no food, no fuel, no signal, no shelter and no reason
   to stop other than the lake and the birds. Most people see Chatyr-Kul through a car window on
   the way to or from the Chinese border, and for most people that is the right amount. It is a
   destination for birdwatchers, for photographers with patience, and for people who are already

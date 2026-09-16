@@ -992,3 +992,57 @@ length. Two things were adjusted to get there and are worth knowing about:
 ## Orphans
 
 None. Every indexable page is linked from at least one other page.
+
+## Answer-engine pass — gaps logged 2026-09-16
+
+### The blog is scaffolding, and is now `noindex`
+
+`/blog/` renders three demo posts from `src/data/catalog.ts` — 47, 51 and 80
+words each — left over from the first scaffold of this site. The real editorial
+collection is `articles` in `src/content`, which currently holds exactly one
+entry (`acclimatising-properly`, in all four locales).
+
+Until the blog is rewired onto that collection and the posts are written, every
+blog page is thin content asking to be indexed, so both templates ship
+`noindex`. Reversing it is one line in each of
+`src/pages/[...lang]/blog/index.astro` and `blog/[slug].astro`.
+
+**To do:** write real posts, point the templates at `getArticles()`, remove the
+two `noindex` flags. The RSS feeds are unaffected either way.
+
+### Locales with no content, now `noindex` rather than empty
+
+| Page           | Locales    | Why                                                   |
+| -------------- | ---------- | ----------------------------------------------------- |
+| `/tours/`      | de, fr     | No tour content in those locales — 0 of 30 translated |
+| `/guesthouse/` | de, fr, ru | The entry is English-only; the page is a signpost     |
+| `/reviews/`    | all four   | No reviews exist, and none invented                   |
+
+Each flips itself back the moment the content lands — the flag is derived from
+whether the collection returns anything, not hand-set.
+
+**To do:** translate the 30 tours into German and French (Russian is done), the
+guesthouse entry into all three, and collect real reviews with permission to
+publish them.
+
+### Contact page is thin without its endpoint
+
+`/de/contact/` and `/ru/contact/` warn at 114 and 109 words on a default build,
+because `PUBLIC_ENQUIRY_ENDPOINT` is unset and the form does not render. Set it
+and the warning clears. Left as a warning on purpose: it is the audit reporting
+a misconfigured deploy, which is worth hearing.
+
+### Destinations with no source retrieval date
+
+`dateModified` on a destination page is the newest `retrieved` date across its
+`sources`. Any destination whose sources record no `retrieved` date emits no
+modification date at all, which is correct but not ideal.
+
+**To do:** add `retrieved` to every source entry as it is next verified.
+
+### Comparison pages need re-checking each spring
+
+All four carry `lastChecked: 2026-02-18`. The pass-opening dates in
+`when-to-visit-kyrgyzstan` describe a normal year and explicitly say so; they
+should be re-read against our own vehicle records each March, and `lastChecked`
+moved only when they actually have been.

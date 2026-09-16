@@ -2,6 +2,7 @@
 slug: jyrgalan
 locale: en
 name: Jyrgalan
+altNames: ['Jergalan', 'Dzhergalan', 'Жыргалан', 'Джергалан']
 region: issyk-kul
 elevationM: 2200
 coordinates:

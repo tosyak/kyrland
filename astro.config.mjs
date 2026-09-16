@@ -4,6 +4,7 @@ import sitemap from './src/integrations/sitemap.mjs';
 import tailwindcss from '@tailwindcss/vite';
 import imageSitemap from './src/integrations/image-sitemap.mjs';
 import audit from './src/integrations/audit.mjs';
+import redirects from './src/integrations/redirects.mjs';
 
 /**
  * Canonical origin. Required by @astrojs/sitemap and by the absolute URLs the
@@ -80,6 +81,10 @@ export default defineConfig({
     sitemap({ locales: ['en', 'ru', 'de', 'fr'], defaultLocale: 'en' }),
     // Must run after sitemap(): it edits the index that integration writes.
     imageSitemap(),
+    // _redirects and _headers, both from docs/redirects.csv and the policy in
+    // the integration. Before audit(), so a broken redirect file fails the
+    // build alongside everything else rather than after it.
+    redirects(),
     // Last, so it sees the finished output including both sitemaps. Fails the
     // build on anything that would silently cost traffic.
     audit(),

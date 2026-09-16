@@ -1,76 +1,247 @@
 old_url,new_url,locale,status,note
-/en/tours/acquaintance-kyrgyz-horse,/tours/horse-riding/acquaintance-kyrgyz-horse/,en,301,slug unchanged
-/en/tours/aksuu-traverse,/tours/trekking/aksuu-traverse/,en,301,slug unchanged
-/en/tours/ala-archa-national-park,/tours/day-trips/ala-archa-national-park/,en,301,slug unchanged
-/en/tours/ala-kul-lake-trekking-and-ascent,/tours/mountaineering/ala-kul-lake-trekking-and-ascent/,en,301,slug unchanged
-/en/tours/altyn-kungey-trail,/tours/trekking/altyn-kungey-trail/,en,301,slug unchanged
-/en/tours/arabel-syrt-valley-ascent-it-tish,/tours/mountaineering/arabel-syrt-valley-ascent-it-tish/,en,301,slug unchanged
-/en/tours/asian-patagonia,/tours/trekking/asian-patagonia/,en,301,slug unchanged
-/en/tours/classic-program,/tours/classic/classic-program/,en,301,slug unchanged
-/en/tours/cycling-tours,/tours/cycling/,en,301,category landing page — VERIFY the old path against the live site
-/en/tours/djany-korgon-trekking-and-ascent,/tours/trekking/djany-korgon-trekking-and-ascent/,en,301,slug unchanged
-/en/tours/eagle-hunting-show,/tours/day-trips/eagle-hunting-show/,en,301,slug unchanged
-/en/tours/excursion-tours,/tours/classic/,en,301,category landing page — VERIFY the old path against the live site
-/en/tours/felt-workshop,/tours/day-trips/felt-workshop/,en,301,slug unchanged
-/en/tours/five-hundred-tien-shan-miles,/tours/cycling/five-hundred-tien-shan-miles/,en,301,slug unchanged
-/en/tours/horse-riding-son-kul-lake,/tours/horse-riding/horse-riding-son-kul-lake/,en,301,slug unchanged
-/en/tours/horse-tours,/tours/horse-riding/,en,301,category landing page — VERIFY the old path against the live site
-/en/tours/issyk-kul-area-ski-tour,/tours/ski-touring/issyk-kul-area-ski-tour/,en,301,slug unchanged
-/en/tours/issyk-kul-area-ski-tour-stay-yurt-camp,/tours/ski-touring/issyk-kul-area-ski-tour-stay-yurt-camp/,en,301,slug unchanged
-/en/tours/kuilu-range-mountaineering,/tours/mountaineering/kuilu-range-mountaineering/,en,301,slug unchanged
-/en/tours/kyrgyzstan-country-tien-shan,/tours/classic/kyrgyzstan-country-tien-shan/,en,301,slug unchanged
-/en/tours/mountaineering,/tours/mountaineering/,en,301,category landing page — VERIFY the old path against the live site
-/en/tours/mountaineering-ala-archa-national-park,/tours/mountaineering/mountaineering-ala-archa-national-park/,en,301,slug unchanged
-/en/tours/one-day-ascent-zelenkovoy-peak,/tours/day-trips/one-day-ascent-zelenkovoy-peak/,en,301,slug unchanged
-/en/tours/oriental-flavor-kyrgyzstan,/tours/classic/oriental-flavor-kyrgyzstan/,en,301,slug unchanged
-/en/tours/rock-climbing-training,/tours/day-trips/rock-climbing-training/,en,301,slug unchanged
-/en/tours/ski-tour-ala-archa-and-arabel,/tours/ski-touring/ski-tour-ala-archa-and-arabel/,en,301,slug unchanged
-/en/tours/ski-tour-suusamyr-and-arslanbob,/tours/ski-touring/ski-tour-suusamyr-and-arslanbob/,en,301,slug unchanged
-/en/tours/ski-tours-and-backcountry,/tours/ski-touring/,en,301,category landing page — VERIFY the old path against the live site
-/en/tours/snowy-mountains-and-golden-sands-issyk-kul-lake,/tours/classic/snowy-mountains-and-golden-sands-issyk-kul-lake/,en,301,slug unchanged
-/en/tours/trek-son-kul-lake,/tours/trekking/trek-son-kul-lake/,en,301,slug unchanged
-/en/tours/trekking,/tours/trekking/,en,301,category landing page — VERIFY the old path against the live site
-/en/tours/weekend-tours,/tours/day-trips/,en,301,category landing page — VERIFY the old path against the live site
-,/tours/jeep-tours/,en,,"new category landing page, no old URL"
-,/tours/jeep-tours/bishkek-to-osh-southern-crossing-4x4/,en,,"new programme, no old URL - nothing to redirect"
-,/tours/jeep-tours/issyk-kul-high-passes-4x4/,en,,"new programme, no old URL - nothing to redirect"
-,/tours/jeep-tours/kel-suu-and-naryn-4x4/,en,,"new programme, no old URL - nothing to redirect"
-,/tours/jeep-tours/winter-4x4-issyk-kul-and-chon-kemin/,en,,"new programme, no old URL - nothing to redirect"
-,/tours/trekking/trek-sary-chelek-lake/,en,,no English page existed on the old site; nothing to redirect
-/ru/tours/altyn-kyungey,/ru/tours/trekking/altyn-kungey-trail/,ru,301,slug changed to the shared English slug
-/ru/tours/aziatskaya-patagoniya,/ru/tours/trekking/asian-patagonia/,ru,301,slug changed to the shared English slug
-/ru/tours/dzhany-korgon-trek-i-voshozhdenie,/ru/tours/trekking/djany-korgon-trekking-and-ascent/,ru,301,slug changed to the shared English slug
-/ru/tours/ekskursionnye-tury,/ru/tours/classic/,ru,301,category landing page — VERIFY the old path against the live site
-/ru/tours/klassicheskiy-tur,/ru/tours/classic/classic-program/,ru,301,slug changed to the shared English slug
-/ru/tours/konnye-tury,/ru/tours/horse-riding/,ru,301,category landing page — VERIFY the old path against the live site
-/ru/tours/konnyy-trek-k-ozeru-son-kul,/ru/tours/horse-riding/horse-riding-son-kul-lake/,ru,301,slug changed to the shared English slug
-/ru/tours/kyrgyzstan-strana-tyan-shanya,/ru/tours/classic/kyrgyzstan-country-tien-shan/,ru,301,slug changed to the shared English slug
-/ru/tours/lyzhnye-tury-i-bekkantri,/ru/tours/ski-touring/,ru,301,category landing page — VERIFY the old path against the live site
-/ru/tours/master-klass-po-valyaniyu,/ru/tours/day-trips/felt-workshop/,ru,301,slug changed to the shared English slug
-/ru/tours/ozero-ala-kul-trek-i-voshozhdenie,/ru/tours/mountaineering/ala-kul-lake-trekking-and-ascent/,ru,301,slug changed to the shared English slug
-/ru/tours/prirodnyy-park-ala-archa,/ru/tours/day-trips/ala-archa-national-park/,ru,301,slug changed to the shared English slug
-/ru/tours/pyat-soten-mil-po-tyan-shanyu,/ru/tours/cycling/five-hundred-tien-shan-miles/,ru,301,slug changed to the shared English slug
-/ru/tours/shou-sokolinoy-ohoty,/ru/tours/day-trips/eagle-hunting-show/,ru,301,slug changed to the shared English slug
-/ru/tours/skalnye-zanyatiya,/ru/tours/day-trips/rock-climbing-training/,ru,301,slug changed to the shared English slug
-/ru/tours/skitur-v-ala-arche-i-doline-arabel,/ru/tours/ski-touring/ski-tour-ala-archa-and-arabel/,ru,301,slug changed to the shared English slug
-/ru/tours/skitur-v-issyk-kulskoy-oblasti,/ru/tours/ski-touring/issyk-kul-area-ski-tour/,ru,301,slug changed to the shared English slug
-/ru/tours/skitur-v-rayone-issyk-kulya-razmeshchenie-v-yurtochnyh-lageryah,/ru/tours/ski-touring/issyk-kul-area-ski-tour-stay-yurt-camp/,ru,301,slug changed to the shared English slug
-/ru/tours/skitur-v-suusamyrskoy-doline-i-arslanbobe,/ru/tours/ski-touring/ski-tour-suusamyr-and-arslanbob/,ru,301,slug changed to the shared English slug
-/ru/tours/snezhnye-gory-i-zolotye-peski-issyk-kulya,/ru/tours/classic/snowy-mountains-and-golden-sands-issyk-kul-lake/,ru,301,slug changed to the shared English slug
-/ru/tours/travers-aksuu,/ru/tours/trekking/aksuu-traverse/,ru,301,slug changed to the shared English slug
-/ru/tours/trek-k-ozeru-sary-chelek,/ru/tours/trekking/trek-sary-chelek-lake/,ru,301,slug changed to the shared English slug
-/ru/tours/trek-k-ozeru-son-kul,/ru/tours/trekking/trek-son-kul-lake/,ru,301,slug changed to the shared English slug
-/ru/tours/trekking,/ru/tours/trekking/,ru,301,category landing page — VERIFY the old path against the live site
-/ru/tours/tury-vyhodnogo-dnya,/ru/tours/day-trips/,ru,301,category landing page — VERIFY the old path against the live site
-/ru/tours/velosipednye-tury,/ru/tours/cycling/,ru,301,category landing page — VERIFY the old path against the live site
-/ru/tours/voshozhdenie-na-pik-zelenkovoy,/ru/tours/day-trips/one-day-ascent-zelenkovoy-peak/,ru,301,slug changed to the shared English slug
-/ru/tours/voshozhdeniya,/ru/tours/mountaineering/,ru,301,category landing page — VERIFY the old path against the live site
-/ru/tours/voshozhdeniya-v-doline-arabel-voshozhdenie-na-it-tish,/ru/tours/mountaineering/arabel-syrt-valley-ascent-it-tish/,ru,301,slug changed to the shared English slug
-/ru/tours/voshozhdeniya-v-prirodnom-parke-ala-archa,/ru/tours/mountaineering/mountaineering-ala-archa-national-park/,ru,301,slug changed to the shared English slug
-/ru/tours/voshozhdeniya-v-rayone-hrebta-kuylyu,/ru/tours/mountaineering/kuilu-range-mountaineering/,ru,301,slug changed to the shared English slug
-/ru/tours/vostochnyy-kolorit-kyrgyzstana,/ru/tours/classic/oriental-flavor-kyrgyzstan/,ru,301,slug changed to the shared English slug
-/ru/tours/znakomstvo-s-kirgizskoy-loshadyu,/ru/tours/horse-riding/acquaintance-kyrgyz-horse/,ru,301,slug changed to the shared English slug
-,/ru/tours/jeep-tours/bishkek-to-osh-southern-crossing-4x4/,ru,,"new programme, no old URL - nothing to redirect"
-,/ru/tours/jeep-tours/issyk-kul-high-passes-4x4/,ru,,"new programme, no old URL - nothing to redirect"
-,/ru/tours/jeep-tours/kel-suu-and-naryn-4x4/,ru,,"new programme, no old URL - nothing to redirect"
-,/ru/tours/jeep-tours/winter-4x4-issyk-kul-and-chon-kemin/,ru,,"new programme, no old URL - nothing to redirect"
+/about-us,/ru/about/,ru,301,"section, unprefixed"
+/articles,/ru/practical/,ru,301,"section, unprefixed"
+/catalog,/ru/tours/,ru,301,"section, unprefixed"
+/catalog/culture-tours,/ru/tours/classic/,ru,301,"category, unprefixed"
+/catalog/cycling-tours,/ru/tours/cycling/,ru,301,"category, unprefixed"
+/catalog/horseback-riding-tours,/ru/tours/horse-riding/,ru,301,"category, unprefixed"
+/catalog/mountaineering-and-expeditions,/ru/tours/mountaineering/,ru,301,"category, unprefixed"
+/catalog/multi-active-tours,/ru/tours/classic/,ru,301,"category, unprefixed"
+/catalog/one-day-long-excursions,/ru/tours/day-trips/,ru,301,"category, unprefixed"
+/catalog/skitour-and-backcountry,/ru/tours/ski-touring/,ru,301,"category, unprefixed"
+/catalog/the-great-silk-road-tours,/ru/tours/classic/,ru,301,"category, unprefixed"
+/catalog/trekking,/ru/tours/trekking/,ru,301,"category, unprefixed"
+/en,/,en,301,section
+/en/about-us,/about/,en,301,section
+/en/articles,/practical/,en,301,section
+/en/catalog,/tours/,en,301,section
+/en/catalog/culture-tours,/tours/classic/,en,301,category
+/en/catalog/cycling-tours,/tours/cycling/,en,301,category
+/en/catalog/horseback-riding-tours,/tours/horse-riding/,en,301,category
+/en/catalog/mountaineering-and-expeditions,/tours/mountaineering/,en,301,category
+/en/catalog/multi-active-tours,/tours/classic/,en,301,category
+/en/catalog/one-day-long-excursions,/tours/day-trips/,en,301,category
+/en/catalog/skitour-and-backcountry,/tours/ski-touring/,en,301,category
+/en/catalog/the-great-silk-road-tours,/tours/classic/,en,301,category
+/en/catalog/trekking,/tours/trekking/,en,301,category
+/en/contact,/contact/,en,301,section
+/en/gallery,/destinations/,en,301,section
+/en/gallery/lakes-kyrgyzstan,/destinations/issyk-kul/,en,301,section
+/en/gallery/mountaineering-ala-archa,/destinations/ala-archa/,en,301,section
+/en/gallery/skitour-backcountry,/tours/ski-touring/,en,301,section
+/en/gallery/trek-sary-chelek-lake,/destinations/sary-chelek/,en,301,section
+/en/gallery/trekking-country-giants,/tours/trekking/,en,301,section
+/en/news,/blog/,en,301,section
+/en/news/congratulations-athletes-victory-and-new-title,/guides/,en,301,section
+/en/news/international-snow-leopard-day,/practical/responsible-travel/,en,301,section
+/en/news/peak-named-honor-writer-chingyz-aitmatov,/destinations/,en,301,section
+/en/news/risk-managment-training-course,/practical/safety-insurance-rescue/,en,301,section
+/en/news/trekking-children-foot,/practical/travelling-with-children/,en,301,section
+/en/news/wishes-coming-2019-year-kyrgyzland,/about/,en,301,section
+/en/node/117,/tours/ski-touring/,en,301,node alias
+/en/node/141,/destinations/issyk-kul/,en,301,node alias
+/en/node/154,/destinations/ala-archa/,en,301,node alias
+/en/node/156,/destinations/sary-chelek/,en,301,node alias
+/en/node/160,/tours/trekking/,en,301,node alias
+/en/partners,/about/,en,301,section
+/en/tours/8-days-multi-active-tour,/tours/classic/,en,301,retired programme
+/en/tours/acquaintance-kyrgyz-horse,/tours/horse-riding/acquaintance-kyrgyz-horse/,en,301,programme
+/en/tours/aksuu-traverse,/tours/trekking/aksuu-traverse/,en,301,programme
+/en/tours/ala-archa-national-park,/tours/day-trips/ala-archa-national-park/,en,301,programme
+/en/tours/ala-kul-lake-trekking-and-ascent,/tours/mountaineering/ala-kul-lake-trekking-and-ascent/,en,301,programme
+/en/tours/alamedin-gorge,/tours/day-trips/,en,301,retired programme
+/en/tours/along-caravan-routes-great-silk-road,/tours/classic/,en,301,retired programme
+/en/tours/along-nomad-land,/tours/classic/,en,301,retired programme
+/en/tours/altyn-kungey-trail,/tours/trekking/altyn-kungey-trail/,en,301,programme
+/en/tours/arabel-syrt-valley-ascent-it-tish,/tours/mountaineering/arabel-syrt-valley-ascent-it-tish/,en,301,programme
+/en/tours/around-issyk-kul,/destinations/issyk-kul/,en,301,retired programme
+/en/tours/asian-patagonia,/tours/trekking/asian-patagonia/,en,301,programme
+/en/tours/barskoon-gorge,/destinations/barskoon/,en,301,retired programme
+/en/tours/belogorka-gorge,/tours/day-trips/,en,301,retired programme
+/en/tours/burana-tower,/destinations/burana/,en,301,retired programme
+/en/tours/chon-kemin-gorge,/destinations/chon-kemin/,en,301,retired programme
+/en/tours/chon-kyzyl-suu-gorge,/tours/day-trips/,en,301,retired programme
+/en/tours/classic-program,/tours/classic/classic-program/,en,301,programme
+/en/tours/djany-korgon-trekking-and-ascent,/tours/trekking/djany-korgon-trekking-and-ascent/,en,301,programme
+/en/tours/eagle-hunting-show,/tours/day-trips/eagle-hunting-show/,en,301,programme
+/en/tours/felt-workshop,/tours/day-trips/felt-workshop/,en,301,programme
+/en/tours/five-hundred-tien-shan-miles,/tours/cycling/five-hundred-tien-shan-miles/,en,301,programme
+/en/tours/great-silk-road,/tours/classic/,en,301,retired programme
+/en/tours/horse-riding-son-kul-lake,/tours/horse-riding/horse-riding-son-kul-lake/,en,301,programme
+/en/tours/issyk-kul-area-ski-tour,/tours/ski-touring/issyk-kul-area-ski-tour/,en,301,programme
+/en/tours/issyk-kul-area-ski-tour-stay-yurt-camp,/tours/ski-touring/issyk-kul-area-ski-tour-stay-yurt-camp/,en,301,programme
+/en/tours/jety-oguz-gorge,/destinations/jeti-oguz/,en,301,retired programme
+/en/tours/juuka-and-juukuchak-gorges,/tours/day-trips/,en,301,retired programme
+/en/tours/kegety-gorge,/tours/day-trips/,en,301,retired programme
+/en/tours/konorchek-canyon,/tours/day-trips/,en,301,retired programme
+/en/tours/kuilu-range-mountaineering,/tours/mountaineering/kuilu-range-mountaineering/,en,301,programme
+/en/tours/kyrgyzstan-country-tien-shan,/tours/classic/kyrgyzstan-country-tien-shan/,en,301,programme
+/en/tours/lakes-kyrgyzstan,/destinations/,en,301,retired programme
+/en/tours/motley-mountains-turned-away-sun,/tours/day-trips/,en,301,retired programme
+/en/tours/mountaineering-ala-archa-national-park,/tours/mountaineering/mountaineering-ala-archa-national-park/,en,301,programme
+/en/tours/one-day-ascent-zelenkovoy-peak,/tours/day-trips/one-day-ascent-zelenkovoy-peak/,en,301,programme
+/en/tours/oriental-fairy-tales-asia,/tours/classic/,en,301,retired programme
+/en/tours/oriental-flavor-kyrgyzstan,/tours/classic/oriental-flavor-kyrgyzstan/,en,301,programme
+/en/tours/rock-climbing-training,/tours/day-trips/rock-climbing-training/,en,301,programme
+/en/tours/skazka-valley,/destinations/skazka/,en,301,retired programme
+/en/tours/ski-tour-ala-archa-and-arabel,/tours/ski-touring/ski-tour-ala-archa-and-arabel/,en,301,programme
+/en/tours/ski-tour-suusamyr-and-arslanbob,/tours/ski-touring/ski-tour-suusamyr-and-arslanbob/,en,301,programme
+/en/tours/snowy-mountains-and-golden-sands-issyk-kul-lake,/tours/classic/snowy-mountains-and-golden-sands-issyk-kul-lake/,en,301,programme
+/en/tours/son-kul-3-days,/destinations/song-kul/,en,301,retired programme
+/en/tours/tamga-gorge,/destinations/tamga/,en,301,retired programme
+/en/tours/tosor-gorge,/tours/day-trips/,en,301,retired programme
+/en/tours/trek-sary-chelek-lake,/tours/trekking/trek-sary-chelek-lake/,en,301,programme
+/en/tours/trek-son-kul-lake,/tours/trekking/trek-son-kul-lake/,en,301,programme
+/en/tours/trekking-country-giants,/tours/trekking/,en,301,retired programme
+/en/tours/trekking-tash-rabat-chatyr-kel-lake,/destinations/chatyr-kul/,en,301,retired programme
+/en/tours/trekking-valley-mountainous-lakes,/tours/trekking/,en,301,retired programme
+/gallery,/ru/destinations/,ru,301,"section, unprefixed"
+/gallery/lyzhnye-tury-i-bekkantri,/ru/tours/ski-touring/,ru,301,"section, unprefixed"
+/gallery/ozyora-kyrgyzstana,/ru/destinations/,ru,301,"section, unprefixed"
+/gallery/trek-k-ozeru-sary-chelek,/ru/tours/trekking/,ru,301,"section, unprefixed"
+/gallery/trek-v-stranu-gigantov,/ru/tours/trekking/,ru,301,"section, unprefixed"
+/gallery/voshozhdeniya-v-ala-arche,/ru/tours/mountaineering/,ru,301,"section, unprefixed"
+/news,/ru/blog/,ru,301,"section, unprefixed"
+/news/mezhdunarodnyy-den-snezhnogo-barsa,/ru/practical/responsible-travel/,ru,301,"section, unprefixed"
+/news/peshiy-trekking-s-detmi,/ru/practical/travelling-with-children/,ru,301,"section, unprefixed"
+/news/pik-imeni-pisatelya-chingiza-aytmatova,/ru/destinations/,ru,301,"section, unprefixed"
+/news/pozdravleniya-s-novym-godom,/ru/about/,ru,301,"section, unprefixed"
+/news/pozdravlyaem-sportsmenov-s-pobedoy-i-novym-zvaniem,/ru/guides/,ru,301,"section, unprefixed"
+/news/uchastie-v-kursah-po-upravleniyu-riskami-v-turizme,/ru/practical/safety-insurance-rescue/,ru,301,"section, unprefixed"
+/node/116,/ru/tours/ski-touring/,ru,301,"node alias, unprefixed"
+/node/118,/ru/destinations/,ru,301,"node alias, unprefixed"
+/node/153,/ru/tours/mountaineering/,ru,301,"node alias, unprefixed"
+/node/157,/ru/tours/trekking/,ru,301,"node alias, unprefixed"
+/node/159,/ru/tours/trekking/,ru,301,"node alias, unprefixed"
+/partners,/ru/about/,ru,301,"section, unprefixed"
+/ru/about-us,/ru/about/,ru,301,section
+/ru/articles,/ru/practical/,ru,301,section
+/ru/catalog,/ru/tours/,ru,301,section
+/ru/catalog/culture-tours,/ru/tours/classic/,ru,301,category
+/ru/catalog/cycling-tours,/ru/tours/cycling/,ru,301,category
+/ru/catalog/horseback-riding-tours,/ru/tours/horse-riding/,ru,301,category
+/ru/catalog/mountaineering-and-expeditions,/ru/tours/mountaineering/,ru,301,category
+/ru/catalog/multi-active-tours,/ru/tours/classic/,ru,301,category
+/ru/catalog/one-day-long-excursions,/ru/tours/day-trips/,ru,301,category
+/ru/catalog/skitour-and-backcountry,/ru/tours/ski-touring/,ru,301,category
+/ru/catalog/the-great-silk-road-tours,/ru/tours/classic/,ru,301,category
+/ru/catalog/trekking,/ru/tours/trekking/,ru,301,category
+/ru/gallery,/ru/destinations/,ru,301,section
+/ru/gallery/lyzhnye-tury-i-bekkantri,/ru/tours/ski-touring/,ru,301,section
+/ru/gallery/ozyora-kyrgyzstana,/ru/destinations/,ru,301,section
+/ru/gallery/trek-k-ozeru-sary-chelek,/ru/tours/trekking/,ru,301,section
+/ru/gallery/trek-v-stranu-gigantov,/ru/tours/trekking/,ru,301,section
+/ru/gallery/voshozhdeniya-v-ala-arche,/ru/tours/mountaineering/,ru,301,section
+/ru/news,/ru/blog/,ru,301,section
+/ru/news/mezhdunarodnyy-den-snezhnogo-barsa,/ru/practical/responsible-travel/,ru,301,section
+/ru/news/peshiy-trekking-s-detmi,/ru/practical/travelling-with-children/,ru,301,section
+/ru/news/pik-imeni-pisatelya-chingiza-aytmatova,/ru/destinations/,ru,301,section
+/ru/news/pozdravleniya-s-novym-godom,/ru/about/,ru,301,section
+/ru/news/pozdravlyaem-sportsmenov-s-pobedoy-i-novym-zvaniem,/ru/guides/,ru,301,section
+/ru/news/uchastie-v-kursah-po-upravleniyu-riskami-v-turizme,/ru/practical/safety-insurance-rescue/,ru,301,section
+/ru/node/116,/ru/tours/ski-touring/,ru,301,node alias
+/ru/node/118,/ru/destinations/,ru,301,node alias
+/ru/node/153,/ru/tours/mountaineering/,ru,301,node alias
+/ru/node/157,/ru/tours/trekking/,ru,301,node alias
+/ru/node/159,/ru/tours/trekking/,ru,301,node alias
+/ru/partners,/ru/about/,ru,301,section
+/ru/tours/8-dnevnyy-multiaktivnyy-tur,/ru/tours/classic/,ru,301,programme
+/ru/tours/altyn-kyungey,/ru/tours/trekking/altyn-kungey-trail/,ru,301,programme
+/ru/tours/aziatskaya-patagoniya,/ru/tours/trekking/asian-patagonia/,ru,301,programme
+/ru/tours/bashnya-burana,/ru/tours/day-trips/,ru,301,programme
+/ru/tours/dzhany-korgon-trek-i-voshozhdenie,/ru/tours/trekking/djany-korgon-trekking-and-ascent/,ru,301,programme
+/ru/tours/kanon-konorchek,/ru/tours/day-trips/,ru,301,programme
+/ru/tours/klassicheskiy-tur,/ru/tours/classic/classic-program/,ru,301,programme
+/ru/tours/konnyy-trek-k-ozeru-son-kul,/ru/tours/horse-riding/horse-riding-son-kul-lake/,ru,301,programme
+/ru/tours/kyrgyzstan-strana-kochevnikov,/ru/tours/classic/,ru,301,programme
+/ru/tours/kyrgyzstan-strana-tyan-shanya,/ru/tours/classic/kyrgyzstan-country-tien-shan/,ru,301,programme
+/ru/tours/master-klass-po-valyaniyu,/ru/tours/day-trips/felt-workshop/,ru,301,programme
+/ru/tours/ozera-kyrgyzstana,/ru/destinations/,ru,301,retired programme
+/ru/tours/ozero-ala-kul-trek-i-voshozhdenie,/ru/tours/mountaineering/ala-kul-lake-trekking-and-ascent/,ru,301,programme
+/ru/tours/ozero-kel-tor,/ru/tours/day-trips/,ru,301,programme
+/ru/tours/pohod-v-stranu-gigantov,/ru/tours/trekking/,ru,301,programme
+/ru/tours/prirodnyy-park-ala-archa,/ru/tours/day-trips/ala-archa-national-park/,ru,301,programme
+/ru/tours/puteshestvie-k-ozeru-chatyr-kyol-ot-tash-rabata,/ru/tours/trekking/,ru,301,programme
+/ru/tours/pyat-soten-mil-po-tyan-shanyu,/ru/tours/cycling/five-hundred-tien-shan-miles/,ru,301,programme
+/ru/tours/pyostrye-gory-spryatavshiesya-ot-solnca,/ru/tours/day-trips/,ru,301,programme
+/ru/tours/shou-sokolinoy-ohoty,/ru/tours/day-trips/eagle-hunting-show/,ru,301,programme
+/ru/tours/skalnye-zanyatiya,/ru/tours/day-trips/rock-climbing-training/,ru,301,programme
+/ru/tours/skitur-v-ala-arche-i-doline-arabel,/ru/tours/ski-touring/ski-tour-ala-archa-and-arabel/,ru,301,programme
+/ru/tours/skitur-v-issyk-kulskoy-oblasti,/ru/tours/ski-touring/issyk-kul-area-ski-tour/,ru,301,programme
+/ru/tours/skitur-v-rayone-issyk-kulya-razmeshchenie-v-yurtochnyh-lageryah,/ru/tours/ski-touring/issyk-kul-area-ski-tour-stay-yurt-camp/,ru,301,programme
+/ru/tours/skitur-v-suusamyrskoy-doline-i-arslanbobe,/ru/tours/ski-touring/ski-tour-suusamyr-and-arslanbob/,ru,301,programme
+/ru/tours/snezhnye-gory-i-zolotye-peski-issyk-kulya,/ru/tours/classic/snowy-mountains-and-golden-sands-issyk-kul-lake/,ru,301,programme
+/ru/tours/son-kul-za-3-dnya,/ru/tours/horse-riding/,ru,301,programme
+/ru/tours/travers-aksuu,/ru/tours/trekking/aksuu-traverse/,ru,301,programme
+/ru/tours/trek-k-ozeru-sary-chelek,/ru/tours/trekking/trek-sary-chelek-lake/,ru,301,programme
+/ru/tours/trek-k-ozeru-son-kul,/ru/tours/trekking/trek-son-kul-lake/,ru,301,programme
+/ru/tours/trek-v-dolinu-vysokogornyh-ozer,/ru/tours/trekking/,ru,301,programme
+/ru/tours/ushchele-alamedin,/ru/tours/day-trips/,ru,301,programme
+/ru/tours/ushchele-barskaun,/ru/tours/day-trips/,ru,301,programme
+/ru/tours/ushchele-belogorka,/ru/tours/day-trips/,ru,301,programme
+/ru/tours/ushchele-chon-kemin,/ru/tours/day-trips/,ru,301,programme
+/ru/tours/ushchele-chon-kyzyl-suu,/ru/tours/day-trips/,ru,301,programme
+/ru/tours/ushchele-dzhety-oguz,/ru/tours/day-trips/,ru,301,programme
+/ru/tours/ushchele-skazka,/ru/tours/day-trips/,ru,301,programme
+/ru/tours/ushchele-tamga,/ru/tours/day-trips/,ru,301,programme
+/ru/tours/ushchele-tosor,/ru/tours/day-trips/,ru,301,programme
+/ru/tours/ushchelya-dzhuuka-i-dzhuukuchak,/ru/tours/day-trips/,ru,301,programme
+/ru/tours/vdol-karavannyh-dorog-velikogo-shelkovogo-puti,/ru/tours/classic/,ru,301,programme
+/ru/tours/velikiy-shyolkovyy-put,/ru/tours/classic/,ru,301,programme
+/ru/tours/voshozhdenie-na-pik-zelenkovoy,/ru/tours/day-trips/one-day-ascent-zelenkovoy-peak/,ru,301,programme
+/ru/tours/voshozhdeniya-v-doline-arabel-voshozhdenie-na-it-tish,/ru/tours/mountaineering/arabel-syrt-valley-ascent-it-tish/,ru,301,programme
+/ru/tours/voshozhdeniya-v-prirodnom-parke-ala-archa,/ru/tours/mountaineering/mountaineering-ala-archa-national-park/,ru,301,programme
+/ru/tours/voshozhdeniya-v-rayone-hrebta-kuylyu,/ru/tours/mountaineering/kuilu-range-mountaineering/,ru,301,programme
+/ru/tours/vostochnye-skazki-azii,/ru/tours/classic/,ru,301,programme
+/ru/tours/vostochnyy-kolorit-kyrgyzstana,/ru/tours/classic/oriental-flavor-kyrgyzstan/,ru,301,programme
+/ru/tours/znakomstvo-s-kirgizskoy-loshadyu,/ru/tours/horse-riding/acquaintance-kyrgyz-horse/,ru,301,programme
+/tours/8-dnevnyy-multiaktivnyy-tur,/ru/tours/classic/,ru,301,"programme, unprefixed"
+/tours/altyn-kyungey,/ru/tours/trekking/altyn-kungey-trail/,ru,301,"programme, unprefixed"
+/tours/aziatskaya-patagoniya,/ru/tours/trekking/asian-patagonia/,ru,301,"programme, unprefixed"
+/tours/bashnya-burana,/ru/tours/day-trips/,ru,301,"programme, unprefixed"
+/tours/dzhany-korgon-trek-i-voshozhdenie,/ru/tours/trekking/djany-korgon-trekking-and-ascent/,ru,301,"programme, unprefixed"
+/tours/kanon-konorchek,/ru/tours/day-trips/,ru,301,"programme, unprefixed"
+/tours/klassicheskiy-tur,/ru/tours/classic/classic-program/,ru,301,"programme, unprefixed"
+/tours/konnyy-trek-k-ozeru-son-kul,/ru/tours/horse-riding/horse-riding-son-kul-lake/,ru,301,"programme, unprefixed"
+/tours/kyrgyzstan-strana-kochevnikov,/ru/tours/classic/,ru,301,"programme, unprefixed"
+/tours/kyrgyzstan-strana-tyan-shanya,/ru/tours/classic/kyrgyzstan-country-tien-shan/,ru,301,"programme, unprefixed"
+/tours/master-klass-po-valyaniyu,/ru/tours/day-trips/felt-workshop/,ru,301,"programme, unprefixed"
+/tours/ozera-kyrgyzstana,/ru/destinations/,ru,301,"retired programme, unprefixed"
+/tours/ozero-ala-kul-trek-i-voshozhdenie,/ru/tours/mountaineering/ala-kul-lake-trekking-and-ascent/,ru,301,"programme, unprefixed"
+/tours/ozero-kel-tor,/ru/tours/day-trips/,ru,301,"programme, unprefixed"
+/tours/pohod-v-stranu-gigantov,/ru/tours/trekking/,ru,301,"programme, unprefixed"
+/tours/prirodnyy-park-ala-archa,/ru/tours/day-trips/ala-archa-national-park/,ru,301,"programme, unprefixed"
+/tours/puteshestvie-k-ozeru-chatyr-kyol-ot-tash-rabata,/ru/tours/trekking/,ru,301,"programme, unprefixed"
+/tours/pyat-soten-mil-po-tyan-shanyu,/ru/tours/cycling/five-hundred-tien-shan-miles/,ru,301,"programme, unprefixed"
+/tours/pyostrye-gory-spryatavshiesya-ot-solnca,/ru/tours/day-trips/,ru,301,"programme, unprefixed"
+/tours/shou-sokolinoy-ohoty,/ru/tours/day-trips/eagle-hunting-show/,ru,301,"programme, unprefixed"
+/tours/skalnye-zanyatiya,/ru/tours/day-trips/rock-climbing-training/,ru,301,"programme, unprefixed"
+/tours/skitur-v-ala-arche-i-doline-arabel,/ru/tours/ski-touring/ski-tour-ala-archa-and-arabel/,ru,301,"programme, unprefixed"
+/tours/skitur-v-issyk-kulskoy-oblasti,/ru/tours/ski-touring/issyk-kul-area-ski-tour/,ru,301,"programme, unprefixed"
+/tours/skitur-v-rayone-issyk-kulya-razmeshchenie-v-yurtochnyh-lageryah,/ru/tours/ski-touring/issyk-kul-area-ski-tour-stay-yurt-camp/,ru,301,"programme, unprefixed"
+/tours/skitur-v-suusamyrskoy-doline-i-arslanbobe,/ru/tours/ski-touring/ski-tour-suusamyr-and-arslanbob/,ru,301,"programme, unprefixed"
+/tours/snezhnye-gory-i-zolotye-peski-issyk-kulya,/ru/tours/classic/snowy-mountains-and-golden-sands-issyk-kul-lake/,ru,301,"programme, unprefixed"
+/tours/son-kul-za-3-dnya,/ru/tours/horse-riding/,ru,301,"programme, unprefixed"
+/tours/travers-aksuu,/ru/tours/trekking/aksuu-traverse/,ru,301,"programme, unprefixed"
+/tours/trek-k-ozeru-sary-chelek,/ru/tours/trekking/trek-sary-chelek-lake/,ru,301,"programme, unprefixed"
+/tours/trek-k-ozeru-son-kul,/ru/tours/trekking/trek-son-kul-lake/,ru,301,"programme, unprefixed"
+/tours/trek-v-dolinu-vysokogornyh-ozer,/ru/tours/trekking/,ru,301,"programme, unprefixed"
+/tours/ushchele-alamedin,/ru/tours/day-trips/,ru,301,"programme, unprefixed"
+/tours/ushchele-barskaun,/ru/tours/day-trips/,ru,301,"programme, unprefixed"
+/tours/ushchele-belogorka,/ru/tours/day-trips/,ru,301,"programme, unprefixed"
+/tours/ushchele-chon-kemin,/ru/tours/day-trips/,ru,301,"programme, unprefixed"
+/tours/ushchele-chon-kyzyl-suu,/ru/tours/day-trips/,ru,301,"programme, unprefixed"
+/tours/ushchele-dzhety-oguz,/ru/tours/day-trips/,ru,301,"programme, unprefixed"
+/tours/ushchele-skazka,/ru/tours/day-trips/,ru,301,"programme, unprefixed"
+/tours/ushchele-tamga,/ru/tours/day-trips/,ru,301,"programme, unprefixed"
+/tours/ushchele-tosor,/ru/tours/day-trips/,ru,301,"programme, unprefixed"
+/tours/ushchelya-dzhuuka-i-dzhuukuchak,/ru/tours/day-trips/,ru,301,"programme, unprefixed"
+/tours/vdol-karavannyh-dorog-velikogo-shelkovogo-puti,/ru/tours/classic/,ru,301,"programme, unprefixed"
+/tours/velikiy-shyolkovyy-put,/ru/tours/classic/,ru,301,"programme, unprefixed"
+/tours/voshozhdenie-na-pik-zelenkovoy,/ru/tours/day-trips/one-day-ascent-zelenkovoy-peak/,ru,301,"programme, unprefixed"
+/tours/voshozhdeniya-v-doline-arabel-voshozhdenie-na-it-tish,/ru/tours/mountaineering/arabel-syrt-valley-ascent-it-tish/,ru,301,"programme, unprefixed"
+/tours/voshozhdeniya-v-prirodnom-parke-ala-archa,/ru/tours/mountaineering/mountaineering-ala-archa-national-park/,ru,301,"programme, unprefixed"
+/tours/voshozhdeniya-v-rayone-hrebta-kuylyu,/ru/tours/mountaineering/kuilu-range-mountaineering/,ru,301,"programme, unprefixed"
+/tours/vostochnye-skazki-azii,/ru/tours/classic/,ru,301,"programme, unprefixed"
+/tours/vostochnyy-kolorit-kyrgyzstana,/ru/tours/classic/oriental-flavor-kyrgyzstan/,ru,301,"programme, unprefixed"
+/tours/znakomstvo-s-kirgizskoy-loshadyu,/ru/tours/horse-riding/acquaintance-kyrgyz-horse/,ru,301,"programme, unprefixed"

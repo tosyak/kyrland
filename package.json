@@ -20,7 +20,12 @@
     "photos:prepare": "node scripts/prepare-photos.mjs",
     "films:encode": "node scripts/encode-films.mjs",
     "format:check": "prettier --check .",
-    "check": "pnpm run format:check && pnpm run lint && pnpm run typecheck && pnpm run build"
+    "check": "pnpm run format:check && pnpm run lint && pnpm run typecheck && pnpm run build",
+    "check:redirects": "node scripts/check-redirects.mjs",
+    "check:a11y": "node scripts/check-a11y.mjs",
+    "check:seo": "node scripts/audit-build.mjs",
+    "check:lighthouse": "lhci autorun --config=lighthouserc.cjs",
+    "check:launch": "node scripts/check-launch.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",
@@ -32,7 +37,9 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
     "@eslint/js": "^10.0.1",
+    "@lhci/cli": "^0.15.1",
     "astro-eslint-parser": "^3.1.0",
+    "axe-core": "^4.13.0",
     "eslint": "^10.10.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-astro": "^3.1.0",

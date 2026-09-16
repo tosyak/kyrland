@@ -42,3 +42,4 @@ pnpm-debug.log*
 # Upstream variable-font sources for scripts/subset-fonts.py. The subset
 # woff2 files in public/fonts are committed; these masters are not.
 fontsrc/
+.lighthouseci/

@@ -956,3 +956,75 @@ would be the same fabrication the gate exists to prevent.
 
 `docs/analytics.md` is the operator-facing guide — send that to whoever reads
 the numbers, not this file.
+
+## Launch: redirects, hosting, CI
+
+`docs/deploy.md` is the cutover procedure and `docs/launch.md` is the checklist.
+Both are written for whoever does the deploy, not for this file.
+
+### Redirects are generated, not written
+
+`docs/redirects.csv` is produced from a **crawl of the live old site**, not by
+hand. That matters: the hand-written version had 14 rows pointing at URLs that
+never existed — the old category pages are at `/catalog/<slug>`, not
+`/tours/<slug>` — and was missing 106 live URLs entirely.
+
+Three facts about the old site shape the map:
+
+1. It is Drupal 7 with Russian as the default language, so **every Russian URL
+   exists twice**: `/ru/about-us` and `/about-us`, the second canonicalising to
+   the first. Both are indexed, so both need a redirect.
+2. English lives under `/en/`, while the new site serves English unprefixed.
+3. `/node/<id>` aliases exist and 301 to their path alias. Those are mapped
+   straight to the final target, because a redirect to a redirect is two hops.
+
+`src/integrations/redirects.mjs` turns the CSV into `dist/_redirects` and writes
+`dist/_headers` beside it. Both use the Netlify format, which Cloudflare Pages
+also implements, so one build deploys to either host.
+
+**A redirect that shadows a page in the build makes that page unreachable and
+nothing else would notice** — a rule always beats a file. The generator drops
+such rules and the checker fails on them. Three were caught this way, including
+one that would have swallowed the English contact page.
+
+Anything with no equivalent goes to the nearest relevant category or destination
+page, **never to the homepage**: the homepage tells a reader nothing about what
+they were looking for and tells Google the page is simply gone.
+
+`scripts/check-redirects.mjs` asserts every row reaches a 200 in **exactly one
+hop**, serving `dist/` itself with the same rules the host will apply. All four
+failure modes — wrong target, missing target, a two-hop chain, a shadowing rule
+— were deliberately triggered to confirm it catches them.
+
+### The CSP hashes every inline script
+
+Every island in this site is an inline `<script>`; there is no external
+JavaScript at all. A plain `script-src 'self'` is therefore not "strict", it is
+**broken** — it silently kills the theme toggle, the mobile nav, the catalogue
+filter, the gallery lightbox and the form validation while the page still
+renders.
+
+So the integration hashes every inline script in the build and emits those
+hashes. `'unsafe-inline'` is refused. Verified in a browser under the real
+headers: no violations, the islands run, and an injected script is blocked.
+
+`scripts/check-launch.mjs` re-derives the hashes and fails if any inline script
+is uncovered, because that failure is otherwise completely silent.
+
+`style-src` does need `'unsafe-inline'` and there is no way around it — the
+stylesheet is inlined deliberately for performance.
+
+### CI blocks a merge on
+
+Typecheck, lint, format, build (which runs the SEO crawler and the hreflang
+test), the redirect test, axe over every template × locale × theme, Lighthouse
+against the budgets, and the technical half of the launch checklist.
+
+The **business** half of that checklist — no prices, no company registration, no
+analytics account — is reported but never gates. Those will be false for weeks,
+and a permanently red check is a check everybody learns to ignore. `--ci` splits
+the two.
+
+Two Lighthouse audits are skipped in CI (`is-on-https`, `redirects-http`)
+because CI serves plain HTTP from localhost and neither can pass there. They are
+asserted against the live origin after cutover instead.

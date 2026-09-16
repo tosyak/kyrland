@@ -1,6 +1,8 @@
 ---
 import Price from './Price.astro';
 import Button from './Button.astro';
+import ChatButtons from './ChatButtons.astro';
+import { getCompany } from '../lib/content';
 import DepartureTable from './DepartureTable.astro';
 import Badge from './Badge.astro';
 import { t, localeTags, type Locale } from '../i18n';
@@ -23,6 +25,10 @@ export interface Props {
 }
 
 const { tour, locale, class: className } = Astro.props;
+
+/* Messaging beside the button, pre-filled with this tour. In this market a
+   thread converts better than a form and should not be buried. */
+const company = await getCompany();
 const d = tour.data;
 const money = new Intl.NumberFormat(localeTags[locale], {
   style: 'currency',
@@ -92,6 +98,14 @@ const money = new Intl.NumberFormat(localeTags[locale], {
   >
     {t(locale, 'action.enquire')}
   </Button>
+
+  <ChatButtons
+    locale={locale}
+    company={company}
+    subject={tour.data.title}
+    size="sm"
+    class="border-rule mt-5 border-t pt-5"
+  />
 
   {d.priceNote && <p class="text-ink-faint mt-3 text-xs leading-relaxed">{d.priceNote}</p>}
 </aside>

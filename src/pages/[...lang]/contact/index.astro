@@ -1,0 +1,342 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../components/PageHeader.astro';
+import EnquiryForm from '../../../components/EnquiryForm.astro';
+import ChatButtons from '../../../components/ChatButtons.astro';
+import StaticMap from '../../../components/StaticMap.astro';
+import GuideBadge from '../../../components/GuideBadge.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import Icon from '../../../components/Icon.astro';
+import ShyrdakRule from '../../../components/ShyrdakRule.astro';
+import { t, localeTags } from '../../../i18n';
+import { localePaths, localizePath } from '../../../i18n/routing';
+import { getAllTours, getCompany, getGuide, getGuesthouse } from '../../../lib/content';
+import { travelAgency } from '../../../lib/schema-org';
+import { guidePortraits } from '../../../data/images';
+
+/**
+ * Contact.
+ *
+ * There is no online payment here, so the enquiry is the conversion and this
+ * page is the checkout. The form is short, the expectations beside it are
+ * explicit — a named person, in named languages, within a stated number of
+ * hours, free and without obligation — and the messaging links are beside the
+ * form rather than under it, because in this market a thread outperforms a
+ * form.
+ */
+export const getStaticPaths = localePaths;
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale } = Astro.props;
+const tag = localeTags[locale];
+
+const company = await getCompany();
+const d = company?.data;
+const replier = d?.respondingGuide ? await getGuide(d.respondingGuide) : undefined;
+const house = await getGuesthouse(locale);
+
+/* Every tour, drafts included: somebody may well be enquiring about a
+   programme precisely because it has no price on it yet. */
+const tours = (await getAllTours(locale)).map((tour) => ({
+  value: tour.data.slug,
+  label: tour.data.title,
+}));
+
+const site = Astro.site ?? new URL(Astro.url.origin);
+const here = localizePath('/contact/', locale);
+const org = travelAgency(company, { site, url: here });
+
+const dayLabel = (days: readonly string[]) => days.join(', ');
+
+/* What the reader's own clock says the office clock says. Rendered at build
+   time and corrected client-side, so it is right with no JavaScript and right
+   again if the page has been open a while. */
+const officeNow = d?.timeZone
+  ? new Intl.DateTimeFormat(tag, {
+      hour: '2-digit',
+      minute: '2-digit',
+      timeZone: d.timeZone,
+    }).format(new Date())
+  : undefined;
+
+const hasOfficeDetails = Boolean(
+  d &&
+  (d.phone || d.email || d.address.length > 0 || d.coordinates || d.openingHours.length > 0),
+);
+const hasLegal = Boolean(
+  d &&
+  (d.legalName || d.registrationNumber || d.licences.length > 0 || d.memberships.length > 0),
+);
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'contact.title')}
+  description={t(locale, 'contact.description')}
+>
+  {org && <JsonLd data={org} />}
+
+  <PageHeader
+    locale={locale}
+    heading={t(locale, 'contact.heading')}
+    lead={t(locale, 'contact.lead')}
+    breadcrumb={[
+      { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
+      { label: t(locale, 'contact.heading') },
+    ]}
+  />
+
+  <div class="grid gap-10 lg:grid-cols-[1.35fr_1fr] lg:items-start">
+    <div>
+      <h2 class="sr-only">{t(locale, 'enq.legend')}</h2>
+      <EnquiryForm locale={locale} tours={tours} />
+    </div>
+
+    {/* Expectations, stated rather than implied. */}
+    <aside class="border-rule bg-sunk horn border p-6">
+      {replier && (
+        <>
+          <p class="caps text-ink-faint mb-3">{t(locale, 'enq.whoReplies')}</p>
+          <GuideBadge
+            locale={locale}
+            name={replier.data.name}
+            role={replier.data.role}
+            since={replier.data.yearsActive.from}
+            portrait={guidePortraits[replier.data.slug] ?? replier.data.photo}
+            compact
+          />
+        </>
+      )}
+
+      <dl class="border-rule mt-5 space-y-3 border-t pt-5 text-sm">
+        <div class="flex items-baseline justify-between gap-4">
+          <dt class="caps text-ink-faint">{t(locale, 'enq.within')}</dt>
+          <dd class="text-accent-text font-mono font-semibold">
+            {d?.responseHours ?? 24} {t(locale, 'enq.hours')}
+          </dd>
+        </div>
+        {(d?.replyLanguages.length ?? 0) > 0 && (
+          <div class="flex items-baseline justify-between gap-4">
+            <dt class="caps text-ink-faint shrink-0">{t(locale, 'enq.inLanguages')}</dt>
+            <dd class="text-ink text-right font-mono text-xs">
+              {d!.replyLanguages.join(' · ')}
+            </dd>
+          </div>
+        )}
+      </dl>
+
+      <p class="text-ink measure-tight border-rule mt-5 border-t pt-5 text-sm">
+        {t(locale, 'enq.noObligation')}
+      </p>
+
+      <ol class="text-ink-muted mt-4 space-y-2 text-sm">
+        <li class="flex gap-2">
+          <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
+          <span>{t(locale, 'enq.step1')}</span>
+        </li>
+        <li class="flex gap-2">
+          <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
+          <span>{t(locale, 'enq.step2')}</span>
+        </li>
+        <li class="flex gap-2">
+          <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
+          <span>{t(locale, 'enq.step3')}</span>
+        </li>
+      </ol>
+
+      <ChatButtons locale={locale} company={company} class="border-rule mt-5 border-t pt-5" />
+    </aside>
+  </div>
+
+  <ShyrdakRule variant="contour" class="my-12" />
+
+  {/* Where we are, when, and who we legally are. */}
+  {!hasOfficeDetails && !hasLegal ? (
+    <p class="border-rule bg-sunk text-ink-muted measure border p-6 text-sm">
+      {t(locale, 'contact.detailsPending')}
+    </p>
+  ) : (
+    <div class="grid gap-10 lg:grid-cols-2 lg:items-start">
+      <section aria-labelledby="office">
+        <h2 id="office" class="text-2xl mb-4">
+          {t(locale, 'contact.office')}
+        </h2>
+
+        <dl class="border-rule border-t text-sm">
+          {d?.address && d.address.length > 0 && (
+            <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-3">
+              <dt class="caps text-ink-faint">{t(locale, 'about.address')}</dt>
+              <dd class="text-ink text-right">
+                {d.address.map((line) => (
+                  <span class="block">{line}</span>
+                ))}
+                {d.addressLocality && (
+                  <span class="block">
+                    {d.postalCode} {d.addressLocality}
+                  </span>
+                )}
+              </dd>
+            </div>
+          )}
+          {d?.phone && (
+            <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-3">
+              <dt class="caps text-ink-faint">{t(locale, 'form.phone')}</dt>
+              <dd class="text-right">
+                <a href={`tel:${d.phone.replace(/[^+\d]/g, '')}`} class="text-ink font-mono">
+                  {d.phone}
+                </a>
+                {d.phoneNote && <span class="text-ink-faint block text-xs">{d.phoneNote}</span>}
+              </dd>
+            </div>
+          )}
+          {d?.email && (
+            <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-3">
+              <dt class="caps text-ink-faint">{t(locale, 'form.email')}</dt>
+              <dd>
+                <a href={`mailto:${d.email}`} class="text-ink font-mono">
+                  {d.email}
+                </a>
+              </dd>
+            </div>
+          )}
+          {(d?.openingHours.length ?? 0) > 0 && (
+            <div class="border-rule border-b py-3">
+              <dt class="caps text-ink-faint mb-2">{t(locale, 'contact.hours')}</dt>
+              <dd>
+                <ul role="list" class="space-y-1 font-mono text-xs">
+                  {d!.openingHours.map((slot) => (
+                    <li class="flex justify-between gap-4">
+                      <span class="text-ink-muted">{dayLabel(slot.days)}</span>
+                      <span class="text-ink">
+                        {slot.opens} – {slot.closes}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+                <p class="text-ink-faint mt-2 font-mono text-xs">
+                  {d!.utcOffset}
+                  {officeNow && (
+                    <>
+                      <span aria-hidden="true"> · </span>
+                      {t(locale, 'contact.localTime')}{' '}
+                      <span class="text-accent-text font-semibold" data-office-clock>
+                        {officeNow}
+                      </span>
+                    </>
+                  )}
+                </p>
+              </dd>
+            </div>
+          )}
+        </dl>
+
+        {d?.coordinates && (
+          <StaticMap
+            locale={locale}
+            lat={d.coordinates.lat}
+            lng={d.coordinates.lng}
+            label={d.addressLocality ?? t(locale, 'contact.office')}
+            class="mt-6"
+          />
+        )}
+      </section>
+
+      <div>
+        {/* The guesthouse is a second address and a product of its own. */}
+        {(d?.guesthouse || house) && (
+          <section aria-labelledby="gh" class="mb-10">
+            <h2 id="gh" class="text-2xl mb-4">
+              {t(locale, 'contact.guesthouse')}
+            </h2>
+            <p class="text-ink-muted measure text-sm leading-relaxed">{house?.data.intro}</p>
+            {d?.guesthouse && (
+              <address class="text-ink mt-3 text-sm not-italic">
+                {d.guesthouse.address.map((line) => (
+                  <span class="block">{line}</span>
+                ))}
+              </address>
+            )}
+            <p class="mt-3">
+              <a
+                href={localizePath('/guesthouse/', locale)}
+                class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm"
+              >
+                {t(locale, 'house.title')}
+                <Icon name="arrow-right" size={13} />
+              </a>
+            </p>
+            {d?.guesthouse?.coordinates && (
+              <StaticMap
+                locale={locale}
+                lat={d.guesthouse.coordinates.lat}
+                lng={d.guesthouse.coordinates.lng}
+                label={d.guesthouse.label}
+                class="mt-5"
+              />
+            )}
+          </section>
+        )}
+
+        {hasLegal && d && (
+          <section aria-labelledby="legal">
+            <h2 id="legal" class="text-2xl mb-4">
+              {t(locale, 'contact.legal')}
+            </h2>
+            <dl class="border-rule border-t text-sm">
+              {d.legalName && (
+                <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
+                  <dt class="caps text-ink-faint">{t(locale, 'about.legalName')}</dt>
+                  <dd class="text-ink text-right">{d.legalName}</dd>
+                </div>
+              )}
+              {d.registrationNumber && (
+                <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
+                  <dt class="caps text-ink-faint">{t(locale, 'about.registration')}</dt>
+                  <dd class="text-ink font-mono">
+                    {d.registrationNumber}
+                    {d.registeredIn && <span class="text-ink-faint"> · {d.registeredIn}</span>}
+                  </dd>
+                </div>
+              )}
+              {d.licences.map((licence) => (
+                <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
+                  <dt class="caps text-ink-faint">{t(locale, 'about.licences')}</dt>
+                  <dd class="text-ink text-right">
+                    {licence.name}
+                    {licence.number && (
+                      <span class="text-ink-faint font-mono"> · {licence.number}</span>
+                    )}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        )}
+      </div>
+    </div>
+  )}
+
+  <script is:inline>
+    /* The office clock is rendered at build time, so it is correct with no
+       JavaScript and stale by however long since the deploy. Fix it here. */
+    (function () {
+      const el = document.querySelector('[data-office-clock]');
+      if (!el) return;
+      const tick = function () {
+        try {
+          el.textContent = new Intl.DateTimeFormat(document.documentElement.lang, {
+            hour: '2-digit',
+            minute: '2-digit',
+            timeZone: 'Asia/Bishkek',
+          }).format(new Date());
+        } catch {
+          /* An unknown time zone or a locale Intl cannot parse: leave the
+             build-time value, which is correct to within a deploy. */
+        }
+      };
+      tick();
+      setInterval(tick, 30000);
+    })();
+  </script>
+</BaseLayout>

@@ -33,3 +33,8 @@ pnpm-debug.log*
 # Preservation masters. Web encodings go to public/media/films/ and posters to
 # src/assets/films/; see scripts/encode-films.mjs and docs/archive-guide.md.
 /films/
+
+# Environment. See docs/enquiry-setup.md.
+.env
+.env.*
+!.env.example

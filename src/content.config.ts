@@ -831,15 +831,84 @@ const company = defineCollection({
   schema: () =>
     z.object({
       slug: slugSchema,
+
+      /* -- Identity ------------------------------------------------------ */
       /** Registered legal name, which is not the trading name. */
       legalName: z.string().min(1).optional(),
       tradingName: z.string().min(1).optional(),
       registrationNumber: z.string().min(1).optional(),
       registeredIn: z.string().min(1).optional(),
-      address: z.array(z.string().min(1)).default([]),
-      phone: z.string().min(1).optional(),
+      vatNumber: z.string().min(1).optional(),
+
+      /* -- How to reach us ----------------------------------------------- */
+      /**
+       * Every channel is optional and every block on the contact page renders
+       * only when its value is real. A wrong phone number sends real enquiries
+       * nowhere, and an invented address in LocalBusiness JSON-LD is a
+       * fabricated business record that search engines index — so the schema is
+       * built to ship empty and be completed later, not to invite a placeholder.
+       */
+      phone: z
+        .string()
+        .regex(/^\+[0-9 ]{7,20}$/, 'Use full international format, e.g. +996 700 123 456')
+        .optional(),
+      phoneNote: z.string().min(1).optional(),
       email: z.string().email().optional(),
-      /** Operating licences, each with the body that issued it. */
+      /** Digits only, no plus and no spaces — this goes into a wa.me URL. */
+      whatsapp: z
+        .string()
+        .regex(/^[0-9]{8,15}$/, 'Digits only, country code first, no + and no spaces')
+        .optional(),
+      /** Username without the @ — this goes into a t.me URL. */
+      telegram: z
+        .string()
+        .regex(/^[A-Za-z][A-Za-z0-9_]{4,31}$/, 'Telegram username without the @')
+        .optional(),
+
+      /* -- Where we are --------------------------------------------------- */
+      address: z.array(z.string().min(1)).default([]),
+      addressLocality: z.string().min(1).optional(),
+      addressRegion: z.string().min(1).optional(),
+      postalCode: z.string().min(1).optional(),
+      coordinates: coordinatesSchema.optional(),
+
+      /** A second address for the guesthouse, which is not the office. */
+      guesthouse: z
+        .object({
+          label: z.string().min(1),
+          address: z.array(z.string().min(1)).default([]),
+          coordinates: coordinatesSchema.optional(),
+        })
+        .optional(),
+
+      /* -- When we are there ---------------------------------------------- */
+      /**
+       * Opening hours in Kyrgyzstan time. `utcOffset` is stated separately
+       * because a visitor in Amsterdam needs to know that "09:00" is six hours
+       * before their own morning, and Kyrgyzstan does not observe daylight
+       * saving so the offset is constant.
+       */
+      openingHours: z
+        .array(
+          z.object({
+            days: z.array(z.enum(['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'])).min(1),
+            opens: z.string().regex(/^\d{2}:\d{2}$/),
+            closes: z.string().regex(/^\d{2}:\d{2}$/),
+          }),
+        )
+        .default([]),
+      timeZone: z.string().min(1).default('Asia/Bishkek'),
+      utcOffset: z.string().min(1).default('UTC+6'),
+
+      /* -- What we promise ------------------------------------------------ */
+      /** Guide slug of the person who actually answers enquiries. */
+      respondingGuide: slugSchema.optional(),
+      /** Hours, not days: the promise on the page is built from this number. */
+      responseHours: z.number().int().min(1).max(168).default(24),
+      /** Languages an enquiry can be written in and answered in. */
+      replyLanguages: z.array(z.string().min(1)).default([]),
+
+      /* -- Paperwork ------------------------------------------------------ */
       licences: z
         .array(
           z.object({

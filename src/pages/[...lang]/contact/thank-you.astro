@@ -1,0 +1,137 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../components/PageHeader.astro';
+import GuideBadge from '../../../components/GuideBadge.astro';
+import ChatButtons from '../../../components/ChatButtons.astro';
+import Icon from '../../../components/Icon.astro';
+import { t } from '../../../i18n';
+import { localePaths, localizePath } from '../../../i18n/routing';
+import { getCompany, getGuide, getPractical } from '../../../lib/content';
+import { guidePortraits } from '../../../data/images';
+
+/**
+ * Where the form lands.
+ *
+ * Two jobs: make the promise concrete — a named person, a real number of hours,
+ * and what to do if nothing arrives — and give the reader something worth doing
+ * for the next few minutes rather than a dead end with a tick on it.
+ *
+ * `noindex`, because a thank-you page in a search result is a page somebody
+ * reaches without having sent anything.
+ */
+export const getStaticPaths = localePaths;
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale } = Astro.props;
+
+const company = await getCompany();
+const d = company?.data;
+const replier = d?.respondingGuide ? await getGuide(d.respondingGuide) : undefined;
+
+/* A few things worth reading while they wait, from the practical collection. */
+const WAIT_READING = ['visas-and-entry', 'when-to-visit', 'what-to-pack', 'money-and-costs'];
+const entries = await getPractical(locale);
+const source = entries.length > 0 ? entries : await getPractical('en');
+const reading = WAIT_READING.map((slug) =>
+  source.find((entry) => entry.data.slug === slug),
+).filter((entry): entry is NonNullable<typeof entry> => entry !== undefined);
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'thanks.title')}
+  description={t(locale, 'thanks.heading')}
+  noindex
+>
+  <PageHeader
+    locale={locale}
+    heading={t(locale, 'thanks.heading')}
+    lead={t(locale, 'form.success')}
+    breadcrumb={[
+      { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
+      { label: t(locale, 'contact.heading'), href: localizePath('/contact/', locale) },
+      { label: t(locale, 'thanks.heading') },
+    ]}
+  />
+
+  <div class="grid gap-10 lg:grid-cols-[1.2fr_1fr] lg:items-start">
+    <div>
+      {/* The promise, with a number in it. */}
+      <p class="border-accent bg-accent-soft horn text-ink measure border-l-4 p-5 leading-relaxed">
+        {t(locale, 'enq.within')}{' '}
+        <span class="text-accent-text font-mono text-lg font-semibold">
+          {d?.responseHours ?? 24}
+        </span>{' '}
+        {t(locale, 'enq.hours')}
+        {replier && (
+          <>
+            {' — '}
+            {replier.data.name}
+          </>
+        )}
+        .
+      </p>
+
+      <p class="text-ink-muted measure mt-5 leading-relaxed">{t(locale, 'thanks.body')}</p>
+
+      {replier && (
+        <div class="border-rule mt-8 border-t pt-6">
+          <GuideBadge
+            locale={locale}
+            name={replier.data.name}
+            role={replier.data.role}
+            since={replier.data.yearsActive.from}
+            languages={replier.data.languages}
+            portrait={guidePortraits[replier.data.slug] ?? replier.data.photo}
+          />
+        </div>
+      )}
+
+      <ChatButtons locale={locale} company={company} class="border-rule mt-8 border-t pt-6" />
+    </div>
+
+    <aside>
+      <h2 class="text-2xl mb-4">{t(locale, 'thanks.whileYouWait')}</h2>
+      <ul role="list" class="border-rule border-t">
+        {reading.map((entry) => (
+          <li class="border-rule border-b">
+            <a
+              href={localizePath(`/practical/${entry.data.slug}/`, locale)}
+              class="group hover:bg-sunk block px-1 py-3 no-underline transition-colors"
+            >
+              <span class="text-ink group-hover:text-accent-text flex items-baseline justify-between gap-3 font-medium transition-colors">
+                {entry.data.title}
+                <Icon name="arrow-right" size={13} class="shrink-0 translate-y-0.5" />
+              </span>
+              <span class="text-ink-muted mt-1 block text-sm leading-relaxed">
+                {entry.data.question}
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+
+      <p class="mt-6">
+        <a
+          href={localizePath('/practical/', locale)}
+          class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm"
+        >
+          {t(locale, 'practical.heading')}
+          <Icon name="arrow-right" size={13} />
+        </a>
+      </p>
+    </aside>
+  </div>
+
+  <script is:inline>
+    /* The conversion lands here as well as firing on submit, because a native
+       form post navigates away before an on-submit handler can be trusted to
+       have reported anything. Provider-agnostic; nothing breaks without one. */
+    (function () {
+      document.dispatchEvent(new CustomEvent('enquiry:completed'));
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'enquiry_completed' });
+    })();
+  </script>
+</BaseLayout>

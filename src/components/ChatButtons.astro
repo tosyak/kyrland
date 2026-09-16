@@ -1,0 +1,89 @@
+---
+import Icon from './Icon.astro';
+import { t, type Locale } from '../i18n';
+import type { CompanyEntry } from '../lib/content';
+
+/**
+ * WhatsApp and Telegram, as first-class contact options.
+ *
+ * In this market a messaging thread converts better than a form, so these are
+ * not buried under the form — they sit beside it, and on a tour page they sit
+ * in the enquiry card. The link pre-fills the tour name, so the first message
+ * already says what it is about and nobody has to re-explain.
+ *
+ * Plain links, no SDK, no third-party script. Each renders only if the company
+ * record actually has that number, so nothing links into the void.
+ */
+export interface Props {
+  locale: Locale;
+  company: CompanyEntry | undefined;
+  /** Tour or subject to pre-fill the first message with. */
+  subject?: string;
+  size?: 'sm' | 'md';
+  class?: string;
+}
+
+const { locale, company, subject, size = 'md', class: className } = Astro.props;
+const d = company?.data;
+
+const opener = subject
+  ? `${t(locale, 'enq.prefill')} ${subject}`
+  : t(locale, 'enq.prefillGeneral');
+const text = encodeURIComponent(opener);
+
+const links = [
+  d?.whatsapp && {
+    key: 'whatsapp' as const,
+    href: `https://wa.me/${d.whatsapp}?text=${text}`,
+    label: t(locale, 'enq.channelWhatsapp'),
+  },
+  d?.telegram && {
+    key: 'telegram' as const,
+    href: `https://t.me/${d.telegram}?text=${text}`,
+    label: t(locale, 'enq.channelTelegram'),
+  },
+].filter(Boolean) as { key: string; href: string; label: string }[];
+
+const pad = size === 'sm' ? 'px-3 py-1.5 text-sm' : 'px-4 py-2';
+---
+
+{links.length > 0 && (
+  <div class={className}>
+    <p class="caps text-ink-faint mb-2">{t(locale, 'enq.orMessage')}</p>
+    <ul role="list" class="flex flex-wrap gap-2">
+      {links.map((link) => (
+        <li>
+          <a
+            href={link.href}
+            rel="noopener"
+            target="_blank"
+            data-chat={link.key}
+            class:list={[
+              'border-rule bg-surface text-ink hover:border-rule-strong hover:text-accent-text',
+              'inline-flex items-center gap-2 rounded-sm border font-medium no-underline transition-colors',
+              pad,
+            ]}
+          >
+            <Icon name="message" size={16} />
+            {link.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="text-ink-faint mt-2 text-xs">{t(locale, 'enq.orMessageNote')}</p>
+  </div>
+)}
+
+<script>
+  /* A started thread is a conversion too, and it leaves the site — so record it
+     before the navigation rather than hoping the next page reports it. */
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-chat]')) {
+    link.addEventListener('click', () => {
+      const detail = { channel: link.dataset.chat };
+      document.dispatchEvent(new CustomEvent('enquiry:chat', { detail }));
+      const w = window as unknown as { dataLayer?: unknown[] };
+      w.dataLayer = w.dataLayer ?? [];
+      w.dataLayer.push({ event: 'enquiry_chat_opened', ...detail });
+    });
+  }
+</script>

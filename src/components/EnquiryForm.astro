@@ -1,268 +1,418 @@
 ---
 import Button from './Button.astro';
-import { getDictionary, t, type Locale } from '../i18n';
+import { getDictionary, t, localeTags, type Locale } from '../i18n';
+import { localizePath } from '../i18n/routing';
 
 /**
  * The enquiry form.
  *
- * Accessibility is the whole substance of this component:
- *   - every control has a real <label>, never a placeholder standing in;
- *   - errors are announced through aria-invalid and aria-describedby, and the
- *     message sits next to the field rather than only in a summary;
- *   - a summary at the top takes role="alert" and moves focus to the first
- *     bad field, so a keyboard user is not left hunting;
- *   - required fields are marked in text as well as with the attribute.
+ * There is no online payment on this site, so this form is the conversion. It
+ * gets the care a checkout would.
  *
- * Validation strings come from the dictionary via a data attribute, so the
- * client script never hard-codes English.
+ * **One step, eight fields, and nothing else.** Every additional field costs
+ * completions, so anything we could ask on the phone instead is not asked here.
+ * The tour is pre-filled when the form is opened from a tour page.
+ *
+ * **It works without JavaScript.** The form is a plain POST to a configured
+ * endpoint with a real `action`, native `required` attributes and native
+ * constraint validation. The script only *upgrades* it: it adds `novalidate`
+ * to take over validation, so with scripting off the browser's own messages
+ * still appear rather than nothing happening.
+ *
+ * **Spam is handled with a honeypot and a timing check, not a CAPTCHA.** A
+ * CAPTCHA is a tax on every honest visitor to stop a problem that two hidden
+ * fields stop nearly as well. `company_website` is invisible and must stay
+ * empty; `started_at` records when the form was rendered and a submission
+ * faster than three seconds is refused. Both are re-checked by the endpoint —
+ * see docs/enquiry-setup.md.
+ *
+ * Accessibility is unchanged from the previous version and is the other half of
+ * the substance here: real labels, errors announced through `aria-invalid` and
+ * `aria-describedby`, a summary with `role="alert"` that moves focus to the
+ * first bad field, and required fields marked in text as well as in markup.
  */
 export interface Props {
   locale: Locale;
-  /** Tours offered in the "tour of interest" select. */
+  /** Tours offered in the select. */
   tours?: { value: string; label: string }[];
+  /** Pre-selected tour slug when opened from a tour page. */
+  preselect?: string;
   class?: string;
 }
 
-const { locale, tours = [], class: className } = Astro.props;
+const { locale, tours = [], preselect, class: className } = Astro.props;
 
 const dictionary = getDictionary(locale);
 const messages = {
   required: dictionary['error.required'],
   email: dictionary['error.email'],
   tooShort: dictionary['error.tooShort'],
+  travellers: dictionary['error.tooManyTravellers'],
+  tooFast: dictionary['error.tooFast'],
+  sending: dictionary['enq.sending'],
 };
 
+/**
+ * Where the form posts. Provider-agnostic on purpose — Formspree, Web3Forms,
+ * Netlify, Basin or your own handler all take a plain POST, and swapping one
+ * for another should not be a code change.
+ */
+const endpoint = import.meta.env.PUBLIC_ENQUIRY_ENDPOINT as string | undefined;
+const thanksPath = localizePath('/contact/thank-you/', locale);
+/* Absolute, because the redirect is resolved by the form endpoint on its own
+   origin — a relative path there points at the provider, not at us. */
+const thanks = new URL(thanksPath, Astro.site ?? Astro.url.origin).href;
+
 const field =
-  'border-rule bg-surface text-ink w-full rounded-sm border px-2 py-1 text-base ' +
+  'border-rule bg-surface text-ink w-full rounded-sm border px-3 py-2 text-base ' +
   'hover:border-rule-strong transition-colors aria-[invalid=true]:border-danger ' +
   'aria-[invalid=true]:border-2';
 const label = 'text-ink mb-1 block text-sm font-medium';
-const required = '<span class="text-danger" aria-hidden="true">*</span>';
+
+const months = Array.from({ length: 14 }, (_, i) => {
+  const date = new Date(Date.UTC(new Date().getUTCFullYear(), new Date().getUTCMonth() + i, 1));
+  return new Intl.DateTimeFormat(localeTags[locale], {
+    month: 'long',
+    year: 'numeric',
+    timeZone: 'UTC',
+  }).format(date);
+});
 ---
 
-<form
-  class:list={['grid gap-6', className]}
-  data-enquiry-form
-  data-messages={JSON.stringify(messages)}
-  novalidate
->
-  <div
-    class="border-danger bg-danger-soft text-danger border-2 p-4 text-sm"
-    data-error-summary
-    role="alert"
-    hidden
-  >
-    {t(locale, 'form.errorSummary')}
-  </div>
-
-  <p class="text-ink-faint text-xs">
-    <span class="text-danger" aria-hidden="true">
-      *
-    </span>
-    {t(locale, 'form.requiredMark')}
+{!endpoint ? (
+  <p class="border-danger bg-danger-soft text-danger measure border-2 p-4 text-sm">
+    {t(locale, 'enq.notConfigured')}
   </p>
+) : (
+  <form
+    class:list={['grid gap-5', className]}
+    action={endpoint}
+    method="post"
+    data-enquiry-form
+    data-messages={JSON.stringify(messages)}
+    data-thanks={thanksPath}
+  >
+    {/* The endpoint needs to know where to send the visitor and in which
+          language to autorespond. Names are documented in docs/enquiry-setup.md. */}
+    <input type="hidden" name="_redirect" value={thanks} />
+    <input type="hidden" name="locale" value={locale} />
+    <input type="hidden" name="source_page" value={Astro.url.pathname} data-source-page />
 
-  <div class="grid gap-6 sm:grid-cols-2">
-    <div>
-      <label class={label} for="enq-name">
-        {t(locale, 'form.name')} <Fragment set:html={required} />
-      </label>
+    {/*
+        Spam, without a CAPTCHA.
+
+        Deliberately not `.sr-only`: that class exists to expose things to
+        screen readers, which is the opposite of what a honeypot wants. This is
+        off-screen, aria-hidden and not focusable, so no assistive technology
+        announces it and no keyboard reaches it.
+      */}
+    <div
+      style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden"
+      aria-hidden="true"
+    >
+      <label for="company_website">Leave this field empty</label>
       <input
-        class={field}
-        id="enq-name"
-        name="name"
         type="text"
-        required
-        minlength="2"
-        autocomplete="name"
+        id="company_website"
+        name="company_website"
+        tabindex="-1"
+        autocomplete="off"
       />
-      <p class="text-danger mt-1 text-xs" id="enq-name-error" data-error-for="name" hidden></p>
+    </div>
+    <input type="hidden" name="started_at" data-started-at value="" />
+
+    <div
+      class="border-danger bg-danger-soft text-danger border-2 p-4 text-sm"
+      data-error-summary
+      role="alert"
+      hidden
+    >
+      {t(locale, 'form.errorSummary')}
     </div>
 
     <div>
-      <label class={label} for="enq-email">
-        {t(locale, 'form.email')} <Fragment set:html={required} />
+      <label class={label} for="enq-tour">
+        {t(locale, 'enq.tour')}
       </label>
-      <input
-        class={field}
-        id="enq-email"
-        name="email"
-        type="email"
-        required
-        autocomplete="email"
-      />
-      <p
-        class="text-danger mt-1 text-xs"
-        id="enq-email-error"
-        data-error-for="email"
-        hidden
-      ></p>
+      <select class={field} id="enq-tour" name="tour">
+        <option value="">{t(locale, 'enq.notSure')}</option>
+        {tours.map((tour) => (
+          <option value={tour.value} selected={tour.value === preselect}>
+            {tour.label}
+          </option>
+        ))}
+      </select>
     </div>
 
-    <div>
-      <label class={label} for="enq-phone">
-        {t(locale, 'form.phone')}
-        <span class="text-ink-faint font-normal">({t(locale, 'form.optional')})</span>
-      </label>
-      <input class={field} id="enq-phone" name="phone" type="tel" autocomplete="tel" />
-    </div>
-
-    <div>
-      <label class={label} for="enq-group">
-        {t(locale, 'form.groupSize')}
-      </label>
-      <input
-        class={field}
-        id="enq-group"
-        name="groupSize"
-        type="number"
-        min="1"
-        max="20"
-        inputmode="numeric"
-      />
-    </div>
-
-    {tours.length > 0 && (
-      <div class="sm:col-span-2">
-        <label class={label} for="enq-tour">
-          {t(locale, 'form.tourOfInterest')}
+    <div class="grid gap-5 sm:grid-cols-2">
+      <div>
+        <label class={label} for="enq-when">
+          {t(locale, 'enq.when')}
         </label>
-        <select class={field} id="enq-tour" name="tour">
-          <option value="">{t(locale, 'filter.any')}</option>
-          {tours.map((tour) => (
-            <option value={tour.value}>{tour.label}</option>
+        <input
+          class={field}
+          id="enq-when"
+          name="when"
+          type="text"
+          list="enq-months"
+          autocomplete="off"
+          aria-describedby="enq-when-hint"
+        />
+        <datalist id="enq-months">
+          {months.map((month) => (
+            <option value={month} />
           ))}
-        </select>
+        </datalist>
+        <p class="text-ink-faint mt-1 text-xs" id="enq-when-hint">
+          {t(locale, 'enq.whenHint')}
+        </p>
       </div>
-    )}
 
-    <div class="sm:col-span-2">
-      <label class={label} for="enq-dates">
-        {t(locale, 'form.preferredDates')}
-        <span class="text-ink-faint font-normal">({t(locale, 'form.optional')})</span>
-      </label>
-      <input class={field} id="enq-dates" name="dates" type="text" />
+      <div>
+        <label class={label} for="enq-travellers">
+          {t(locale, 'enq.travellers')}
+        </label>
+        <input
+          class={field}
+          id="enq-travellers"
+          name="travellers"
+          type="number"
+          inputmode="numeric"
+          min="1"
+          max="30"
+          value="2"
+        />
+      </div>
     </div>
 
-    <div class="sm:col-span-2">
+    <div class="grid gap-5 sm:grid-cols-2">
+      <div>
+        <label class={label} for="enq-name">
+          {t(locale, 'form.name')}{' '}
+          <span class="text-ink-faint font-normal">({t(locale, 'form.requiredMark')})</span>
+        </label>
+        <input
+          class={field}
+          id="enq-name"
+          name="name"
+          type="text"
+          required
+          autocomplete="name"
+        />
+        <p class="text-danger mt-1 text-xs" data-error-for="name" hidden />
+      </div>
+
+      <div>
+        <label class={label} for="enq-email">
+          {t(locale, 'form.email')}{' '}
+          <span class="text-ink-faint font-normal">({t(locale, 'form.requiredMark')})</span>
+        </label>
+        <input
+          class={field}
+          id="enq-email"
+          name="email"
+          type="email"
+          required
+          autocomplete="email"
+        />
+        <p class="text-danger mt-1 text-xs" data-error-for="email" hidden />
+      </div>
+    </div>
+
+    <div class="grid gap-5 sm:grid-cols-2">
+      <div>
+        <label class={label} for="enq-country">
+          {t(locale, 'enq.country')}
+        </label>
+        <input
+          class={field}
+          id="enq-country"
+          name="country"
+          type="text"
+          autocomplete="country-name"
+        />
+      </div>
+
+      <fieldset>
+        <legend class={label}>{t(locale, 'enq.channel')}</legend>
+        <div class="flex flex-wrap gap-x-5 gap-y-2 pt-1">
+          {(
+            [
+              ['email', 'enq.channelEmail'],
+              ['whatsapp', 'enq.channelWhatsapp'],
+              ['telegram', 'enq.channelTelegram'],
+            ] as const
+          ).map(([value, key], index) => (
+            <label class="text-ink flex items-center gap-2 text-sm">
+              <input
+                type="radio"
+                name="channel"
+                value={value}
+                checked={index === 0}
+                class="accent-accent"
+              />
+              {t(locale, key)}
+            </label>
+          ))}
+        </div>
+      </fieldset>
+    </div>
+
+    <div>
       <label class={label} for="enq-message">
-        {t(locale, 'form.message')} <Fragment set:html={required} />
+        {t(locale, 'enq.message')}
       </label>
       <textarea
         class={field}
         id="enq-message"
         name="message"
         rows="5"
-        required
-        minlength="10"
+        aria-describedby="enq-message-hint"
       ></textarea>
-      <p
-        class="text-danger mt-1 text-xs"
-        id="enq-message-error"
-        data-error-for="message"
-        hidden
-      ></p>
+      <p class="text-ink-faint measure mt-1 text-xs" id="enq-message-hint">
+        {t(locale, 'enq.messageHint')}
+      </p>
+      <p class="text-danger mt-1 text-xs" data-error-for="message" hidden />
     </div>
-  </div>
 
-  {/* Spam trap: off-screen and hidden from assistive tech, never autofilled. */}
-  <div class="sr-only" aria-hidden="true">
-    <label for="enq-website">Website</label>
-    <input id="enq-website" name="website" type="text" tabindex="-1" autocomplete="off" />
-  </div>
-
-  <div class="flex flex-wrap items-center gap-4">
-    <Button
-      variant="primary"
-      type="submit"
-      iconEnd="arrow-right"
-      data-submit
-      data-label-idle={t(locale, 'form.enquiry')}
-      data-label-busy={t(locale, 'form.sending')}
-    >
-      {t(locale, 'form.enquiry')}
-    </Button>
-    <p class="text-success text-sm font-medium" data-success hidden>
-      {t(locale, 'form.success')}
-    </p>
-  </div>
-</form>
+    <div class="flex flex-wrap items-center gap-4">
+      <Button variant="primary" type="submit" iconEnd="arrow-right" data-submit>
+        {t(locale, 'enq.send')}
+      </Button>
+      <p class="text-ink-faint text-xs">{t(locale, 'enq.noObligation')}</p>
+    </div>
+  </form>
+)}
 
 <script>
-  type Field = HTMLInputElement | HTMLTextAreaElement;
-
-  function activate(form: HTMLFormElement): void {
+  /*
+   * Upgrade only. The form already posts and already validates natively; this
+   * replaces the browser's validation with messages in the reader's own
+   * language, keeps focus management sane, and applies the timing check.
+   */
+  const form = document.querySelector<HTMLFormElement>('[data-enquiry-form]');
+  if (form) {
     const messages = JSON.parse(form.dataset.messages ?? '{}') as Record<string, string>;
     const summary = form.querySelector<HTMLElement>('[data-error-summary]');
-    const success = form.querySelector<HTMLElement>('[data-success]');
-    const fields = Array.from(
-      form.querySelectorAll<Field>('input[required], textarea[required], input[type=email]'),
-    );
+    const startedAt = form.querySelector<HTMLInputElement>('[data-started-at]');
+    const submit = form.querySelector<HTMLButtonElement>('[data-submit]');
 
-    function setError(input: Field, message: string | null): void {
-      const slot = form.querySelector<HTMLElement>(`[data-error-for="${input.name}"]`);
-      input.setAttribute('aria-invalid', message === null ? 'false' : 'true');
-      if (!slot) return;
-      slot.textContent = message ?? '';
-      slot.hidden = message === null;
-      if (message === null) input.removeAttribute('aria-describedby');
-      else input.setAttribute('aria-describedby', slot.id);
+    /* Taking over validation, so stop the browser doing it too. */
+    form.setAttribute('novalidate', '');
+    if (startedAt) startedAt.value = String(Date.now());
+
+    /*
+     * Pre-fill from ?tour= so the button on a tour page lands on a form that
+     * already knows what it is about. Done here rather than at build time
+     * because /contact/ is one static page serving every tour.
+     */
+    const wanted = new URLSearchParams(location.search).get('tour');
+    const select = form.elements.namedItem('tour');
+    if (wanted && select instanceof HTMLSelectElement) {
+      const match = [...select.options].some((option) => option.value === wanted);
+      if (match) select.value = wanted;
     }
 
-    function validate(input: Field): boolean {
-      const value = input.value.trim();
-      if (input.required && value === '') {
-        setError(input, messages.required ?? '');
-        return false;
+    const setError = (name: string, message: string | null) => {
+      const input = form.elements.namedItem(name) as HTMLElement | null;
+      const slot = form.querySelector<HTMLElement>(`[data-error-for="${name}"]`);
+      if (!(input instanceof HTMLElement) || !slot) return;
+      if (message) {
+        input.setAttribute('aria-invalid', 'true');
+        input.setAttribute('aria-describedby', slot.id || `err-${name}`);
+        slot.id = slot.id || `err-${name}`;
+        slot.textContent = message;
+        slot.hidden = false;
+      } else {
+        input.removeAttribute('aria-invalid');
+        slot.hidden = true;
+        slot.textContent = '';
       }
-      if (input.type === 'email' && value !== '' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
-        setError(input, messages.email ?? '');
-        return false;
-      }
-      if (input.minLength > 0 && value !== '' && value.length < input.minLength) {
-        setError(input, messages.tooShort ?? '');
-        return false;
-      }
-      setError(input, null);
-      return true;
-    }
+    };
 
-    for (const input of fields) {
-      input.addEventListener('blur', () => validate(input));
-      input.addEventListener('input', () => {
-        if (input.getAttribute('aria-invalid') === 'true') validate(input);
-      });
-    }
+    const validate = () => {
+      const bad: string[] = [];
+      const value = (name: string) =>
+        ((form.elements.namedItem(name) as HTMLInputElement | null)?.value ?? '').trim();
+
+      setError('name', null);
+      setError('email', null);
+      setError('message', null);
+
+      if (value('name').length < 2) {
+        setError('name', messages.required ?? 'Required');
+        bad.push('name');
+      }
+      const email = value('email');
+      if (!email) {
+        setError('email', messages.required ?? 'Required');
+        bad.push('email');
+      } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+        setError('email', messages.email ?? 'Invalid email');
+        bad.push('email');
+      }
+      const message = value('message');
+      if (message && message.length < 10) {
+        setError('message', messages.tooShort ?? 'Too short');
+        bad.push('message');
+      }
+      return bad;
+    };
 
     form.addEventListener('submit', (event) => {
-      event.preventDefault();
+      const bad = validate();
 
-      // Honeypot: a filled value means a bot. Fail silently.
-      const trap = form.querySelector<HTMLInputElement>('[name="website"]');
-      if (trap && trap.value !== '') return;
+      /* Timing check: a human does not complete this in under three seconds. */
+      const started = Number(startedAt?.value ?? 0);
+      const tooFast = started > 0 && Date.now() - started < 3000;
 
-      const results = fields.map(validate);
-      const firstBad = fields[results.indexOf(false)];
-
-      if (firstBad) {
-        if (summary) summary.hidden = false;
-        firstBad.focus();
+      if (bad.length > 0 || tooFast) {
+        event.preventDefault();
+        if (summary) {
+          summary.textContent = tooFast
+            ? (messages.tooFast ?? 'Please try again.')
+            : (summary.dataset.base ?? summary.textContent);
+          summary.hidden = false;
+        }
+        if (bad[0]) {
+          const first = form.elements.namedItem(bad[0]) as HTMLElement | null;
+          first?.focus();
+        }
+        if (tooFast && startedAt) startedAt.value = String(Date.now() - 3000);
         return;
       }
 
       if (summary) summary.hidden = true;
-      if (success) success.hidden = false;
-      form.reset();
-      for (const input of fields) setError(input, null);
-    });
-  }
+      if (submit) {
+        submit.disabled = true;
+        submit.textContent = messages.sending ?? 'Sending…';
+      }
 
-  function init(): void {
-    for (const form of document.querySelectorAll<HTMLFormElement>('[data-enquiry-form]')) {
-      activate(form);
+      /*
+       * The conversion event. Provider-agnostic: a custom DOM event any
+       * analytics snippet can listen for, plus a dataLayer push for the
+       * tag-manager case. Nothing here assumes a particular vendor, and
+       * nothing breaks if none is installed.
+       */
+      const detail = {
+        tour:
+          (form.elements.namedItem('tour') as HTMLSelectElement | null)?.value || 'undecided',
+        travellers: (form.elements.namedItem('travellers') as HTMLInputElement | null)?.value,
+        channel: (form.elements.namedItem('channel') as RadioNodeList | null)?.value,
+        locale: (form.elements.namedItem('locale') as HTMLInputElement | null)?.value,
+      };
+      document.dispatchEvent(new CustomEvent('enquiry:submitted', { detail }));
+      const w = window as unknown as { dataLayer?: unknown[] };
+      w.dataLayer = w.dataLayer ?? [];
+      w.dataLayer.push({ event: 'enquiry_submitted', ...detail });
+    });
+
+    /* Clear a field's error as soon as the reader fixes it. */
+    for (const name of ['name', 'email', 'message']) {
+      const control = form.elements.namedItem(name);
+      if (control instanceof HTMLElement) {
+        control.addEventListener('input', () => setError(name, null));
+      }
     }
   }
-
-  init();
-  document.addEventListener('astro:after-swap', init);
 </script>

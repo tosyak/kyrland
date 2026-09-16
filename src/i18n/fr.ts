@@ -590,6 +590,55 @@ const fr: UIStrings = {
   'cat.on-the-trail': 'Sur le terrain',
   'cat.accommodation': 'Où dormir',
   'cat.responsible-travel': 'Voyager responsable',
+
+  // Enquiry form and contact
+  'enq.legend': 'Posez-nous une question sur un voyage',
+  'enq.tour': 'Quel voyage',
+  'enq.notSure': 'Pas encore décidé — aidez-moi à choisir',
+  'enq.when': 'Quand, approximativement',
+  'enq.whenHint': 'Des dates ou simplement un mois — l’un ou l’autre convient',
+  'enq.travellers': 'Combien de voyageurs',
+  'enq.country': 'Pays de départ',
+  'enq.channel': 'Comment souhaitez-vous la réponse',
+  'enq.channelEmail': 'E-mail',
+  'enq.channelWhatsapp': 'WhatsApp',
+  'enq.channelTelegram': 'Telegram',
+  'enq.message': 'Ce que nous devrions savoir',
+  'enq.messageHint':
+    'Ce que vous voulez voir, votre condition physique, qui vous accompagne, ce qui vous inquiète. Plus la question est précise, meilleure est la réponse.',
+  'enq.send': 'Envoyer la demande',
+  'enq.sending': 'Envoi…',
+  'enq.noObligation': 'Une proposition est gratuite et sans engagement.',
+  'enq.whoReplies': 'Qui répond',
+  'enq.within': 'Sous',
+  'enq.hours': 'heures',
+  'enq.inLanguages': 'Dans ces langues',
+  'enq.whatHappens': 'Ce qui se passe ensuite',
+  'enq.step1': 'Une vraie personne la lit — pas un répondeur choisissant un modèle.',
+  'enq.step2':
+    'Vous recevez un itinéraire et un prix pour vos dates et votre groupe, pas un tarif de brochure.',
+  'enq.step3':
+    'Si le voyage demandé ne convient pas à vos dates ou à votre forme, nous vous le disons.',
+  'enq.orMessage': 'Ou ouvrez une conversation',
+  'enq.orMessageNote':
+    'C’est plus rapide qu’un formulaire pour la plupart des gens, et pour nous aussi.',
+  'enq.prefill': 'Bonjour — je m’intéresse à',
+  'enq.prefillGeneral': 'Bonjour — j’aimerais poser une question sur un voyage au Kirghizstan.',
+  'enq.notConfigured': 'Le formulaire n’est pas encore connecté. Écrivez-nous directement.',
+  'contact.office': 'Bureau',
+  'contact.hours': 'Heures d’ouverture',
+  'contact.localTime': 'Heure locale',
+  'contact.guesthouse': 'La maison d’hôtes',
+  'contact.legal': 'Informations légales',
+  'contact.detailsPending':
+    'Nos informations légales, notre adresse et notre téléphone sont en cours d’ajout. En attendant, le formulaire ci-dessus nous parvient.',
+  'thanks.title': 'Merci — votre demande est partie',
+  'thanks.heading': 'Nous l’avons bien reçue',
+  'thanks.body':
+    'Vous recevrez aussi un e-mail confirmant votre envoi. S’il n’arrive pas sous dix minutes, vérifiez les indésirables — et s’il manque toujours, écrivez-nous directement : cela signifie que le formulaire ne nous est pas parvenu non plus.',
+  'thanks.whileYouWait': 'En attendant',
+  'error.tooManyTravellers': 'Indiquez un nombre entre 1 et 30.',
+  'error.tooFast': 'Envoi anormalement rapide. Vérifiez le formulaire et renvoyez-le.',
 };
 
 export default fr;

@@ -593,6 +593,55 @@ const en = {
   'cat.on-the-trail': 'On the trail',
   'cat.accommodation': 'Where you sleep',
   'cat.responsible-travel': 'Responsible travel',
+
+  // Enquiry form and contact
+  'enq.legend': 'Ask us about a trip',
+  'enq.tour': 'Which trip',
+  'enq.notSure': 'Not sure yet — help me choose',
+  'enq.when': 'When, roughly',
+  'enq.whenHint': 'Dates or just a month — either is fine',
+  'enq.travellers': 'How many travellers',
+  'enq.country': 'Country you are travelling from',
+  'enq.channel': 'How would you like us to reply',
+  'enq.channelEmail': 'Email',
+  'enq.channelWhatsapp': 'WhatsApp',
+  'enq.channelTelegram': 'Telegram',
+  'enq.message': 'Anything you want us to know',
+  'enq.messageHint':
+    'What you want to see, how fit you are, who is coming, what worries you. The more specific the question, the better the answer.',
+  'enq.send': 'Send enquiry',
+  'enq.sending': 'Sending…',
+  'enq.noObligation': 'A proposal is free and carries no obligation.',
+  'enq.whoReplies': 'Who replies',
+  'enq.within': 'Within',
+  'enq.hours': 'hours',
+  'enq.inLanguages': 'In these languages',
+  'enq.whatHappens': 'What happens next',
+  'enq.step1': 'A real person reads it — not an autoresponder deciding which template to send.',
+  'enq.step2':
+    'You get an itinerary and a price for your dates and your group size, not a brochure rate.',
+  'enq.step3':
+    'If we think the trip you asked for is wrong for your dates or your fitness, we say so.',
+  'enq.orMessage': 'Or start a thread',
+  'enq.orMessageNote': 'Most people find this faster than a form, and so do we.',
+  'enq.prefill': 'Hello — I am interested in',
+  'enq.prefillGeneral': 'Hello — I would like to ask about a trip in Kyrgyzstan.',
+  'enq.notConfigured': 'The enquiry form is not connected yet. Please write to us directly.',
+  'contact.office': 'Office',
+  'contact.hours': 'Office hours',
+  'contact.localTime': 'Local time now',
+  'contact.guesthouse': 'The guesthouse',
+  'contact.legal': 'Company details',
+  'contact.detailsPending':
+    'Our registered details, office address and phone number are being added to this page. In the meantime the form above reaches us.',
+  'thanks.title': 'Thank you — your enquiry is on its way',
+  'thanks.heading': 'That reached us',
+  'thanks.body':
+    'You will also have an email confirming what you sent. If it is not there in ten minutes, check the spam folder — and if it is still missing, write to us directly, because that means the form did not reach us either.',
+  'thanks.whileYouWait': 'While you wait',
+  'error.tooManyTravellers': 'Please enter a number between 1 and 30.',
+  'error.tooFast':
+    'That was submitted unusually quickly. Please check the form and send it again.',
 } as const;
 
 export default en;

@@ -1,4 +1,5 @@
 import type {
+  CompanyEntry,
   DestinationEntry,
   FilmEntry,
   GalleryImage,
@@ -393,3 +394,111 @@ export function faqPage(entries: { question: string; answer: string }[]) {
     })),
   };
 }
+
+/**
+ * The company as a TravelAgency, which is also a LocalBusiness.
+ *
+ * Emitted as a `[TravelAgency, LocalBusiness]` pair so a consumer that only
+ * understands the general type still gets the address and the hours.
+ *
+ * **Every field is omitted when the company record does not have it.** An
+ * invented address or phone number here is not a placeholder — it is a business
+ * record that search engines index, repeat in a knowledge panel and send real
+ * people to. Returns undefined entirely if there is nothing real to say.
+ */
+export function travelAgency(
+  company: CompanyEntry | undefined,
+  options: { site: URL | string; url: string; sameAs?: string[] },
+) {
+  const d = company?.data;
+  if (!d) return undefined;
+
+  const hasSubstance = Boolean(
+    d.phone || d.email || d.address.length > 0 || d.coordinates || d.openingHours.length > 0,
+  );
+  if (!hasSubstance) return undefined;
+
+  const { site, url, sameAs = [] } = options;
+  const absolute = new URL(url, site).href;
+
+  const address =
+    d.address.length > 0 || d.addressLocality
+      ? {
+          '@type': 'PostalAddress',
+          ...(d.address.length > 0 ? { streetAddress: d.address.join(', ') } : {}),
+          ...(d.addressLocality ? { addressLocality: d.addressLocality } : {}),
+          ...(d.addressRegion ? { addressRegion: d.addressRegion } : {}),
+          ...(d.postalCode ? { postalCode: d.postalCode } : {}),
+          addressCountry: 'KG',
+        }
+      : undefined;
+
+  return {
+    '@type': ['TravelAgency', 'LocalBusiness'],
+    '@id': `${new URL('/', site).href}#organisation`,
+    name: d.tradingName ?? d.legalName ?? 'Ala-Too Guides',
+    ...(d.legalName && d.legalName !== d.tradingName ? { legalName: d.legalName } : {}),
+    url: new URL('/', site).href,
+    ...(d.email ? { email: d.email } : {}),
+    ...(d.phone ? { telephone: d.phone } : {}),
+    ...(address ? { address } : {}),
+    ...(d.coordinates
+      ? {
+          geo: {
+            '@type': 'GeoCoordinates',
+            latitude: d.coordinates.lat,
+            longitude: d.coordinates.lng,
+          },
+        }
+      : {}),
+    ...(d.openingHours.length > 0
+      ? {
+          openingHoursSpecification: d.openingHours.map((slot) => ({
+            '@type': 'OpeningHoursSpecification',
+            dayOfWeek: slot.days.map((day) => `https://schema.org/${DAY_NAMES[day]}`),
+            opens: slot.opens,
+            closes: slot.closes,
+          })),
+        }
+      : {}),
+    ...(d.registrationNumber
+      ? {
+          identifier: {
+            '@type': 'PropertyValue',
+            name: 'Company registration',
+            value: d.registrationNumber,
+          },
+        }
+      : {}),
+    ...(d.vatNumber ? { vatID: d.vatNumber } : {}),
+    areaServed: { '@type': 'Country', name: 'Kyrgyzstan' },
+    knowsLanguage: d.replyLanguages,
+    contactPoint: [
+      ...(d.email || d.phone
+        ? [
+            {
+              '@type': 'ContactPoint',
+              contactType: 'reservations',
+              ...(d.email ? { email: d.email } : {}),
+              ...(d.phone ? { telephone: d.phone } : {}),
+              availableLanguage: d.replyLanguages,
+              areaServed: 'Worldwide',
+            },
+          ]
+        : []),
+    ],
+    ...(sameAs.length > 0 ? { sameAs } : {}),
+    mainEntityOfPage: absolute,
+  };
+}
+
+/** schema.org spells the days out in full; the content record abbreviates. */
+const DAY_NAMES = {
+  Mon: 'Monday',
+  Tue: 'Tuesday',
+  Wed: 'Wednesday',
+  Thu: 'Thursday',
+  Fri: 'Friday',
+  Sat: 'Saturday',
+  Sun: 'Sunday',
+} as const;

@@ -871,3 +871,74 @@ whether we subcontract, why there is archive film, how to book, response time
 and group size — are in `src/pages/[...lang]/faq.astro` rather than in content,
 which is the one place on the site where page copy holds facts. If those change,
 that file is where to change them.
+
+---
+
+# Contact details and the enquiry endpoint
+
+## Nothing is connected yet
+
+The contact page, the form, the thank-you page and the messaging buttons are all
+built and tested. **None of them can do their job until two things are supplied,
+and neither is a code change.**
+
+### 1. The company record
+
+`src/content/company/ala-too-guides.md` has every field commented out with the
+exact YAML to paste in. Each block renders only when its value is real, so the
+page currently says the details are being added rather than showing blanks:
+
+| Field                                             | Consequence of it being missing                             |
+| ------------------------------------------------- | ----------------------------------------------------------- |
+| `phone`                                           | No phone anywhere on the site.                              |
+| `email`                                           | No direct email; the form is the only route in.             |
+| `whatsapp`                                        | **No WhatsApp button, anywhere** — including on tour pages. |
+| `telegram`                                        | No Telegram button.                                         |
+| `address`, `addressLocality`, `postalCode`        | No office address, and no PostalAddress in the JSON-LD.     |
+| `coordinates`                                     | No map.                                                     |
+| `openingHours`                                    | No hours and no `openingHoursSpecification`.                |
+| `legalName`, `registrationNumber`, `registeredIn` | No company details on /contact or /about.                   |
+| `licences`, `memberships`                         | Neither block appears.                                      |
+| `guesthouse.address`                              | No second address on /contact.                              |
+
+**With all of them missing, the TravelAgency and LocalBusiness JSON-LD is not
+emitted at all.** That is deliberate: an invented address or phone number in
+that markup is a business record search engines index, repeat in a knowledge
+panel, and send real people to. Verified: none of the placeholder values in the
+commented block appear anywhere in the built output.
+
+The WhatsApp and Telegram numbers are the highest-value of these. The brief for
+this page is right that in this market a messaging thread outperforms a form,
+and right now there is no thread to start.
+
+Already filled in and worth checking: `respondingGuide: anastasia`,
+`responseHours: 24`, and the four reply languages. Those three drive the
+promise on the contact page, the thank-you page and the homepage closing block.
+
+### 2. The form endpoint
+
+`PUBLIC_ENQUIRY_ENDPOINT` is unset, so the form does not render and the page
+asks people to write directly instead — rather than showing a form that silently
+posts nowhere. `docs/enquiry-setup.md` has the full procedure: which providers
+fit, the exact field names sent, what the autoresponder must do, and how to test
+it with JavaScript disabled first.
+
+One thing for whoever configures the endpoint: **an empty `started_at` is a
+visitor with JavaScript disabled, not a bot.** The timing check is applied in
+the browser and re-applied server-side, and a rule that rejects submissions with
+no timestamp would silently drop every no-JS enquiry.
+
+## What was tested, and how
+
+Against a local catcher endpoint, on a real browser:
+
+- **JavaScript disabled**: the form posts every field, the honeypot arrives
+  empty, and the browser lands on the thank-you page. This is the path that has
+  to work; the script is only an upgrade.
+- **JavaScript enabled**: `?tour=` pre-selects the programme, `started_at` is
+  stamped, `novalidate` is taken over, and the same post succeeds.
+- **Instant submission** is refused with an explanation rather than silently.
+- **Empty required fields on /ru/contact/** produce Russian messages, move focus
+  to the first bad field and set `aria-invalid`.
+- **The honeypot is not reachable by Tab** and is off-screen rather than in
+  `.sr-only`, which would have exposed it to screen readers.

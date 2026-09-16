@@ -425,6 +425,45 @@ A new tour picks up the right reading with nobody editing a list.
 JSON-LD: `article()` per page with author, `datePublished` and `dateModified`;
 `faqPage()` on the page, the hub and `/faq`.
 
+### The enquiry system
+
+There is no online payment, so the enquiry is the conversion and it gets the
+care a checkout would. `docs/enquiry-setup.md` is the operational procedure.
+
+**The form works without JavaScript.** It is a real `action`/`method="post"`
+with native `required` attributes; the script only upgrades it, and the first
+thing it does is add `novalidate` to take validation over. With scripting off
+the browser's own validation still runs — the no-JS path is the one that has to
+work, and it is tested that way first.
+
+**One step, eight fields.** Every extra field costs completions, so anything
+that could be asked in the reply is not asked here. `?tour=` pre-selects the
+programme when the form is opened from a tour page.
+
+**Spam is a honeypot plus a timing check, never a CAPTCHA.** `company_website`
+is off-screen — deliberately _not_ `.sr-only`, which exists to expose things to
+screen readers — `aria-hidden` and `tabindex="-1"`. `started_at` stamps the
+render time and a submission under three seconds is refused. Both are re-checked
+by the endpoint. **An empty `started_at` is a no-JS visitor, not a bot.**
+
+**Everything about the company is optional and renders only when real.** With
+nothing set, the TravelAgency/LocalBusiness JSON-LD is not emitted, the
+WhatsApp and Telegram buttons do not appear, and the page says the details are
+being added. An invented address in that markup is a business record search
+engines index and send people to.
+
+**Maps are images, never iframes.** `StaticMap.astro` uses
+`PUBLIC_STATIC_MAP_URL` as a template if set, and otherwise draws its own
+locator in the site's survey idiom — inline SVG, no request at all. An embedded
+map is hundreds of kilobytes of third-party JavaScript on the page whose whole
+job is to convert.
+
+**Count `enquiry_completed`, not `enquiry_submitted`** — a native post navigates
+away before an on-submit handler can be trusted to have reported. And count
+`enquiry_chat_opened`: a messaging thread converts better than a form here, and
+an operator measuring only form posts will conclude the contact page is failing
+when it is working.
+
 ### Fonts and layout shift
 
 The three faces load from Google Fonts with `display=swap`, so the page paints

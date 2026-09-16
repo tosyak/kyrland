@@ -587,6 +587,56 @@ const de: UIStrings = {
   'cat.on-the-trail': 'Unterwegs auf Tour',
   'cat.accommodation': 'Übernachten',
   'cat.responsible-travel': 'Verantwortungsvoll reisen',
+
+  // Enquiry form and contact
+  'enq.legend': 'Fragen Sie uns zu einer Reise',
+  'enq.tour': 'Welche Reise',
+  'enq.notSure': 'Noch unsicher — helfen Sie mir zu wählen',
+  'enq.when': 'Wann ungefähr',
+  'enq.whenHint': 'Daten oder einfach ein Monat — beides genügt',
+  'enq.travellers': 'Wie viele Reisende',
+  'enq.country': 'Aus welchem Land',
+  'enq.channel': 'Wie sollen wir antworten',
+  'enq.channelEmail': 'E-Mail',
+  'enq.channelWhatsapp': 'WhatsApp',
+  'enq.channelTelegram': 'Telegram',
+  'enq.message': 'Was wir wissen sollten',
+  'enq.messageHint':
+    'Was Sie sehen möchten, wie fit Sie sind, wer mitkommt, was Sie beschäftigt. Je konkreter die Frage, desto besser die Antwort.',
+  'enq.send': 'Anfrage senden',
+  'enq.sending': 'Wird gesendet…',
+  'enq.noObligation': 'Ein Vorschlag ist kostenlos und unverbindlich.',
+  'enq.whoReplies': 'Wer antwortet',
+  'enq.within': 'Innerhalb von',
+  'enq.hours': 'Stunden',
+  'enq.inLanguages': 'In diesen Sprachen',
+  'enq.whatHappens': 'Was als Nächstes passiert',
+  'enq.step1': 'Ein Mensch liest sie — kein Autoresponder, der eine Vorlage auswählt.',
+  'enq.step2':
+    'Sie bekommen eine Route und einen Preis für Ihre Daten und Gruppengröße, keinen Katalogpreis.',
+  'enq.step3':
+    'Wenn die gewünschte Reise nicht zu Ihren Daten oder Ihrer Fitness passt, sagen wir es.',
+  'enq.orMessage': 'Oder schreiben Sie uns',
+  'enq.orMessageNote': 'Den meisten geht das schneller als ein Formular, uns auch.',
+  'enq.prefill': 'Hallo — ich interessiere mich für',
+  'enq.prefillGeneral': 'Hallo — ich habe eine Frage zu einer Reise in Kirgistan.',
+  'enq.notConfigured':
+    'Das Anfrageformular ist noch nicht verbunden. Bitte schreiben Sie uns direkt.',
+  'contact.office': 'Büro',
+  'contact.hours': 'Öffnungszeiten',
+  'contact.localTime': 'Ortszeit jetzt',
+  'contact.guesthouse': 'Das Gästehaus',
+  'contact.legal': 'Firmenangaben',
+  'contact.detailsPending':
+    'Firmenangaben, Büroadresse und Telefonnummer werden gerade ergänzt. Bis dahin erreicht uns das Formular oben.',
+  'thanks.title': 'Danke — Ihre Anfrage ist unterwegs',
+  'thanks.heading': 'Das ist bei uns angekommen',
+  'thanks.body':
+    'Sie erhalten außerdem eine E-Mail mit dem, was Sie gesendet haben. Ist sie nach zehn Minuten nicht da, sehen Sie im Spam nach — fehlt sie weiterhin, schreiben Sie uns direkt, dann ist auch bei uns nichts angekommen.',
+  'thanks.whileYouWait': 'Während Sie warten',
+  'error.tooManyTravellers': 'Bitte geben Sie eine Zahl zwischen 1 und 30 ein.',
+  'error.tooFast':
+    'Das wurde ungewöhnlich schnell abgeschickt. Bitte prüfen Sie das Formular und senden Sie es erneut.',
 };
 
 export default de;

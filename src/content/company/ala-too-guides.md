@@ -1,31 +1,86 @@
 ---
 slug: ala-too-guides
 tradingName: Ala-Too Guides
+
 # ---------------------------------------------------------------------------
-# NOT YET SUPPLIED. Every field below is optional and the About page renders
-# only what is filled in, so the block ships empty rather than shipping a
-# placeholder. An invented registration number on a real trading company is a
-# fabricated business record, not a TODO.
+# NOT YET SUPPLIED.
 #
-# Fill these in from the company's own paperwork and the block appears:
+# Every field below is optional. Each block on /contact and /about renders only
+# when its value is real, the JSON-LD omits whatever is missing, and the
+# WhatsApp and Telegram buttons simply do not appear until a number is set.
 #
-#   legalName: ...
-#   registrationNumber: ...
-#   registeredIn: ...
+# Nothing here is invented, because a wrong phone number sends real enquiries
+# nowhere and a fabricated address in LocalBusiness markup is a business record
+# that search engines will index and repeat.
+#
+# Uncomment and fill in from the company's own paperwork. No code changes.
+# See docs/content-todo.md for the full list and docs/enquiry-setup.md for the
+# form endpoint, which is configured separately through environment variables.
+# ---------------------------------------------------------------------------
+
+# --- Identity --------------------------------------------------------------
+# legalName: ...
+# registrationNumber: ...
+# registeredIn: Bishkek, Kyrgyz Republic
+# vatNumber: ...
+
+# --- How to reach us -------------------------------------------------------
+# phone: '+996 700 000 000'        # full international format
+# phoneNote: Office hours only; use WhatsApp outside them.
+# email: office@example.com
+# whatsapp: '996700000000'         # digits only, country code first, no +
+# telegram: alatooguides           # username without the @
+
+# --- Where we are ----------------------------------------------------------
+# address:
+#   - Street and number
+#   - District
+# addressLocality: Bishkek
+# addressRegion: Chuy
+# postalCode: '720000'
+# coordinates:
+#   lat: 42.8746
+#   lng: 74.5698
+
+# guesthouse:
+#   label: The house at Tamga
 #   address:
-#     - ...
-#   phone: ...
-#   email: ...
-#   licences:
-#     - name: Tour operator licence
-#       body: ...
-#       number: ...
-#       since: ...
-#   memberships:
-#     - name: Kyrgyz Community Based Tourism Association
-#       since: ...
-# ---------------------------------------------------------------------------
+#     - Tamga village
+#     - Ton district, Issyk-Kul province
+#   coordinates:
+#     lat: 42.1442
+#     lng: 77.5578
+
+# --- When we are there -----------------------------------------------------
+# openingHours:
+#   - days: [Mon, Tue, Wed, Thu, Fri]
+#     opens: '09:00'
+#     closes: '18:00'
+#   - days: [Sat]
+#     opens: '10:00'
+#     closes: '14:00'
+timeZone: Asia/Bishkek
+utcOffset: UTC+6
+
+# --- What we promise -------------------------------------------------------
+respondingGuide: anastasia
+responseHours: 24
+replyLanguages:
+  - English
+  - Русский
+  - Кыргызча
+  - Deutsch
+
+# --- Paperwork -------------------------------------------------------------
+# licences:
+#   - name: Tour operator licence
+#     body: ...
+#     number: ...
+#     since: 1997
+# memberships:
+#   - name: Kyrgyz Community Based Tourism Association
+#     since: 2003
 ---
 
-Registered details for Ala-Too Guides. See `docs/content-todo.md` for what is
-outstanding.
+Registered details and contact channels for Ala-Too Guides. Everything
+commented out above is outstanding — see `docs/content-todo.md`.

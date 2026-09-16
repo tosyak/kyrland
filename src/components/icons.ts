@@ -19,6 +19,7 @@ export type IconName =
   | 'close'
   | 'filter'
   | 'globe'
+  | 'message'
   | 'minus'
   | 'monitor'
   | 'moon'
@@ -44,6 +45,7 @@ export const iconPaths: Record<IconName, string> = {
   filter: '<path d="M4 6h16"/><path d="M7 12h10"/><path d="M10 18h4"/>',
   globe:
     '<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><ellipse cx="12" cy="12" rx="4" ry="9"/>',
+  message: '<path d="M4 5h16v11H9l-5 4v-4H4z"/><path d="M8 9h8"/><path d="M8 12.5h5"/>',
   minus: '<path d="M5 12h14"/>',
   monitor:
     '<rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8"/><path d="M12 16v4"/>',

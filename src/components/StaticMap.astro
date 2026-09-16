@@ -1,0 +1,149 @@
+---
+import { t, localeTags, type Locale } from '../i18n';
+
+/**
+ * A map as a flat image, never an embedded iframe.
+ *
+ * An embedded map is several hundred kilobytes of third-party JavaScript, a
+ * set of cookies, and a measurable hit to the Core Web Vitals of a page whose
+ * entire job is to convert. Nobody has ever panned and zoomed their way to
+ * making an enquiry.
+ *
+ * Two modes, and both cost one request or none:
+ *
+ * 1. If `PUBLIC_STATIC_MAP_URL` is set, it is used as a template —
+ *    `{lat}`, `{lng}`, `{zoom}`, `{w}`, `{h}` are substituted. Any static-map
+ *    provider fits; the key stays in the environment rather than the repo.
+ * 2. If it is not set, this draws its own locator: a coordinate grid, a
+ *    marker and a scale bar, in the site's own survey idiom. Inline SVG, no
+ *    request at all, and honest about being a diagram rather than a map.
+ */
+export interface Props {
+  locale: Locale;
+  lat: number;
+  lng: number;
+  label: string;
+  zoom?: number;
+  width?: number;
+  height?: number;
+  class?: string;
+}
+
+const {
+  locale,
+  lat,
+  lng,
+  label,
+  zoom = 13,
+  width = 640,
+  height = 360,
+  class: className,
+} = Astro.props;
+
+const template = import.meta.env.PUBLIC_STATIC_MAP_URL as string | undefined;
+const src = template
+  ?.replace('{lat}', String(lat))
+  .replace('{lng}', String(lng))
+  .replace('{zoom}', String(zoom))
+  .replace('{w}', String(width))
+  .replace('{h}', String(height));
+
+const nf = new Intl.NumberFormat(localeTags[locale], { maximumFractionDigits: 4 });
+const coords = `${nf.format(Math.abs(lat))}° ${lat >= 0 ? 'N' : 'S'} ${nf.format(Math.abs(lng))}° ${lng >= 0 ? 'E' : 'W'}`;
+/* Somewhere to open a real map, since this one deliberately does not pan. */
+const geo = `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lng}#map=${zoom}/${lat}/${lng}`;
+---
+
+<figure class:list={['m-0', className]}>
+  <div class="border-rule bg-sunk horn overflow-hidden border">
+    {src ? (
+      <img
+        src={src}
+        alt={`${label} — ${coords}`}
+        width={width}
+        height={height}
+        loading="lazy"
+        decoding="async"
+        class="block h-auto w-full"
+      />
+    ) : (
+      /* The locator. Drawn here, so it costs no request and cannot break. */
+      <svg
+        viewBox="0 0 640 360"
+        width={width}
+        height={height}
+        role="img"
+        aria-label={`${label} — ${coords}`}
+        class="block h-auto w-full"
+      >
+        <rect width="640" height="360" fill="var(--color-sunk)" />
+        <g stroke="var(--color-rule)" stroke-width="1" opacity="0.7">
+          {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
+            <line x1={i * 80} y1="0" x2={i * 80} y2="360" />
+          ))}
+          {[0, 1, 2, 3, 4].map((i) => (
+            <line x1="0" y1={i * 80} x2="640" y2={i * 80} />
+          ))}
+        </g>
+        <g stroke="var(--color-rule-strong)" stroke-width="1.5" fill="none" opacity="0.55">
+          <path d="M40 250 C 140 210, 200 250, 300 200 S 460 150, 600 170" />
+          <path d="M40 290 C 150 255, 220 290, 320 245 S 470 200, 600 215" />
+          <path d="M60 120 C 160 90, 250 140, 350 100 S 500 70, 610 95" />
+        </g>
+        <g transform="translate(320 180)">
+          <circle
+            r="46"
+            fill="none"
+            stroke="var(--color-accent)"
+            stroke-width="1"
+            opacity="0.4"
+          />
+          <circle r="7" fill="var(--color-accent)" />
+          <line
+            x1="-22"
+            y1="0"
+            x2="-11"
+            y2="0"
+            stroke="var(--color-accent)"
+            stroke-width="1.5"
+          />
+          <line x1="11" y1="0" x2="22" y2="0" stroke="var(--color-accent)" stroke-width="1.5" />
+          <line
+            x1="0"
+            y1="-22"
+            x2="0"
+            y2="-11"
+            stroke="var(--color-accent)"
+            stroke-width="1.5"
+          />
+          <line x1="0" y1="11" x2="0" y2="22" stroke="var(--color-accent)" stroke-width="1.5" />
+        </g>
+        <g
+          fill="var(--color-ink-faint)"
+          font-family="var(--font-mono)"
+          font-size="13"
+          letter-spacing="0.06em"
+        >
+          <text x="20" y="28">
+            {coords}
+          </text>
+          <text x="20" y="340">
+            {label}
+          </text>
+        </g>
+        <g stroke="var(--color-ink-faint)" stroke-width="1.5">
+          <line x1="540" y1="330" x2="620" y2="330" />
+          <line x1="540" y1="325" x2="540" y2="335" />
+          <line x1="620" y1="325" x2="620" y2="335" />
+        </g>
+      </svg>
+    )}
+  </div>
+  <figcaption class="text-ink-faint mt-2 font-mono text-xs">
+    {coords}
+    <span aria-hidden="true"> · </span>
+    <a href={geo} rel="noopener" target="_blank" class="text-ink-muted">
+      {t(locale, 'a11y.opensNewTab')}
+    </a>
+  </figcaption>
+</figure>

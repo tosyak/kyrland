@@ -34,6 +34,7 @@ const sorted = [...posts].sort((a, b) => b.date.localeCompare(a.date));
     {sorted.map((post) => (
       <li class="contents">
         <ArticleCard
+          headingLevel="h2"
           locale={locale}
           href={localizePath(`/blog/${post.slug}/`, locale)}
           title={post.title[locale]}

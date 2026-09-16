@@ -1,4 +1,5 @@
 import type {
+  CategoryEntry,
   CompanyEntry,
   DestinationEntry,
   FilmEntry,
@@ -6,6 +7,7 @@ import type {
   GuesthouseEntry,
   GuideEntry,
   PracticalEntry,
+  ReviewEntry,
   TourEntry,
 } from './content';
 
@@ -408,17 +410,27 @@ export function faqPage(entries: { question: string; answer: string }[]) {
  */
 export function travelAgency(
   company: CompanyEntry | undefined,
-  options: { site: URL | string; url: string; sameAs?: string[] },
+  options: {
+    site: URL | string;
+    url: string;
+    /** Guides who founded the company — those active from the founding year. */
+    founders?: GuideEntry[];
+  },
 ) {
   const d = company?.data;
   if (!d) return undefined;
 
-  const hasSubstance = Boolean(
-    d.phone || d.email || d.address.length > 0 || d.coordinates || d.openingHours.length > 0,
-  );
-  if (!hasSubstance) return undefined;
+  /*
+   * The founding year and the founders are facts we have regardless of whether
+   * the office paperwork has been filled in, so the organisation is worth
+   * emitting on those alone. Everything else is added only when it is real.
+   */
+  const { site, url, founders = [] } = options;
+  const sameAs = d.sameAs;
 
-  const { site, url, sameAs = [] } = options;
+  /* Nothing to say at all — no name, no founders, no details — is the one case
+     where emitting an organisation is worse than emitting none. */
+  if (!d.tradingName && !d.legalName && founders.length === 0) return undefined;
   const absolute = new URL(url, site).href;
 
   const address =
@@ -472,25 +484,40 @@ export function travelAgency(
       : {}),
     ...(d.vatNumber ? { vatID: d.vatNumber } : {}),
     areaServed: { '@type': 'Country', name: 'Kyrgyzstan' },
+    foundingDate: String(FOUNDED),
+    ...(founders.length > 0
+      ? {
+          founder: founders.map((guide) => ({
+            '@type': 'Person',
+            name: guide.data.name,
+            url: new URL(`/guides/${guide.data.slug}/`, site).href,
+          })),
+        }
+      : {}),
     knowsLanguage: d.replyLanguages,
-    contactPoint: [
-      ...(d.email || d.phone
-        ? [
-            {
+    /* One contact point per language, which is what the brief asks for and
+       what tells a consumer it can be approached in that language at all. */
+    ...(d.email || d.phone
+      ? {
+          contactPoint: (d.replyLanguages.length > 0 ? d.replyLanguages : ['English']).map(
+            (language) => ({
               '@type': 'ContactPoint',
               contactType: 'reservations',
               ...(d.email ? { email: d.email } : {}),
               ...(d.phone ? { telephone: d.phone } : {}),
-              availableLanguage: d.replyLanguages,
+              availableLanguage: language,
               areaServed: 'Worldwide',
-            },
-          ]
-        : []),
-    ],
+            }),
+          ),
+        }
+      : {}),
     ...(sameAs.length > 0 ? { sameAs } : {}),
     mainEntityOfPage: absolute,
   };
 }
+
+/** The year the company started guiding. The one hard-coded fact in this file. */
+const FOUNDED = 1997;
 
 /** schema.org spells the days out in full; the content record abbreviates. */
 const DAY_NAMES = {
@@ -502,3 +529,201 @@ const DAY_NAMES = {
   Sat: 'Saturday',
   Sun: 'Sunday',
 } as const;
+
+/**
+ * A tour as a TouristTrip.
+ *
+ * The itinerary becomes an ItemList of Places, which is the part that makes a
+ * trip legible to a machine: a day-by-day list of named locations rather than
+ * an opaque description.
+ *
+ * **`offers` is emitted only when the tour is actually on sale.** A draft or
+ * provisionally-priced tour gets no Offer at all, because a price in structured
+ * data is a price a search engine will show and a customer will hold us to.
+ * The same rule that keeps modelled figures out of listings keeps them out of
+ * here.
+ */
+export function touristTrip(
+  tour: TourEntry,
+  options: {
+    site: URL | string;
+    url: string;
+    places: DestinationEntry[];
+    category: CategoryEntry | undefined;
+    guides: GuideEntry[];
+    image?: string;
+  },
+) {
+  const d = tour.data;
+  const { site, url, places, category, guides, image } = options;
+  const absolute = new URL(url, site).href;
+
+  /* Every named stop, in order, as a Place. Destinations we have a page for
+     carry their coordinates and link to it; the rest are named only. */
+  const bySlug = new Map(places.map((place) => [place.data.slug, place]));
+  /*
+   * A day's title is a sentence — "Karakol city – Jergalan village (60 km by
+   * car), start trekking". A Place name is not. Prefer the overnight, and
+   * otherwise take the last leg of the route line with the parentheticals and
+   * the trailing instructions stripped off.
+   */
+  const placeName = (title: string) =>
+    title
+      .split(/\s+[–—-]\s+/)
+      .at(-1)!
+      .replace(/\([^)]*\)/g, '')
+      .split(',')[0]!
+      .trim();
+
+  const stops = d.itinerary.flatMap((day, index) => {
+    const place = day.overnightName ?? placeName(day.title);
+    if (!place) return [];
+    const known = d.destinations
+      .map((slug) => bySlug.get(slug))
+      .find((entry) => entry !== undefined);
+    return [
+      {
+        '@type': 'ListItem',
+        position: index + 1,
+        item: {
+          '@type': 'Place',
+          name: place,
+          ...(day.elevationM !== undefined
+            ? {
+                geo: {
+                  '@type': 'GeoCoordinates',
+                  elevation: `${day.elevationM} m`,
+                  ...(index === 0 && known
+                    ? {
+                        latitude: known.data.coordinates.lat,
+                        longitude: known.data.coordinates.lng,
+                      }
+                    : {}),
+                },
+              }
+            : {}),
+        },
+      },
+    ];
+  });
+
+  /* On sale means: published, not draft, not provisional, and priced. */
+  const onSale =
+    !d.draft && !d.priceProvisional && d.priceFrom !== undefined && d.priceTiers.length > 0;
+
+  /* Valid until the end of the season we are currently selling. */
+  const lastDeparture = [...d.departures].sort(
+    (a, b) => b.startDate.getTime() - a.startDate.getTime(),
+  )[0];
+  const validThrough = lastDeparture
+    ? lastDeparture.endDate.toISOString().slice(0, 10)
+    : `${new Date().getUTCFullYear()}-12-31`;
+
+  const anyOpen = d.departures.some((departure) => departure.status === 'open');
+
+  return {
+    '@type': 'TouristTrip',
+    '@id': `${absolute}#trip`,
+    name: d.title,
+    description: d.summary,
+    url: absolute,
+    ...(image ? { image: new URL(image, site).href } : {}),
+    ...(d.durationDays !== undefined ? { duration: `P${d.durationDays}D` } : {}),
+    /* Who the trip is for, in schema.org's own vocabulary plus our own words. */
+    touristType: [
+      ...(d.difficulty !== undefined && d.difficulty >= 4 ? ['Experienced hikers'] : []),
+      ...(category ? [category.data.name] : []),
+      ...d.activities.map((activity) => activity.replace(/-/g, ' ')),
+    ],
+    ...(stops.length > 0
+      ? {
+          itinerary: {
+            '@type': 'ItemList',
+            numberOfItems: stops.length,
+            itemListOrder: 'https://schema.org/ItemListOrderAscending',
+            itemListElement: stops,
+          },
+        }
+      : {}),
+    ...(guides.length > 0
+      ? {
+          provider: {
+            '@type': 'Organization',
+            name: 'Ala-Too Guides',
+            url: new URL('/', site).href,
+            employee: guides.map((guide) => ({
+              '@type': 'Person',
+              name: guide.data.name,
+              url: new URL(`/guides/${guide.data.slug}/`, site).href,
+            })),
+          },
+        }
+      : {}),
+    ...(onSale
+      ? {
+          offers: {
+            '@type': 'Offer',
+            price: d.priceFrom,
+            priceCurrency: d.currency,
+            availability: anyOpen
+              ? 'https://schema.org/InStock'
+              : 'https://schema.org/PreOrder',
+            validThrough,
+            url: absolute,
+            ...(d.groupSizeMax !== undefined
+              ? { eligibleQuantity: { '@type': 'QuantitativeValue', maxValue: d.groupSizeMax } }
+              : {}),
+          },
+        }
+      : {}),
+  };
+}
+
+/**
+ * AggregateRating and Review, from real reviews only.
+ *
+ * Returns undefined when there are none. There is no floor, no default, no
+ * "4.8 out of 5 based on our happy customers" — a fabricated rating is a lie
+ * told in a format search engines display as a fact, and it is the single most
+ * commonly faked piece of structured data on travel sites.
+ */
+export function reviews(
+  entries: ReviewEntry[],
+  options: { site: URL | string; itemName: string; itemUrl: string },
+) {
+  if (entries.length === 0) return undefined;
+
+  const { site, itemName, itemUrl } = options;
+  const total = entries.reduce((sum, review) => sum + review.data.rating, 0);
+
+  return {
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: Math.round((total / entries.length) * 10) / 10,
+      reviewCount: entries.length,
+      bestRating: 5,
+      worstRating: 1,
+      itemReviewed: {
+        '@type': 'Organization',
+        name: itemName,
+        url: new URL(itemUrl, site).href,
+      },
+    },
+    review: entries.map((entry) => ({
+      '@type': 'Review',
+      author: { '@type': 'Person', name: entry.data.author },
+      datePublished: entry.data.date.toISOString().slice(0, 10),
+      reviewBody: entry.data.text,
+      inLanguage: entry.data.language,
+      reviewRating: {
+        '@type': 'Rating',
+        ratingValue: entry.data.rating,
+        bestRating: 5,
+        worstRating: 1,
+      },
+      ...(entry.data.source !== 'direct'
+        ? { publisher: { '@type': 'Organization', name: entry.data.source } }
+        : {}),
+    })),
+  };
+}

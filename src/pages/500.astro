@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Button from '../components/Button.astro';
+import ErrorHelp from '../components/ErrorHelp.astro';
+import { defaultLocale, t } from '../i18n';
+import { localizePath } from '../i18n/routing';
+
+/**
+ * Served when something fails at the host. Like the 404 it cannot know the
+ * visitor's locale, so it renders in the default one.
+ *
+ * It says what happened in the first line, says it is not the reader's fault,
+ * and asks for the one thing that actually helps us fix it — what they were
+ * doing. Then it gets out of the way and offers the same search and links as
+ * the 404, because somebody who hit an error still wants the thing they came
+ * for.
+ */
+const locale = defaultLocale;
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'error.500.title')}
+  description={t(locale, 'error.500.lead')}
+  noindex
+  hideLanguageSwitcher
+>
+  <PageHeader
+    locale={locale}
+    eyebrow="500"
+    heading={t(locale, 'error.500.heading')}
+    lead={t(locale, 'error.500.lead')}
+  />
+
+  <div class="flex flex-wrap gap-3">
+    <Button variant="primary" href={localizePath('/', locale)} iconEnd="arrow-right">
+      {t(locale, 'nav.home')}
+    </Button>
+    <Button variant="secondary" href={localizePath('/contact/', locale)}>
+      {t(locale, 'nav.contact')}
+    </Button>
+  </div>
+
+  <ErrorHelp locale={locale} class="mt-12" />
+</BaseLayout>

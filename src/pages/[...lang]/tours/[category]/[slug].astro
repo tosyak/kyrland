@@ -18,6 +18,7 @@ import TourCard from '../../../../components/TourCard.astro';
 import Icon from '../../../../components/Icon.astro';
 import ShyrdakRule from '../../../../components/ShyrdakRule.astro';
 import Badge from '../../../../components/Badge.astro';
+import JsonLd from '../../../../components/JsonLd.astro';
 
 import { t, localeTags } from '../../../../i18n';
 import { langParam, localizePath } from '../../../../i18n/routing';
@@ -33,6 +34,7 @@ import {
   getReviews,
 } from '../../../../lib/content';
 import { elevationDays, heroAlt, heroImage, seasonWindow } from '../../../../lib/tour';
+import { touristTrip } from '../../../../lib/schema-org';
 import { guidePortraits } from '../../../../data/images';
 
 /**
@@ -99,6 +101,24 @@ const visits = (
 const archiveFilms = await getFilmsForTour(tour);
 /* Practical reading for this programme, derived from its category. */
 const practical = (await getPracticalForTour(tour, locale)).slice(0, 4);
+
+/* The trip as structured data. Offers are emitted only when the tour is
+   actually on sale — see touristTrip(). */
+const tripGuides = (await Promise.all(d.guides.map((slug) => getGuide(slug)))).filter(
+  (guide): guide is NonNullable<typeof guide> => guide !== undefined,
+);
+const site = Astro.site ?? new URL(Astro.url.origin);
+const tourUrl = localizePath(`/tours/${d.category}/${d.slug}/`, locale);
+/* The generated share card, which carries the tour's own facts. */
+const ogCard = `/og/${locale}/tours/${d.slug}.png`;
+const trip = touristTrip(tour, {
+  site,
+  url: tourUrl,
+  places: visits,
+  category,
+  guides: tripGuides,
+  image: image?.src,
+});
 const firstFilmed = archiveFilms[0];
 
 const reviewDate = new Intl.DateTimeFormat(localeTags[locale], { dateStyle: 'medium' });
@@ -110,10 +130,12 @@ const regionNames = new Intl.DisplayNames([localeTags[locale]], { type: 'region'
   availableLocales={available}
   title={d.seo.title}
   description={d.seo.description}
-  ogImage={image}
   noindex={d.draft}
   bare
+  ogImage={ogCard}
 >
+  <JsonLd data={trip} />
+
   {/* 1 — Breadcrumb, title, tagline */}
   <div class="mx-auto max-w-6xl px-4 pt-6 pb-5">
     <Breadcrumb

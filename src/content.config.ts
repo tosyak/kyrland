@@ -859,6 +859,13 @@ const company = defineCollection({
         .string()
         .regex(/^[0-9]{8,15}$/, 'Digits only, country code first, no + and no spaces')
         .optional(),
+      /**
+       * Every profile of ours elsewhere: social accounts, and the review
+       * profiles on TripAdvisor or Google. This is what lets a search engine
+       * connect them to us rather than treating each as a separate business.
+       */
+      sameAs: z.array(z.string().url()).default([]),
+
       /** Username without the @ — this goes into a t.me URL. */
       telegram: z
         .string()

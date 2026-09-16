@@ -77,7 +77,7 @@ heroImage: ../../../assets/archive-felt.jpg
 featured: false
 order: 25
 seo:
-  title: Saimaluu-Tash — Central Asia's largest rock art
+  title: Saimaluu-Tash — the rock art at 3 200 m
   description: >-
     Saimaluu-Tash is a field of tens of thousands of petroglyphs on basalt boulders at about
     3 200 m above Kazarman, open for a few weeks in July and August.

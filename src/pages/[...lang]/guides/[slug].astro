@@ -63,7 +63,7 @@ const crumbs = [
   locale={locale}
   title={d.seo.title}
   description={d.seo.description}
-  ogImage={guidePortraits[d.slug] ?? d.photo}
+  ogImage={`/og/guides/${d.slug}.png`}
 >
   <JsonLd data={person(guide, { site, url: here })} />
 

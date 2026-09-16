@@ -140,7 +140,7 @@ const dateFormat = new Intl.DateTimeFormat(tag, { dateStyle: 'medium' });
   availableLocales={available}
   title={d.seo.title}
   description={d.seo.description}
-  ogImage={d.heroImage}
+  ogImage={`/og/${locale}/destinations/${d.slug}.png`}
 >
   <JsonLd
     data={[

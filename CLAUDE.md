@@ -464,6 +464,71 @@ away before an on-submit handler can be trusted to have reported. And count
 an operator measuring only form posts will conclude the contact page is failing
 when it is working.
 
+### The build audit
+
+`scripts/audit-build.mjs` crawls `dist/` after every build through
+`src/integrations/audit.mjs`. **Errors fail the build**; warnings print.
+
+It exists for the hreflang checks. A non-reciprocal alternate is invisible in a
+browser, invisible in review, and makes a search engine discard the whole
+cluster — so it is made impossible to ship rather than left to be remembered.
+It verifies self-reference, reciprocity in both directions, `x-default`
+pointing at English, that every alternate target was actually built, that the
+target's `lang` matches what was declared for it, and that canonicals are
+absolute and self-referential. All four failure modes were negative-tested by
+deliberately breaking them; each one fails the build.
+
+It also checks: titles and descriptions present, unique within a locale and
+within length; canonical present; one `h1`; no skipped heading levels; every
+`img` with an `alt`; no alt that is a filename; internal links resolving;
+orphan pages; vague link text; `<main>` present; and JSON-LD that parses.
+
+Two parser details worth keeping: `alt` with **no value** is valid HTML meaning
+decorative, so the check matches `alt` as a bare attribute — requiring `alt=`
+reported all 630 correctly-marked decorative images as failures. And attribute
+values are read with a back-referenced delimiter, because `[^"']*` truncates a
+double-quoted value at the first apostrophe, which silently made every
+description containing one look far too short.
+
+`SKIP_AUDIT=1` bypasses it. CI should never set it.
+
+### Structured data
+
+`src/lib/schema-org.ts` builds every type. The organisation is emitted on
+**every** page from `BaseLayout` with a stable `@id`, so a trip's provider, an
+article's publisher and a person's employer all resolve to one entity.
+
+Two rules run through all of it:
+
+- **Offers only when a tour is actually on sale.** A draft or provisionally
+  priced tour gets no `Offer` — a price in structured data is a price a search
+  engine displays and a customer holds you to, the same gate that keeps
+  modelled figures out of listings.
+- **`reviews()` returns undefined when there are none.** No floor, no default.
+  A fabricated rating is a lie in a format search engines present as fact.
+
+### Sitemaps, robots and feeds
+
+`src/integrations/sitemap.mjs` replaces `@astrojs/sitemap`, which emits one
+flat list with no notion of what a page is. Split by content type and locale,
+with `lastmod` from the **content files**, not the build — a build-time
+`lastmod` tells a crawler everything changed every deploy, which is false.
+Alternates in each entry are read back out of the generated HTML, so head and
+sitemap cannot disagree.
+
+`robots.txt` is generated so the sitemap URL follows `SITE_URL`. Every AI
+crawler is named and allowed: for a company whose advantage is knowledge nobody
+else has, being the source an assistant quotes is the point.
+
+OG cards are drawn at build time from each page's own facts by
+`src/pages/og/[...slug].png.ts` — SVG rasterised with Sharp, no browser. Generic
+font stacks on purpose: Sharp rasterises through system fonts, and a webfont
+that is not installed falls back silently to something worse.
+
+**The site name is appended to `<title>` only when it fits in 65 characters.**
+The brand is the least useful part of a title and appending it regardless
+pushes the differentiating words past the truncation point.
+
 ### Fonts and layout shift
 
 The three faces load from Google Fonts with `display=swap`, so the page paints

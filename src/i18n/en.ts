@@ -98,7 +98,8 @@ const en = {
 
   // Page: guides
   'guides.title': 'Our guides',
-  'guides.description': 'Meet the local guides who lead our tours.',
+  'guides.description':
+    'The four people who lead our trips: an IFMGA mountain guide, a former USSR climbing champion, a Candidate Master of Sport, and the person who plans it all.',
   'guides.heading': 'Our guides',
   'guides.lead': 'Four people. Three of them are related, and all four live here.',
 
@@ -111,7 +112,8 @@ const en = {
 
   // Page: FAQ
   'faq.title': 'Frequently asked questions',
-  'faq.description': 'Answers to the questions we are asked most often.',
+  'faq.description':
+    'Short answers on booking, visas, altitude, money and what we are like to travel with, each linking to the page that covers it properly.',
   'faq.heading': 'Frequently asked questions',
   'faq.lead': 'If your question is not here, write to us.',
 
@@ -123,7 +125,8 @@ const en = {
 
   // Page: contact
   'contact.title': 'Contact',
-  'contact.description': 'Get in touch to plan a trip or ask a question.',
+  'contact.description':
+    'Ask us about a trip in Kyrgyzstan. A named person replies within one working day, in English, Russian, Kyrgyz or German, and a proposal is free.',
   'contact.heading': 'Contact',
   'contact.lead': 'We answer within one working day.',
 
@@ -642,6 +645,22 @@ const en = {
   'error.tooManyTravellers': 'Please enter a number between 1 and 30.',
   'error.tooFast':
     'That was submitted unusually quickly. Please check the form and send it again.',
+
+  // Error pages and feeds
+  'error.popular': 'Where most people go',
+  'error.search': 'Search this site',
+  'error.searchHint':
+    'Opens a site-limited search. We do not run a search index of our own — this hands it to one that works.',
+  'error.500.title': 'Something broke at our end',
+  'error.500.heading': 'Something broke at our end',
+  'error.500.lead':
+    'Not your fault, and probably temporary. Try again in a minute; if it keeps happening, write to us and tell us what you were doing — that is genuinely useful.',
+  'feed.title': 'Journal',
+  'feed.description': 'Field notes from the Tien Shan, written by the people guiding there.',
+
+  // Guesthouse description
+  'house.description':
+    'Our own eight-room guesthouse on the Issyk-Kul south shore, built by Alexander in 2004. Barskoon, Arabel and Skazka are day trips from the gate.',
 } as const;
 
 export default en;

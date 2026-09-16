@@ -942,3 +942,53 @@ Against a local catcher endpoint, on a real browser:
   to the first bad field and set `aria-invalid`.
 - **The honeypot is not reachable by Tab** and is off-screen rather than in
   `.sr-only`, which would have exposed it to screen readers.
+
+---
+
+# SEO — what the audit still reports, and what it cannot see
+
+`pnpm build` now ends with a crawl of the output. It currently reports **clean**:
+245 pages, 177 indexable, zero errors and zero warnings. That is a floor rather
+than an achievement — it means nothing is structurally broken, not that the
+content is good.
+
+## What the audit cannot check
+
+- **Whether a description is worth reading.** It checks presence, uniqueness and
+  length. "Barskoon is a spruce gorge…" and "Barskoon — tours and information"
+  both pass.
+- **Whether alt text describes the image.** It rejects filenames and keyword
+  lists; it cannot tell a real description from "Beautiful mountain view".
+- **Whether a heading structure is meaningful**, only that it does not skip.
+
+## Structured data that is real but incomplete
+
+- **No `Offer` on any tour**, because every tour is still draft and
+  provisionally priced. The moment a price is confirmed the Offer appears with
+  `price`, `priceCurrency`, `availability` and `validThrough`, with no code
+  change. Until then a search engine sees a trip it cannot price.
+- **No `AggregateRating` or `Review` anywhere**, because the reviews collection
+  is empty. `reviews()` returns undefined rather than inventing a floor. This is
+  the single highest-value piece of structured data still missing — star ratings
+  in a search result move click-through more than anything else on this list.
+- **No `VideoObject`**, because both tapes are catalogued rather than
+  transferred.
+- **`TravelAgency` has founders and a founding date but no address, geo,
+  telephone, opening hours or `sameAs`**, because the company record is still
+  empty. `sameAs` is worth filling in as soon as there are social and review
+  profiles: it is how a search engine connects a TripAdvisor listing to this
+  site rather than treating them as two businesses.
+
+## Titles and descriptions
+
+Every page has a unique title and description within its locale, all within
+length. Two things were adjusted to get there and are worth knowing about:
+
+- The site name is now appended to a title **only when the result fits in 65
+  characters**. Long German and French titles drop it rather than being
+  truncated mid-phrase by a search engine.
+- Eight descriptions were rewritten because they were under 50 characters.
+
+## Orphans
+
+None. Every indexable page is linked from at least one other page.

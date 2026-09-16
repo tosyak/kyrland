@@ -639,6 +639,22 @@ const fr: UIStrings = {
   'thanks.whileYouWait': 'En attendant',
   'error.tooManyTravellers': 'Indiquez un nombre entre 1 et 30.',
   'error.tooFast': 'Envoi anormalement rapide. Vérifiez le formulaire et renvoyez-le.',
+
+  // Error pages and feeds
+  'error.popular': 'Où vont la plupart des gens',
+  'error.search': 'Rechercher sur ce site',
+  'error.searchHint':
+    'Ouvre une recherche limitée à ce site. Nous n’avons pas d’index propre — ceci le confie à un moteur qui fonctionne.',
+  'error.500.title': 'Quelque chose a cassé de notre côté',
+  'error.500.heading': 'Quelque chose a cassé de notre côté',
+  'error.500.lead':
+    'Ce n’est pas de votre faute et c’est sans doute temporaire. Réessayez dans une minute ; si cela persiste, écrivez-nous ce que vous faisiez — c’est vraiment utile.',
+  'feed.title': 'Journal',
+  'feed.description': 'Notes de terrain du Tian Shan, écrites par ceux qui y guident.',
+
+  // Guesthouse description
+  'house.description':
+    'Notre maison d’hôtes de huit chambres sur la rive sud de l’Issyk-Koul, bâtie par Alexander en 2004. Barskoon, Arabel et Skazka sont à une journée du portail.',
 };
 
 export default fr;

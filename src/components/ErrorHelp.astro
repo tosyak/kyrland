@@ -1,0 +1,75 @@
+---
+import Button from './Button.astro';
+import Icon from './Icon.astro';
+import { t, type Locale } from '../i18n';
+import { localizePath } from '../i18n/routing';
+
+/**
+ * What an error page should carry instead of an apology: a way to search, and
+ * the handful of links that are what most people were looking for anyway.
+ *
+ * The search hands off to a site-limited external search rather than pretending
+ * to a local index we do not have. A form that returns nothing is worse than
+ * one that leaves.
+ */
+export interface Props {
+  locale: Locale;
+  class?: string;
+}
+
+const { locale, class: className } = Astro.props;
+
+const popular: { href: string; key: Parameters<typeof t>[1] }[] = [
+  { href: '/tours/', key: 'nav.tours' },
+  { href: '/destinations/', key: 'nav.destinations' },
+  { href: '/practical/', key: 'nav.practical' },
+  { href: '/guides/', key: 'nav.guides' },
+  { href: '/heritage/', key: 'nav.heritage' },
+  { href: '/contact/', key: 'nav.contact' },
+];
+---
+
+<div class:list={['grid gap-10 lg:grid-cols-2 lg:items-start', className]}>
+  <section aria-labelledby="err-search">
+    <h2 id="err-search" class="text-2xl mb-3">
+      {t(locale, 'error.search')}
+    </h2>
+    <form action="https://duckduckgo.com/" method="get" target="_blank" class="flex gap-2">
+      <label class="sr-only" for="err-q">
+        {t(locale, 'error.search')}
+      </label>
+      <input
+        type="search"
+        id="err-q"
+        name="q"
+        class="border-rule bg-surface text-ink w-full rounded-sm border px-3 py-2 text-base"
+        autocomplete="off"
+      />
+      {/* Scopes the query to this site without needing an index of our own. */}
+      <input type="hidden" name="sites" value="ala-too-guides" />
+      <Button variant="primary" type="submit">
+        {t(locale, 'error.search')}
+      </Button>
+    </form>
+    <p class="text-ink-faint measure mt-2 text-xs">{t(locale, 'error.searchHint')}</p>
+  </section>
+
+  <section aria-labelledby="err-popular">
+    <h2 id="err-popular" class="text-2xl mb-3">
+      {t(locale, 'error.popular')}
+    </h2>
+    <ul role="list" class="border-rule border-t">
+      {popular.map((item) => (
+        <li class="border-rule border-b">
+          <a
+            href={localizePath(item.href, locale)}
+            class="text-ink hover:text-accent-text group flex items-baseline justify-between gap-3 py-3 no-underline transition-colors"
+          >
+            {t(locale, item.key)}
+            <Icon name="arrow-right" size={13} class="shrink-0 translate-y-0.5" />
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</div>

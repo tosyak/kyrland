@@ -10,6 +10,13 @@ import { t, localeTags, type Locale } from '../i18n';
  * treatment for the square-cornered analogue one.
  */
 export interface Props {
+  /**
+   * Heading level for the card title. A card is a section of whatever contains
+   * it, so the right level depends on the page: h2 directly under a page title,
+   * h3 inside a section that already has one. Getting this wrong skips a level,
+   * which is the most common heading-order fault on a card grid.
+   */
+  headingLevel?: 'h2' | 'h3' | 'h4';
   locale: Locale;
   href: string;
   title: string;
@@ -34,6 +41,7 @@ const {
   image,
   fromArchive = false,
   class: className,
+  headingLevel: Heading = 'h3',
 } = Astro.props;
 
 const nf = new Intl.NumberFormat(localeTags[locale]);
@@ -75,14 +83,14 @@ const formattedDate = new Intl.DateTimeFormat(localeTags[locale], {
       </span>
     </p>
 
-    <h3 class="text-lg">
+    <Heading class="text-lg">
       <a
         href={href}
         class="after:absolute after:inset-0 after:content-[''] hover:text-accent-text no-underline transition-colors"
       >
         {title}
       </a>
-    </h3>
+    </Heading>
 
     <p class="text-ink-muted flex-1 text-sm leading-relaxed">{excerpt}</p>
 

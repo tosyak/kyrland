@@ -55,11 +55,33 @@ const canonicalUrl = canonical
 const alternates = getAlternates(Astro.url.pathname, site, availableLocales);
 
 const siteName = t(locale, 'site.name');
-const fullTitle = title === siteName ? title : `${title} · ${siteName}`;
 
-const ogImageUrl = ogImage
-  ? new URL(typeof ogImage === 'string' ? ogImage : ogImage.src, site).href
-  : undefined;
+/*
+ * The site name is appended only when there is room for it.
+ *
+ * Search engines truncate a title at roughly 600px — around 60 to 65
+ * characters — and the site name is the least useful part of it: a reader
+ * scanning results is choosing between pages, not between sites, and the brand
+ * is on the URL line anyway. Appending it regardless pushes the words that
+ * actually differentiate the page off the end.
+ */
+const TITLE_BUDGET = 65;
+const suffix = ` · ${siteName}`;
+const fullTitle =
+  title === siteName || title.length + suffix.length > TITLE_BUDGET
+    ? title
+    : `${title}${suffix}`;
+
+/*
+ * Every page shares with a card. A page with no og:image appears in a message
+ * or a search preview as a bare link, which is the difference between being
+ * clicked and being scrolled past — so pages without a subject of their own
+ * fall back to the locale's generated default.
+ */
+const ogImageUrl = new URL(
+  ogImage ? (typeof ogImage === 'string' ? ogImage : ogImage.src) : `/og/${locale}/default.png`,
+  site,
+).href;
 ---
 
 <meta charset="utf-8" />
@@ -90,12 +112,14 @@ const ogImageUrl = ogImage
   .map((other) => (
     <meta property="og:locale:alternate" content={openGraphLocales[other]} />
   ))}
-{ogImageUrl && <meta property="og:image" content={ogImageUrl} />}
+<meta property="og:image" content={ogImageUrl} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
 
-<meta name="twitter:card" content={ogImageUrl ? 'summary_large_image' : 'summary'} />
+<meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={fullTitle} />
 <meta name="twitter:description" content={description} />
-{ogImageUrl && <meta name="twitter:image" content={ogImageUrl} />}
+<meta name="twitter:image" content={ogImageUrl} />
 
 <meta http-equiv="content-language" content={localeTags[locale]} />
 

@@ -397,7 +397,7 @@ export const posts: Post[] = [
     },
     excerpt: {
       en: 'The border tells you the workshop, the horns tell you the family.',
-      ru: 'Кайма говорит о мастерской, рога — о семье.',
+      ru: 'Кайма говорит о мастерской, рога — о семье, а порядок цветов — о том, в каком десятилетии войлок был свалян.',
       de: 'Die Bordüre nennt die Werkstatt, die Hörner die Familie.',
       fr: 'La bordure indique l’atelier, les cornes la famille.',
     },

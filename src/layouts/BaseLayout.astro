@@ -4,6 +4,9 @@ import Head from '../components/Head.astro';
 import ThemeScript from '../components/ThemeScript.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import JsonLd from '../components/JsonLd.astro';
+import { getCompany, getGuides } from '../lib/content';
+import { travelAgency } from '../lib/schema-org';
 import { localeDirections, localeTags, t, toLocale, type Locale } from '../i18n';
 import '../styles/global.css';
 
@@ -36,6 +39,24 @@ const {
 } = Astro.props;
 
 const locale = localeProp ?? toLocale(Astro.currentLocale);
+
+/*
+ * The organisation, on every page.
+ *
+ * It carries a stable `@id`, so every other node on the site — a TouristTrip's
+ * provider, an Article's publisher, a Person's employer — resolves to the same
+ * entity rather than to a new one per page. The founding year and the founders
+ * are facts we have regardless of whether the office paperwork is filled in;
+ * everything else appears only when it is real.
+ */
+const company = await getCompany();
+const allGuides = await getGuides();
+const founders = allGuides.filter((guide) => guide.data.yearsActive.from <= 1997);
+const organisation = travelAgency(company, {
+  site: Astro.site ?? new URL(Astro.url.origin),
+  url: Astro.url.pathname,
+  founders,
+});
 ---
 
 <!doctype html>
@@ -51,6 +72,7 @@ const locale = localeProp ?? toLocale(Astro.currentLocale);
       availableLocales={availableLocales}
     />
     <ThemeScript />
+    {organisation && <JsonLd data={organisation} />}
   </head>
   <body class="flex min-h-screen flex-col">
     <a

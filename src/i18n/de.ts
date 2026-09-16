@@ -637,6 +637,22 @@ const de: UIStrings = {
   'error.tooManyTravellers': 'Bitte geben Sie eine Zahl zwischen 1 und 30 ein.',
   'error.tooFast':
     'Das wurde ungewöhnlich schnell abgeschickt. Bitte prüfen Sie das Formular und senden Sie es erneut.',
+
+  // Error pages and feeds
+  'error.popular': 'Wohin die meisten gehen',
+  'error.search': 'Diese Website durchsuchen',
+  'error.searchHint':
+    'Öffnet eine auf diese Website beschränkte Suche. Wir betreiben keinen eigenen Index — dies übergibt an einen, der funktioniert.',
+  'error.500.title': 'Bei uns ist etwas schiefgelaufen',
+  'error.500.heading': 'Bei uns ist etwas schiefgelaufen',
+  'error.500.lead':
+    'Nicht Ihre Schuld und vermutlich vorübergehend. Versuchen Sie es in einer Minute erneut; wenn es bleibt, schreiben Sie uns, was Sie getan haben — das hilft wirklich.',
+  'feed.title': 'Journal',
+  'feed.description': 'Feldnotizen aus dem Tienschan, geschrieben von denen, die dort führen.',
+
+  // Guesthouse description
+  'house.description':
+    'Unser eigenes Gästehaus mit acht Zimmern am Südufer des Issyk-Kul, 2004 von Alexander gebaut. Barskoon, Arabel und Skazka sind Tagesausflüge ab dem Tor.',
 };
 
 export default de;

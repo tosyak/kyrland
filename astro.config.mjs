@@ -1,8 +1,9 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
-import sitemap from '@astrojs/sitemap';
+import sitemap from './src/integrations/sitemap.mjs';
 import tailwindcss from '@tailwindcss/vite';
 import imageSitemap from './src/integrations/image-sitemap.mjs';
+import audit from './src/integrations/audit.mjs';
 
 /**
  * Canonical origin. Required by @astrojs/sitemap and by the absolute URLs the
@@ -57,27 +58,14 @@ export default defineConfig({
   },
 
   integrations: [
-    sitemap({
-      // Emits <xhtml:link rel="alternate" hreflang="..."> for each locale
-      // alongside every URL entry.
-      i18n: {
-        defaultLocale: 'en',
-        locales: {
-          en: 'en',
-          ru: 'ru',
-          de: 'de',
-          fr: 'fr',
-        },
-      },
-      // /404 is not a destination, and /styleguide is an internal reference
-      // that carries noindex — neither belongs in a sitemap.
-      filter: (page) =>
-        !page.includes('/404') &&
-        !page.includes('/styleguide') &&
-        !page.includes('/content-check'),
-    }),
+    // Split by content type and locale, with lastmod from the content files
+    // rather than from the moment of the build. See the integration for why.
+    sitemap({ locales: ['en', 'ru', 'de', 'fr'], defaultLocale: 'en' }),
     // Must run after sitemap(): it edits the index that integration writes.
     imageSitemap(),
+    // Last, so it sees the finished output including both sitemaps. Fails the
+    // build on anything that would silently cost traffic.
+    audit(),
   ],
 
   vite: {

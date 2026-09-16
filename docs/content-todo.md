@@ -813,3 +813,61 @@ from the brief and need checking against what actually happened:
 
 "Routes we opened ourselves" is in the brief for the timeline and still has
 nothing in the content to support it — see the About section above.
+
+---
+
+# Practical pages and the FAQ
+
+## English only, for now
+
+The twelve practical pages are written in English. Like destinations and the
+guesthouse, the collection is English-first: the hub and the FAQ build in all
+four locales with translated chrome, fall back to the English entries, and say
+so in a note at the top rather than rendering an empty page.
+
+**This is the biggest translation debt on the site**, and it is different in kind
+from the others. These answers are the most extractable content we have — they
+are what a search result quotes and what an assistant lifts a paragraph from —
+so a Russian or German reader searching "виза Кыргызстан" or "Kirgistan beste
+Reisezeit" currently finds nothing of ours. The bodies are 650–790 words each;
+the frontmatter question and answer are short and would deliver most of the
+value on their own if translating the full bodies is too much.
+
+Three shorter entries that existed in all four locales — `border-permits`,
+`drinking-water` and `sleeping-bag` — were retired because their content is now
+covered as follow-up questions on the new pages. Their Russian, German and
+French versions went with them.
+
+## Facts that need checking before this goes live
+
+These pages state things confidently, which is the point of them, and several
+of those things are ours to keep current rather than research once:
+
+- **The visa-free list.** Written from the official position as at the date on
+  the page. It changes. The page tells readers to verify on evisa.e-gov.kg and
+  with their own government, which is the honest instruction, but the list on
+  our page still needs a review every season.
+- **Costs.** The 104–140 and 272–282 US dollars per person per day figures are
+  the market research from the pricing task, not our prices. They remain
+  accurate as market context and should be re-checked annually.
+- **Insurance requirements and rescue.** "There is no state mountain rescue
+  service" and the description of commercial helicopter evacuation reflect how
+  it works now. Confirm with whoever handles our insurance relationships.
+- **Altitude limits for children** — under 5 below 2 500 m, no sleeping above
+  3 000 m under 8, no Ala-Kul under 12. These are written as our policy. If the
+  family's actual practice differs, the page is wrong and should say what we do.
+- **"We answer within one working day"** appears on the FAQ and in the closing
+  block on the homepage. It should be true.
+- **Group sizes** are described as "small" without a number, because
+  `groupSizeMin` and `groupSizeMax` are still empty on every tour from the
+  migration. A number would be better.
+
+## The FAQ has no separate content
+
+Every answer on `/faq` comes from a practical page, plus seven questions about
+the company that have no page behind them. Nothing is written twice, so nothing
+can disagree. The seven company answers — who we are, guide qualifications,
+whether we subcontract, why there is archive film, how to book, response time
+and group size — are in `src/pages/[...lang]/faq.astro` rather than in content,
+which is the one place on the site where page copy holds facts. If those change,
+that file is where to change them.

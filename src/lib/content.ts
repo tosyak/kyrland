@@ -513,6 +513,52 @@ export async function getToursByGuide(
   return tours.filter((tour) => tour.data.guides.includes(guideSlug));
 }
 
+/** One practical page by slug. */
+export async function getPracticalEntry(
+  slug: string,
+  locale: Locale,
+): Promise<PracticalEntry | undefined> {
+  const entries = await getPractical(locale);
+  return entries.find((entry) => entry.data.slug === slug);
+}
+
+/**
+ * Practical reading relevant to a tour, derived rather than hand-listed.
+ *
+ * An entry declares which kinds of programme it applies to, or marks itself
+ * `alwaysRelevant` for the ones that apply to every trip — visas, money,
+ * safety. That way a new tour picks up the right reading without anybody
+ * editing a list, and a new practical page reaches every tour it should.
+ */
+export async function getPracticalForTour(
+  tour: TourEntry,
+  locale: Locale,
+): Promise<PracticalEntry[]> {
+  const entries = await getPractical(locale);
+  return entries
+    .filter(
+      (entry) =>
+        entry.data.relatedTours.includes(tour.data.slug) ||
+        entry.data.relatedCategories.includes(tour.data.category) ||
+        entry.data.alwaysRelevant,
+    )
+    .sort((a, b) => a.data.order - b.data.order);
+}
+
+/** Tours a practical page is relevant to — the other direction of the same link. */
+export async function getToursForPractical(
+  entry: PracticalEntry,
+  locale: Locale,
+): Promise<TourEntry[]> {
+  if (entry.data.alwaysRelevant && entry.data.relatedCategories.length === 0) return [];
+  const tours = await getAllTours(locale);
+  return tours.filter(
+    (tour) =>
+      entry.data.relatedTours.includes(tour.data.slug) ||
+      entry.data.relatedCategories.includes(tour.data.category),
+  );
+}
+
 export async function getToursByCategory(
   category: Category,
   locale: Locale,

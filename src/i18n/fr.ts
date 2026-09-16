@@ -564,6 +564,32 @@ const fr: UIStrings = {
   'about.y2024': 'Les bandes reviennent',
   'about.y2024Body':
     'Nous commençons à transférer les archives bande par bande, depuis les originaux. Les masters sont conservés hors site ; les versions web en sont dérivées.',
+
+  // Practical hub and FAQ
+  'practical.hubLead':
+    'Douze questions, traitées à fond. Chaque page répond dès la première phrase puis explique — c’est ainsi qu’on lit et qu’un moteur de recherche cite.',
+  'practical.updated': 'Vérifié le',
+  'practical.writtenBy': 'Écrit par',
+  'practical.readFull': 'Lire la page complète',
+  'practical.alsoAsked': 'Autres questions',
+  'practical.relevantTours': 'Concerne ces programmes',
+  'practical.beforeYouGo': 'À lire avant ce voyage',
+  'practical.englishOnly': 'Les pages complètes sont d’abord rédigées en anglais.',
+  'faq.lead2':
+    'Des réponses courtes, groupées selon le moment où vous en avez besoin. Chacune renvoie à la page détaillée.',
+  'faq.booking': 'Réservation et paiement',
+  'faq.beforeYouTravel': 'Avant de partir',
+  'faq.onTour': 'Pendant le voyage',
+  'faq.ourCompany': 'Notre entreprise',
+  'faq.more': 'En savoir plus',
+  'cat.before-you-go': 'Avant de partir',
+  'cat.visas-and-permits': 'Visas et permis',
+  'cat.health-and-safety': 'Santé et sécurité',
+  'cat.money': 'Argent',
+  'cat.transport': 'S’y rendre',
+  'cat.on-the-trail': 'Sur le terrain',
+  'cat.accommodation': 'Où dormir',
+  'cat.responsible-travel': 'Voyager responsable',
 };
 
 export default fr;

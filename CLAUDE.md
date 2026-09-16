@@ -398,6 +398,33 @@ archive all use it, always paired with the season count so the figure does work
 rather than decorating a corner. Years print through `String()`, never Intl,
 which groups them into "1,997".
 
+### Practical pages and the FAQ
+
+Each practical entry is a page, and the field that matters is `answer`: two to
+four sentences that stand completely on their own. The schema caps it between
+120 and 600 characters for that reason — this is the text a search result quotes
+and an assistant lifts, and an answer that only makes sense after the paragraph
+above it is useless in that position.
+
+**The format rule is answer first, explain second.** No throat-clearing context
+before the answer. There is a check for this in the scratchpad; 55 of 55 answers
+currently open with an answer rather than with scene-setting.
+
+The `answer` appears in full in three places — the hub, the page itself and the
+FAQ — and is written once. `moreQuestions` carries the shorter follow-ups that
+do not deserve a page.
+
+`/faq` is built entirely from the practical collection plus seven questions
+about the company, so the two can never disagree. Grouped by `faqGroup`, which
+orders by _when_ a reader needs the answer rather than by subject.
+
+Cross-links between tours and practical pages are derived: an entry declares
+`relatedCategories`, or `alwaysRelevant` for the ones that apply to every trip.
+A new tour picks up the right reading with nobody editing a list.
+
+JSON-LD: `article()` per page with author, `datePublished` and `dateModified`;
+`faqPage()` on the page, the hub and `/faq`.
+
 ### Fonts and layout shift
 
 The three faces load from Google Fonts with `display=swap`, so the page paints

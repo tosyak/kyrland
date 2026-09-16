@@ -567,6 +567,32 @@ const en = {
   'about.y2024': 'The tapes start coming back',
   'about.y2024Body':
     'We begin transferring the archive one tape at a time, from the originals. Masters are kept off-site; the web versions are derived from them.',
+
+  // Practical hub and FAQ
+  'practical.hubLead':
+    'Twelve questions, answered properly. Each page answers in its first sentence and then explains, because that is how you want to read it and how a search result quotes it.',
+  'practical.updated': 'Last checked',
+  'practical.writtenBy': 'Written by',
+  'practical.readFull': 'Read the full page',
+  'practical.alsoAsked': 'Also asked',
+  'practical.relevantTours': 'Relevant to these programmes',
+  'practical.beforeYouGo': 'Worth reading before this trip',
+  'practical.englishOnly': 'The full pages are written in English first.',
+  'faq.lead2':
+    'Short answers, grouped by when you need them. Each one links to the page that covers it properly.',
+  'faq.booking': 'Booking and payment',
+  'faq.beforeYouTravel': 'Before you travel',
+  'faq.onTour': 'On tour',
+  'faq.ourCompany': 'Our company',
+  'faq.more': 'More on this',
+  'cat.before-you-go': 'Before you go',
+  'cat.visas-and-permits': 'Visas and permits',
+  'cat.health-and-safety': 'Health and safety',
+  'cat.money': 'Money',
+  'cat.transport': 'Getting there',
+  'cat.on-the-trail': 'On the trail',
+  'cat.accommodation': 'Where you sleep',
+  'cat.responsible-travel': 'Responsible travel',
 } as const;
 
 export default en;

@@ -4,22 +4,114 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import Accordion from '../../components/Accordion.astro';
 import AccordionItem from '../../components/AccordionItem.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import Icon from '../../components/Icon.astro';
 import { t, type UIKey } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
+import { getPractical } from '../../lib/content';
+import { FAQ_GROUPS, type FaqGroup } from '../../content/_schemas';
+import { faqPage } from '../../lib/schema-org';
 
+/**
+ * The FAQ.
+ *
+ * Every answer comes from a practical page rather than being written twice, so
+ * the two can never disagree — the page's own question and answer, plus its
+ * shorter follow-ups. Grouped by when a reader needs the answer rather than by
+ * subject, because that is the order people actually ask them in.
+ *
+ * A handful of questions are about us rather than about the country, and those
+ * are the only ones written here.
+ */
 export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
 
-/* Placeholder entries reuse existing copy; the component contract is what
-   matters here, not the answers. */
-const entries: { summary: UIKey; body: UIKey }[] = [
-  { summary: 'difficulty.label', body: 'tours.description' },
-  { summary: 'season.label', body: 'destinations.description' },
-  { summary: 'stat.groupSize', body: 'about.description' },
-  { summary: 'practical.title', body: 'practical.description' },
+const entries = await getPractical(locale);
+const source = entries.length > 0 ? entries : await getPractical('en');
+
+interface Item {
+  question: string;
+  answer: string;
+  group: FaqGroup;
+  href?: string;
+}
+
+const fromPages: Item[] = source.flatMap((entry) => [
+  {
+    question: entry.data.question,
+    answer: entry.data.answer,
+    group: entry.data.faqGroup,
+    href: localizePath(`/practical/${entry.data.slug}/`, locale),
+  },
+  ...entry.data.moreQuestions.map((q) => ({
+    question: q.question,
+    answer: q.answer,
+    group: q.faqGroup ?? entry.data.faqGroup,
+    href: localizePath(`/practical/${entry.data.slug}/`, locale),
+  })),
+]);
+
+/* Questions about the company, which have no practical page behind them. */
+const seasons = new Date().getFullYear() - 1997;
+const aboutUs: Item[] = [
+  {
+    group: 'our-company',
+    question: 'Who are you?',
+    answer: `A family company based in Kyrgyzstan, guiding since 1997 — ${seasons} seasons. Four of us: Mikhail, an IFMGA mountain guide and the founder; Alexander, a former USSR champion in climbing; Lyubov, Candidate Master of Sport in mountaineering; and Anastasia, who writes the itineraries and files the permits. We run our own vehicles and own a guesthouse at Tamga on the Issyk-Kul south shore.`,
+    href: localizePath('/about/', locale),
+  },
+  {
+    group: 'our-company',
+    question: 'Are your guides qualified?',
+    answer: `Mikhail holds an IFMGA carnet, earned in 1997 — the international mountain guide qualification that covers glaciated and technical ground. Alexander holds Master of Sports in climbing and Lyubov is Candidate Master of Sport in mountaineering. Everyone carries a current Wilderness First Responder certificate. Each certification is named on that guide's page so you can check it rather than take our word for it.`,
+    href: localizePath('/guides/', locale),
+  },
+  {
+    group: 'our-company',
+    question: 'Do you run the trips yourselves or subcontract them?',
+    answer: `Ourselves. One of the four of us leads every trip, we use our own drivers and vehicles, and we book and pay the yurt camps, horsemen and craft families directly rather than through an agency in the capital. The felt programme has used the same two households in Bokonbayevo since 2003.`,
+    href: localizePath('/about/', locale),
+  },
+  {
+    group: 'our-company',
+    question: 'Why is there archive film on a tour company website?',
+    answer: `Because we have been filming since the first season and a clip of a valley in 1998 tells you more about whether we know it than any amount of copy. The tapes are catalogued and being transferred one at a time from the originals; each film lists where it was shot, who is in it, and which of today's tours covers the same ground.`,
+    href: localizePath('/heritage/', locale),
+  },
+  {
+    group: 'booking',
+    question: 'How do I book, and when do I pay?',
+    answer: `Write to us with your dates, group size and what you want to do, and we will come back with an itinerary and a price for that specific trip rather than a headline rate. Nothing is charged until the itinerary is agreed. We will tell you at that point what deposit applies and when the balance is due.`,
+    href: localizePath('/contact/', locale),
+  },
+  {
+    group: 'booking',
+    question: 'How quickly do you reply?',
+    answer: `Within one working day. Anastasia answers most enquiries and she is the person who will write your itinerary, so the reply comes from somebody who will still be involved when you arrive rather than from a sales desk.`,
+    href: localizePath('/contact/', locale),
+  },
+  {
+    group: 'booking',
+    question: 'How big are your groups?',
+    answer: `Small, and the number depends on the programme — a technical route is smaller than a jeep tour. Group size is also what moves the price most, because the vehicle and the guide cost the same whether two people or eight share them, so joining an existing departure is much cheaper than a private trip.`,
+    href: localizePath('/tours/', locale),
+  },
 ];
+
+const all = [...fromPages, ...aboutUs];
+const grouped = FAQ_GROUPS.map((group) => ({
+  group,
+  items: all.filter((item) => item.group === group),
+})).filter((section) => section.items.length > 0);
+
+const heading: Record<FaqGroup, UIKey> = {
+  booking: 'faq.booking',
+  'before-you-travel': 'faq.beforeYouTravel',
+  'on-tour': 'faq.onTour',
+  'our-company': 'faq.ourCompany',
+};
 ---
 
 <BaseLayout
@@ -27,21 +119,58 @@ const entries: { summary: UIKey; body: UIKey }[] = [
   title={t(locale, 'faq.title')}
   description={t(locale, 'faq.description')}
 >
+  <JsonLd
+    data={faqPage(all.map((item) => ({ question: item.question, answer: item.answer })))}
+  />
+
   <PageHeader
     locale={locale}
     heading={t(locale, 'faq.heading')}
-    lead={t(locale, 'faq.lead')}
+    lead={t(locale, 'faq.lead2')}
     breadcrumb={[
       { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
       { label: t(locale, 'faq.heading') },
     ]}
   />
 
-  <Accordion class="measure">
-    {entries.map((entry, index) => (
-      <AccordionItem summary={t(locale, entry.summary)} name="faq" open={index === 0}>
-        {t(locale, entry.body)}
-      </AccordionItem>
+  <div class="space-y-12">
+    {grouped.map((section) => (
+      <section aria-labelledby={`faq-${section.group}`}>
+        <h2
+          id={`faq-${section.group}`}
+          class="caps text-accent-text border-rule mb-4 border-b pb-2"
+        >
+          {t(locale, heading[section.group])}
+        </h2>
+        <Accordion>
+          {section.items.map((item) => (
+            <AccordionItem summary={item.question}>
+              <p class="text-ink-muted measure leading-relaxed">{item.answer}</p>
+              {item.href && (
+                <p class="mt-3">
+                  <a
+                    href={item.href}
+                    class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm"
+                  >
+                    {t(locale, 'faq.more')}
+                    <Icon name="arrow-right" size={13} />
+                  </a>
+                </p>
+              )}
+            </AccordionItem>
+          ))}
+        </Accordion>
+      </section>
     ))}
-  </Accordion>
+  </div>
+
+  <p class="border-rule mt-12 border-t pt-6">
+    <a
+      href={localizePath('/practical/', locale)}
+      class="text-ink hover:text-accent-text inline-flex items-center gap-1"
+    >
+      {t(locale, 'practical.heading')}
+      <Icon name="arrow-right" size={14} />
+    </a>
+  </p>
 </BaseLayout>

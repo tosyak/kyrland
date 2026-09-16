@@ -4,6 +4,7 @@ import type {
   GalleryImage,
   GuesthouseEntry,
   GuideEntry,
+  PracticalEntry,
   TourEntry,
 } from './content';
 
@@ -324,5 +325,71 @@ export function videoObject(
       name: 'Ala-Too Guides',
       url: new URL('/', site).href,
     },
+  };
+}
+
+/**
+ * A practical page as an Article.
+ *
+ * `dateModified` is the field that matters most here: this is reference
+ * material about visas, seasons and safety, and a reader deciding whether to
+ * trust it needs to know when it was last checked rather than when it was
+ * first written.
+ */
+export function article(
+  entry: PracticalEntry,
+  options: { site: URL | string; url: string; author: GuideEntry | undefined },
+) {
+  const { site, url, author } = options;
+  const d = entry.data;
+  const absolute = new URL(url, site).href;
+
+  return {
+    '@type': 'Article',
+    '@id': `${absolute}#article`,
+    headline: d.title,
+    name: d.seo.title,
+    description: d.seo.description,
+    /* The standalone answer, which is the part worth quoting. */
+    abstract: d.answer,
+    url: absolute,
+    mainEntityOfPage: absolute,
+    datePublished: d.publishDate.toISOString().slice(0, 10),
+    dateModified: (d.updatedDate ?? d.publishDate).toISOString().slice(0, 10),
+    inLanguage: entry.data.locale,
+    author: author
+      ? {
+          '@type': 'Person',
+          name: author.data.name,
+          jobTitle: author.data.role,
+          url: new URL(`/guides/${author.data.slug}/`, site).href,
+        }
+      : { '@type': 'Organization', name: 'Ala-Too Guides' },
+    publisher: {
+      '@type': 'Organization',
+      name: 'Ala-Too Guides',
+      url: new URL('/', site).href,
+    },
+    ...(d.seo.keywords.length > 0 ? { keywords: d.seo.keywords.join(', ') } : {}),
+  };
+}
+
+/**
+ * FAQPage, built from question-and-answer pairs.
+ *
+ * Every answer here is written to stand alone, because this is precisely the
+ * markup a search engine or an assistant lifts a single paragraph out of. An
+ * answer that only makes sense after the paragraph above it is useless in this
+ * position, which is why the schema caps the length and the house rule is to
+ * answer in the first sentence.
+ */
+export function faqPage(entries: { question: string; answer: string }[]) {
+  return {
+    '@type': 'FAQPage',
+    mainEntity: entries.map((entry) => ({
+      '@type': 'Question',
+      name: entry.question,
+      acceptedAnswer: { '@type': 'Answer', text: entry.answer },
+    })),
   };
 }

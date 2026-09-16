@@ -1,0 +1,120 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../components/PageHeader.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import Icon from '../../../components/Icon.astro';
+import { t, localeTags, type UIKey } from '../../../i18n';
+import { localePaths, localizePath } from '../../../i18n/routing';
+import { getPractical } from '../../../lib/content';
+import { PRACTICAL_CATEGORIES } from '../../../content/_schemas';
+import { faqPage } from '../../../lib/schema-org';
+
+/**
+ * The practical hub.
+ *
+ * Every entry shows its full standalone answer here, not a teaser. Somebody who
+ * only reads this page should still have been answered — the individual pages
+ * are for the detail behind the answer, not for the answer itself.
+ */
+export const getStaticPaths = localePaths;
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { locale } = Astro.props;
+const dateFormat = new Intl.DateTimeFormat(localeTags[locale], { dateStyle: 'medium' });
+
+/* English-first collection, like destinations and the guesthouse. */
+const entries = await getPractical(locale);
+const fallback = entries.length === 0 ? await getPractical('en') : [];
+const shown = entries.length > 0 ? entries : fallback;
+const isFallback = entries.length === 0 && fallback.length > 0;
+
+const grouped = PRACTICAL_CATEGORIES.map((category) => ({
+  category,
+  items: shown
+    .filter((entry) => entry.data.category === category)
+    .sort((a, b) => a.data.order - b.data.order),
+})).filter((group) => group.items.length > 0);
+
+/* The hub carries the answers, so it carries the FAQ markup for them too. */
+const faq = shown.map((entry) => ({
+  question: entry.data.question,
+  answer: entry.data.answer,
+}));
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'practical.title')}
+  description={t(locale, 'practical.description')}
+>
+  <JsonLd data={faqPage(faq)} />
+
+  <PageHeader
+    locale={locale}
+    heading={t(locale, 'practical.heading')}
+    lead={t(locale, 'practical.hubLead')}
+    breadcrumb={[
+      { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
+      { label: t(locale, 'practical.heading') },
+    ]}
+  />
+
+  {isFallback && (
+    <p class="border-rule bg-sunk text-ink-muted measure mb-8 border p-4 text-sm">
+      {t(locale, 'practical.englishOnly')}
+    </p>
+  )}
+
+  <div class="space-y-12">
+    {grouped.map((group) => (
+      <section aria-labelledby={`cat-${group.category}`}>
+        <h2
+          id={`cat-${group.category}`}
+          class="caps text-accent-text border-rule border-b pb-2"
+        >
+          {t(locale, `cat.${group.category}` as UIKey)}
+        </h2>
+        <ul role="list" class="mt-6 space-y-8">
+          {group.items.map((entry) => (
+            <li>
+              <h3 class="text-xl">
+                <a
+                  href={localizePath(`/practical/${entry.data.slug}/`, locale)}
+                  class="hover:text-accent-text no-underline transition-colors"
+                >
+                  {entry.data.question}
+                </a>
+              </h3>
+              {/* The whole answer, not a teaser. */}
+              <p class="text-ink-muted measure mt-2 leading-relaxed">{entry.data.answer}</p>
+              <p class="mt-2 flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                <a
+                  href={localizePath(`/practical/${entry.data.slug}/`, locale)}
+                  class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm"
+                >
+                  {t(locale, 'practical.readFull')}
+                  <Icon name="arrow-right" size={13} />
+                </a>
+                <span class="text-ink-faint font-mono text-xs">
+                  {t(locale, 'practical.updated')}{' '}
+                  {dateFormat.format(entry.data.updatedDate ?? entry.data.publishDate)}
+                </span>
+              </p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+
+  <p class="border-rule mt-12 border-t pt-6">
+    <a
+      href={localizePath('/faq/', locale)}
+      class="text-ink hover:text-accent-text inline-flex items-center gap-1"
+    >
+      {t(locale, 'faq.heading')}
+      <Icon name="arrow-right" size={14} />
+    </a>
+  </p>
+</BaseLayout>

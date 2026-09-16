@@ -6,6 +6,7 @@ import {
   ACTIVITIES,
   ARTICLE_CATEGORIES,
   CATEGORIES,
+  FAQ_GROUPS,
   DEPARTURE_STATUS,
   FILM_MEDIA,
   MEALS,
@@ -666,17 +667,67 @@ const practical = defineCollection({
     base: './src/content/practical',
     generateId: localizedId,
   }),
-  /* No seo block: these are question-and-answer fragments grouped onto the
-     practical-information page, not pages of their own. */
   schema: () =>
     z.object({
       slug: slugSchema,
       locale: localeSchema,
       title: z.string().min(1).max(90),
-      question: z.string().min(1),
-      answer: z.string().min(1),
+
+      /** The question as somebody would actually type it. */
+      question: z.string().min(1).max(200),
+
+      /**
+       * The answer, and the most important field on the page.
+       *
+       * It has to stand on its own: lifted out of here with no surrounding
+       * page it should still answer the question completely. That is what a
+       * search snippet shows and what an assistant quotes, and it is why the
+       * first sentence must answer rather than introduce.
+       *
+       * Long enough to be a real answer, short enough to be extractable.
+       */
+      answer: z
+        .string()
+        .min(120, 'too short to answer anything on its own')
+        .max(600, 'too long to be extracted as a single answer — put the detail in the body'),
+
+      /** Grouping on the practical hub. */
       category: z.enum(PRACTICAL_CATEGORIES),
+      /** Grouping on the FAQ page, which is organised by when you need it. */
+      faqGroup: z.enum(FAQ_GROUPS),
+
+      /**
+       * Shorter questions that belong to this subject but do not need a page.
+       * They appear on the FAQ and in the page's own FAQ block, and they are
+       * what the FAQPage JSON-LD is built from along with the main answer.
+       */
+      moreQuestions: z
+        .array(
+          z.object({
+            question: z.string().min(1).max(200),
+            answer: z.string().min(60).max(600),
+            faqGroup: z.enum(FAQ_GROUPS).optional(),
+          }),
+        )
+        .default([]),
+
+      /* Article JSON-LD needs all three, and a reader deserves to know who
+         wrote it and when it was last checked. */
+      author: slugSchema,
+      publishDate: z.coerce.date(),
+      updatedDate: z.coerce.date().optional(),
+
+      /**
+       * Which kinds of programme this is relevant to, so the cross-link between
+       * a tour and its practical reading is derived rather than hand-kept.
+       * `alwaysRelevant` covers the ones that apply to every trip.
+       */
+      relatedCategories: z.array(z.enum(CATEGORIES)).default([]),
+      relatedTours: z.array(slugSchema).default([]),
+      alwaysRelevant: z.boolean().default(false),
+
       order: z.number().int().default(0),
+      seo: seoSchema,
     }),
 });
 

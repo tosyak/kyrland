@@ -109,6 +109,13 @@ export type FilmMedium = (typeof FILM_MEDIA)[number];
 
 export const REVIEW_SOURCES = ['direct', 'google', 'tripadvisor', 'email'] as const;
 
+/**
+ * FAQ grouping — organised by when a reader needs the answer rather than by
+ * subject, because the same person asks these in this order.
+ */
+export const FAQ_GROUPS = ['booking', 'before-you-travel', 'on-tour', 'our-company'] as const;
+export type FaqGroup = (typeof FAQ_GROUPS)[number];
+
 /* --------------------------------------------------------- shared pieces */
 
 /** Lowercase kebab-case, the shape every slug and cross-reference takes. */

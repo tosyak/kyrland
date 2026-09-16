@@ -28,6 +28,7 @@ import {
   getGuide,
   getDestination,
   getFilmsForTour,
+  getPracticalForTour,
   getRelatedTours,
   getReviews,
 } from '../../../../lib/content';
@@ -96,6 +97,8 @@ const visits = (
 
 /* Archive footage of the same ground. The earliest reel dates the route. */
 const archiveFilms = await getFilmsForTour(tour);
+/* Practical reading for this programme, derived from its category. */
+const practical = (await getPracticalForTour(tour, locale)).slice(0, 4);
 const firstFilmed = archiveFilms[0];
 
 const reviewDate = new Intl.DateTimeFormat(localeTags[locale], { dateStyle: 'medium' });
@@ -398,6 +401,30 @@ const regionNames = new Intl.DisplayNames([localeTags[locale]], { type: 'region'
                   <span class="text-ink-faint font-mono text-xs">
                     {new Intl.NumberFormat(localeTags[locale]).format(place.data.elevationM)}
                     &nbsp;{t(locale, 'units.m')}
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {/* 12c — The practical reading for this programme. */}
+      {practical.length > 0 && (
+        <section aria-labelledby="practical-here" class="mt-12">
+          <h2 id="practical-here" class="text-2xl mb-4">
+            {t(locale, 'practical.beforeYouGo')}
+          </h2>
+          <ul role="list" class="border-rule border-t">
+            {practical.map((entry) => (
+              <li class="border-rule border-b">
+                <a
+                  href={localizePath(`/practical/${entry.data.slug}/`, locale)}
+                  class="group hover:bg-sunk block px-1 py-3 no-underline transition-colors"
+                >
+                  <span class="text-ink group-hover:text-accent-text flex items-baseline justify-between gap-3 font-medium transition-colors">
+                    {entry.data.question}
+                    <Icon name="arrow-right" size={13} class="shrink-0 translate-y-0.5" />
                   </span>
                 </a>
               </li>

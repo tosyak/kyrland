@@ -560,6 +560,32 @@ const ru: UIStrings = {
   'about.y2024': 'Плёнки начинают возвращаться',
   'about.y2024Body':
     'Начинаем оцифровывать архив по одной кассете, с оригиналов. Мастера хранятся отдельно, веб-версии делаются из них.',
+
+  // Practical hub and FAQ
+  'practical.hubLead':
+    'Двенадцать вопросов с полными ответами. Каждая страница отвечает в первом предложении, а потом объясняет — так удобнее читать и так это цитирует поиск.',
+  'practical.updated': 'Проверено',
+  'practical.writtenBy': 'Автор',
+  'practical.readFull': 'Читать полностью',
+  'practical.alsoAsked': 'Ещё спрашивают',
+  'practical.relevantTours': 'Относится к этим программам',
+  'practical.beforeYouGo': 'Стоит прочитать перед поездкой',
+  'practical.englishOnly': 'Полные страницы пока написаны на английском.',
+  'faq.lead2':
+    'Короткие ответы, сгруппированные по тому, когда они нужны. Каждый ведёт на страницу с подробностями.',
+  'faq.booking': 'Бронирование и оплата',
+  'faq.beforeYouTravel': 'Перед поездкой',
+  'faq.onTour': 'В поездке',
+  'faq.ourCompany': 'О компании',
+  'faq.more': 'Подробнее',
+  'cat.before-you-go': 'Перед поездкой',
+  'cat.visas-and-permits': 'Визы и пропуска',
+  'cat.health-and-safety': 'Здоровье и безопасность',
+  'cat.money': 'Деньги',
+  'cat.transport': 'Как добраться',
+  'cat.on-the-trail': 'На маршруте',
+  'cat.accommodation': 'Где ночевать',
+  'cat.responsible-travel': 'Ответственные путешествия',
 };
 
 export default ru;

@@ -561,6 +561,32 @@ const de: UIStrings = {
   'about.y2024': 'Die Bänder kommen zurück',
   'about.y2024Body':
     'Wir beginnen, das Archiv Band für Band von den Originalen zu überspielen. Die Master liegen außer Haus; die Webfassungen werden daraus abgeleitet.',
+
+  // Practical hub and FAQ
+  'practical.hubLead':
+    'Zwölf Fragen, ordentlich beantwortet. Jede Seite antwortet im ersten Satz und erklärt dann — so liest man es, und so zitiert es eine Suchmaschine.',
+  'practical.updated': 'Zuletzt geprüft',
+  'practical.writtenBy': 'Geschrieben von',
+  'practical.readFull': 'Ganze Seite lesen',
+  'practical.alsoAsked': 'Ebenfalls gefragt',
+  'practical.relevantTours': 'Betrifft diese Programme',
+  'practical.beforeYouGo': 'Vor dieser Reise lesenswert',
+  'practical.englishOnly': 'Die vollständigen Seiten entstehen zuerst auf Englisch.',
+  'faq.lead2':
+    'Kurze Antworten, gruppiert danach, wann Sie sie brauchen. Jede verweist auf die Seite, die es ausführlich behandelt.',
+  'faq.booking': 'Buchung und Bezahlung',
+  'faq.beforeYouTravel': 'Vor der Reise',
+  'faq.onTour': 'Unterwegs',
+  'faq.ourCompany': 'Über uns',
+  'faq.more': 'Mehr dazu',
+  'cat.before-you-go': 'Vor der Reise',
+  'cat.visas-and-permits': 'Visa und Genehmigungen',
+  'cat.health-and-safety': 'Gesundheit und Sicherheit',
+  'cat.money': 'Geld',
+  'cat.transport': 'Anreise',
+  'cat.on-the-trail': 'Unterwegs auf Tour',
+  'cat.accommodation': 'Übernachten',
+  'cat.responsible-travel': 'Verantwortungsvoll reisen',
 };
 
 export default de;

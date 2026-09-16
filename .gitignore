@@ -38,3 +38,7 @@ pnpm-debug.log*
 .env
 .env.*
 !.env.example
+
+# Upstream variable-font sources for scripts/subset-fonts.py. The subset
+# woff2 files in public/fonts are committed; these masters are not.
+fontsrc/

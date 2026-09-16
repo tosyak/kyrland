@@ -17,10 +17,17 @@ export interface Props {
   /** Months the tour runs, 1 = January. */
   months: number[];
   locale: Locale;
+  /**
+   * Suppress the built-in label, for callers that supply their own.
+   *
+   * A definition list may only contain dt/dd pairs, so TourFacts has to own the
+   * label as a <dt> — this component's own <p> would be an illegal child.
+   */
+  hideLabel?: boolean;
   class?: string;
 }
 
-const { months, locale, class: className } = Astro.props;
+const { months, locale, hideLabel = false, class: className } = Astro.props;
 
 const tag = localeTags[locale];
 const narrow = new Intl.DateTimeFormat(tag, { month: 'narrow' });
@@ -39,7 +46,7 @@ const cells = Array.from({ length: 12 }, (_, index) => {
 ---
 
 <div class={className}>
-  <p class="caps text-ink-faint mb-2">{t(locale, 'season.label')}</p>
+  {!hideLabel && <p class="caps text-ink-faint mb-2">{t(locale, 'season.label')}</p>}
 
   <ul class="border-rule grid grid-cols-12 border" role="list">
     {cells.map((cell) => (

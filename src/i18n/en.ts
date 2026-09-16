@@ -33,6 +33,8 @@ const en = {
   'nav.skipToContent': 'Skip to content',
 
   // Language switcher
+  'lang.labelMenu': 'Language, in the menu',
+  'lang.labelFooter': 'Language, in the footer',
   'lang.label': 'Language',
   'lang.en': 'English',
   'lang.ru': 'Русский',

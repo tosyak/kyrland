@@ -25,6 +25,8 @@ const ru: UIStrings = {
   'nav.skipToContent': 'Перейти к содержанию',
 
   // Language switcher
+  'lang.labelMenu': 'Язык, в меню',
+  'lang.labelFooter': 'Язык, в нижнем колонтитуле',
   'lang.label': 'Язык',
   'lang.en': 'English',
   'lang.ru': 'Русский',

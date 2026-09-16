@@ -112,7 +112,7 @@ const site = Astro.site ?? new URL(Astro.url.origin);
     destinations.length === 0 && (
       <p class="border-rule bg-sunk text-ink-muted measure border p-6 text-sm">
         {t(locale, 'dest.onlyEnglish')}{' '}
-        <a href="/destinations/" hreflang="en" lang="en" class="text-ink">
+        <a href="/destinations/" hreflang="en" lang="en" class="text-ink font-semibold">
           {t(locale, 'dest.onlyEnglishLink')}
         </a>
       </p>

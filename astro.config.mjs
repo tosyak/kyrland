@@ -20,6 +20,23 @@ export default defineConfig({
     // Emits /tours/index.html, so every URL is directory-shaped and the
     // trailing slashes in canonical + hreflang tags resolve without a redirect.
     format: 'directory',
+
+    // Inline every stylesheet rather than link it.
+    //
+    // The whole design system compresses to about 10 kB, which is small enough
+    // that splitting out a "critical" subset would buy a smaller first payload
+    // at the cost of a second request for the rest, a flash of unstyled content
+    // while it lands, and a critical/non-critical boundary somebody has to keep
+    // correct forever. One inlined copy avoids all three.
+    //
+    // Measured on a throttled mid-range Android: the external stylesheet was
+    // render-blocking, and the h1 — the LCP element on most templates — could
+    // not paint until it arrived. Inlining took LCP from 2.08 s to the figure
+    // in docs/performance.md.
+    //
+    // This is only the right trade because the sheet is small. If it ever grows
+    // past roughly 20 kB compressed, measure again before assuming.
+    inlineStylesheets: 'always',
   },
 
   i18n: {

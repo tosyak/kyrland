@@ -784,3 +784,175 @@ That shipped four times, each caught by the link crawler rather than by a type.
 **Any href built from a content slug goes through `contentHref(path, locale)`**
 in `src/lib/content.ts`, which falls back to English when the locale has no such
 page. Hrefs to fixed pages can keep using `localizePath` directly.
+
+## Performance
+
+Budgets, all measured on a throttled mid-range Android profile (390×844, 4× CPU,
+Chrome's slow-4G preset) against the **LAN address** — Chrome does not throttle
+loopback, and a localhost measurement will happily tell you everything is fast.
+
+|             | budget           | measured          |
+| ----------- | ---------------- | ----------------- |
+| LCP         | under 2.0 s      | 0.42–1.33 s       |
+| CLS         | under 0.05       | 0                 |
+| JS per page | under 50 kB gzip | 2.1 kB worst case |
+
+Those are with throttling _applied_ through the protocol. Lighthouse _models_ a
+slow connection instead and is more pessimistic — 1.51–2.42 s LCP, CLS 0.000 on
+all 78 runs, performance 98–100, accessibility 100. Both are honest; quote the
+pessimistic one. The full table is in `docs/performance.md`.
+
+Four things produce those numbers, and three of them are counter-intuitive
+enough to be worth defending.
+
+### The stylesheet is inlined, not split
+
+`build.inlineStylesheets: 'always'`. The whole design system compresses to about
+10 kB, so a "critical CSS" split would buy a smaller first payload and cost a
+second request, a flash of unstyled content, and a boundary somebody has to keep
+correct forever.
+
+This was the single largest win in the pass: the external stylesheet was
+render-blocking, the `h1` is the LCP element on the text templates, and it could
+not paint until the sheet arrived. **LCP 2.08 s → 0.50 s** on fast 4G.
+
+If the sheet ever grows past roughly 20 kB compressed, measure again.
+
+### Fonts are self-hosted, subset, `optional`, and preloaded
+
+`scripts/subset-fonts.py` cuts Bitter and IBM Plex to the characters four
+locales and Kyrgyz place names need, splits them Latin/Cyrillic, pins the width
+axis Plex Sans never varies, and emits `src/styles/fonts.css` — including the
+`unicode-range` values — from the same constants it subset with, so the ranges
+cannot drift from the files. 173 kB across ten files, from 706 kB of Google's
+slices.
+
+**`font-display: optional`, not `swap`.** A metric-matched fallback cannot
+guarantee identical line breaks. One German paragraph in six wrapped a line
+shorter than its fallback, and when the real font landed everything below it
+moved 34 px — CLS 0.19 on a text page. That was invisible to applied throttling,
+because on a LAN the font arrives before first paint and there is no swap left to
+observe; Lighthouse's simulation caught it and named the file. With `optional` a
+font that misses the block period is simply not used for that page view, so a
+first paint is never re-laid-out. The page went from perf 91 to 99 on that change
+alone.
+
+**And therefore the two above-the-fold faces are preloaded.** Under `optional`
+the preload is not buying speed — it is buying the difference between a
+first-time visitor seeing our typefaces and seeing Arial — and re-measured with
+`optional` in place it costs nothing. Measured earlier under `swap` it cost
+0.1 s of LCP, which is why an earlier version of this file said not to preload
+at all.
+
+If either half changes — the CSS stops being inlined, or `font-display` goes
+back to `swap` — measure again rather than trusting this paragraph.
+
+There are **no third-party origins at all**, so there is nothing to `preconnect`
+to. Keep it that way.
+
+### Metric-matched fallbacks: measure the weight the page renders
+
+The fallback numbers in `global.css` are measured against the weight that is
+actually set, not the family's default instance. An earlier version measured
+Bitter at its default 400 while `h1`–`h4` render 700, which is 3.2% wider — so
+the fallback was 3.2% narrow and produced exactly the shift it existed to
+prevent. CLS 0.029 on slow 4G, and zero on fast 4G, which is how it survived.
+
+Re-measure with `scratchpad/fm2.mjs`; the width ratio should come back 1.00.
+Re-subsetting is not a change of face — the outlines are identical.
+
+The fallbacks still matter under `optional`, because a first-time visitor on a
+slow link may read a whole page in one. They are no longer what makes CLS zero.
+
+### Gallery images are lazy, not eager
+
+`PhotoGallery` once fetched its first three frames immediately. On every page it
+appears, the gallery sits a thousand words below the fold, and those three
+fetches delayed the image somebody was actually looking at. Making them lazy
+took the Kel-Suu page from 2451 ms to 2118 ms under Lighthouse, and its first
+load from 305 kB to 179 kB. They keep `fetchpriority="low"` for the same reason
+they got it: a gallery must never race the hero.
+
+### Dead code that looks live
+
+Five components carried `astro:after-swap` listeners. Nothing in this project
+renders `<ClientRouter />`, so that event has never fired. Removed. If view
+transitions are ever adopted, add them back deliberately.
+
+## Accessibility
+
+WCAG 2.2 AA. `axe-core` runs over every page template in all four locales, in
+**three theme states** — default, forced light, forced dark — for 79 page/locale
+combinations. Currently zero violations in all three.
+
+Two things about running it:
+
+- **Set the theme before the document paints**, via
+  `Page.addScriptToEvaluateOnNewDocument`, not by toggling `data-theme`
+  afterwards. Toggling starts the colour transitions the design system declares
+  on buttons and cards, axe samples a foreground and a background from different
+  points in the fade, and it reported a contrast failure on all 79 pages that
+  did not exist.
+- **Check the build actually succeeded before believing a green run.** Astro
+  clears `dist/` at the start of a build, so a failed build leaves an empty
+  directory and every crawl-based tool then reports a perfect score against
+  nothing. A run that reports zero problems on a build that did not happen is
+  worse than no run.
+
+### Links are underlined in the base layer
+
+`a { text-decoration-line: underline }` in `@layer base`, with `no-underline` as
+the opt-out for things that are unmistakably interactive anyway — cards with a
+stretched link, nav, buttons.
+
+This was a real failure, not a tidy-up. Every cross-link written into a Markdown
+body rendered in exactly the body colour with no decoration: a reader could not
+tell there was a link there. axe caught six instances; a browser check found
+them in every prose container on the site. Underlining by default and opting out
+is the right way round — forgetting the opt-out is cosmetic, forgetting the
+underline is a 1.4.1 failure.
+
+### Foreign-script text declares its language
+
+`src/lib/lang.ts` decides, and `Foreign.astro` renders a list with a `lang` per
+item. Used for the languages a guide speaks, the languages we reply in, gallery
+credits and the alternate spellings on `/glossary/`.
+
+Romanised place names are deliberately **not** marked: "Song-Kul" is the English
+exonym in Latin script, and an English voice saying it is the correct outcome.
+What needs marking is another _script_ — "Кыргызча" in an English page is read
+with English phonetics and comes out as noise.
+
+The Kyrgyz/Russian split is decided by Ө, Ү and Ң, which Kyrgyz adds to the
+Russian alphabet and which every Kyrgyz spelling on this site that differs from
+its Russian form contains.
+
+## Analytics
+
+Cookieless, provider-agnostic, and **off unless configured**. With no
+environment set the site ships no tracking script, no third-party origin and no
+consent banner.
+
+Components never name a provider. They dispatch one event:
+
+```js
+document.dispatchEvent(new CustomEvent('site:track', { detail: { name: 'phone_clicked' } }));
+```
+
+`src/components/Analytics.astro` is the only listener, and it queues until the
+provider stub exists — an enquiry submitted in the first second is exactly the
+event least worth dropping.
+
+Two shortcuts avoid per-component JavaScript entirely:
+
+- `data-track="name"` on any element, plus any `data-track-*` attributes as
+  properties, is picked up by one delegated click listener.
+- `trackView={{ name, props }}` on `BaseLayout` puts the same attributes on
+  `<main>` for a page that _is_ the event, such as a tour view.
+
+`price_band` on `tour_viewed` reports `unpriced` while the publish gate holds,
+because putting a number in a dashboard that exists nowhere else on the site
+would be the same fabrication the gate exists to prevent.
+
+`docs/analytics.md` is the operator-facing guide — send that to whoever reads
+the numbers, not this file.

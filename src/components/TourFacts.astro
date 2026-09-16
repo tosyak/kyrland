@@ -102,8 +102,13 @@ const startEnd =
     )}
 
     {d.seasonMonths.length > 0 && (
+      /* A <dl> may only contain dt/dd groups, so the season chart is labelled
+         from here rather than by SeasonBar's own heading. */
       <div class="col-span-2 sm:col-span-3 lg:col-span-2">
-        <SeasonBar months={d.seasonMonths} locale={locale} />
+        <dt class="caps text-ink-faint mb-2">{t(locale, 'season.label')}</dt>
+        <dd class="m-0">
+          <SeasonBar months={d.seasonMonths} locale={locale} hideLabel />
+        </dd>
       </div>
     )}
   </dl>

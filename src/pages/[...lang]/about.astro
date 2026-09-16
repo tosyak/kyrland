@@ -299,7 +299,11 @@ const hasCompanyDetails = Boolean(
             <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
               <dt class="caps text-ink-faint">{t(locale, 'form.phone')}</dt>
               <dd>
-                <a href={`tel:${d.phone.replace(/[^+\d]/g, '')}`} class="text-ink font-mono">
+                <a
+                  href={`tel:${d.phone.replace(/[^+\d]/g, '')}`}
+                  data-track="phone_clicked"
+                  class="text-ink font-mono"
+                >
                   {d.phone}
                 </a>
               </dd>

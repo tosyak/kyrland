@@ -1,5 +1,6 @@
 ---
 import type { InferGetStaticPropsType } from 'astro';
+import Foreign from '../../../components/Foreign.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../components/PageHeader.astro';
 import Picture from '../../../components/Picture.astro';
@@ -86,7 +87,9 @@ const led = await Promise.all(guides.map((guide) => getToursByGuide(guide.data.s
                 )}
                 <div class="flex gap-2">
                   <dt class="caps">{t(locale, 'guide.languages')}</dt>
-                  <dd class="text-ink">{d.languages.join(' · ')}</dd>
+                  <dd class="text-ink">
+                    <Foreign items={d.languages} locale={locale} />
+                  </dd>
                 </div>
               </dl>
 

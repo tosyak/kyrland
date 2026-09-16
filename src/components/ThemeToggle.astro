@@ -101,6 +101,4 @@ const options: { value: 'light' | 'dark' | 'system'; icon: IconName; key: UIKey 
   }
 
   init();
-  // Astro's view transitions swap the DOM; re-bind if they are ever enabled.
-  document.addEventListener('astro:after-swap', init);
 </script>

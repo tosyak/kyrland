@@ -1,5 +1,6 @@
 ---
 import type { InferGetStaticPropsType } from 'astro';
+import Foreign from '../../../components/Foreign.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../components/PageHeader.astro';
 import EnquiryForm from '../../../components/EnquiryForm.astro';
@@ -120,7 +121,7 @@ const hasLegal = Boolean(
           <div class="flex items-baseline justify-between gap-4">
             <dt class="caps text-ink-faint shrink-0">{t(locale, 'enq.inLanguages')}</dt>
             <dd class="text-ink text-right font-mono text-xs">
-              {d!.replyLanguages.join(' · ')}
+              <Foreign items={d!.replyLanguages} locale={locale} />
             </dd>
           </div>
         )}
@@ -183,7 +184,11 @@ const hasLegal = Boolean(
             <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-3">
               <dt class="caps text-ink-faint">{t(locale, 'form.phone')}</dt>
               <dd class="text-right">
-                <a href={`tel:${d.phone.replace(/[^+\d]/g, '')}`} class="text-ink font-mono">
+                <a
+                  href={`tel:${d.phone.replace(/[^+\d]/g, '')}`}
+                  data-track="phone_clicked"
+                  class="text-ink font-mono"
+                >
                   {d.phone}
                 </a>
                 {d.phoneNote && <span class="text-ink-faint block text-xs">{d.phoneNote}</span>}

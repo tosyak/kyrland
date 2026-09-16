@@ -1,0 +1,32 @@
+---
+/**
+ * A list of short strings, each marked with its own language where it differs
+ * from the page's.
+ *
+ * Used for the places this site prints text in another script inside a page
+ * that is not in that script: the languages a guide speaks, the languages we
+ * reply in, and the alternate spellings of a place name. See src/lib/lang.ts
+ * for why romanised names are deliberately left unmarked.
+ */
+import { langOf } from '../lib/lang';
+import type { Locale } from '../i18n';
+
+export interface Props {
+  items: readonly string[];
+  locale: Locale;
+  /** Printed between items. */
+  separator?: string;
+  class?: string;
+}
+
+const { items, locale, separator = ' · ', class: className } = Astro.props;
+---
+
+<span class={className}>
+  {items.map((item, index) => (
+    <>
+      {index > 0 && separator}
+      <span lang={langOf(item, locale)}>{item}</span>
+    </>
+  ))}
+</span>

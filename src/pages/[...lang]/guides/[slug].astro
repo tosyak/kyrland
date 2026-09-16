@@ -1,5 +1,6 @@
 ---
 import type { InferGetStaticPropsType } from 'astro';
+import Foreign from '../../../components/Foreign.astro';
 import { render } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumb from '../../../components/Breadcrumb.astro';
@@ -110,12 +111,17 @@ const crumbs = [
         {d.basedIn && (
           <StatPair label={t(locale, 'guide.basedIn')} value={d.basedIn} icon="pin" size="sm" />
         )}
-        <StatPair
-          label={t(locale, 'guide.languages')}
-          value={d.languages.join(' · ')}
-          icon="globe"
-          size="sm"
-        />
+        {/* Written out rather than passed to StatPair, because each language
+            name needs its own `lang` — see src/lib/lang.ts. */}
+        <div class="flex flex-col gap-1">
+          <dt class="caps text-ink-faint flex items-center gap-1">
+            <Icon name="globe" size={13} />
+            {t(locale, 'guide.languages')}
+          </dt>
+          <dd class="m-0 font-mono text-sm leading-snug font-semibold">
+            <Foreign items={d.languages} locale={locale} />
+          </dd>
+        </div>
       </dl>
 
       <div class="text-ink-muted measure mt-6 leading-relaxed">

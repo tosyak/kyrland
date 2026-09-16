@@ -1,5 +1,6 @@
 ---
 import { getImage } from 'astro:assets';
+import { langOf } from '../lib/lang';
 import Icon from './Icon.astro';
 import { t, localeTags, type Locale } from '../i18n';
 import type { GalleryImage } from '../lib/content';
@@ -41,16 +42,25 @@ export interface Props {
 }
 
 /**
- * Fetched without waiting for the viewport, so the top of the gallery is
- * already there when a reader scrolls to it — but at *low* priority.
+ * How many frames are fetched without waiting for the viewport. **Zero.**
  *
- * A gallery is never the first thing on a page, and marking its first frames
- * `fetchpriority="high"` puts them in direct competition with whatever is
- * actually above the fold. That cost 1.2 s of LCP on a throttled phone when
- * they were high: the hero and three gallery images were racing for the same
- * bandwidth and the hero lost.
+ * This went from three to zero on measurement, in two steps.
+ *
+ * First, the eager frames were `fetchpriority="high"`, which put them in direct
+ * competition with whatever was actually above the fold; the hero and three
+ * gallery images raced for the same bandwidth and the hero lost, costing 1.2 s
+ * of LCP on a throttled phone. Dropping them to `low` fixed that.
+ *
+ * But `loading="eager"` still means fetched immediately, and on every page this
+ * gallery appears on it sits below a long article — a thousand words and two
+ * thousand pixels down. Fetching three images nobody has scrolled to, on a
+ * 1.6 Mbps link, delays the one image somebody is looking at. Lazy throughout,
+ * with the low priority kept for the same reason.
+ *
+ * Restore a non-zero value only for a layout where the gallery genuinely is
+ * above the fold, and measure LCP before and after.
  */
-const EAGER = 3;
+const EAGER = 0;
 /** Shown without asking. Beyond this the weight goes behind a native control. */
 const VISIBLE = 12;
 
@@ -170,7 +180,8 @@ const galleryId = `gallery-${Math.abs(
               </p>
             )}
             <p class="text-ink-faint mt-1 text-xs" data-credit>
-              {t(locale, 'gallery.credit')}: {item.image.credit}
+              {t(locale, 'gallery.credit')}:{' '}
+              <span lang={langOf(item.image.credit, locale)}>{item.image.credit}</span>
               <span aria-hidden="true"> · </span>
               {item.image.licenceUrl ? (
                 <a
@@ -247,7 +258,8 @@ const galleryId = `gallery-${Math.abs(
                   </p>
                 )}
                 <p class="text-ink-faint mt-1 text-xs" data-credit>
-                  {t(locale, 'gallery.credit')}: {item.image.credit}
+                  {t(locale, 'gallery.credit')}:{' '}
+                  <span lang={langOf(item.image.credit, locale)}>{item.image.credit}</span>
                   <span aria-hidden="true"> · </span>
                   {item.image.licenceUrl ? (
                     <a

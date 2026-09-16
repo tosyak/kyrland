@@ -105,7 +105,11 @@ const year = new Date().getFullYear();
           © {year} {t(locale, 'site.name')}. {t(locale, 'footer.rights')}
         </p>
         {!hideLanguageSwitcher && (
-          <LanguageSwitcher locale={locale} availableLocales={availableLocales} />
+          <LanguageSwitcher
+            locale={locale}
+            availableLocales={availableLocales}
+            labelKey="lang.labelFooter"
+          />
         )}
       </div>
     </div>

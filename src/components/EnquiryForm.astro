@@ -389,22 +389,23 @@ const months = Array.from({ length: 14 }, (_, i) => {
       }
 
       /*
-       * The conversion event. Provider-agnostic: a custom DOM event any
-       * analytics snippet can listen for, plus a dataLayer push for the
-       * tag-manager case. Nothing here assumes a particular vendor, and
-       * nothing breaks if none is installed.
+       * The conversion event. One dispatch, no vendor named — see
+       * src/components/Analytics.astro, which is the only listener.
+       *
+       * This fires on submit; /contact/thank-you/ fires enquiry_completed on
+       * arrival. Count the second one: a native form post navigates away, and
+       * an on-submit handler cannot be trusted to have reported before it does.
        */
-      const detail = {
+      const props = {
         tour:
           (form.elements.namedItem('tour') as HTMLSelectElement | null)?.value || 'undecided',
         travellers: (form.elements.namedItem('travellers') as HTMLInputElement | null)?.value,
         channel: (form.elements.namedItem('channel') as RadioNodeList | null)?.value,
         locale: (form.elements.namedItem('locale') as HTMLInputElement | null)?.value,
       };
-      document.dispatchEvent(new CustomEvent('enquiry:submitted', { detail }));
-      const w = window as unknown as { dataLayer?: unknown[] };
-      w.dataLayer = w.dataLayer ?? [];
-      w.dataLayer.push({ event: 'enquiry_submitted', ...detail });
+      document.dispatchEvent(
+        new CustomEvent('site:track', { detail: { name: 'enquiry_submitted', props } }),
+      );
     });
 
     /* Clear a field's error as soon as the reader fixes it. */

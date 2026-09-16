@@ -2,6 +2,7 @@
 import type { ImageMetadata } from 'astro';
 import Head from '../components/Head.astro';
 import ThemeScript from '../components/ThemeScript.astro';
+import Analytics from '../components/Analytics.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import JsonLd from '../components/JsonLd.astro';
@@ -24,6 +25,16 @@ export interface Props {
    * documents why it is never defaulted to the build date.
    */
   dateModified?: Date;
+  /**
+   * An analytics event this page *is*, rather than one a reader triggers.
+   *
+   * `{ name: 'tour_viewed', props: { category: 'trekking', price_band: 'unpriced' } }`
+   * becomes data attributes on <main>, which the bridge in Analytics.astro
+   * reads once on load. Declaring it this way means a template that wants to be
+   * counted ships no JavaScript of its own, and a build with no analytics
+   * configured ships nothing but two inert attributes.
+   */
+  trackView?: { name: string; props?: Record<string, string> };
   /** Drop the default max-width wrapper, for pages that manage their own. */
   bare?: boolean;
   /** Error pages exist once, with no locale variants, so offering a switcher
@@ -40,6 +51,7 @@ const {
   noindex,
   availableLocales,
   dateModified,
+  trackView,
   bare = false,
   hideLanguageSwitcher = false,
 } = Astro.props;
@@ -79,6 +91,7 @@ const organisation = travelAgency(company, {
       dateModified={dateModified}
     />
     <ThemeScript />
+    <Analytics />
     {organisation && <JsonLd data={organisation} />}
   </head>
   <body class="flex min-h-screen flex-col">
@@ -95,7 +108,17 @@ const organisation = travelAgency(company, {
       hideLanguageSwitcher={hideLanguageSwitcher}
     />
 
-    <main id="main" class:list={['flex-1', !bare && 'mx-auto w-full max-w-6xl px-4 py-12']}>
+    <main
+      id="main"
+      data-track-view={trackView?.name}
+      {...Object.fromEntries(
+        Object.entries(trackView?.props ?? {}).map(([key, value]) => [
+          `data-track-${key.replace(/_/g, '-')}`,
+          value,
+        ]),
+      )}
+      class:list={['flex-1', !bare && 'mx-auto w-full max-w-6xl px-4 py-12']}
+    >
       <slot />
     </main>
 

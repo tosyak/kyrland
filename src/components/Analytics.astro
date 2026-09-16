@@ -1,0 +1,119 @@
+---
+/**
+ * Cookieless analytics, and the event bridge the rest of the site talks to.
+ *
+ * Nothing here runs unless a provider is configured, and no component anywhere
+ * in the site references a provider by name. Components dispatch one DOM event:
+ *
+ *     document.dispatchEvent(
+ *       new CustomEvent('site:track', { detail: { name: 'phone_clicked' } }),
+ *     );
+ *
+ * This component is the only thing that listens. That means switching from
+ * Plausible to Umami — or removing analytics entirely — is an environment
+ * change, not a code change, and an unconfigured build ships no tracking script,
+ * no bridge, and no third-party origin at all.
+ *
+ * Both supported providers are cookieless and store no personal data, so there
+ * is no consent banner. That is a deliberate product decision rather than an
+ * oversight: a banner is a conversion tax, and the only way to avoid one
+ * honestly is not to collect anything that needs consent. If anyone ever
+ * proposes adding a tool that does, the banner comes with it.
+ *
+ * Configure with:
+ *   PUBLIC_ANALYTICS_PROVIDER   'plausible' | 'umami'
+ *   PUBLIC_ANALYTICS_SRC        full URL of the provider script
+ *   PUBLIC_ANALYTICS_DOMAIN     plausible: the site domain it is registered as
+ *   PUBLIC_ANALYTICS_SITE_ID    umami: the website id
+ *
+ * See docs/analytics.md for what to watch and why.
+ */
+const provider = import.meta.env.PUBLIC_ANALYTICS_PROVIDER as string | undefined;
+const src = import.meta.env.PUBLIC_ANALYTICS_SRC as string | undefined;
+const domain = import.meta.env.PUBLIC_ANALYTICS_DOMAIN as string | undefined;
+const siteId = import.meta.env.PUBLIC_ANALYTICS_SITE_ID as string | undefined;
+
+const plausible = provider === 'plausible' && src && domain;
+const umami = provider === 'umami' && src && siteId;
+const enabled = Boolean(plausible || umami);
+
+/* Search Console. One verification token covers the whole domain, and
+   therefore all four locales — see docs/analytics.md on why the locales still
+   want separate URL-prefix properties inside that one verified domain. */
+const verification = import.meta.env.PUBLIC_GSC_VERIFICATION as string | undefined;
+
+/*
+ * The bridge, as a string so it can be injected with `set:html`.
+ *
+ * Deliberately inline and tiny: it must exist before any component dispatches,
+ * and it must not need a network round trip of its own to do its one job.
+ *
+ * Events queue if the provider script has not finished loading — both providers
+ * install a stub, but neither guarantees it before `defer` resolves, and an
+ * enquiry submitted in the first second is exactly the event least worth
+ * dropping.
+ */
+const bridge = `
+(function () {
+  var provider = ${JSON.stringify(provider ?? '')};
+  var queue = [];
+  function send(name, props) {
+    if (provider === 'plausible') {
+      if (typeof window.plausible === 'function') { window.plausible(name, { props: props }); return true; }
+    } else if (provider === 'umami') {
+      if (window.umami && typeof window.umami.track === 'function') { window.umami.track(name, props); return true; }
+    }
+    return false;
+  }
+  function drain() {
+    while (queue.length) { if (!send(queue[0].name, queue[0].props)) return; queue.shift(); }
+  }
+  document.addEventListener('site:track', function (event) {
+    var d = event.detail || {};
+    if (!d.name) return;
+    queue.push({ name: d.name, props: d.props || {} });
+    drain();
+  });
+  var tries = 0;
+  var timer = setInterval(function () {
+    drain();
+    if (!queue.length || ++tries > 40) clearInterval(timer);
+  }, 250);
+
+  function fire(el, name) {
+    var props = {};
+    for (var i = 0; i < el.attributes.length; i++) {
+      var a = el.attributes[i];
+      if (a.name.indexOf('data-track-') !== 0) continue;
+      props[a.name.slice('data-track-'.length).replace(/-/g, '_')] = a.value;
+    }
+    document.dispatchEvent(new CustomEvent('site:track', { detail: { name: name, props: props } }));
+  }
+
+  /* Delegated, so marking something as worth counting costs one HTML attribute
+     and no JavaScript at all:
+       <a href="tel:..." data-track="phone_clicked">
+       <a href="/ru/" data-track="language_switched" data-track-to="ru">
+     Every other data-track-* attribute becomes a property. A click listener
+     catches keyboard activation of a link too, because the browser synthesises
+     one. */
+  document.addEventListener('click', function (event) {
+    var el = event.target && event.target.closest && event.target.closest('[data-track]');
+    if (el) fire(el, el.getAttribute('data-track'));
+  });
+
+  /* A page that is itself the event — a tour view, say — declares it on <main>
+     rather than shipping a script of its own. */
+  var view = document.querySelector('[data-track-view]');
+  if (view) fire(view, view.getAttribute('data-track-view'));
+})();
+`;
+---
+
+{verification && <meta name="google-site-verification" content={verification} />}
+
+{plausible && <script is:inline defer data-domain={domain} src={src}></script>}
+
+{umami && <script is:inline defer data-website-id={siteId} src={src}></script>}
+
+{enabled && <script is:inline set:html={bridge}></script>}

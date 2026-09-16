@@ -154,6 +154,7 @@ const linkClass = (path: string) =>
         <LanguageSwitcher
           locale={locale}
           availableLocales={availableLocales}
+          labelKey="lang.labelMenu"
           class="mt-4 sm:hidden"
         />
       )}
@@ -199,5 +200,4 @@ const linkClass = (path: string) =>
   }
 
   init();
-  document.addEventListener('astro:after-swap', init);
 </script>

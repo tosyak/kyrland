@@ -25,6 +25,8 @@ const de: UIStrings = {
   'nav.skipToContent': 'Zum Inhalt springen',
 
   // Language switcher
+  'lang.labelMenu': 'Sprache, im Menü',
+  'lang.labelFooter': 'Sprache, in der Fußzeile',
   'lang.label': 'Sprache',
   'lang.en': 'English',
   'lang.ru': 'Русский',
@@ -236,7 +238,7 @@ const de: UIStrings = {
   'nav.closeMenu': 'Menü schließen',
 
   // Page content
-  'about.timelineLabel': 'Wie es dazu kam',
+  'about.timelineLabel': 'Der Weg bis hierher',
   'about.y1997': 'Die erste Saison',
   'about.y1997Body':
     'Michail führt vier niederländische Gäste mit geliehenem Zelt über den Ala-Köl — im selben Jahr schließt er sein IFMGA-Carnet ab. Jemand bringt einen Camcorder mit; die Kassette haben wir noch.',

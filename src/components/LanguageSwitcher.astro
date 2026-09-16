@@ -26,14 +26,23 @@ export interface Props {
    * no Russian at all, but it is not clickable, because it would 404.
    */
   availableLocales?: readonly Locale[];
+  /**
+   * Which label this instance announces.
+   *
+   * Up to three copies of this switcher are in the DOM at once — header,
+   * mobile drawer, footer — and three `<nav>` landmarks sharing one accessible
+   * name is a landmark-unique failure: a screen-reader user listing the
+   * landmarks sees "Language" three times with no way to tell them apart.
+   */
+  labelKey?: 'lang.label' | 'lang.labelMenu' | 'lang.labelFooter';
   class?: string;
 }
 
-const { locale, availableLocales, class: className } = Astro.props;
+const { locale, availableLocales, labelKey = 'lang.label', class: className } = Astro.props;
 const route = stripLocale(Astro.url.pathname);
 ---
 
-<nav aria-label={t(locale, 'lang.label')} class={className}>
+<nav aria-label={t(locale, labelKey)} class={className}>
   <ul role="list" class="border-rule flex items-center border">
     {locales.map((candidate) => {
       const current = candidate === locale;
@@ -68,6 +77,9 @@ const route = stripLocale(Astro.url.pathname);
             href={localizePath(route, candidate)}
             lang={localeTags[candidate]}
             hreflang={localeTags[candidate]}
+            data-track="language_switched"
+            data-track-to={candidate}
+            data-track-from={locale}
             aria-current={current ? 'true' : undefined}
             title={name}
             class:list={[

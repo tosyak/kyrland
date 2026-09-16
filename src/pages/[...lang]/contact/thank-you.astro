@@ -127,11 +127,9 @@ const reading = WAIT_READING.map((slug) =>
   <script is:inline>
     /* The conversion lands here as well as firing on submit, because a native
        form post navigates away before an on-submit handler can be trusted to
-       have reported anything. Provider-agnostic; nothing breaks without one. */
-    (function () {
-      document.dispatchEvent(new CustomEvent('enquiry:completed'));
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ event: 'enquiry_completed' });
-    })();
+       have reported anything. This is the number to count. */
+    document.dispatchEvent(
+      new CustomEvent('site:track', { detail: { name: 'enquiry_completed' } }),
+    );
   </script>
 </BaseLayout>

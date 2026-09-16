@@ -79,11 +79,11 @@ const pad = size === 'sm' ? 'px-3 py-1.5 text-sm' : 'px-4 py-2';
      before the navigation rather than hoping the next page reports it. */
   for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-chat]')) {
     link.addEventListener('click', () => {
-      const detail = { channel: link.dataset.chat };
-      document.dispatchEvent(new CustomEvent('enquiry:chat', { detail }));
-      const w = window as unknown as { dataLayer?: unknown[] };
-      w.dataLayer = w.dataLayer ?? [];
-      w.dataLayer.push({ event: 'enquiry_chat_opened', ...detail });
+      document.dispatchEvent(
+        new CustomEvent('site:track', {
+          detail: { name: 'enquiry_chat_opened', props: { channel: link.dataset.chat } },
+        }),
+      );
     });
   }
 </script>

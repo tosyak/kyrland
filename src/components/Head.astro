@@ -56,6 +56,18 @@ const {
 const modified = dateModified ? dateModified.toISOString().slice(0, 10) : undefined;
 
 const locale = localeProp ?? toLocale(Astro.currentLocale);
+
+/* Display face and body face. Mono is deliberately absent: it sets figures,
+   which are small, and a third parallel request would cost more than a few
+   altitudes rendering in the fallback for one page view. */
+const fontPreloads = [
+  '/fonts/bitter-var-latin.woff2',
+  '/fonts/plex-sans-var-latin.woff2',
+  ...(locale === 'ru'
+    ? ['/fonts/bitter-var-cyrillic.woff2', '/fonts/plex-sans-var-cyrillic.woff2']
+    : []),
+];
+
 const site = Astro.site ?? new URL(Astro.url.origin);
 
 const route = stripLocale(Astro.url.pathname);
@@ -169,14 +181,36 @@ const ogImageUrl = new URL(
   names (Ысык-Көл, Соң-Көл) need and the basic Cyrillic block does not have.
   display=swap so text paints in the fallback stack immediately.
 */}
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link
-  rel="preload"
-  as="style"
-  href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
-/>
-<link
-  rel="stylesheet"
-  href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
-/>
+{/*
+ * Preload the two faces that set text above the fold, and nothing else.
+ *
+ * This was measured twice and the answer changed in between, so the reasoning
+ * matters more than the conclusion.
+ *
+ * The first measurement said a preload was pure cost. The stylesheet is inlined
+ * (build.inlineStylesheets in astro.config.mjs), so the @font-face rules already
+ * arrive in the first HTML chunk and a preload buys no discovery — while 58 kB
+ * of fonts ahead of a 60 kB hero image on a 1.6 Mbps link measurably delayed
+ * LCP: 0.28 s without, 0.38 s with, and /faq/ 0.32 s against 0.43 s.
+ *
+ * What that missed is that `font-display` is `optional`, not `swap`. A
+ * metric-matched fallback cannot guarantee identical line breaks — one German
+ * paragraph wrapping a line shorter than its fallback cost CLS 0.19 on a text
+ * page — so the faces are `optional`, and a font that misses the block period
+ * is then not used at all for that page view.
+ *
+ * So the preload is not buying speed. It is buying the difference between a
+ * first-time visitor seeing our typefaces and seeing Arial, and that is worth
+ * about 0.1 s against a 2.0 s budget currently met several times over.
+ *
+ * If either half changes — the CSS stops being inlined, or font-display goes
+ * back to swap — measure again rather than trusting this comment.
+ *
+ * Which subset is chosen by locale: a German page has no Cyrillic in it and
+ * must not fetch the Cyrillic cut. `crossorigin` is required even same-origin,
+ * because font fetches are always CORS-mode and a preload without it is simply
+ * fetched twice.
+ */}
+{fontPreloads.map((href) => (
+  <link rel="preload" as="font" type="font/woff2" href={href} crossorigin />
+))}

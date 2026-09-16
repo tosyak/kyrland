@@ -35,7 +35,7 @@ import Icon from '../components/Icon.astro';
 import Picture from '../components/Picture.astro';
 
 import { iconPaths, type IconName } from '../components/icons';
-import { defaultLocale, locales } from '../i18n';
+import { defaultLocale, locales, localeTags } from '../i18n';
 import { archive, guides, tourCategories, tours } from '../data/catalog';
 import {
   archiveImages,
@@ -195,12 +195,14 @@ const contents = [
 
     <div class="border-rule bg-sunk mt-8 border p-6">
       <p class="caps text-ink-faint mb-2">Contents</p>
-      <ul role="list" class="grid gap-x-6 gap-y-1 sm:grid-cols-2 lg:grid-cols-3">
+      {/* gap-y-2 plus a min-height on each link keeps every target at the 24px
+          WCAG 2.2 minimum; at gap-y-1 they were 16.5px tall and touching. */}
+      <ul role="list" class="grid gap-x-6 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
         {contents.map(([id, label], index) => (
           <li class="text-sm">
             <a
               href={`#${id}`}
-              class="text-ink-muted hover:text-accent-text no-underline transition-colors"
+              class="text-ink-muted hover:text-accent-text flex min-h-6 items-center no-underline transition-colors"
             >
               <span class="text-ink-faint font-mono text-xs">
                 {String(index + 1).padStart(2, '0')}
@@ -326,7 +328,7 @@ const contents = [
 
     <Specimen
       label="Cyrillic check"
-      note="The requirement that ruled out most display faces. Ысык-Көл and Соң-Көл use Ө; Үч-Кошкон uses Ү. Both live in cyrillic-ext, not the basic Cyrillic block."
+      note="The requirement that ruled out most display faces: the Kyrgyz letters Ө, Ү and Ң live in cyrillic-ext, not in the basic Cyrillic block. The sample below sets them."
     >
       <div class="grid gap-6">
         <p class="font-display text-2xl font-bold" lang="ky">
@@ -656,8 +658,12 @@ const contents = [
         <p class="caps text-ink-faint mb-2">Same amount, all four locales</p>
         <ul role="list" class="grid gap-2 sm:grid-cols-4">
           {locales.map((each) => (
-            <li>
-              <p class="text-ink-faint font-mono text-xs uppercase">{each}</p>
+            /* Each cell is genuinely in that locale's language, so it says so —
+               otherwise a screen reader reads the Russian "От" as English. */
+            <li lang={localeTags[each]}>
+              <p class="text-ink-faint font-mono text-xs uppercase" lang="en">
+                {each}
+              </p>
               <Price amount={1180} locale={each} />
             </li>
           ))}
@@ -708,8 +714,13 @@ const contents = [
     >
       <div class="grid gap-8">
         <SeasonBar months={tour.months} locale={locale} />
-        <div>
-          <p class="caps text-ink-faint mb-2">Same component, Russian</p>
+        {/* The demo renders Russian inside an English page, so it declares the
+            language it is actually in — the same rule the site follows for any
+            foreign-script text. */}
+        <div lang="ru">
+          <p class="caps text-ink-faint mb-2" lang="en">
+            Same component, Russian
+          </p>
           <SeasonBar months={[7, 8]} locale="ru" />
         </div>
         <div style="filter: grayscale(1)">
@@ -812,9 +823,13 @@ const contents = [
     </Specimen>
 
     <Specimen label="Both themes" bare>
+      {/* text-ink as well as bg-canvas: restating the colour is what makes a
+          [data-theme] element a self-contained scope. Without it the card title
+          kept the outer page theme and rendered white on white in the light
+          panel — see the note beside the theme packs in global.css. */}
       <div class="grid gap-6 lg:grid-cols-2">
         {(['light', 'dark'] as const).map((theme) => (
-          <div data-theme={theme} class="bg-canvas border-rule-strong border p-6">
+          <div data-theme={theme} class="bg-canvas text-ink border-rule-strong border p-6">
             <p class="caps text-ink-faint mb-4">{theme}</p>
             <TourCard
               locale={locale}
@@ -1164,7 +1179,7 @@ const contents = [
   >
     <Specimen
       label="LanguageSwitcher"
-      note="Four locales shown inline rather than behind a dropdown; at four options a disclosure costs a click and buys nothing. Each option carries lang and hreflang, so a screen reader pronounces Русский in Russian instead of reading it as mangled English. The current locale is marked with aria-current AND a filled surface AND a rule beneath."
+      note="Four locales shown inline rather than behind a dropdown; at four options a disclosure costs a click and buys nothing. Each option carries lang and hreflang, so a screen reader pronounces each language name in that language instead of reading it as mangled English. The current locale is marked with aria-current AND a filled surface AND a rule beneath."
     >
       <LanguageSwitcher locale={locale} availableLocales={['en']} />
     </Specimen>

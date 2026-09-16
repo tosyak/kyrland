@@ -25,6 +25,8 @@ const fr: UIStrings = {
   'nav.skipToContent': 'Aller au contenu',
 
   // Language switcher
+  'lang.labelMenu': 'Langue, dans le menu',
+  'lang.labelFooter': 'Langue, dans le pied de page',
   'lang.label': 'Langue',
   'lang.en': 'English',
   'lang.ru': 'Русский',

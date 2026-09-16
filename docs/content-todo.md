@@ -1046,3 +1046,48 @@ All four carry `lastChecked: 2026-02-18`. The pass-opening dates in
 `when-to-visit-kyrgyzstan` describe a normal year and explicitly say so; they
 should be re-read against our own vehicle records each March, and `lastChecked`
 moved only when they actually have been.
+
+## Performance and accessibility pass — 2026-09-16
+
+### Fonts are committed, sources are not
+
+`public/fonts/*.woff2` are build artefacts committed to the repo, the same way
+`src/assets/gallery` commits prepared masters rather than camera originals.
+Regenerating them needs the upstream variable TTFs from
+`github.com/google/fonts`, which are **not** in the repo:
+
+```sh
+pip install fonttools brotli
+# fetch Bitter[wght].ttf, IBMPlexSans[wdth,wght].ttf,
+# IBMPlexSans-Italic[wdth,wght].ttf, IBMPlexMono-Regular.ttf,
+# IBMPlexMono-SemiBold.ttf into ./fontsrc
+python3 scripts/subset-fonts.py
+```
+
+Both families are OFL 1.1; the licences ship in `public/fonts/`.
+
+**To do:** decide whether `fontsrc/` should be vendored so this is reproducible
+without a network fetch. It is about 1.7 MB.
+
+### Analytics is wired but not switched on
+
+Every event is implemented and every call site is in place, but no provider is
+configured, so nothing is being collected yet. Set
+`PUBLIC_ANALYTICS_PROVIDER`, `PUBLIC_ANALYTICS_SRC` and either
+`PUBLIC_ANALYTICS_DOMAIN` (Plausible) or `PUBLIC_ANALYTICS_SITE_ID` (Umami).
+
+`PUBLIC_GSC_VERIFICATION` is likewise empty, so the Search Console meta tag is
+not emitted. `docs/analytics.md` covers what to do with both.
+
+**`tour_viewed` reports `price_band: "unpriced"` on all 30 tours**, and will keep
+doing so until real prices are set. That is the publish gate working, not a
+broken event.
+
+### Two content issues found by the accessibility pass
+
+- `arabel-syrt-valley-ascent-it-tish` (English) contained `3-4км` — a Russian
+  unit left in migrated English copy. Fixed to `3–4 km`. Worth a wider check of
+  the migrated tours for other Cyrillic fragments.
+- German `about.timelineLabel` was a verbatim copy of `about.storyHeading`, so
+  two sections on `/de/about/` announced the same name. Fixed. Worth a pass over
+  the German and French strings for other copied values.

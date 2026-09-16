@@ -86,7 +86,7 @@ Syrt is an upland that went through long denudation process – destruction and 
 
 Surface and terrain of Syrt had been formed as a result of ancient glaciations. Therefore, all over you can see its signs – moraines grown into the ground, big boulders and “mutton foreheads” (curly rocks), shallow lakes with low and swampy shores, permafrost (spread above 3400m).
 
-Glaciers on Syrt areas are short (usually 3-4км long). Arabel Syrt of Terskey Range is famous with its glaciers of flat summits, or so called “table glaciers”. It looks like ice sheet (cap, round loaf) on top of low-inclined summit surface of the ridge. Such glaciers are located on top of dividing ridges, and there is no way to get any kind of debris except air-dust, therefore moraines and other fragmental deposits are not much developed on its surface.
+Glaciers on Syrt areas are short (usually 3–4 km long). Arabel Syrt of Terskey Range is famous with its glaciers of flat summits, or so called “table glaciers”. It looks like ice sheet (cap, round loaf) on top of low-inclined summit surface of the ridge. Such glaciers are located on top of dividing ridges, and there is no way to get any kind of debris except air-dust, therefore moraines and other fragmental deposits are not much developed on its surface.
 
 It Tish summit, which means Dog’s canine in Kyrgyz, is located right in such area of table glaciers. It-Tish is the highest point in the middle part of Terskey range (higher peaks are located only in the Eastern part of Terskey). Its height is 4808m. It rises as a huge pyramid and overtop nearest peaks on 200-300 m. Probably It Tish peak is the most interesting target in this area. However other peaks in the area are not less interesting for mountaineering.
 

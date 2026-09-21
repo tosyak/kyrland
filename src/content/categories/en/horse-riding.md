@@ -9,7 +9,7 @@ longDescription: >-
   The Kyrgyz horse is small, sure-footed and used to this ground. Routes follow the tracks
   herders still use to move animals between pastures, and nights are spent in their yurts.
 heroImage: ../../../assets/jailoo.jpg
-order: 3
+order: 7
 faq:
   - question: >-
       Do I need to have ridden before?

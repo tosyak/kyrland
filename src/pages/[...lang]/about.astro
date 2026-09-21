@@ -2,25 +2,20 @@
 import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
-import TimelineEntry from '../../components/TimelineEntry.astro';
 import Picture from '../../components/Picture.astro';
 import ShyrdakRule from '../../components/ShyrdakRule.astro';
-import Icon from '../../components/Icon.astro';
-import Tag from '../../components/Tag.astro';
-import Button from '../../components/Button.astro';
 import FoundedMark from '../../components/FoundedMark.astro';
-import { t, type UIKey } from '../../i18n';
+import GuideProfileCard from '../../components/GuideProfileCard.astro';
+import { t } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
-import { getCompany, getDestination, getGuesthouse, getGuides } from '../../lib/content';
-import { guidePortraits, ridgeNow } from '../../data/images';
+import { getCompany, getGuides } from '../../lib/content';
+import { ridgeNow } from '../../data/images';
 
 /**
  * About.
  *
- * The summary, not the evidence: the full timeline and the archive films live
- * on /heritage and this page links to them rather than duplicating them. The
- * four principles are each tied to something the site can be checked against,
- * because a philosophy section that only makes claims is worth nothing.
+ * The full timeline and the archive films live on /heritage, reachable from
+ * the footer; this page no longer keeps a shorter copy of its own.
  */
 export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
@@ -28,39 +23,24 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 const { locale } = Astro.props;
 
 const guides = await getGuides();
-const company = await getCompany();
-const house = await getGuesthouse(locale);
-
-const milestones: { year: number; title: UIKey; body: UIKey }[] = [
-  { year: 1997, title: 'about.y1997', body: 'about.y1997Body' },
-  { year: 2003, title: 'about.y2003', body: 'about.y2003Body' },
-  { year: 2011, title: 'about.y2011', body: 'about.y2011Body' },
-  { year: 2019, title: 'about.y2019', body: 'about.y2019Body' },
-];
-
 /*
- * Each principle points at the page that shows it happening. A claim with
- * nowhere to check it is an adjective.
- *
- * Destination pages are English-only for now, so those two fall back to the
- * hub rather than to a 404 in the other three locales.
+ * Off the team list shown here, on request — everything else about her stays
+ * live: tours she co-leads, the felt programme, her first-hand destination
+ * notes, `respondingGuide` on the contact page, and the 2003 archive footage
+ * she appears in. `getGuide('anastasia')` still resolves everywhere else.
  */
-const place = async (slug: string) =>
-  (await getDestination(slug, locale)) ? `/destinations/${slug}/` : '/destinations/';
-
-const principles: {
-  key: UIKey;
-  body: UIKey;
-  href: string;
-  icon: 'check' | 'route' | 'pin' | 'peak';
-}[] = [
-  { key: 'about.pr1', body: 'about.pr1Body', href: '/guides/mikhail/', icon: 'check' },
-  { key: 'about.pr2', body: 'about.pr2Body', href: await place('kel-suu'), icon: 'route' },
-  { key: 'about.pr3', body: 'about.pr3Body', href: await place('bokonbayevo'), icon: 'pin' },
-  { key: 'about.pr4', body: 'about.pr4Body', href: '/contact/', icon: 'peak' },
-];
+const team = guides.filter((guide) => guide.data.slug !== 'anastasia');
+const company = await getCompany();
 
 const d = company?.data;
+
+/* The only markup allowed in that copy is **bold** around the company name. */
+const emphasise = (text: string) =>
+  text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/\*\*(.+?)\*\*/g, '<strong class="text-ink font-medium">$1</strong>');
+
 /* Nothing in this block renders unless it has a real value in it. */
 const hasCompanyDetails = Boolean(
   d &&
@@ -89,16 +69,18 @@ const hasCompanyDetails = Boolean(
     ]}
   />
 
-  {/* The story, in three paragraphs, beside the year. */}
+  {/* The story, in five paragraphs, beside the year. */}
   <section aria-labelledby="story" class="grid gap-8 lg:grid-cols-[1fr_20rem] lg:items-start">
     <div>
       <h2 id="story" class="text-2xl">
         {t(locale, 'about.storyHeading')}
       </h2>
       <div class="text-ink-muted measure mt-4 space-y-4 leading-relaxed">
-        <p>{t(locale, 'about.p1')}</p>
-        <p>{t(locale, 'about.p2')}</p>
-        <p>{t(locale, 'about.p3')}</p>
+        <p set:html={emphasise(t(locale, 'about.p1'))} />
+        <p set:html={emphasise(t(locale, 'about.p2'))} />
+        <p set:html={emphasise(t(locale, 'about.p3'))} />
+        <p set:html={emphasise(t(locale, 'about.p4'))} />
+        <p set:html={emphasise(t(locale, 'about.p5'))} />
       </div>
     </div>
 
@@ -119,147 +101,17 @@ const hasCompanyDetails = Boolean(
 
   <ShyrdakRule variant="contour" class="my-12" />
 
-  {/* What the philosophy looks like in practice, each with somewhere to check it. */}
-  <section aria-labelledby="principles">
-    <h2 id="principles" class="text-2xl mb-8">
-      {t(locale, 'about.principlesHeading')}
-    </h2>
-    <ul role="list" class="grid gap-x-8 gap-y-10 sm:grid-cols-2">
-      {principles.map((principle) => (
-        <li class="border-rule border-t pt-5">
-          <Icon name={principle.icon} size={20} class="text-accent-text mb-3" />
-          <h3 class="text-lg">
-            <a
-              href={localizePath(principle.href, locale)}
-              class="hover:text-accent-text no-underline transition-colors"
-            >
-              {t(locale, principle.key)}
-            </a>
-          </h3>
-          <p class="text-ink-muted measure mt-2 text-sm leading-relaxed">
-            {t(locale, principle.body)}
-          </p>
-        </li>
-      ))}
-    </ul>
-  </section>
-
-  {/* Timeline: four marks, then the link to where the evidence is. */}
-  <section aria-labelledby="timeline" class="mt-12">
-    <h2 id="timeline" class="text-2xl mb-6">
-      {t(locale, 'about.timelineLabel')}
-    </h2>
-    <ol role="list" class="border-rule border-l pl-0">
-      {milestones.map((milestone, index) => (
-        <TimelineEntry
-          year={milestone.year}
-          title={t(locale, milestone.title)}
-          last={index === milestones.length - 1}
-        >
-          {t(locale, milestone.body)}
-        </TimelineEntry>
-      ))}
-    </ol>
-    <p class="mt-6">
-      <a
-        href={localizePath('/heritage/', locale)}
-        class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm"
-      >
-        {t(locale, 'about.heritageLink')}
-        <Icon name="arrow-right" size={14} />
-      </a>
-    </p>
-  </section>
-
-  {/* The team. Profiles are on /guides; this is who they are. */}
+  {/* The team. This is the only place their profiles live now. */}
   <section aria-labelledby="team" class="mt-12">
-    <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
-      <h2 id="team" class="text-2xl">
-        {t(locale, 'about.teamHeading')}
-      </h2>
-      <a
-        href={localizePath('/guides/', locale)}
-        class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm whitespace-nowrap"
-      >
-        {t(locale, 'guides.heading')}
-        <Icon name="arrow-right" size={14} />
-      </a>
-    </div>
-    <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-      {guides.map((guide) => (
-        <li class="border-rule bg-surface horn border p-4">
-          <div class="max-w-[5rem]">
-            <Picture
-              src={guidePortraits[guide.data.slug] ?? guide.data.photo}
-              alt={`${guide.data.name} — ${guide.data.role}`}
-              widths={[80, 160]}
-              sizes="5rem"
-              class="horn border-rule w-full border object-cover"
-              pictureClass="block"
-            />
-          </div>
-          <h3 class="mt-3 text-lg">
-            <a
-              href={localizePath(`/guides/${guide.data.slug}/`, locale)}
-              class="hover:text-accent-text no-underline transition-colors"
-            >
-              {guide.data.name}
-            </a>
-          </h3>
-          <p class="text-ink-muted mt-1 text-sm">{guide.data.role}</p>
-          <p class="text-ink-faint mt-2 font-mono text-xs">
-            {t(locale, 'guide.since')}{' '}
-            <span class="text-accent-text font-semibold">
-              {String(guide.data.yearsActive.from)}
-            </span>
-          </p>
-          {guide.data.certifications.length > 0 && (
-            <ul role="list" class="mt-2 flex flex-wrap gap-1">
-              {guide.data.certifications.slice(0, 2).map((cert) => (
-                <li>
-                  <Tag size="sm" wrap>
-                    {cert.name}
-                  </Tag>
-                </li>
-              ))}
-            </ul>
-          )}
-        </li>
+    <h2 id="team" class="text-2xl mb-6">
+      {t(locale, 'about.teamHeading')}
+    </h2>
+    <ul role="list" class="space-y-6">
+      {team.map((guide) => (
+        <GuideProfileCard locale={locale} guide={guide} />
       ))}
     </ul>
   </section>
-
-  {/* The house, which is a product and has its own page. */}
-  {house && (
-    <section
-      aria-labelledby="about-house"
-      class="border-rule bg-sunk horn mt-12 grid gap-6 border p-6 sm:grid-cols-[1fr_16rem] sm:items-center sm:p-8"
-    >
-      <div>
-        <h2 id="about-house" class="text-2xl">
-          {house.data.name}
-        </h2>
-        <p class="text-ink-muted measure mt-3 leading-relaxed">{house.data.intro}</p>
-        <div class="mt-5">
-          <Button
-            variant="secondary"
-            href={localizePath('/guesthouse/', locale)}
-            iconEnd="arrow-right"
-          >
-            {t(locale, 'house.title')}
-          </Button>
-        </div>
-      </div>
-      <Picture
-        src={house.data.heroImage}
-        alt={house.data.intro}
-        widths={[256, 512]}
-        sizes="16rem"
-        class="horn border-rule w-full border object-cover"
-        pictureClass="block"
-      />
-    </section>
-  )}
 
   {/* Licences, memberships and registered details. Renders only when real. */}
   {hasCompanyDetails && d && (

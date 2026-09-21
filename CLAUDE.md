@@ -218,10 +218,6 @@ copy, then programmes, then a category FAQ, then the places those programmes
 actually go (derived from their `places`, most frequent first). Each targets a
 search phrase, so the copy is real and lives in the Markdown body.
 
-The seasonal panel above the catalogue is rendered from the **build month** so
-it works with no JavaScript, then corrected client-side if the month has moved
-on since deploy. November to March leads with ski touring.
-
 **The card contract.** `TourCard` carries image, title, category, duration,
 from-price, difficulty, season window, group cap and the places visited —
 everything needed to rule a tour in or out before a click. Facts the source
@@ -280,6 +276,49 @@ it to `eager` + `fetchpriority="high"`.
 Images must be imported local assets (`src/assets/`) so Astro can fingerprint and
 transform them.
 
+### The brand marks
+
+Sources live in `brand/` and are committed: `header_logo.png` (the yurt and the
+Kyrgyzland wordmark) and `favicon_icon.png` (the yurt alone). Both are white
+line art on transparency at full resolution. **Neither is served.**
+`pnpm brand:prepare` derives what ships, and re-running it is the only way to
+change a mark.
+
+Two derivations, because the supplied artwork is unusable as-is in two
+different ways:
+
+- **The favicon is composited onto a plate.** White on transparency disappears
+  against a light browser tab, which is most of them. `scripts/prepare-brand.mjs`
+  trims the artwork to its own bounds, pads it to 76% of a square, and lays it
+  on `--wool-950` — the same ink the survey strip in the header uses, so the tab
+  and the site's darkest surface are the same colour. Out come 16, 32 and 180px
+  files; the 290 kB source is never fetched to draw sixteen pixels.
+- **The mark is a CSS mask, not an image.** It keeps its transparency because
+  `SiteMark.astro` paints the alpha channel with `currentColor`. The file
+  supplies the shape and the theme supplies the colour, so one asset renders ink
+  on canvas in the light theme and canvas on ink in the dark, with nothing in
+  the component aware of which is live. An `<img>` would need either a second
+  dark-mode file or a `filter` rule mirrored across all three theme states.
+
+`SiteMark.astro` is the only place that rule lives. The header renders it as a
+link home and the footer as a plain block — `href` is what decides, because the
+footer states the name rather than linking to the page it is already on. The
+copyright line beside it keeps `site.name` as **text**: that line names the
+legal entity, and a mark is not a legal name.
+
+The mask rule sits inside `@supports (mask-image: …)`, and the site name stays
+in the markup as a clipped `<span>`. That span is the element's accessible name,
+and outside the `@supports` block it is simply visible text — a browser with no
+mask support gets the wordmark it always had rather than an empty header and an
+empty footer. It is deliberately not the `.sr-only` utility: that would clip
+unconditionally and make the no-mask path blank.
+
+**The mark and `site.name` disagree.** The artwork reads _Kyrgyzland_; the
+accessible name, the schema.org entity, `llms.txt` and every `<title>` read
+_Ala-Too Guides_. That is a WCAG 2.5.3 (Label in Name) failure and a branding
+one, and it is not fixable in `Header.astro` — whichever name is right has to
+be made right in `src/i18n/*.ts` and the company record together.
+
 ### Photographs and the gallery
 
 Gallery photographs are **content records, not files**: `alt`, `caption`,
@@ -322,16 +361,18 @@ numbers are meaningless.
 ### Guides, the guesthouse and company details
 
 `guides` are locale-agnostic records — a carnet is the same document in every
-language — so `/guides/[slug]` builds all four locales from one file.
+language. There is no dedicated `/guides/` route any more: every guide's full
+profile — portrait, credentials, languages, bio and named summits — renders on
+`/about/` via `GuideProfileCard.astro`, one card per guide, each carrying
+`id={slug}` so the rest of the site can link precisely to one guide
+(`/about/#mikhail`) rather than to a page that doesn't exist. A destination's
+first-hand note, a film's cast list, a practical page's author and the
+guesthouse's designer all link this way.
 
 **Certifications are structured, not strings.** Each carries a name, the
 awarding body, the year and optionally a URL, because IFMGA and UIMLA are
 different carnets covering different terrain and a reader is entitled to see
-which one is being claimed. `person()` in `src/lib/schema-org.ts` emits them as
-`hasCredential` with `recognizedBy`.
-
-`getToursByGuide()` excludes drafts by default: a guide's page is a listing, and
-the publish gate applies to listings.
+which one is being claimed.
 
 The `guesthouse` collection is a product, not page copy — rooms, meals,
 facilities, a season and a price basis, all under the same validation as a tour.
@@ -392,7 +433,8 @@ plus a poster from a nominated frame. It deinterlaces and does nothing else.
 The archive is not one page. `getFilmsForTour()` matches films to tours on
 shared destinations, so a tour through the Karakol valley surfaces the 1998 tape
 shot in it with nobody maintaining a list; destination pages carry the stills
-shot there; guide pages link to the reels they appear in. `FoundedMark.astro` is
+shot there; a film's own page names who appears in it, linking each name to
+that guide's card on `/about/`. `FoundedMark.astro` is
 the only place 1997 is set — header strip, footer, homepage, About and the
 archive all use it, always paired with the season count so the figure does work
 rather than decorating a corner. Years print through `String()`, never Intl,
@@ -776,9 +818,9 @@ a confident figure we never published.
 
 Not every collection is translated, and the routes reflect it. Destination pages
 exist in English only; tour-category pages in English and Russian; practical
-pages, guides and hand-written pages in all four. `localizePath()` cannot know
-the difference and will happily emit `/de/destinations/song-kul/`, which has
-never been built.
+pages and hand-written pages in all four. `localizePath()` cannot know the
+difference and will happily emit `/de/destinations/song-kul/`, which has never
+been built.
 
 That shipped four times, each caught by the link crawler rather than by a type.
 **Any href built from a content slug goes through `contentHref(path, locale)`**
@@ -882,7 +924,7 @@ transitions are ever adopted, add them back deliberately.
 ## Accessibility
 
 WCAG 2.2 AA. `axe-core` runs over every page template in all four locales, in
-**three theme states** — default, forced light, forced dark — for 79 page/locale
+**three theme states** — default, forced light, forced dark — for 71 page/locale
 combinations. Currently zero violations in all three.
 
 Two things about running it:
@@ -891,7 +933,7 @@ Two things about running it:
   `Page.addScriptToEvaluateOnNewDocument`, not by toggling `data-theme`
   afterwards. Toggling starts the colour transitions the design system declares
   on buttons and cards, axe samples a foreground and a background from different
-  points in the fade, and it reported a contrast failure on all 79 pages that
+  points in the fade, and it reported a contrast failure on all of them that
   did not exist.
 - **Check the build actually succeeded before believing a green run.** Astro
   clears `dist/` at the start of a build, so a failed build leaves an empty

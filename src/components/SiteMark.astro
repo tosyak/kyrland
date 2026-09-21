@@ -1,0 +1,84 @@
+---
+import { t, type Locale } from '../i18n';
+
+/**
+ * The Kyrgyzland mark — the yurt and wordmark, wherever the site names itself.
+ *
+ * It lives in its own component because the header and the footer both show
+ * it, and the mask rule below is the kind of thing that rots when it is copied
+ * into two files and only one of them gets the next fix.
+ *
+ * The mark is *drawn*, not placed. The supplied artwork (`brand/header_logo.png`)
+ * is white line work on transparency, which is invisible against
+ * `--color-canvas` in the light theme and correct only in the dark one.
+ * Painting its alpha channel with `currentColor` instead makes the shape the
+ * file's contribution and the colour the theme's, so one asset reads as ink on
+ * canvas in the light theme and canvas on ink in the dark, with nothing here
+ * aware of which theme is live. An `<img>` would need either a second
+ * dark-mode file or a `filter` rule mirrored across all three theme states.
+ *
+ * `pnpm brand:prepare` derives the file this masks from; see CLAUDE.md.
+ */
+export interface Props {
+  locale: Locale;
+  /**
+   * Render as a link to this href. Omitted, the mark is a plain block — the
+   * footer states the name, it does not link to the page it is already on.
+   */
+  href?: string;
+  /** Extra classes on the root element. */
+  class?: string;
+}
+
+const { locale, href, class: extra } = Astro.props;
+const Tag = href ? 'a' : 'p';
+---
+
+<Tag
+  {...(href ? { href } : {})}
+  class:list={[
+    'site-mark',
+    'font-display text-ink text-lg leading-none font-bold tracking-tight uppercase',
+    href && 'no-underline',
+    extra,
+  ]}
+>
+  <span class="site-mark__word">{t(locale, 'site.name')}</span>
+</Tag>
+
+<style>
+  /*
+    The box is sized in rem and never depends on the file arriving, so a slow
+    mask costs no layout shift.
+
+    The path is written out here rather than imported and passed through
+    `define:vars`: that helper stamps the custom property onto every element
+    the component renders, where one reference in the stylesheet does. Vite
+    rewrites this one to the hashed build path either way.
+  */
+  @supports (mask-image: url('')) or (-webkit-mask-image: url('')) {
+    .site-mark {
+      display: block;
+      width: 8rem;
+      height: 2.09rem; /* 8rem ÷ the artwork's 3.827 ratio */
+      background-color: currentColor;
+      -webkit-mask: url('../assets/brand/header-mark.png') no-repeat left center / contain;
+      mask: url('../assets/brand/header-mark.png') no-repeat left center / contain;
+    }
+
+    /*
+      Not the `.sr-only` utility: that would have to be on the element
+      unconditionally, and a browser without mask support would then render a
+      header and a footer with nothing in them. Hiding the word only where the
+      mark has actually replaced it keeps the no-mask path readable.
+    */
+    .site-mark__word {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
+</style>

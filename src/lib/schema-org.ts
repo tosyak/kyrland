@@ -182,68 +182,6 @@ export function imageObject(
   };
 }
 
-/**
- * A guide as a Person, with the carnets as `hasCredential`.
- *
- * `EducationalOccupationalCredential` is the type search engines read for a
- * professional qualification, and `recognizedBy` carries the awarding body —
- * which is the part that matters here, because IFMGA and UIMLA are different
- * documents covering different terrain and a reader is entitled to see which
- * one is being claimed.
- */
-export function person(guide: GuideEntry, options: { site: URL | string; url: string }) {
-  const { site, url } = options;
-  const d = guide.data;
-  const absolute = new URL(url, site).href;
-
-  return {
-    '@type': 'Person',
-    '@id': `${absolute}#person`,
-    name: d.name,
-    jobTitle: d.role,
-    description: d.bio,
-    url: absolute,
-    ...(d.basedIn ? { homeLocation: { '@type': 'Place', name: d.basedIn } } : {}),
-    knowsLanguage: d.languages,
-    worksFor: {
-      '@type': 'Organization',
-      name: 'Ala-Too Guides',
-      url: new URL('/', site).href,
-    },
-    ...(d.certifications.length > 0
-      ? {
-          hasCredential: d.certifications.map((cert) => ({
-            '@type': 'EducationalOccupationalCredential',
-            name: cert.name,
-            credentialCategory: 'certification',
-            ...(cert.body
-              ? { recognizedBy: { '@type': 'Organization', name: cert.body } }
-              : {}),
-            ...(cert.since ? { dateCreated: String(cert.since) } : {}),
-            ...(cert.url ? { url: cert.url } : {}),
-          })),
-        }
-      : {}),
-    ...(d.memberships.length > 0
-      ? {
-          memberOf: d.memberships.map((name) => ({ '@type': 'Organization', name })),
-        }
-      : {}),
-    /* Summits are the closest schema.org gets to "ground this person knows". */
-    ...(d.peaks.length > 0
-      ? {
-          knowsAbout: d.peaks.map((peak) => ({
-            '@type': 'Place',
-            name: peak.name,
-            ...(peak.elevationM !== undefined
-              ? { geo: { '@type': 'GeoCoordinates', elevation: `${peak.elevationM} m` } }
-              : {}),
-          })),
-        }
-      : {}),
-  };
-}
-
 /** The guesthouse as a LodgingBusiness — it is a product, not a page section. */
 export function lodging(
   house: GuesthouseEntry,
@@ -373,13 +311,10 @@ export function article(
     datePublished: d.publishDate.toISOString().slice(0, 10),
     dateModified: (d.updatedDate ?? d.publishDate).toISOString().slice(0, 10),
     inLanguage: entry.data.locale,
+    /* No `url` on the Person: there is no longer a page of the author's own
+       to point at, and a Person entity doesn't need one to be valid. */
     author: author
-      ? {
-          '@type': 'Person',
-          name: author.data.name,
-          jobTitle: author.data.role,
-          url: new URL(`/guides/${author.data.slug}/`, site).href,
-        }
+      ? { '@type': 'Person', name: author.data.name, jobTitle: author.data.role }
       : { '@type': 'Organization', name: 'Ala-Too Guides' },
     publisher: {
       '@type': 'Organization',
@@ -500,11 +435,7 @@ export function travelAgency(
     foundingDate: String(FOUNDED),
     ...(founders.length > 0
       ? {
-          founder: founders.map((guide) => ({
-            '@type': 'Person',
-            name: guide.data.name,
-            url: new URL(`/guides/${guide.data.slug}/`, site).href,
-          })),
+          founder: founders.map((guide) => ({ '@type': 'Person', name: guide.data.name })),
         }
       : {}),
     knowsLanguage: d.replyLanguages,
@@ -664,11 +595,7 @@ export function touristTrip(
             '@type': 'Organization',
             name: 'Ala-Too Guides',
             url: new URL('/', site).href,
-            employee: guides.map((guide) => ({
-              '@type': 'Person',
-              name: guide.data.name,
-              url: new URL(`/guides/${guide.data.slug}/`, site).href,
-            })),
+            employee: guides.map((guide) => ({ '@type': 'Person', name: guide.data.name })),
           },
         }
       : {}),

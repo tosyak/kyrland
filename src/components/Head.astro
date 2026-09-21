@@ -153,7 +153,18 @@ const ogImageUrl = new URL(
 
 <meta http-equiv="content-language" content={localeTags[locale]} />
 
-<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+{/*
+  Icons.
+
+  Derived from `brand/favicon_icon.png` by `pnpm brand:prepare`, which
+  composites the white mark onto the ink plate — the supplied artwork is white
+  on transparency and would be invisible against a light tab bar, which is most
+  of them. Sizes are declared so a browser fetches the sixteen-pixel file to
+  draw sixteen pixels; the source is a third of a megabyte and is never served.
+*/}
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+<link rel="icon" href="/favicon-16.png" type="image/png" sizes="16x16" />
+<link rel="apple-touch-icon" href="/favicon-180.png" />
 <link rel="sitemap" href="/sitemap-index.xml" />
 
 {/*

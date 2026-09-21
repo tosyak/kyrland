@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { createRequire } from 'node:module';
-import { getAllTours, getCategories, getDestinations, getGuides } from '../../lib/content';
+import { getAllTours, getCategories, getDestinations } from '../../lib/content';
 import { locales, localeTags } from '../../i18n';
 import { seasonWindow } from '../../lib/tour';
 
@@ -79,20 +79,6 @@ export async function getStaticPaths() {
         kind: 'Kyrgyzstan',
         title: 'Ala-Too Guides',
         facts: ['guiding since 1997', 'IFMGA', 'Tien Shan · Pamir'],
-      },
-    });
-  }
-
-  for (const guide of await getGuides()) {
-    paths.push({
-      params: { slug: `guides/${guide.data.slug}` },
-      props: {
-        kind: guide.data.role,
-        title: guide.data.name,
-        facts: [
-          `guiding since ${guide.data.yearsActive.from}`,
-          ...guide.data.certifications.slice(0, 1).map((cert) => cert.name),
-        ],
       },
     });
   }

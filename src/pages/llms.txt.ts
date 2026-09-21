@@ -137,11 +137,12 @@ export const GET: APIRoute = async ({ site }) => {
     );
   }
 
-  push('', '## Guides', '');
+  /* Profiles live on /about/ now, all of them on one page, so the section
+     links there once rather than to a page per guide that no longer exists. */
+  push('', `## Guides — ${url(localizePath('/about/', 'en'))}`, '');
   for (const guide of guides) {
     push(
-      `- [${guide.data.name}](${url(localizePath(`/guides/${guide.data.slug}/`, 'en'))}): ` +
-        `${guide.data.role}, guiding since ${guide.data.yearsActive.from}.`,
+      `- ${guide.data.name}: ${guide.data.role}, guiding since ${guide.data.yearsActive.from}.`,
     );
   }
 

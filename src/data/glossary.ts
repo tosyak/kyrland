@@ -225,7 +225,7 @@ export const TERMS: Term[] = [
     group: 'trade',
     definition:
       'IFMGA is the International Federation of Mountain Guides Associations, the body whose carnet is the international standard for a mountain guide qualified on rock, ice and ski. The same qualification is called UIAGM in French and IVBV in German. It takes several years to obtain and is the only guiding qualification recognised across all member countries. Mikhail Danichkin has held it since 1997.',
-    seeAlso: [{ label: 'Our guides', href: '/guides/' }],
+    seeAlso: [{ label: 'Our guides', href: '/about/' }],
   },
   {
     term: 'Master of Sports',
@@ -233,7 +233,7 @@ export const TERMS: Term[] = [
     group: 'trade',
     definition:
       'Master of Sports is a title in the Soviet and post-Soviet sports classification, awarded for competitive results rather than for instruction. It is evidence of a high personal standard in the discipline, not a guiding licence, and the two should not be confused. Alexander Danichkin holds it in climbing; Lyubov Danichkina holds the lower Candidate Master of Sport in mountaineering.',
-    seeAlso: [{ label: 'Our guides', href: '/guides/' }],
+    seeAlso: [{ label: 'Our guides', href: '/about/' }],
   },
   {
     term: 'CBT',

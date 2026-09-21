@@ -2,25 +2,19 @@
 import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Button from '../../components/Button.astro';
-import FoundedMark from '../../components/FoundedMark.astro';
 import Picture from '../../components/Picture.astro';
 import TourCard from '../../components/TourCard.astro';
 import DestinationCard from '../../components/DestinationCard.astro';
-import ArchiveFrame from '../../components/ArchiveFrame.astro';
-import GuideBadge from '../../components/GuideBadge.astro';
 import ShyrdakRule from '../../components/ShyrdakRule.astro';
 import Icon from '../../components/Icon.astro';
-import type { IconName } from '../../components/icons';
 import SeasonStrip from '../../components/SeasonStrip.astro';
 import { t, localeTags, type UIKey } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
 import { heroImage, seasonWindow } from '../../lib/tour';
 import {
   getCategories,
-  getDestination,
   getFeaturedDestinations,
   getFeaturedTours,
-  getFilms,
   getGuides,
   getPractical,
   getReviews,
@@ -50,10 +44,6 @@ const { locale } = Astro.props;
 const tag = localeTags[locale];
 const nf = new Intl.NumberFormat(tag);
 
-const FOUNDED = 1997;
-/* Years as digits, never through Intl — grouping turns 1997 into "1,997". */
-const seasons = new Date().getFullYear() - FOUNDED;
-
 const categories = await getCategories(locale);
 const featuredTours = await getFeaturedTours(locale, 6);
 const destinations = await getFeaturedDestinations(locale, 4);
@@ -61,53 +51,11 @@ const destinationTourCounts = await Promise.all(
   destinations.map(async (d) => (await getToursByDestination(d.data.slug, locale)).length),
 );
 const guides = await getGuides();
-/* The strip shows a still from each reel, not a poster frame: a catalogued tape
-   that has not been transferred has stills and no video yet, and the strip is
-   about the material existing rather than about playing it here. */
-const films = (await getFilms()).filter((film) => film.data.stills.length > 0).slice(0, 4);
 const reviews = (await getReviews()).slice(0, 3);
 const practical = await getPractical(locale);
 
 const categoryName = (slug: string) =>
   categories.find((entry) => entry.data.slug === slug)?.data.name ?? slug;
-
-/* The three categories that are the reason to choose us rather than anyone
-   else get the large cells. The rest are a compact list — a considered grid,
-   not eight identical cards. */
-const LEAD = ['trekking', 'ski-touring', 'jeep-tours'];
-const leadCategories = LEAD.map((slug) =>
-  categories.find((entry) => entry.data.slug === slug),
-).filter((entry): entry is NonNullable<typeof entry> => entry !== undefined);
-const restCategories = categories.filter((entry) => !LEAD.includes(entry.data.slug));
-
-/* Destination pages are English-only for now, so a proof that points at one
-   has to fall back to the hub in the other locales rather than to a 404. */
-const tamgaHref = (await getDestination('tamga', locale))
-  ? '/destinations/tamga/'
-  : '/destinations/';
-
-/* The four proofs. Each is a fact that can be checked against a page on this
-   site, which is the only kind worth putting here. */
-const proofs: {
-  figure?: string;
-  unit?: string;
-  icon: IconName;
-  key: UIKey;
-  body: UIKey;
-  href: string;
-}[] = [
-  {
-    figure: String(seasons),
-    unit: t(locale, 'home.seasons'),
-    icon: 'calendar',
-    key: 'home.why1',
-    body: 'home.why1Body',
-    href: '/about/',
-  },
-  { icon: 'check', key: 'home.why2', body: 'home.why2Body', href: '/guides/' },
-  { icon: 'pin', key: 'home.why3', body: 'home.why3Body', href: tamgaHref },
-  { icon: 'peak', key: 'home.why4', body: 'home.why4Body', href: '/guides/' },
-];
 
 /* Practical entry points: visa, when to come, what it costs. Linked only if
    the entry exists, so a deleted one leaves a gap rather than a dead link. */
@@ -126,22 +74,14 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
   ogImage={homeHero}
   bare
 >
-  {/* 1 — The opening. One image, one claim, one action, and 1997 as a datum. */}
+  {/* 1 — The opening. One image, one claim, one action. */}
   <section class="mx-auto grid max-w-6xl gap-8 px-4 pt-10 pb-12 lg:grid-cols-[1fr_1.1fr] lg:items-center">
     <div>
-      <p class="caps text-accent-text mb-4">{t(locale, 'site.tagline')}</p>
-      <h1 class="text-5xl text-balance">{t(locale, 'home.claim')}</h1>
-      <p class="text-ink-muted measure mt-5 text-lg">{t(locale, 'home.claimSub')}</p>
-
-      {/* The founding year, set once, the same way everywhere it appears. */}
-      <FoundedMark locale={locale} class="border-rule mt-8 border-t pt-5" />
+      <h1 class="text-5xl leading-snug text-balance">{t(locale, 'home.claim')}</h1>
 
       <div class="mt-8 flex flex-wrap gap-3">
         <Button variant="primary" href={localizePath('/tours/', locale)} iconEnd="arrow-right">
           {t(locale, 'home.planTrip')}
-        </Button>
-        <Button variant="secondary" href={localizePath('/guides/', locale)}>
-          {t(locale, 'nav.guides')}
         </Button>
       </div>
     </div>
@@ -168,120 +108,49 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
     </figure>
   </section>
 
-  {/* 2 — The archive. Proof of the sentence above, at the size of proof. */}
-  {films.length > 0 && (
-    <section aria-labelledby="archive-heading" class="border-rule bg-sunk border-y">
-      <div class="mx-auto max-w-6xl px-4 py-12">
-        <div class="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <h2 id="archive-heading" class="text-2xl">
-              {t(locale, 'home.archiveHeading')}
-            </h2>
-            <p class="text-ink-muted measure mt-2 text-sm leading-relaxed">
-              {t(locale, 'home.archiveLead')}
-            </p>
-          </div>
-          <a
-            href={localizePath('/heritage/', locale)}
-            class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm whitespace-nowrap"
-          >
-            {t(locale, 'home.archiveLink')}
-            <Icon name="arrow-right" size={14} />
-          </a>
-        </div>
+  {/* 2 — What we run. Three weighted, five compact. */}
+  <section aria-labelledby="categories-heading" class="border-rule bg-sunk border-y">
+    <div class="mx-auto max-w-6xl px-4 py-12">
+      <h2 id="categories-heading" class="text-2xl">
+        {t(locale, 'home.categoriesHeading')}
+      </h2>
+      <p class="text-ink-muted measure mt-2 text-sm leading-relaxed">
+        {t(locale, 'home.categoriesLead')}
+      </p>
 
-        <ul role="list" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {films.map((film) => (
-            <li>
-              <ArchiveFrame
-                locale={locale}
-                date={(film.data.shotOn ?? new Date(film.data.year, 6, 1))
-                  .toISOString()
-                  .slice(0, 10)}
-                reference={film.data.tapeRef}
-                format={film.data.sourceFormat.medium}
-                caption={film.data.title}
-                place={film.data.location}
-                frameAspect="4/3"
-                mediaAspect="4/3"
-              >
-                <Picture
-                  src={film.data.stills[0]!.src}
-                  alt={film.data.stills[0]!.alt}
-                  widths={[320, 640]}
-                  sizes="(min-width: 64rem) 20rem, 45vw"
-                  class="h-full w-full object-cover"
-                  pictureClass="block h-full"
-                />
-              </ArchiveFrame>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  )}
-
-  {/* 3 — What we run. Three weighted, five compact. */}
-  <section aria-labelledby="categories-heading" class="mx-auto max-w-6xl px-4 py-12">
-    <h2 id="categories-heading" class="text-2xl">
-      {t(locale, 'home.categoriesHeading')}
-    </h2>
-    <p class="text-ink-muted measure mt-2 text-sm leading-relaxed">
-      {t(locale, 'home.categoriesLead')}
-    </p>
-
-    <ul role="list" class="mt-8 grid gap-6 md:grid-cols-3">
-      {leadCategories.map((category) => (
-        <li class="group border-rule bg-surface horn hover:border-rule-strong hover:shadow-raised focus-within:border-rule-strong relative flex flex-col overflow-hidden border transition-[box-shadow,border-color]">
-          <div class="bg-sunk aspect-[3/2] overflow-hidden">
-            <Picture
-              src={category.data.heroImage}
-              alt=""
-              widths={[400, 720]}
-              sizes="(min-width: 48rem) 22rem, 92vw"
-              class="h-full w-full object-cover"
-              pictureClass="block h-full"
-            />
-          </div>
-          <div class="flex flex-1 flex-col p-5">
-            <h3 class="text-xl">
-              <a
-                href={localizePath(`/tours/${category.data.slug}/`, locale)}
-                class="hover:text-accent-text no-underline transition-colors after:absolute after:inset-0 after:content-['']"
-              >
-                {category.data.name}
-              </a>
-            </h3>
-            <p class="text-ink-muted mt-2 flex-1 text-sm leading-relaxed">
-              {category.data.intro}
-            </p>
-          </div>
-        </li>
-      ))}
-    </ul>
-
-    {/* The other five, as a list rather than five more cards. Two columns so
-        the rules meet: an odd count in three columns leaves a ragged last row. */}
-    <ul role="list" class="mt-8 grid sm:grid-cols-2 sm:gap-x-10">
-      {restCategories.map((category) => (
-        <li class="border-rule border-b">
-          <a
-            href={localizePath(`/tours/${category.data.slug}/`, locale)}
-            class="text-ink hover:text-accent-text group flex items-baseline justify-between gap-3 py-3 text-sm no-underline transition-colors"
-          >
-            <span>{category.data.name}</span>
-            <Icon
-              name="arrow-right"
-              size={13}
-              class="text-ink-faint group-hover:text-accent-text shrink-0 translate-y-0.5 transition-colors"
-            />
-          </a>
-        </li>
-      ))}
-    </ul>
+      <ul role="list" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {categories.map((category) => (
+          <li class="group border-rule bg-surface horn hover:border-rule-strong hover:shadow-raised focus-within:border-rule-strong relative flex flex-col overflow-hidden border transition-[box-shadow,border-color]">
+            <div class="bg-sunk aspect-[3/2] overflow-hidden">
+              <Picture
+                src={category.data.heroImage}
+                alt=""
+                widths={[400, 720]}
+                sizes="(min-width: 64rem) 16rem, (min-width: 40rem) 45vw, 92vw"
+                class="h-full w-full object-cover"
+                pictureClass="block h-full"
+              />
+            </div>
+            <div class="flex flex-1 flex-col p-5">
+              <h3 class="text-xl">
+                <a
+                  href={localizePath(`/tours/${category.data.slug}/`, locale)}
+                  class="hover:text-accent-text no-underline transition-colors after:absolute after:inset-0 after:content-['']"
+                >
+                  {category.data.name}
+                </a>
+              </h3>
+              <p class="text-ink-muted mt-2 flex-1 text-sm leading-relaxed">
+                {category.data.intro}
+              </p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
   </section>
 
-  {/* 4 — Featured programmes. Only when a published, priced tour exists: the
+  {/* 3 — Featured programmes. Only when a published, priced tour exists: the
        publish gate applies to the homepage exactly as it does to a listing. */}
   {featuredTours.length > 0 && (
     <section aria-labelledby="featured-heading" class="mx-auto max-w-6xl px-4 py-12">
@@ -320,83 +189,7 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
 
   <ShyrdakRule variant="contour" />
 
-  {/* 5 — Four proofs, each a fact rather than an adjective. */}
-  <section aria-labelledby="why-heading" class="mx-auto max-w-6xl px-4 py-12">
-    <h2 id="why-heading" class="text-2xl mb-8">
-      {t(locale, 'home.whyHeading')}
-    </h2>
-    <ul role="list" class="grid gap-x-8 gap-y-10 sm:grid-cols-2">
-      {proofs.map((proof) => (
-        <li class="border-rule border-t pt-5">
-          <div class="text-accent-text mb-3 flex items-center gap-2">
-            {proof.figure ? (
-              <p class="num font-mono text-3xl leading-none font-semibold">
-                {proof.figure}
-                <span class="text-ink-faint ml-1 font-sans text-sm font-normal">
-                  {proof.unit}
-                </span>
-              </p>
-            ) : (
-              <Icon name={proof.icon} size={22} />
-            )}
-          </div>
-          <h3 class="text-lg">
-            <a
-              href={localizePath(proof.href, locale)}
-              class="hover:text-accent-text no-underline transition-colors"
-            >
-              {t(locale, proof.key)}
-            </a>
-          </h3>
-          <p class="text-ink-muted measure mt-2 text-sm leading-relaxed">
-            {t(locale, proof.body)}
-          </p>
-        </li>
-      ))}
-    </ul>
-  </section>
-
-  {/* 6 — The guides. Faces, credentials, and what each one actually knows. */}
-  <section aria-labelledby="guides-heading" class="border-rule bg-sunk border-y">
-    <div class="mx-auto max-w-6xl px-4 py-12">
-      <div class="flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <h2 id="guides-heading" class="text-2xl">
-            {t(locale, 'home.guidesHeading')}
-          </h2>
-          <p class="text-ink-muted measure mt-2 text-sm leading-relaxed">
-            {t(locale, 'home.guidesLead')}
-          </p>
-        </div>
-        <a
-          href={localizePath('/guides/', locale)}
-          class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm whitespace-nowrap"
-        >
-          {t(locale, 'nav.guides')}
-          <Icon name="arrow-right" size={14} />
-        </a>
-      </div>
-
-      <ul role="list" class="mt-8 grid gap-6 md:grid-cols-3">
-        {guides.map((guide) => (
-          <li class="border-rule bg-surface horn flex flex-col border p-5">
-            <GuideBadge
-              locale={locale}
-              name={guide.data.name}
-              role={guide.data.role}
-              since={guide.data.yearsActive.from}
-              languages={guide.data.languages}
-              certifications={guide.data.certifications}
-              portrait={guidePortraits[guide.data.slug] ?? guide.data.photo}
-            />
-            <p class="text-ink-muted mt-4 flex-1 text-sm leading-relaxed">{guide.data.bio}</p>
-          </li>
-        ))}
-      </ul>
-    </div>
-  </section>
-
-  {/* 7 — Where the routes go. */}
+  {/* 4 — Where the routes go. */}
   <section aria-labelledby="destinations-heading" class="mx-auto max-w-6xl px-4 py-12">
     <div class="mb-8 flex flex-wrap items-end justify-between gap-4">
       <div>
@@ -435,7 +228,7 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
     </ul>
   </section>
 
-  {/* 8 — Reviews. Only when there are real ones, with their source named. */}
+  {/* 5 — Reviews. Only when there are real ones, with their source named. */}
   {reviews.length > 0 && (
     <section aria-labelledby="reviews-heading" class="mx-auto max-w-6xl px-4 py-12">
       <h2 id="reviews-heading" class="text-2xl mb-6">
@@ -469,7 +262,7 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
     </section>
   )}
 
-  {/* 9 — Planning. The season strip and the three practical entry points, as
+  {/* 6 — Planning. The season strip and the three practical entry points, as
        one band: both answer "can I go, and when". Two sections here would be
        one more than the page can carry. */}
   <section aria-labelledby="planning-heading" class="border-rule bg-sunk border-y">
@@ -504,7 +297,7 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
     </div>
   </section>
 
-  {/* 10 — Closing. A named person and a response time we already promise. */}
+  {/* 7 — Closing. A named person and a response time we already promise. */}
   <section aria-labelledby="closing-heading" class="mx-auto max-w-6xl px-4 py-12">
     <div class="border-rule bg-surface horn grid gap-8 border p-6 sm:grid-cols-[auto_1fr] sm:items-start sm:p-8">
       {guides[0] && (

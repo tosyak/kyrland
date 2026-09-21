@@ -13,7 +13,6 @@ const fr: UIStrings = {
   'nav.destinations': 'Destinations',
   'nav.about': 'À propos',
   'nav.heritage': 'Patrimoine',
-  'nav.guides': 'Guides',
   'nav.practical': 'Infos pratiques',
   'nav.faq': 'Questions fréquentes',
   'nav.reviews': 'Avis',
@@ -82,7 +81,8 @@ const fr: UIStrings = {
   'about.description':
     'Qui nous sommes, comment nous travaillons et pourquoi nos groupes restent petits.',
   'about.heading': 'À propos',
-  'about.lead': 'Une famille, les mêmes vallées et une armoire pleine de cassettes.',
+  'about.lead':
+    'Le Kirghizstan est notre pays. Le voyage, c’est l’histoire de notre famille. Nous la partageons avec vous depuis 1997.',
 
   // Page: heritage
   'heritage.title': 'Patrimoine',
@@ -93,10 +93,6 @@ const fr: UIStrings = {
     'Feutre, teinture et découpe imbriquée — ce que les motifs consignent vraiment.',
 
   // Page: guides
-  'guides.title': 'Nos guides',
-  'guides.description': 'Rencontrez les guides locaux qui accompagnent nos voyages.',
-  'guides.heading': 'Nos guides',
-  'guides.lead': 'Quatre personnes. Trois sont apparentées, et toutes les quatre vivent ici.',
 
   // Page: practical
   'practical.title': 'Infos pratiques',
@@ -240,7 +236,6 @@ const fr: UIStrings = {
   'nav.closeMenu': 'Fermer le menu',
 
   // Page content
-  'about.timelineLabel': 'Comment nous en sommes arrivés là',
   'about.y1997': 'La première saison',
   'about.y1997Body':
     'Mikhaïl emmène quatre clients néerlandais par l’Ala-Köl avec une tente empruntée, l’année où il achève son carnet IFMGA. Quelqu’un apporte un caméscope ; nous avons encore la cassette.',
@@ -325,13 +320,6 @@ const fr: UIStrings = {
   'card.groupCap': 'Groupe max.',
   'card.season': 'Saison',
   'card.provisional': 'Tarif en cours de confirmation',
-  'catalog.winterLead': 'C’est la saison du ski de randonnée',
-  'catalog.winterLeadBody':
-    'De novembre à mars, les hautes routes sont fermées et le ski est à son meilleur : neige continentale sèche dans le Terskeï Ala-Too.',
-  'catalog.summerLead': 'Les cols sont ouverts',
-  'catalog.summerLeadBody':
-    'De juin à septembre, les hauts cols se libèrent, les campements de yourtes montent sur les estives et les pistes frontalières deviennent praticables.',
-  'catalog.seeCategory': 'Voir les programmes',
   'category.relatedDestinations': 'Où vont ces voyages',
   'category.questions': 'Questions sur cette catégorie',
   'category.programmes': 'Programmes',
@@ -427,7 +415,7 @@ const fr: UIStrings = {
   'gallery.fullSize': 'Taille réelle',
 
   // Homepage
-  'home.claim': 'Une famille du Kirghizstan qui mène des voyages en montagne',
+  'home.claim': 'Nous guidons en montagne depuis 1997',
   'home.claimSub':
     'Un guide de haute montagne IFMGA, notre propre maison d’hôtes sur la rive sud de l’Issyk-Koul, et vingt-neuf saisons sur les mêmes cols.',
   'home.since': 'Nous guidons depuis',
@@ -476,40 +464,24 @@ const fr: UIStrings = {
   // About, guides and the guesthouse
   'about.storyHeading': 'Comment cela s’est fait',
   'about.p1':
-    'Nous avons commencé en 1997 : un guide, une tente empruntée et quatre clients qui avaient trouvé une annonce manuscrite sur un panneau à Karakol. Mikhaïl avait achevé son carnet IFMGA ce printemps-là. Le premier voyage fut la traversée d’Ala-Koul, toujours notre itinéraire le plus fréquent, et quelqu’un avait apporté un caméscope — nous avons encore la cassette.',
+    'Nous avons commencé notre aventure en 1997 en fondant **Kyrgyzland**, une entreprise de voyage familiale qui accueille les visiteurs au Kirghizstan et en Asie centrale. Nous sommes la famille Danichkin, et le Kirghizstan est notre foyer depuis de nombreuses années. Nous aimons sa beauté naturelle extraordinaire et voulons partager cet amour avec nos hôtes.',
   'about.p2':
-    'Ce qui a changé ensuite, c’est l’échelle et non la direction. Lioubov nous a rejoints en 1999 et a pris tout ce qui est au-dessus de 3 500 m. Alexander, qui grimpait au niveau national depuis l’époque soviétique, a pris les voies techniques et a dessiné puis construit la maison de Tamga en 2004. Anastasia est arrivée en 2002 d’une agence de Bichkek et a repris les itinéraires et les permis. Quatre personnes, une entreprise, les mêmes vallées.',
+    'Notre histoire a commencé bien avant la création de l’entreprise. Dans leur jeunesse, Alexander et Lyubov Danichkin ont passé du temps à randonner en montagne et à travailler dans des camps d’alpinisme. Avec le temps, l’aventure en plein air est devenue un mode de vie pour notre famille. Aussi, lorsque l’occasion s’est présentée de créer notre propre entreprise, avons-nous choisi ce que nous connaissions et aimions : le voyage d’aventure.',
   'about.p3':
-    'Nous menons aujourd’hui des programmes dans tout le Kirghizstan, et des expéditions au Kazakhstan et en Ouzbékistan quand l’itinéraire l’exige — le Tian Shan central ne s’arrête pas à la frontière, et un itinéraire de la route de la Soie qui s’achève à Och n’est qu’une moitié d’itinéraire. Presque tout ce que nous faisons se passe encore au Kirghizstan, où nous vivons tous les quatre.',
-  'about.principlesHeading': 'Quatre choses que nous faisons vraiment',
-  'about.pr1': 'La sécurité est une décision, pas une politique',
-  'about.pr1Body':
-    'Mikhaïl fait demi-tour avec les groupes. Il l’a fait au K2 en hiver et il le fait à Ala-Koul en juillet. Concrètement : nous publions des fenêtres de saison aussi étroites qu’elles le sont réellement, et non aussi larges que nous pourrions les vendre — un groupe qui arrive la deuxième semaine de juin pour un col qui ouvre la troisième est un problème de sécurité, pas de planning.',
-  'about.pr2': 'Les itinéraires changent le jour même',
-  'about.pr2Body':
-    'Avant un voyage à Kel-Souou, nous appelons les camps de yourtes de Kok-Kiya pour demander où en est l’eau : le lac est retenu par de la terre et des galets et peut être à moitié vide. Nous avons fait demi-tour au départ de la piste. L’itinéraire qu’on vous envoie est notre intention ; celui que vous marchez est ce que la montagne autorise cette semaine-là.',
-  'about.pr3': 'Nous payons directement les familles',
-  'about.pr3Body':
-    'Les camps de yourtes, les cavaliers et les familles du feutre sont réservés et payés par nous, pas via une agence de la capitale. Le programme de feutre travaille avec les deux mêmes foyers de Bokonbaïevo depuis 2003. Nous redescendons nos déchets des syrts parce qu’il n’y a personne là-haut pour le faire, et nous ne campons pas sur la rive de Kel-Souou, en zone frontalière et pâturée.',
-  'about.pr4': 'Celui qui répond est celui qui part',
-  'about.pr4Body':
-    'Il n’y a pas d’équipe commerciale. Anastasia rédige les itinéraires et répond aux courriels ; sur le terrain, c’est Mikhaïl, Lioubov ou Alexander. Nos groupes sont assez petits pour que nous vous ayons rencontré avant que le véhicule ne quitte le bitume, et nous préférons perdre une réservation qu’envoyer un groupe avec un guide qui n’a pas fait la route.',
-  'about.teamHeading': 'Nous quatre',
+    'Dès le début, leurs enfants — Olga, Mikhaïl et Vitaliy — ont aidé au travail. Ils ont grandi aux côtés de l’entreprise, apprenant de leurs parents et s’impliquant peu à peu davantage dans l’affaire familiale. C’est ainsi que Kyrgyzland est devenue, pour notre famille, l’affaire de deux générations.',
+  'about.p4':
+    'Nous avons commencé avec deux activités principales : le trekking et les road trips d’aventure à travers les montagnes du Kirghizstan. Au fil des ans, nous avons élargi à la fois notre gamme de circuits et les régions que nous explorons. Aujourd’hui, nous proposons diverses expériences de voyage à travers le Kirghizstan et faisons découvrir à nos hôtes le Kazakhstan et l’Ouzbékistan voisins.',
+  'about.p5':
+    'En grandissant, nous restons fidèles à ce qui nous a menés ici : une approche personnelle et familiale, l’amour de notre pays natal, et le désir de vous le faire découvrir tel que nous le connaissons et l’aimons nous-mêmes.',
+  'about.teamHeading': 'L’équipe',
   'about.companyHeading': 'Informations légales',
   'about.legalName': 'Raison sociale',
   'about.registration': 'Immatriculation',
   'about.address': 'Adresse',
   'about.licences': 'Licences',
   'about.memberships': 'Adhésions',
-  'about.heritageLink': 'La chronologie complète et les films d’archives',
   'guide.certifications': 'Certifications',
-  'guide.ranges': 'Chaînes',
-  'guide.peaks': 'Sommets',
-  'guide.leads': 'Programmes encadrés',
   'guide.basedIn': 'Basé à',
-  'guide.profile': 'Profil',
-  'guide.noTours':
-    'La liste des programmes est en cours de tarification — demandez-nous ce que ce guide encadre cette saison.',
   'house.title': 'La maison de Tamga',
   'house.rooms': 'Chambres',
   'house.facilities': 'Dans la maison',

@@ -10,7 +10,7 @@ longDescription: >-
   probe, terrain is chosen to the conditions of the week, and we do not go out on days the
   forecast says we should not.
 heroImage: ../../../assets/ridge-now.jpg
-order: 5
+order: 4
 faq:
   - question: >-
       What is the snow actually like?

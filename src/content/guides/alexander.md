@@ -1,9 +1,9 @@
 ---
 slug: alexander
 name: Alexander Danichkin
-role: Climbing, and the house at Tamga
+role: Founder of Kyrgyzland, Master of Sport and USSR Champion in Mountaineering
 certifications:
-  - name: Master of Sports in climbing
+  - name: Master of Sport in mountaineering
     body: USSR sports classification
   - name: Wilderness First Responder
 basedIn: Tamga
@@ -29,29 +29,43 @@ peaks:
     where: Turkestan range
     note: Big-wall granite in Batken province, and the reason the Turkestan range is on our list at all.
 bio: >-
-  Alexander was a USSR champion in climbing and holds Master of Sports. He is the person to ask
-  about anything vertical, and he is also the one who drew the house at Tamga — he laid it out
-  on the plot himself in 2004 and built it over three seasons. If a door in that building opens
-  the wrong way, it is his fault and he will tell you so.
+  An engineer by training, Alexander worked at the Special Design Bureau of the Space Research
+  Institute, where he developed instruments for satellites. Precision, ingenuity, and the
+  ability to solve complex problems proved equally valuable in his other lifelong passion — the
+  mountains.
+
+  An experienced mountaineer and skier, Alexander helped lay the foundations of our family
+  company. His knowledge and expertise shaped our mountaineering programmes, and many of our
+  guests first discovered Kyrgyzstan with him as their guide on trekking and road trips.
+
+  Alexander is now retired. His experience, love of the mountains, and care for people remain
+  an important part of Kyrgyzland's family traditions.
 languages:
   - Русский
   - English
 memberships:
   - Kyrgyz Mountaineering Federation
 photo: ../../assets/portrait-3.jpg
-order: 2
+order: 1
 seo:
-  title: Alexander Danichkin — climbing, and the Tamga house
+  title: Alexander Danichkin — founder of Kyrgyzland
   description: >-
-    Master of Sports in climbing and a former USSR champion. Korona, Free Korea Peak and the
-    Ak-Suu walls — and the man who designed our Tamga guesthouse.
+    Founder of Kyrgyzland, Master of Sport and USSR Champion in mountaineering. Former
+    satellite engineer who shaped our mountaineering programmes; now retired.
   keywords:
     - Alexander Danichkin
-    - Kyrgyzstan climbing guide
-    - Master of Sports climbing
+    - Kyrgyzstan mountaineering guide
+    - Master of Sport mountaineering
 ---
 
-Alexander was a USSR champion in climbing and holds Master of Sports. He is the person to ask
-about anything vertical, and he is also the one who drew the house at Tamga — he laid it out on
-the plot himself in 2004 and built it over three seasons. If a door in that building opens the
-wrong way, it is his fault and he will tell you so.
+An engineer by training, Alexander worked at the Special Design Bureau of the Space Research
+Institute, where he developed instruments for satellites. Precision, ingenuity, and the
+ability to solve complex problems proved equally valuable in his other lifelong passion — the
+mountains.
+
+An experienced mountaineer and skier, Alexander helped lay the foundations of our family
+company. His knowledge and expertise shaped our mountaineering programmes, and many of our
+guests first discovered Kyrgyzstan with him as their guide on trekking and road trips.
+
+Alexander is now retired. His experience, love of the mountains, and care for people remain
+an important part of Kyrgyzland's family traditions.

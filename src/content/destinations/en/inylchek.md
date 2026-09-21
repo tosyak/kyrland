@@ -37,24 +37,29 @@ longDescription: >-
   seven-thousanders, reached by helicopter or by a week of walking, with a lake that empties
   through the ice and floods the valley below.
 gettingThere:
-  - from: Karakol to Maida-Adyr by road
-    hours: 6
+  - from: Karakol to Karkara by road
+    hours: 3
+    roadSurface: dirt-track
+    vehicle: 4wd
+  - from: Karkara by helicopter to South Inylchek base camp
+    hours: 0.67
     roadSurface: 4wd-track
     vehicle: 4wd
-  - from: Maida-Adyr by helicopter to South Inylchek base camp
-    hours: 0.75
+  - from: Karakol to Maida-Adyr by road
+    hours: 6
     roadSurface: 4wd-track
     vehicle: 4wd
   - from: Maida-Adyr on foot to South Inylchek base camp
     hours: 30
     roadSurface: 4wd-track
     vehicle: on-foot
-nearbyDestinations: [karakol, altyn-arashan, jyrgalan]
+nearbyDestinations: [karakol, karkara, altyn-arashan, jyrgalan]
 activities: [mountaineering, trekking, photography, wildlife-watching]
 sleeping: [tent]
 sleepingNote: >-
   Expedition base camps on the moraine in July and August, run by the operators, and nothing else
-  at any time of year. Maida-Adyr at the road-head has a hut and a helipad.
+  at any time of year. Karkara, the road-head the helicopters now fly from, has the helipad;
+  Maida-Adyr, on the walking route, has a basic hut.
 caveat: >-
   Inylchek is not a destination for visitors. It is a glacier basin at 3 300 to 4 000 m with no
   infrastructure outside a six-week expedition season, a mandatory border permit, crevasse
@@ -70,10 +75,11 @@ firstHand:
       floodplain rather than on it.
     guide: lyubov
   - note: >-
-      The helicopter from Maida-Adyr is the only realistic way in for most people, it flies in
-      July and August only, and it flies when the weather allows rather than when the schedule
-      says. Groups sit at the road-head for two or three days waiting. Build that into the plan
-      or do not go.
+      The helicopter now flies from Karkara rather than Maida-Adyr — the road in is half the
+      length since the Kegen–Tyup stretch was rebuilt — but it is still the only realistic way in
+      for most people, it still flies in July and August only, and it still flies when the
+      weather allows rather than when the schedule says. Groups sit at the road-head for two or
+      three days waiting. Build that into the plan or do not go.
     guide: mikhail
 sources:
   - label: Wikipedia — Inylchek Glacier
@@ -94,6 +100,12 @@ sources:
       Khan Tengri at the head of the South Inylchek; base camp approach from Maida-Adyr by
       helicopter or on foot
     retrieved: 2026-09-15
+  - label: Almaty Travel — direct bus via Kegen and Karkara
+    url: https://almaty-travel.com/almaty-karakol-bus/
+    confirms: >-
+      The Kegen–Tyup road was fully reconstructed by September 2025, substantially shortening the
+      route between the Kazakh border at Karkara and the Kyrgyz side
+    retrieved: 2026-09-21
 heroImage: ../../../assets/ridge-now.jpg
 featured: false
 order: 29
@@ -135,13 +147,14 @@ is four to five days each way, on crevassed terrain, with river crossings on the
 
 ## Getting there
 
-Six hours from Karakol on a rough 4WD track to **Maida-Adyr** at around 2 800 m, which has a
-hut, a helipad and nothing else. From there:
-
-- **By helicopter**, about forty-five minutes to base camp. This is how most people go. It flies
-  in July and August only and it flies on weather, not on schedule — two or three days of waiting
-  at the road-head is normal - **On foot**, four to five days each way up the glacier, which
-  requires rope, crampons, a guide and glacier experience
+Helicopters to South Inylchek Base Camp now fly from **Karkara**, on the Kazakh border about
+70 km and three hours from Karakol via Tyup — a shorter approach than the old Maida-Adyr
+road-head, since the Kegen–Tyup road was rebuilt in 2025. The flight itself takes about forty
+minutes, still only in July and August, and still on weather rather than a published schedule —
+two or three days of waiting at the road-head is normal. **Maida-Adyr**, at around 2 800 m and
+six hours out from Karakol on a much rougher track, remains the road-head for the route on foot:
+four to five days each way up the glacier, which requires rope, crampons, a guide and glacier
+experience.
 
 ## The permit
 
@@ -163,10 +176,13 @@ Tents on the moraine, in base camps run by the expedition operators — mess ten
 doctor in the larger ones, and a satellite phone. Maida-Adyr has a basic hut at the road-head.
 There is nothing else in the valley at any time of year.
 
-## What we do here, and what we do not
+## Climbing Khan Tengri and Pobeda Peak
 
-We do not run climbing on Khan Tengri or Pobeda; that is specialist expedition work and the
-operators who do it do it well. What we run is the approach: the drive to Maida-Adyr, the lower
-valley, and the trek to the glacier snout for people who want to see the scale of it without
-committing to a six-week expedition. We are clear about the limit, because the difference
-between the two is a serious one.
+Khan Tengri and Pobeda Peak are both climbed here as full expeditions from South Inylchek Base
+Camp: twenty-one days for Khan Tengri, twenty-seven for Pobeda Peak, in the July–August window
+above, and neither is combined with the other or with Lenin Peak into a single trip. Advanced
+mountaineering experience above 6 000 m is checked before a place is confirmed, and no price is
+published for either — the peak, the group size and the season's base-camp arrangements all move
+the figure too much for a from-price to mean anything, so it is quoted directly. A shorter option
+exists too, for people who want to see the scale of the place without committing to a six-week
+expedition: the drive to Maida-Adyr and the trek to the glacier snout, described above.

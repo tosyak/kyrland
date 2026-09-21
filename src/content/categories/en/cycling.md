@@ -10,7 +10,7 @@ longDescription: >-
   settlements are long. A vehicle follows the group with luggage, spares and the option of a
   lift over a pass.
 heroImage: ../../../assets/ridge-now.jpg
-order: 4
+order: 6
 faq:
   - question: >-
       What bike should I bring?

@@ -10,7 +10,7 @@ longDescription: >-
   Introductory courses assume no experience; the expeditions assume you have rope work, glacier
   travel and a summit behind you.
 heroImage: ../../../assets/pass.jpg
-order: 6
+order: 3
 faq:
   - question: >-
       What does a Russian grade like 1B mean?

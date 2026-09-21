@@ -237,7 +237,9 @@ export const GET: APIRoute = async ({ site }) => {
     push(
       `## ${d.name}`,
       '',
-      `Source: ${url(localizePath(`/guides/${d.slug}/`, 'en'))}`,
+      /* Anastasia is off the /about/ team list, so `#anastasia` no longer
+         resolves there — cite the page itself rather than a dead anchor. */
+      `Source: ${url(localizePath('/about/', 'en'))}${d.slug === 'anastasia' ? '' : `#${d.slug}`}`,
       `${d.role}. Guiding since ${d.yearsActive.from}.` +
         `${d.basedIn ? ` Based in ${d.basedIn}.` : ''}` +
         ` Languages: ${d.languages.join(', ')}.`,

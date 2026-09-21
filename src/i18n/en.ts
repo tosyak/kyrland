@@ -21,7 +21,6 @@ const en = {
   'nav.destinations': 'Destinations',
   'nav.about': 'About',
   'nav.heritage': 'Heritage',
-  'nav.guides': 'Guides',
   'nav.practical': 'Practical info',
   'nav.faq': 'FAQ',
   'nav.reviews': 'Reviews',
@@ -89,7 +88,8 @@ const en = {
   'about.title': 'About us',
   'about.description': 'Who we are, how we work, and why we keep our groups small.',
   'about.heading': 'About us',
-  'about.lead': 'One family, the same valleys, and a filing cabinet of tapes.',
+  'about.lead':
+    'Kyrgyzstan is our home. Travel is our family’s story. We’ve been sharing it with you since 1997.',
 
   // Page: heritage
   'heritage.title': 'Heritage',
@@ -97,13 +97,6 @@ const en = {
     'The history, architecture and craft traditions behind the places we visit.',
   'heritage.heading': 'Heritage',
   'heritage.lead': 'Felt, dye and the interlocking cut — what the patterns actually record.',
-
-  // Page: guides
-  'guides.title': 'Our guides',
-  'guides.description':
-    'The four people who lead our trips: an IFMGA mountain guide, a former USSR climbing champion, a Candidate Master of Sport, and the person who plans it all.',
-  'guides.heading': 'Our guides',
-  'guides.lead': 'Four people. Three of them are related, and all four live here.',
 
   // Page: practical
   'practical.title': 'Practical information',
@@ -247,7 +240,6 @@ const en = {
   'nav.closeMenu': 'Close menu',
 
   // Page content
-  'about.timelineLabel': 'How we got here',
   'about.y1997': 'The first season',
   'about.y1997Body':
     'Mikhail takes four Dutch clients over Ala-Kul with a borrowed tent, the year he finishes his IFMGA carnet. Someone brings a camcorder; we still have the tape.',
@@ -331,13 +323,6 @@ const en = {
   'card.groupCap': 'Max group',
   'card.season': 'Runs',
   'card.provisional': 'Price being confirmed',
-  'catalog.winterLead': 'It is ski touring season',
-  'catalog.winterLeadBody':
-    'From November to March the high routes are shut and the skiing is at its best — dry continental snow in the Terskey Ala-Too, and almost nobody on it.',
-  'catalog.summerLead': 'The passes are open',
-  'catalog.summerLeadBody':
-    'From June to September the high passes clear, the yurt camps go up on the summer pasture, and the border-zone tracks become drivable.',
-  'catalog.seeCategory': 'See the programmes',
   'category.relatedDestinations': 'Where these tours go',
   'category.questions': 'Questions about this category',
   'category.programmes': 'Programmes',
@@ -433,7 +418,7 @@ const en = {
   'gallery.fullSize': 'Full size',
 
   // Homepage
-  'home.claim': 'A family from Kyrgyzstan running mountain journeys',
+  'home.claim': 'We are guiding since 1997',
   'home.claimSub':
     'An IFMGA mountain guide, our own guesthouse on the Issyk-Kul south shore, and twenty-nine seasons of walking the same passes.',
   'home.since': 'Guiding since',
@@ -482,40 +467,24 @@ const en = {
   // About, guides and the guesthouse
   'about.storyHeading': 'How this happened',
   'about.p1':
-    'We started in 1997 with one guide, a borrowed tent and four clients who had found a handwritten note on a board in Karakol. Mikhail had finished his IFMGA carnet that spring. The first trip was the Ala-Kul traverse, which is still the route we run most often, and someone brought a camcorder — we still have the tape.',
+    'We began our journey in 1997, founding **Kyrgyzland** — a family-run travel company welcoming visitors to Kyrgyzstan and Central Asia. We are the Danichkin family, and Kyrgyzstan has been our home for many years. We love its extraordinary natural beauty and want to share that love with our guests.',
   'about.p2':
-    'What changed after that was scale rather than direction. Lyubov joined in 1999 and took the ground above 3 500 m. Alexander, who had been climbing at national level since the Soviet period, came in on the technical routes and in 2004 drew and built the house at Tamga. Anastasia joined in 2002 from an agency in Bishkek and took over the itineraries and the permits. Four people, one company, and the same valleys.',
+    'Our story began long before the company was founded. In their younger years, Alexander and Lyubov Danichkin spent time hiking in the mountains and working at mountaineering camps. Over time, outdoor adventures became a way of life for our family. So when the opportunity came to start our own business, we chose what we knew and loved — adventure travel.',
   'about.p3':
-    'We now run programmes across Kyrgyzstan, and expeditions into Kazakhstan and Uzbekistan where a route asks for it — the Central Tien Shan does not stop at the border, and a Silk Road itinerary that ends at Osh is half an itinerary. Kyrgyzstan is still where almost everything we do happens, and where all four of us live.',
-  'about.principlesHeading': 'Four things we actually do',
-  'about.pr1': 'Safety is a decision, not a policy',
-  'about.pr1Body':
-    'Mikhail turns groups round. He did it on K2 in winter and he does it on Ala-Kul in July. The practical version: we publish season windows as narrow as they really are rather than as wide as we could sell, because a group that arrives in the second week of June for a pass that opens in the third week is a safety problem, not a scheduling one.',
-  'about.pr2': 'Itineraries change on the day',
-  'about.pr2Body':
-    'Before a Kel-Suu trip we phone the yurt camps in Kok-Kiya and ask what the water is doing, because the lake is dammed by soil and pebbles and can be half empty. We have turned that trip around at the road-head. The itinerary you are sent is what we intend; the itinerary you walk is what the mountain allows that week.',
-  'about.pr3': 'We pay the households directly',
-  'about.pr3Body':
-    'The yurt camps, the horsemen and the felt families are booked by us and paid by us, not through an agency in the capital. The felt programme has used the same two households in Bokonbayevo since 2003. We carry rubbish out of the syrts because there is nobody up there to carry it out for us, and we do not camp on the Kel-Suu shore, which is inside a border zone and grazed.',
-  'about.pr4': 'The person who answers is the person who goes',
-  'about.pr4Body':
-    'There is no sales team. Anastasia writes the itineraries and answers the email; Mikhail, Lyubov or Alexander is on the trip. Our groups are small enough that we have met you before the vehicle leaves the asphalt, and we would rather lose a booking than send a group out under a guide who has not walked the route.',
-  'about.teamHeading': 'The four of us',
+    'From the very beginning, their children — Olga, Mikhail and Vitaliy — helped with the work. They grew up alongside the company, learning from their parents and gradually becoming more involved in the family business. This is how Kyrgyzland became part of life for two generations of our family.',
+  'about.p4':
+    'We started with two main activities: trekking and adventurous road trips through the mountains of Kyrgyzstan. Over the years, we expanded both our range of tours and the places we explore. Today, we offer a variety of travel experiences across Kyrgyzstan and introduce our guests to neighbouring Kazakhstan and Uzbekistan.',
+  'about.p5':
+    'As we grow, we remain true to what brought us here: a personal, family approach, a love for our homeland, and a desire to share it with you as we know and love it ourselves.',
+  'about.teamHeading': 'The team',
   'about.companyHeading': 'Company details',
   'about.legalName': 'Registered name',
   'about.registration': 'Registration',
   'about.address': 'Address',
   'about.licences': 'Licences',
   'about.memberships': 'Memberships',
-  'about.heritageLink': 'The full timeline and the archive films',
   'guide.certifications': 'Certifications',
-  'guide.ranges': 'Ranges',
-  'guide.peaks': 'Summits',
-  'guide.leads': 'Programmes led',
   'guide.basedIn': 'Based in',
-  'guide.profile': 'Profile',
-  'guide.noTours':
-    'Programme list is being priced; ask us what this guide is running this season.',
   'house.title': 'The house at Tamga',
   'house.rooms': 'Rooms',
   'house.facilities': 'In the house',

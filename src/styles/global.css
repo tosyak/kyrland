@@ -181,10 +181,14 @@
   --color-rule: var(--wool-400);
   --color-rule-strong: var(--wool-950);
 
-  /* -- Accent (ochre). `accent` fills, `accent-text` is accent-as-text. --- */
+  /* -- Accent (ochre). `accent` fills, `accent-text` is accent-as-text.
+        `accent-text-inverse` is accent-as-text on `inverse-surface`, which is
+        the opposite polarity of canvas in every theme — `accent-text` itself
+        is tuned for canvas and fails contrast there. --------------------- */
   --color-accent: var(--ochre-500);
   --color-accent-ink: var(--wool-950);
   --color-accent-text: var(--ochre-900);
+  --color-accent-text-inverse: var(--ochre-300);
   --color-accent-soft: var(--ochre-100);
 
   /* -- Brand structure --------------------------------------------------- */
@@ -283,6 +287,7 @@
     --color-accent: var(--ochre-500);
     --color-accent-ink: var(--dusk-950);
     --color-accent-text: var(--ochre-300);
+    --color-accent-text-inverse: var(--ochre-900);
     --color-accent-soft: oklch(0.445 0.095 66 / 0.28);
 
     --color-primary: var(--madder-300);
@@ -331,6 +336,7 @@
   --color-accent: var(--ochre-500);
   --color-accent-ink: var(--dusk-950);
   --color-accent-text: var(--ochre-300);
+  --color-accent-text-inverse: var(--ochre-900);
   --color-accent-soft: oklch(0.445 0.095 66 / 0.28);
 
   --color-primary: var(--madder-300);
@@ -645,6 +651,7 @@
   --color-accent: var(--ochre-500);
   --color-accent-ink: var(--wool-950);
   --color-accent-text: var(--ochre-900);
+  --color-accent-text-inverse: var(--ochre-300);
   --color-accent-soft: var(--ochre-100);
   --color-primary: var(--madder-700);
   --color-primary-ink: var(--wool-50);

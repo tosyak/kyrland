@@ -47,8 +47,6 @@ const TEMPLATES = [
   ['compare detail', '/compare/song-kul-or-kel-suu/', ALL],
   ['glossary', '/glossary/', ALL],
   ['about', '/about/', ALL],
-  ['guides index', '/guides/', ALL],
-  ['guide detail', '/guides/mikhail/', ALL],
   ['guesthouse', '/guesthouse/', ALL],
   ['heritage index', '/heritage/', ALL],
   ['heritage detail', '/heritage/ala-kul-1998/', ALL],

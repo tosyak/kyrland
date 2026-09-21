@@ -591,21 +591,6 @@ export async function getCompany(): Promise<CompanyEntry | undefined> {
   return store.company[0];
 }
 
-/**
- * Tours a guide leads.
- *
- * Drafts are excluded by default, because a guide's page is a listing and the
- * publish gate applies to listings. Pass `includeDrafts` for an editorial view.
- */
-export async function getToursByGuide(
-  guideSlug: string,
-  locale: Locale,
-  options: { includeDrafts?: boolean } = {},
-): Promise<TourEntry[]> {
-  const tours = options.includeDrafts ? await getAllTours(locale) : await getTours(locale);
-  return tours.filter((tour) => tour.data.guides.includes(guideSlug));
-}
-
 /** One practical page by slug. */
 export async function getPracticalEntry(
   slug: string,

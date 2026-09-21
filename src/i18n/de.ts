@@ -13,7 +13,6 @@ const de: UIStrings = {
   'nav.destinations': 'Reiseziele',
   'nav.about': 'Über uns',
   'nav.heritage': 'Kulturerbe',
-  'nav.guides': 'Guides',
   'nav.practical': 'Praktische Hinweise',
   'nav.faq': 'Häufige Fragen',
   'nav.reviews': 'Bewertungen',
@@ -81,7 +80,8 @@ const de: UIStrings = {
   'about.title': 'Über uns',
   'about.description': 'Wer wir sind, wie wir arbeiten und warum unsere Gruppen klein bleiben.',
   'about.heading': 'Über uns',
-  'about.lead': 'Eine Familie, dieselben Täler und ein Schrank voller Kassetten.',
+  'about.lead':
+    'Kirgistan ist unsere Heimat. Reisen ist die Geschichte unserer Familie. Wir teilen sie mit Ihnen seit 1997.',
 
   // Page: heritage
   'heritage.title': 'Kulturerbe',
@@ -92,10 +92,6 @@ const de: UIStrings = {
     'Filz, Farbe und der ineinandergreifende Schnitt — was die Muster festhalten.',
 
   // Page: guides
-  'guides.title': 'Unsere Guides',
-  'guides.description': 'Lernen Sie die lokalen Guides kennen, die unsere Reisen leiten.',
-  'guides.heading': 'Unsere Guides',
-  'guides.lead': 'Vier Menschen. Drei davon verwandt, und alle vier leben hier.',
 
   // Page: practical
   'practical.title': 'Praktische Hinweise',
@@ -238,7 +234,6 @@ const de: UIStrings = {
   'nav.closeMenu': 'Menü schließen',
 
   // Page content
-  'about.timelineLabel': 'Der Weg bis hierher',
   'about.y1997': 'Die erste Saison',
   'about.y1997Body':
     'Michail führt vier niederländische Gäste mit geliehenem Zelt über den Ala-Köl — im selben Jahr schließt er sein IFMGA-Carnet ab. Jemand bringt einen Camcorder mit; die Kassette haben wir noch.',
@@ -322,13 +317,6 @@ const de: UIStrings = {
   'card.groupCap': 'Max. Gruppe',
   'card.season': 'Saison',
   'card.provisional': 'Preis wird bestätigt',
-  'catalog.winterLead': 'Jetzt ist Skitouren-Saison',
-  'catalog.winterLeadBody':
-    'Von November bis März sind die Hochrouten gesperrt und das Skifahren ist am besten: trockener Kontinentalschnee im Terskej Ala-Too.',
-  'catalog.summerLead': 'Die Pässe sind offen',
-  'catalog.summerLeadBody':
-    'Von Juni bis September werden die hohen Pässe frei, die Jurtenlager stehen auf der Sommerweide, und die Grenzzonenpisten werden befahrbar.',
-  'catalog.seeCategory': 'Programme ansehen',
   'category.relatedDestinations': 'Wohin diese Reisen führen',
   'category.questions': 'Fragen zu dieser Kategorie',
   'category.programmes': 'Programme',
@@ -424,7 +412,7 @@ const de: UIStrings = {
   'gallery.fullSize': 'Volle Größe',
 
   // Homepage
-  'home.claim': 'Eine Familie aus Kirgistan, die Bergreisen führt',
+  'home.claim': 'Wir führen seit 1997 in die Berge',
   'home.claimSub':
     'Ein IFMGA-Bergführer, ein eigenes Gästehaus am Südufer des Issyk-Kul und neunundzwanzig Saisons auf denselben Pässen.',
   'home.since': 'Wir führen seit',
@@ -473,40 +461,24 @@ const de: UIStrings = {
   // About, guides and the guesthouse
   'about.storyHeading': 'Wie es dazu kam',
   'about.p1':
-    'Wir haben 1997 angefangen: ein Guide, ein geliehenes Zelt und vier Gäste, die einen handgeschriebenen Zettel an einem Brett in Karakol gefunden hatten. Michail hatte im Frühjahr sein IFMGA-Carnet abgeschlossen. Die erste Tour war der Ala-Kul-Traverse, die wir bis heute am häufigsten führen, und jemand brachte einen Camcorder mit — die Kassette haben wir noch.',
+    'Wir begannen unsere Reise 1997 mit der Gründung von **Kyrgyzland** — einem familiengeführten Reiseunternehmen, das Gäste in Kirgistan und Zentralasien willkommen heißt. Wir sind die Familie Danichkin, und Kirgistan ist seit vielen Jahren unsere Heimat. Wir lieben seine außergewöhnliche Naturschönheit und möchten diese Liebe mit unseren Gästen teilen.',
   'about.p2':
-    'Danach änderte sich der Maßstab, nicht die Richtung. Ljubow kam 1999 dazu und übernahm alles oberhalb von 3 500 m. Alexander, der seit der Sowjetzeit auf nationalem Niveau kletterte, übernahm die technischen Routen und entwarf und baute 2004 das Haus in Tamga. Anastasia kam 2002 von einer Agentur in Bischkek und übernahm Reiseplanung und Genehmigungen. Vier Menschen, eine Firma, dieselben Täler.',
+    'Unsere Geschichte begann lange vor der Gründung des Unternehmens. In jungen Jahren verbrachten Alexander und Lyubov Danichkin viel Zeit beim Wandern in den Bergen und arbeiteten in Bergsteigerlagern. Mit der Zeit wurden Outdoor-Abenteuer zu einer Lebensweise unserer Familie. Als sich die Gelegenheit bot, ein eigenes Unternehmen zu gründen, entschieden wir uns daher für das, was wir kannten und liebten — Abenteuerreisen.',
   'about.p3':
-    'Heute führen wir Programme in ganz Kirgistan und Expeditionen nach Kasachstan und Usbekistan, wo eine Route es verlangt — der Zentrale Tienschan endet nicht an der Grenze, und eine Seidenstraßen-Route, die in Osch aufhört, ist eine halbe Route. Fast alles, was wir tun, findet weiterhin in Kirgistan statt, und alle vier leben hier.',
-  'about.principlesHeading': 'Vier Dinge, die wir tatsächlich tun',
-  'about.pr1': 'Sicherheit ist eine Entscheidung, keine Richtlinie',
-  'about.pr1Body':
-    'Michail dreht Gruppen um. Er hat es im Winter am K2 getan und tut es im Juli am Ala-Kul. Praktisch heißt das: Wir veröffentlichen Saisonfenster so eng, wie sie wirklich sind, und nicht so weit, wie wir sie verkaufen könnten — eine Gruppe, die in der zweiten Juniwoche zu einem Pass anreist, der in der dritten öffnet, ist ein Sicherheitsproblem und kein Planungsproblem.',
-  'about.pr2': 'Routen ändern sich am Tag selbst',
-  'about.pr2Body':
-    'Vor einer Kel-Suu-Reise rufen wir die Jurtenlager in Kok-Kija an und fragen, was das Wasser macht — der See wird von Erde und Geröll gestaut und kann halb leer sein. Wir haben diese Reise schon am Straßenende abgebrochen. Die Route, die Sie bekommen, ist unsere Absicht; die Route, die Sie gehen, ist das, was der Berg in dieser Woche zulässt.',
-  'about.pr3': 'Wir zahlen die Haushalte direkt',
-  'about.pr3Body':
-    'Die Jurtenlager, die Pferdeleute und die Filzfamilien buchen und bezahlen wir selbst, nicht über eine Agentur in der Hauptstadt. Das Filzprogramm arbeitet seit 2003 mit denselben zwei Haushalten in Bokonbajewo. Müll tragen wir aus den Syrten heraus, weil es dort oben niemanden gibt, der das für uns tut, und wir campen nicht am Ufer des Kel-Suu, das in einer Grenzzone liegt und beweidet wird.',
-  'about.pr4': 'Wer antwortet, geht auch mit',
-  'about.pr4Body':
-    'Es gibt kein Vertriebsteam. Anastasia schreibt die Routen und beantwortet die E-Mails; auf der Reise sind Michail, Ljubow oder Alexander. Unsere Gruppen sind klein genug, dass wir Sie kennengelernt haben, bevor das Fahrzeug den Asphalt verlässt — und wir verzichten lieber auf eine Buchung, als eine Gruppe mit einem Guide loszuschicken, der die Route nicht selbst gegangen ist.',
-  'about.teamHeading': 'Wir vier',
+    'Von Anfang an halfen ihre Kinder — Olga, Mikhail und Vitaliy — mit. Sie wuchsen mit dem Unternehmen auf, lernten von ihren Eltern und wurden nach und nach stärker in das Familienunternehmen eingebunden. So wurde Kyrgyzland zu einem Teil des Lebens von zwei Generationen unserer Familie.',
+  'about.p4':
+    'Wir begannen mit zwei Hauptaktivitäten: Trekking und abenteuerlichen Straßenreisen durch die Berge Kirgistans. Im Laufe der Jahre erweiterten wir sowohl unser Tourenangebot als auch die von uns bereisten Orte. Heute bieten wir vielfältige Reiseerlebnisse in ganz Kirgistan an und stellen unseren Gästen auch die Nachbarländer Kasachstan und Usbekistan vor.',
+  'about.p5':
+    'Bei allem Wachstum bleiben wir dem treu, was uns hierher gebracht hat: einem persönlichen, familiären Ansatz, der Liebe zu unserer Heimat und dem Wunsch, sie Ihnen so zu zeigen, wie wir sie selbst kennen und lieben.',
+  'about.teamHeading': 'Das Team',
   'about.companyHeading': 'Firmenangaben',
   'about.legalName': 'Eingetragener Name',
   'about.registration': 'Registernummer',
   'about.address': 'Adresse',
   'about.licences': 'Lizenzen',
   'about.memberships': 'Mitgliedschaften',
-  'about.heritageLink': 'Die vollständige Chronik und die Archivfilme',
   'guide.certifications': 'Zertifizierungen',
-  'guide.ranges': 'Gebirgszüge',
-  'guide.peaks': 'Gipfel',
-  'guide.leads': 'Geführte Programme',
   'guide.basedIn': 'Basis',
-  'guide.profile': 'Profil',
-  'guide.noTours':
-    'Die Programmliste wird gerade kalkuliert — fragen Sie, was dieser Guide in dieser Saison führt.',
   'house.title': 'Das Haus in Tamga',
   'house.rooms': 'Zimmer',
   'house.facilities': 'Im Haus',

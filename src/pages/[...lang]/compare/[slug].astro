@@ -142,7 +142,7 @@ const faq = [
         <span>
           {t(locale, 'practical.writtenBy')}{' '}
           <a
-            href={localizePath(`/guides/${author.data.slug}/`, locale)}
+            href={`${localizePath('/about/', locale)}#${author.data.slug}`}
             class="text-ink font-semibold"
           >
             {author.data.name}

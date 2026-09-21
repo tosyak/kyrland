@@ -3,7 +3,6 @@ import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../components/PageHeader.astro';
 import TourCatalog from '../../../components/TourCatalog.astro';
-import Button from '../../../components/Button.astro';
 import ShyrdakRule from '../../../components/ShyrdakRule.astro';
 import { t } from '../../../i18n';
 import { localePaths, localizePath } from '../../../i18n/routing';
@@ -33,31 +32,6 @@ const { locale } = Astro.props;
    empty state — a page with nothing in it to index, hence `noindex` below. */
 const tours = await getAllTours(locale);
 const categories = await getCategories(locale);
-
-/**
- * Seasonal entry point.
- *
- * Rendered from the build month so it works with no JavaScript, then corrected
- * client-side if the real month has moved on since the last deploy. November
- * to March leads with ski touring — the thinnest-competition category in this
- * market and the one the site has never surfaced.
- */
-const buildMonth = new Date().getUTCMonth() + 1;
-const isWinter = buildMonth >= 11 || buildMonth <= 3;
-const lead = {
-  winter: {
-    category: 'ski-touring',
-    title: 'catalog.winterLead',
-    body: 'catalog.winterLeadBody',
-  },
-  summer: {
-    category: 'jeep-tours',
-    title: 'catalog.summerLead',
-    body: 'catalog.summerLeadBody',
-  },
-} as const;
-const categoryLabel = (slug: string) =>
-  categories.find((entry) => entry.data.slug === slug)?.data.name ?? slug;
 ---
 
 <BaseLayout
@@ -76,51 +50,20 @@ const categoryLabel = (slug: string) =>
     ]}
   />
 
-  {/* Both panels ship; the one that does not match the month is hidden. The
-      whole block is skipped where the category pages are not built. */}
-  {categories.length > 0 &&
-    (['winter', 'summer'] as const).map((season) => (
-      <section
-        class="border-accent bg-accent-soft horn mb-10 border-l-4 p-5"
-        data-season-panel={season}
-        hidden={season !== (isWinter ? 'winter' : 'summer')}
-      >
-        <p class="caps text-accent-text">{categoryLabel(lead[season].category)}</p>
-        <h2 class="text-2xl mt-1">{t(locale, lead[season].title)}</h2>
-        <p class="text-ink-muted measure mt-2 text-sm leading-relaxed">
-          {t(locale, lead[season].body)}
-        </p>
-        <Button
-          variant="primary"
-          href={localizePath(`/tours/${lead[season].category}/`, locale)}
-          iconEnd="arrow-right"
-          class="mt-4"
-        >
-          {t(locale, 'catalog.seeCategory')}
-        </Button>
-      </section>
-    ))}
-
-  <script is:inline>
-    /* The page is static, so the panel above is correct for the build month.
-       If the site has not been redeployed since the season turned, fix it here. */
-    (function () {
-      const m = new Date().getMonth() + 1;
-      const want = m >= 11 || m <= 3 ? 'winter' : 'summer';
-      document.querySelectorAll('[data-season-panel]').forEach(function (el) {
-        el.hidden = el.getAttribute('data-season-panel') !== want;
-      });
-    })();
-  </script>
-  {tours.length > 0 ? (
-    <div data-catalog>
-      <TourCatalog locale={locale} tours={tours} categories={categories} />
-    </div>
-  ) : (
-    <p class="border-rule bg-sunk text-ink-muted measure border p-6 text-sm">
-      {t(locale, 'tour.catalogueEmpty')}
-    </p>
-  )}
+  <section aria-labelledby="programmes">
+    <h2 id="programmes" class="sr-only">
+      {t(locale, 'category.programmes')}
+    </h2>
+    {tours.length > 0 ? (
+      <div data-catalog>
+        <TourCatalog locale={locale} tours={tours} categories={categories} />
+      </div>
+    ) : (
+      <p class="border-rule bg-sunk text-ink-muted measure border p-6 text-sm">
+        {t(locale, 'tour.catalogueEmpty')}
+      </p>
+    )}
+  </section>
 
   <ShyrdakRule variant="contour" class="my-12" />
 

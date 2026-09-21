@@ -186,9 +186,18 @@ const pairs = d.stills.filter((still) => still.nowImage && still.nowYear);
             {people.map((guide, index) => (
               <>
                 {index > 0 && <span aria-hidden="true">, </span>}
-                <a href={localizePath(`/guides/${guide.data.slug}/`, locale)} class="text-ink">
-                  {guide.data.name}
-                </a>
+                {/* Anastasia is off the /about/ team list, so `#anastasia` no
+                    longer resolves there — name her without a dead anchor. */}
+                {guide.data.slug === 'anastasia' ? (
+                  <span class="text-ink">{guide.data.name}</span>
+                ) : (
+                  <a
+                    href={`${localizePath('/about/', locale)}#${guide.data.slug}`}
+                    class="text-ink"
+                  >
+                    {guide.data.name}
+                  </a>
+                )}
               </>
             ))}
           </dd>

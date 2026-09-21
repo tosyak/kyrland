@@ -21,18 +21,25 @@ export interface Props {
   /** Smaller variant for a sidebar or a caption. */
   size?: 'md' | 'lg';
   class?: string;
+  /**
+   * Cross-axis alignment of the year and the season count. Default `'end'`
+   * sets the count on the year's own baseline, which is the reading the About
+   * and heritage pages use. The homepage hero passes `'start'` instead.
+   */
+  align?: 'end' | 'start';
 }
 
 const FOUNDED = 1997;
 
-const { locale, size = 'lg', class: className } = Astro.props;
+const { locale, size = 'lg', class: className, align = 'end' } = Astro.props;
 const seasons = new Date().getFullYear() - FOUNDED;
 
 const yearSize = size === 'lg' ? 'text-5xl' : 'text-4xl';
 const countSize = size === 'lg' ? 'text-2xl' : 'text-xl';
+const alignClass = align === 'end' ? 'items-end' : 'items-start';
 ---
 
-<div class:list={['flex items-end gap-5', className]}>
+<div class:list={['flex gap-5', alignClass, className]}>
   <p class="leading-none">
     <span class="caps text-ink-faint block">{t(locale, 'home.since')}</span>
     <span class:list={['num text-accent-text mt-1 block font-mono font-semibold', yearSize]}>

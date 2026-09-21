@@ -163,7 +163,7 @@ function travelTime(minutes: number): string {
         <p class="text-ink-faint mt-4 font-mono text-sm">
           {t(locale, 'house.designedBy')}{' '}
           <a
-            href={localizePath(`/guides/${designer.data.slug}/`, locale)}
+            href={`${localizePath('/about/', locale)}#${designer.data.slug}`}
             class="text-ink font-semibold"
           >
             {designer.data.name}

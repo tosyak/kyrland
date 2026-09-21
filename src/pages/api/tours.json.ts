@@ -117,10 +117,12 @@ export const GET: APIRoute = async ({ site }) => {
         }),
         /* Places on the route line that do not have a page of their own. */
         placesVisited: d.places,
+        /* No dedicated guide page any more — profiles live on /about/, all
+           of them on one page, so the URL points at that guide's own card. */
         guides: d.guides.map((slug) => ({
           id: slug,
           name: guide(slug)?.data.name ?? slug,
-          url: `${origin}${localizePath(`/guides/${slug}/`, 'en')}`,
+          url: `${origin}${localizePath('/about/', 'en')}#${slug}`,
         })),
         included: d.included,
         excluded: d.excluded,

@@ -1,14 +1,16 @@
 ---
 slug: lyubov
 name: Lyubov Danichkina
-role: Mountaineering and high routes
+role: Founder of Kyrgyzland, Candidate Master of Sport, instructor and author
 certifications:
   - name: Candidate Master of Sport in mountaineering
     body: USSR sports classification
+  - name: Legend of Kyrgyz Mountaineering
+    since: 2025
   - name: Wilderness First Responder
-basedIn: Karakol
+basedIn: Tamga
 yearsActive:
-  from: 1999
+  from: 1997
 ranges:
   - Terskey Ala-Too
   - Kungey Ala-Too
@@ -26,11 +28,19 @@ peaks:
   - name: Palatka
     where: Above Altyn-Arashan
 bio: >-
-  Lyubov is Candidate Master of Sport in mountaineering and runs everything above about 3 500 m:
-  the Ala-Kul crossing, the Karakol valley peaks, the Central Tien Shan approaches. She is also
-  the one who decided we would publish season windows as narrow as they really are rather than
-  as wide as we could get away with, after a July group spent four days waiting out snow on a
-  pass that the brochure said was open.
+  A physical education teacher by training, Lyubov has devoted her life to sport, the
+  mountains, and working with people. Together with Alexander, she helped establish our
+  family company, combining her experience as a mountaineer and instructor with personal
+  care for every guest.
+
+  Preserving the history of mountain sports holds a special place in her life. Lyubov
+  collects archival materials, memories, and athletes' stories to pass them on to future
+  generations. This work led to her book series, "The History of Extreme Sports in
+  Kyrgyzstan". In November 2025, her longstanding contribution was recognised with the
+  honorary title "Legend of Kyrgyz Mountaineering".
+
+  Lyubov is now retired. Her knowledge of local traditions and crafts, her warmth, and her
+  love for her homeland remain an important part of Kyrgyzland's family values.
 languages:
   - Русский
   - English
@@ -38,20 +48,28 @@ languages:
 memberships:
   - Kyrgyz Mountaineering Federation
 photo: ../../assets/portrait-2.jpg
-order: 3
+order: 2
 seo:
-  title: Lyubov Danichkina — mountaineering and high routes
+  title: Lyubov Danichkina — founder of Kyrgyzland
   description: >-
-    Candidate Master of Sport in mountaineering. Khan Tengri, Lenin Peak and the Karakol
-    valley summits; everything on our list above 3 500 m.
+    Founder of Kyrgyzland, Candidate Master of Sport and mountaineering instructor. Author
+    of a book series on Kyrgyz mountain-sport history; now retired.
   keywords:
     - Lyubov Danichkina
     - Kyrgyzstan mountaineering guide
     - Ala-Kul guide
 ---
 
-Lyubov is Candidate Master of Sport in mountaineering and runs everything above about 3 500 m:
-the Ala-Kul crossing, the Karakol valley peaks, the Central Tien Shan approaches. She is also
-the one who decided we would publish season windows as narrow as they really are rather than as
-wide as we could get away with, after a July group spent four days waiting out snow on a pass
-that the brochure said was open.
+A physical education teacher by training, Lyubov has devoted her life to sport, the
+mountains, and working with people. Together with Alexander, she helped establish our
+family company, combining her experience as a mountaineer and instructor with personal
+care for every guest.
+
+Preserving the history of mountain sports holds a special place in her life. Lyubov
+collects archival materials, memories, and athletes' stories to pass them on to future
+generations. This work led to her book series, "The History of Extreme Sports in
+Kyrgyzstan". In November 2025, her longstanding contribution was recognised with the
+honorary title "Legend of Kyrgyz Mountaineering".
+
+Lyubov is now retired. Her knowledge of local traditions and crafts, her warmth, and her
+love for her homeland remain an important part of Kyrgyzland's family values.

@@ -18,6 +18,7 @@
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",
     "photos:prepare": "node scripts/prepare-photos.mjs",
+    "brand:prepare": "node scripts/prepare-brand.mjs",
     "films:encode": "node scripts/encode-films.mjs",
     "format:check": "prettier --check .",
     "check": "pnpm run format:check && pnpm run lint && pnpm run typecheck && pnpm run build",

@@ -28,7 +28,6 @@ const GROUPS = [
   { name: 'practical', test: (route) => route.startsWith('practical/') },
   { name: 'compare', test: (route) => route.startsWith('compare/') },
   { name: 'heritage', test: (route) => route.startsWith('heritage/') },
-  { name: 'guides', test: (route) => route.startsWith('guides/') },
   { name: 'blog', test: (route) => route.startsWith('blog/') },
   { name: 'pages', test: () => true },
 ];
@@ -40,7 +39,6 @@ const FREQUENCY = {
   practical: 'monthly',
   compare: 'monthly',
   heritage: 'yearly',
-  guides: 'yearly',
   blog: 'weekly',
   pages: 'monthly',
 };
@@ -50,7 +48,6 @@ const PRIORITY = {
   destinations: '0.8',
   practical: '0.7',
   compare: '0.7',
-  guides: '0.6',
   heritage: '0.5',
   blog: '0.5',
   pages: '0.6',
@@ -93,9 +90,10 @@ export default function sitemap({ locales, defaultLocale }) {
         };
 
         const contentDates = Object.fromEntries(
-          ['tours', 'destinations', 'practical', 'compare', 'films', 'guides', 'articles'].map(
-            (name) => [name, newestIn(join(process.cwd(), 'src', 'content', name))],
-          ),
+          ['tours', 'destinations', 'practical', 'compare', 'films', 'articles'].map((name) => [
+            name,
+            newestIn(join(process.cwd(), 'src', 'content', name)),
+          ]),
         );
         const dateFor = (group) =>
           ({
@@ -104,7 +102,6 @@ export default function sitemap({ locales, defaultLocale }) {
             practical: contentDates.practical,
             compare: contentDates.compare,
             heritage: contentDates.films,
-            guides: contentDates.guides,
             blog: contentDates.articles,
           })[group];
 

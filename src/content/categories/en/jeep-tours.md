@@ -9,7 +9,7 @@ longDescription: >-
   Every programme states the driving hours, the distance, the road surface and the maximum
   altitude for each day, and says plainly what the road is actually like.
 heroImage: ../../../assets/ridge-now.jpg
-order: 7
+order: 5
 faq:
   - question: >-
       Can I drive myself?

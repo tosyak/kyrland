@@ -1,0 +1,3558 @@
+{
+  "slug": "ala-archa",
+  "searches": [
+    {
+      "query": "Ala-Archa",
+      "resultCount": 18,
+      "error": null
+    },
+    {
+      "query": "\"Ала-Арча\" filetype:bitmap",
+      "resultCount": 15,
+      "error": null
+    }
+  ],
+  "pages": [
+    {
+      "pageid": 80528648,
+      "ns": 6,
+      "title": "File:Ala Archa National Park banner.jpg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 197635,
+          "width": 1192,
+          "height": 171,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ala_Archa_National_Park_banner.jpg/500px-Ala_Archa_National_Park_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 69,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ala_Archa_National_Park_banner.jpg/960px-Ala_Archa_National_Park_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ala_Archa_National_Park_banner.jpg/500px-Ala_Archa_National_Park_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 69,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ala_Archa_National_Park_banner.jpg/960px-Ala_Archa_National_Park_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ala_Archa_National_Park_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ala_Archa_National_Park_banner.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=80528648",
+          "sha1": "c78e6ba36401562cb3576fe30fe120f81ee9c5f0",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2019-07-19 07:11:02",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ala Archa National Park banner",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Extracted images|Ala-Archa National Park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "This image has been <b>extracted</b> from another file",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2009-07-05 00:43:02",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Codas\" title=\"User:Codas\">Davide Mauro</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 83900515,
+      "ns": 6,
+      "title": "File:Ala Archa panorama 01.jpg",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6098226,
+          "width": 5852,
+          "height": 3786,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ala_Archa_panorama_01.jpg/500px-Ala_Archa_panorama_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 311,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ala_Archa_panorama_01.jpg/960px-Ala_Archa_panorama_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ala_Archa_panorama_01.jpg/500px-Ala_Archa_panorama_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 311,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ala_Archa_panorama_01.jpg/960px-Ala_Archa_panorama_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ala_Archa_panorama_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ala_Archa_panorama_01.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=83900515",
+          "sha1": "133c79c4badee5b02b1c6349f6074acb2431598b",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2019-11-12 17:09:38",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ala Archa panorama 01",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Ala-Archa National Park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala-Archa panorama",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-09-17 07:42:00",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Codas\" title=\"User:Codas\">Davide Mauro</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 83900514,
+      "ns": 6,
+      "title": "File:Ala Archa panorama 02.jpg",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6718613,
+          "width": 6000,
+          "height": 4000,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ala_Archa_panorama_02.jpg/500px-Ala_Archa_panorama_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ala_Archa_panorama_02.jpg/960px-Ala_Archa_panorama_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ala_Archa_panorama_02.jpg/500px-Ala_Archa_panorama_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ala_Archa_panorama_02.jpg/960px-Ala_Archa_panorama_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ala_Archa_panorama_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ala_Archa_panorama_02.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=83900514",
+          "sha1": "99dc2a18acbb7af6467d9526e0e7d040d61facc0",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2019-11-12 17:09:38",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ala Archa panorama 02",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Ala-Archa National Park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala-Archa panorama",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-09-17 07:44:18",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Codas\" title=\"User:Codas\">Davide Mauro</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 40699110,
+      "ns": 6,
+      "title": "File:Ala Archa river in Bishkek near Osh Market after spring rains.jpg",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2762877,
+          "width": 4606,
+          "height": 3202,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ala_Archa_river_in_Bishkek_near_Osh_Market_after_spring_rains.jpg/500px-Ala_Archa_river_in_Bishkek_near_Osh_Market_after_spring_rains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 334,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ala_Archa_river_in_Bishkek_near_Osh_Market_after_spring_rains.jpg/960px-Ala_Archa_river_in_Bishkek_near_Osh_Market_after_spring_rains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ala_Archa_river_in_Bishkek_near_Osh_Market_after_spring_rains.jpg/500px-Ala_Archa_river_in_Bishkek_near_Osh_Market_after_spring_rains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 334,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ala_Archa_river_in_Bishkek_near_Osh_Market_after_spring_rains.jpg/960px-Ala_Archa_river_in_Bishkek_near_Osh_Market_after_spring_rains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Ala_Archa_river_in_Bishkek_near_Osh_Market_after_spring_rains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ala_Archa_river_in_Bishkek_near_Osh_Market_after_spring_rains.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=40699110",
+          "sha1": "d0b9e324998b75ef8613add8e329de55af0e0c75",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2015-06-03 16:44:49",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ala Archa river in Bishkek near Osh Market after spring rains",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Archa River|Self-published work|Bodies of water in Bishkek",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala Archa river in Bishkek near Osh Market after spring rains",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2015-05-17 10:48:18",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Ua1-136-500\" title=\"User:Ua1-136-500\">Ua1-136-500</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 83467272,
+      "ns": 6,
+      "title": "File:Ala Archa trek.jpg",
+      "index": 18,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2154092,
+          "width": 3500,
+          "height": 2107,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ala_Archa_trek.jpg/500px-Ala_Archa_trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 289,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ala_Archa_trek.jpg/960px-Ala_Archa_trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ala_Archa_trek.jpg/500px-Ala_Archa_trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 289,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ala_Archa_trek.jpg/960px-Ala_Archa_trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Ala_Archa_trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ala_Archa_trek.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=83467272",
+          "sha1": "a852ab4b49ba9049b97a9ca18dc73973c233d2d2",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2019-10-28 19:28:09",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ala Archa trek",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Files with coordinates missing SDC location of creation|Ala Archa trek",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.562436",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "74.483108",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala Archa trek",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-09-17 09:57:49",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Codas\" title=\"User:Codas\">Davide Mauro</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 83486135,
+      "ns": 6,
+      "title": "File:Ala Archa trek 01.jpg",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5092152,
+          "width": 4032,
+          "height": 3024,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ala_Archa_trek_01.jpg/500px-Ala_Archa_trek_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ala_Archa_trek_01.jpg/960px-Ala_Archa_trek_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ala_Archa_trek_01.jpg/500px-Ala_Archa_trek_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ala_Archa_trek_01.jpg/960px-Ala_Archa_trek_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Ala_Archa_trek_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ala_Archa_trek_01.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=83486135",
+          "sha1": "669468936d56112f2c391d202542f12b574c7187",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2019-10-29 14:56:29",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ala Archa trek 01",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Picea schrenkiana|Self-published work|Files with coordinates missing SDC location of creation|Ala Archa trek",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.556500",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "74.487778",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala Archa trek",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-09-17 10:26:16",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Codas\" title=\"User:Codas\">Davide Mauro</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 83486137,
+      "ns": 6,
+      "title": "File:Ala Archa trek 04.jpg",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5240528,
+          "width": 4032,
+          "height": 3024,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ala_Archa_trek_04.jpg/500px-Ala_Archa_trek_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ala_Archa_trek_04.jpg/960px-Ala_Archa_trek_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ala_Archa_trek_04.jpg/500px-Ala_Archa_trek_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ala_Archa_trek_04.jpg/960px-Ala_Archa_trek_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ala_Archa_trek_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ala_Archa_trek_04.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=83486137",
+          "sha1": "15adda294b079710401e7b20ad670dec886b3a6b",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2019-10-29 14:56:32",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ala Archa trek 04",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Files with coordinates missing SDC location of creation|Ala Archa trek",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.555467",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "74.489267",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala Archa trek",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-09-17 10:34:43",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Codas\" title=\"User:Codas\">Davide Mauro</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 83486142,
+      "ns": 6,
+      "title": "File:Ala Archa trek 09.jpg",
+      "index": 16,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7326675,
+          "width": 3024,
+          "height": 4032,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ala_Archa_trek_09.jpg/500px-Ala_Archa_trek_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 640,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ala_Archa_trek_09.jpg/960px-Ala_Archa_trek_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ala_Archa_trek_09.jpg/500px-Ala_Archa_trek_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 640,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ala_Archa_trek_09.jpg/960px-Ala_Archa_trek_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ala_Archa_trek_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ala_Archa_trek_09.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=83486142",
+          "sha1": "b567aaf5a5c3e5d93b467f219161826282a9a3d3",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2019-10-29 14:56:37",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ala Archa trek 09",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Files with coordinates missing SDC location of creation|Ala Archa trek",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.546658",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "74.516678",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala Archa trek",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-09-17 13:05:15",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Codas\" title=\"User:Codas\">Davide Mauro</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 83486148,
+      "ns": 6,
+      "title": "File:Ala Archa trek 10.jpg",
+      "index": 17,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6809505,
+          "width": 4032,
+          "height": 3024,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ala_Archa_trek_10.jpg/500px-Ala_Archa_trek_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ala_Archa_trek_10.jpg/960px-Ala_Archa_trek_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ala_Archa_trek_10.jpg/500px-Ala_Archa_trek_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ala_Archa_trek_10.jpg/960px-Ala_Archa_trek_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ala_Archa_trek_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ala_Archa_trek_10.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=83486148",
+          "sha1": "10ca22bc11f0a17438c7af6259269a5abb4d4cc4",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2019-10-29 14:56:40",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ala Archa trek 10",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Files with coordinates missing SDC location of creation|Ala Archa trek",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.546867",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "74.516883",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala Archa trek",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-09-17 13:06:36",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Codas\" title=\"User:Codas\">Davide Mauro</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 83466654,
+      "ns": 6,
+      "title": "File:Entrance of Ala Archa National Park.jpg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 4734684,
+          "width": 4032,
+          "height": 3024,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Entrance_of_Ala_Archa_National_Park.jpg/500px-Entrance_of_Ala_Archa_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Entrance_of_Ala_Archa_National_Park.jpg/960px-Entrance_of_Ala_Archa_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Entrance_of_Ala_Archa_National_Park.jpg/500px-Entrance_of_Ala_Archa_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Entrance_of_Ala_Archa_National_Park.jpg/960px-Entrance_of_Ala_Archa_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Entrance_of_Ala_Archa_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Entrance_of_Ala_Archa_National_Park.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=83466654",
+          "sha1": "6e2cf5087f928a7033bbf72144e2db19b4ac5e92",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2019-10-28 18:56:10",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Entrance of Ala Archa National Park",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Files with coordinates missing SDC location of creation|Ala-Archa National Park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.562442",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "74.482978",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Entrance of Ala-Archa National Park",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-09-17 09:57:36",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Codas\" title=\"User:Codas\">Davide Mauro</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 7463272,
+      "ns": 6,
+      "title": "File:Kyrgyzstan Ala Archa National Park 01.jpg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 445820,
+          "width": 1190,
+          "height": 796,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Kyrgyzstan_Ala_Archa_National_Park_01.jpg/500px-Kyrgyzstan_Ala_Archa_National_Park_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 321,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Kyrgyzstan_Ala_Archa_National_Park_01.jpg/960px-Kyrgyzstan_Ala_Archa_National_Park_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Kyrgyzstan_Ala_Archa_National_Park_01.jpg/500px-Kyrgyzstan_Ala_Archa_National_Park_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 321,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Kyrgyzstan_Ala_Archa_National_Park_01.jpg/960px-Kyrgyzstan_Ala_Archa_National_Park_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Kyrgyzstan_Ala_Archa_National_Park_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kyrgyzstan_Ala_Archa_National_Park_01.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=7463272",
+          "sha1": "86523c8ae8418440cdd1d6bafc6210e0defafbb6",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2009-09-06 18:32:35",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kyrgyzstan Ala Archa National Park 01",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Canon EOS 5D Mark II|Self-published work|Landscapes of Kyrgyzstan|Ala-Archa River in the national park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala Archa river in the Ala Archa National Park",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2009-07-02",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Vitaliknyc&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Vitaliknyc (page does not exist)\">Vitaliknyc</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 193841809,
+      "ns": 6,
+      "title": "File:Pix113. Ala-Archa National Park.jpg",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6213382,
+          "width": 4032,
+          "height": 2268,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Pix113._Ala-Archa_National_Park.jpg/500px-Pix113._Ala-Archa_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 270,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Pix113._Ala-Archa_National_Park.jpg/960px-Pix113._Ala-Archa_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Pix113._Ala-Archa_National_Park.jpg/500px-Pix113._Ala-Archa_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 270,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Pix113._Ala-Archa_National_Park.jpg/960px-Pix113._Ala-Archa_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Pix113._Ala-Archa_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Pix113._Ala-Archa_National_Park.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=193841809",
+          "sha1": "15544c25f726adc217b6de6638a4bef09d4d1b9c",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-06-14 11:10:17",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Pix113. Ala-Archa National Park",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC depicts|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC source of file|Images from Wiki Loves Earth missing SDC creator|Images from Wiki Loves Earth missing SDC participant in|June 2026 in Kyrgyzstan|Images from Wiki Loves Earth 2026|Images from Wiki Loves Earth 2026 in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala-Archa National Park, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2026-06-07 11:32:19",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kukich&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kukich (page does not exist)\">Kukich</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148218573,
+      "ns": 6,
+      "title": "File:Ала-Арча в нацпарке, вода (1).jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1583616,
+          "width": 4608,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%281%29.jpg/500px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%281%29.jpg/960px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%281%29.jpg/500px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%281%29.jpg/960px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5,_%D0%B2%D0%BE%D0%B4%D0%B0_(1).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148218573",
+          "sha1": "45d80bc6c4f7760448265d1a9f379ec1dc4aa53a",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-10 05:57:40",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ала-Арча в нацпарке, вода (1)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC creator|Ala-Archa River in the national park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala-Archa river at the territory of a national park. Chuy Region, Kyrgyzstan.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 16:34:21",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q99741741\" class=\"extiw\" title=\"d:Q99741741\"><span title=\"Wikimedian\">Nikolai Bulykin</span></a></bdi>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148218579,
+      "ns": 6,
+      "title": "File:Ала-Арча в нацпарке, вода (5).jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1603473,
+          "width": 4608,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%285%29.jpg/500px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%285%29.jpg/960px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%285%29.jpg/500px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%285%29.jpg/960px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5%2C_%D0%B2%D0%BE%D0%B4%D0%B0_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%B2_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA%D0%B5,_%D0%B2%D0%BE%D0%B4%D0%B0_(5).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148218579",
+          "sha1": "a60beba244fd775f911ea6878640d9acda0245ef",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-10 05:57:49",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ала-Арча в нацпарке, вода (5)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC creator|Ala-Archa River in the national park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala-Archa river at the territory of a national park. Chuy Region, Kyrgyzstan.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 16:35:11",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q99741741\" class=\"extiw\" title=\"d:Q99741741\"><span title=\"Wikimedian\">Nikolai Bulykin</span></a></bdi>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148256983,
+      "ns": 6,
+      "title": "File:Ала-Арча сверху (1).jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2628774,
+          "width": 5280,
+          "height": 3956,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%281%29.jpg/500px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%281%29.jpg/960px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%281%29.jpg/500px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%281%29.jpg/960px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_(1).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148256983",
+          "sha1": "3ab3a83684c94c2bd9ef1bdc49330cc17e0ed7e8",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-11 15:03:28",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ала-Арча сверху (1)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Files with coordinates missing SDC location of creation|Content media by years - NWR-Hist - 2023|Aerial photographs of Chüy Region|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC creator|Ala-Archa River in the national park|Aerial photographs by Nikolay Bulykin|Taken with NWR-Hist Drone (Mavic 3)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.563133",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "74.482795",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala Archa gorge in the Ala Archa national park. Chuy Region, Kyrgyzstan.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 13:27:02",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q99741741\" class=\"extiw\" title=\"d:Q99741741\"><span title=\"Wikimedian\">Nikolai Bulykin</span></a></bdi>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148256982,
+      "ns": 6,
+      "title": "File:Ала-Арча сверху (2).jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2686859,
+          "width": 5280,
+          "height": 3956,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg/500px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg/960px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg/500px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg/960px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_(2).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148256982",
+          "sha1": "ad83ec544e4a1dc4322e348ad99fd6fd1fb7af41",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-11 15:03:28",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ала-Арча сверху (2)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Files with coordinates missing SDC location of creation|Content media by years - NWR-Hist - 2023|Aerial photographs of Chüy Region|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC creator|Ala-Archa River in the national park|Aerial photographs by Nikolay Bulykin|Taken with NWR-Hist Drone (Mavic 3)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.563132",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "74.482795",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala Archa gorge in the Ala Archa national park. Chuy Region, Kyrgyzstan.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 13:27:15",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q99741741\" class=\"extiw\" title=\"d:Q99741741\"><span title=\"Wikimedian\">Nikolai Bulykin</span></a></bdi>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148256984,
+      "ns": 6,
+      "title": "File:Ала-Арча сверху (3).jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3080436,
+          "width": 5280,
+          "height": 3956,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%283%29.jpg/500px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%283%29.jpg/960px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%283%29.jpg/500px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%283%29.jpg/960px-%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_(3).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148256984",
+          "sha1": "a99a8ffc8860c73cfacd6d4cf9526bed4e729dca",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-11 15:03:28",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ала-Арча сверху (3)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Files with coordinates missing SDC location of creation|Content media by years - NWR-Hist - 2023|Aerial photographs of Chüy Region|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC creator|Ala-Archa River in the national park|Aerial photographs by Nikolay Bulykin|Taken with NWR-Hist Drone (Mavic 3)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.552301",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "74.486302",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala Archa gorge in the Ala Archa national park. Chuy Region, Kyrgyzstan.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 13:28:31",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q99741741\" class=\"extiw\" title=\"d:Q99741741\"><span title=\"Wikimedian\">Nikolai Bulykin</span></a></bdi>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 131642381,
+      "ns": 6,
+      "title": "File:Бишкек, Ала-Арча от Шота Руставели.jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1559914,
+          "width": 4344,
+          "height": 3258,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%BE%D1%82_%D0%A8%D0%BE%D1%82%D0%B0_%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%B2%D0%B5%D0%BB%D0%B8.jpg/500px-%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%BE%D1%82_%D0%A8%D0%BE%D1%82%D0%B0_%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%B2%D0%B5%D0%BB%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%BE%D1%82_%D0%A8%D0%BE%D1%82%D0%B0_%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%B2%D0%B5%D0%BB%D0%B8.jpg/960px-%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%BE%D1%82_%D0%A8%D0%BE%D1%82%D0%B0_%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%B2%D0%B5%D0%BB%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%BE%D1%82_%D0%A8%D0%BE%D1%82%D0%B0_%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%B2%D0%B5%D0%BB%D0%B8.jpg/500px-%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%BE%D1%82_%D0%A8%D0%BE%D1%82%D0%B0_%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%B2%D0%B5%D0%BB%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%BE%D1%82_%D0%A8%D0%BE%D1%82%D0%B0_%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%B2%D0%B5%D0%BB%D0%B8.jpg/960px-%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%BE%D1%82_%D0%A8%D0%BE%D1%82%D0%B0_%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%B2%D0%B5%D0%BB%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%BE%D1%82_%D0%A8%D0%BE%D1%82%D0%B0_%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%B2%D0%B5%D0%BB%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA,_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%D0%BE%D1%82_%D0%A8%D0%BE%D1%82%D0%B0_%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%B2%D0%B5%D0%BB%D0%B8.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=131642381",
+          "sha1": "f2bebb4a24477cfc8693c265081a3816cb4de1ff",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-05-07 19:01:49",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Бишкек, Ала-Арча от Шота Руставели",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Archa River|Self-published work|Photographs by Nikolay Bulykin|Bodies of water in Bishkek",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala-Archa view from Shota Rustavelu street bridge, Bishkek, Kyrgyzstan.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-04-25 18:12:49",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q99741741\" class=\"extiw\" title=\"d:Q99741741\"><span title=\"Wikimedian\">Nikolai Bulykin</span></a></bdi>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 5824363,
+      "ns": 6,
+      "title": "File:Ala Archa 1.JPG",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3138734,
+          "width": 3648,
+          "height": 2736,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ala_Archa_1.JPG/500px-Ala_Archa_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ala_Archa_1.JPG/960px-Ala_Archa_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ala_Archa_1.JPG/500px-Ala_Archa_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ala_Archa_1.JPG/960px-Ala_Archa_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Ala_Archa_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ala_Archa_1.JPG",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=5824363",
+          "sha1": "72395760a7b99f29b6fe72ecfa622f7c00645828",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2009-01-30 06:13:42",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ala Archa 1",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Taken with Pentax Optio E60|License migration redundant|Self-published work|Ala-Archa National Park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "At Ala-Archa National Park, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2009-01-25",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Mass_Ave_975\" title=\"User:Mass Ave 975\">Mass Ave 975</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 7463366,
+      "ns": 6,
+      "title": "File:Kyrgyzstan Ala Archa National Park 03.jpg",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 504903,
+          "width": 1192,
+          "height": 794,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Kyrgyzstan_Ala_Archa_National_Park_03.jpg/500px-Kyrgyzstan_Ala_Archa_National_Park_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Kyrgyzstan_Ala_Archa_National_Park_03.jpg/960px-Kyrgyzstan_Ala_Archa_National_Park_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Kyrgyzstan_Ala_Archa_National_Park_03.jpg/500px-Kyrgyzstan_Ala_Archa_National_Park_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Kyrgyzstan_Ala_Archa_National_Park_03.jpg/960px-Kyrgyzstan_Ala_Archa_National_Park_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Kyrgyzstan_Ala_Archa_National_Park_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kyrgyzstan_Ala_Archa_National_Park_03.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=7463366",
+          "sha1": "0363604708e18f6ea82ba8c7034b3e9c195c0786",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2009-09-06 18:37:03",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kyrgyzstan Ala Archa National Park 03",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Canon EOS 5D Mark II|Self-published work|Landscapes of Kyrgyzstan|Ala-Archa National Park|Ala Archa trek",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala-Archa National Park",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2009-07-05",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Vitaliknyc&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Vitaliknyc (page does not exist)\">Vitaliknyc</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148475934,
+      "ns": 6,
+      "title": "File:Кыргызстан, нацпарк Ала-Арча, горечавка кириллова (2).jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 412004,
+          "width": 2109,
+          "height": 3164,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B3%D0%BE%D1%80%D0%B5%D1%87%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BA%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE%D0%B2%D0%B0_%282%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B3%D0%BE%D1%80%D0%B5%D1%87%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BA%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE%D0%B2%D0%B0_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 720,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B3%D0%BE%D1%80%D0%B5%D1%87%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BA%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE%D0%B2%D0%B0_%282%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B3%D0%BE%D1%80%D0%B5%D1%87%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BA%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE%D0%B2%D0%B0_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B3%D0%BE%D1%80%D0%B5%D1%87%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BA%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE%D0%B2%D0%B0_%282%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B3%D0%BE%D1%80%D0%B5%D1%87%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BA%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE%D0%B2%D0%B0_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 720,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B3%D0%BE%D1%80%D0%B5%D1%87%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BA%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE%D0%B2%D0%B0_%282%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B3%D0%BE%D1%80%D0%B5%D1%87%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BA%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE%D0%B2%D0%B0_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B3%D0%BE%D1%80%D0%B5%D1%87%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BA%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE%D0%B2%D0%B0_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD,_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0,_%D0%B3%D0%BE%D1%80%D0%B5%D1%87%D0%B0%D0%B2%D0%BA%D0%B0_%D0%BA%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%BE%D0%B2%D0%B0_(2).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148475934",
+          "sha1": "0fc574292cc72e75aab6baf01a580adcb75b3663",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-18 13:57:05",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Кыргызстан, нацпарк Ала-Арча, горечавка кириллова (2)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Gentiana tianschanica|Self-published work|Gentiana (flowers)|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Photos by Elena Zdanovich|Images from Wiki Loves Earth missing SDC location of creation|Ala-Archa National Park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Gentiana tianschanica flowers. Ala-Archa National Park: Chuy Region, Kyrgyzstan.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 13:26:07",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:ElenaLitera\" title=\"User:ElenaLitera\">ElenaLitera</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148475937,
+      "ns": 6,
+      "title": "File:Кыргызстан, нацпарк Ала-Арча, ель.jpg",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1054871,
+          "width": 2825,
+          "height": 1883,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B5%D0%BB%D1%8C.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B5%D0%BB%D1%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B5%D0%BB%D1%8C.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B5%D0%BB%D1%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B5%D0%BB%D1%8C.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B5%D0%BB%D1%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B5%D0%BB%D1%8C.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B5%D0%BB%D1%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B5%D0%BB%D1%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD,_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0,_%D0%B5%D0%BB%D1%8C.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148475937",
+          "sha1": "3e58ebafcd1c32444acbecb88559cafdfe6365d2",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-18 13:57:07",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Кыргызстан, нацпарк Ала-Арча, ель",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Picea schrenkiana|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Photos by Elena Zdanovich|Images from Wiki Loves Earth missing SDC location of creation|Ala-Archa National Park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Национальный парк Ала-Арча: Чуйская область",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 13:18:36",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:ElenaLitera\" title=\"User:ElenaLitera\">ElenaLitera</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148475939,
+      "ns": 6,
+      "title": "File:Кыргызстан, нацпарк Ала-Арча, знак.jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1236980,
+          "width": 2300,
+          "height": 3450,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B7%D0%BD%D0%B0%D0%BA.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B7%D0%BD%D0%B0%D0%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 720,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B7%D0%BD%D0%B0%D0%BA.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B7%D0%BD%D0%B0%D0%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B7%D0%BD%D0%B0%D0%BA.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B7%D0%BD%D0%B0%D0%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 720,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B7%D0%BD%D0%B0%D0%BA.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B7%D0%BD%D0%B0%D0%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%B7%D0%BD%D0%B0%D0%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD,_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0,_%D0%B7%D0%BD%D0%B0%D0%BA.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148475939",
+          "sha1": "453cec94c8e8d7ab31372bdaa113430b44385bdd",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-18 13:57:11",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Кыргызстан, нацпарк Ала-Арча, знак",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Photos by Elena Zdanovich|Images from Wiki Loves Earth missing SDC location of creation|Ala-Archa National Park|Images from Wiki Loves Earth 2024 Human Rights and Environment Special Nomination",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Национальный парк Ала-Арча: Чуйская область",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 13:44:10",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:ElenaLitera\" title=\"User:ElenaLitera\">ElenaLitera</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148475942,
+      "ns": 6,
+      "title": "File:Кыргызстан, нацпарк Ала-Арча, камень разбитое сердце (1).jpg",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2053741,
+          "width": 4048,
+          "height": 2699,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C_%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D1%82%D0%BE%D0%B5_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5_%281%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C_%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D1%82%D0%BE%D0%B5_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C_%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D1%82%D0%BE%D0%B5_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5_%281%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C_%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D1%82%D0%BE%D0%B5_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C_%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D1%82%D0%BE%D0%B5_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5_%281%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C_%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D1%82%D0%BE%D0%B5_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C_%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D1%82%D0%BE%D0%B5_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5_%281%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C_%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D1%82%D0%BE%D0%B5_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C_%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D1%82%D0%BE%D0%B5_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD,_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0,_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C_%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D1%82%D0%BE%D0%B5_%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5_(1).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148475942",
+          "sha1": "3ef8512bf0f6a26f7fe970a741d112aa65b9e091",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-18 13:57:14",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Кыргызстан, нацпарк Ала-Арча, камень разбитое сердце (1)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Photos by Elena Zdanovich|Images from Wiki Loves Earth missing SDC location of creation|Ala-Archa National Park|Broken heart boulder",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Национальный парк Ала-Арча: Чуйская область",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 12:06:18",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:ElenaLitera\" title=\"User:ElenaLitera\">ElenaLitera</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148475946,
+      "ns": 6,
+      "title": "File:Кыргызстан, нацпарк Ала-Арча, мантисалка.jpg",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 427448,
+          "width": 3949,
+          "height": 2633,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%81%D0%B0%D0%BB%D0%BA%D0%B0.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%81%D0%B0%D0%BB%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%81%D0%B0%D0%BB%D0%BA%D0%B0.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%81%D0%B0%D0%BB%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%81%D0%B0%D0%BB%D0%BA%D0%B0.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%81%D0%B0%D0%BB%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%81%D0%B0%D0%BB%D0%BA%D0%B0.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%81%D0%B0%D0%BB%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%81%D0%B0%D0%BB%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD,_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0,_%D0%BC%D0%B0%D0%BD%D1%82%D0%B8%D1%81%D0%B0%D0%BB%D0%BA%D0%B0.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148475946",
+          "sha1": "ad5db048012eb6953801947b295a88168c055353",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-18 13:57:18",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Кыргызстан, нацпарк Ала-Арча, мантисалка",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Mantisalca|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Photos by Elena Zdanovich|Images from Wiki Loves Earth missing SDC location of creation|Ala-Archa National Park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Национальный парк Ала-Арча: Чуйская область",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 12:58:03",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:ElenaLitera\" title=\"User:ElenaLitera\">ElenaLitera</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148475945,
+      "ns": 6,
+      "title": "File:Кыргызстан, нацпарк Ала-Арча, марь многолистная.jpg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 393446,
+          "width": 2948,
+          "height": 1965,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D1%80%D1%8C_%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0%D1%8F.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D1%80%D1%8C_%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D1%80%D1%8C_%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0%D1%8F.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D1%80%D1%8C_%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D1%80%D1%8C_%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0%D1%8F.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D1%80%D1%8C_%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D1%80%D1%8C_%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0%D1%8F.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D1%80%D1%8C_%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BC%D0%B0%D1%80%D1%8C_%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD,_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0,_%D0%BC%D0%B0%D1%80%D1%8C_%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0%D1%8F.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148475945",
+          "sha1": "74dfc0d90fdab2d0ab8aaa8e3643f81755d6e74a",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-18 13:57:18",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Кыргызстан, нацпарк Ала-Арча, марь многолистная",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Blitum virgatum|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Photos by Elena Zdanovich|Images from Wiki Loves Earth missing SDC location of creation|Ala-Archa National Park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Национальный парк Ала-Арча: Чуйская область",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 13:43:29",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:ElenaLitera\" title=\"User:ElenaLitera\">ElenaLitera</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148475955,
+      "ns": 6,
+      "title": "File:Кыргызстан, нацпарк Ала-Арча, очитник (1).jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 531338,
+          "width": 2740,
+          "height": 1827,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BE%D1%87%D0%B8%D1%82%D0%BD%D0%B8%D0%BA_%281%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BE%D1%87%D0%B8%D1%82%D0%BD%D0%B8%D0%BA_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BE%D1%87%D0%B8%D1%82%D0%BD%D0%B8%D0%BA_%281%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BE%D1%87%D0%B8%D1%82%D0%BD%D0%B8%D0%BA_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BE%D1%87%D0%B8%D1%82%D0%BD%D0%B8%D0%BA_%281%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BE%D1%87%D0%B8%D1%82%D0%BD%D0%B8%D0%BA_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BE%D1%87%D0%B8%D1%82%D0%BD%D0%B8%D0%BA_%281%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BE%D1%87%D0%B8%D1%82%D0%BD%D0%B8%D0%BA_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D0%BE%D1%87%D0%B8%D1%82%D0%BD%D0%B8%D0%BA_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD,_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0,_%D0%BE%D1%87%D0%B8%D1%82%D0%BD%D0%B8%D0%BA_(1).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148475955",
+          "sha1": "4715f1283f654476af0b872d698d4197c4c3840d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-18 13:57:25",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Кыргызстан, нацпарк Ала-Арча, очитник (1)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Hylotelephium|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Photos by Elena Zdanovich|Images from Wiki Loves Earth missing SDC location of creation|Ala-Archa National Park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Национальный парк Ала-Арча: Чуйская область",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 11:45:53",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:ElenaLitera\" title=\"User:ElenaLitera\">ElenaLitera</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148475977,
+      "ns": 6,
+      "title": "File:Кыргызстан, нацпарк Ала-Арча, шиповник (1).jpg",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 423837,
+          "width": 2389,
+          "height": 1593,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D1%88%D0%B8%D0%BF%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA_%281%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D1%88%D0%B8%D0%BF%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D1%88%D0%B8%D0%BF%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA_%281%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D1%88%D0%B8%D0%BF%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D1%88%D0%B8%D0%BF%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA_%281%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D1%88%D0%B8%D0%BF%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D1%88%D0%B8%D0%BF%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA_%281%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D1%88%D0%B8%D0%BF%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0%2C_%D1%88%D0%B8%D0%BF%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD,_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0,_%D1%88%D0%B8%D0%BF%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA_(1).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148475977",
+          "sha1": "100951a8fe51718961d6e3a6f2d6a6d070720d4d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-18 13:57:49",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Кыргызстан, нацпарк Ала-Арча, шиповник (1)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Unidentified Rosa|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Photos by Elena Zdanovich|Images from Wiki Loves Earth missing SDC location of creation|Ala-Archa National Park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Национальный парк Ала-Арча: Чуйская область",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 12:25:00",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:ElenaLitera\" title=\"User:ElenaLitera\">ElenaLitera</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148475208,
+      "ns": 6,
+      "title": "File:Кыргызстан, нацпарк Ала-Арча (13).jpg",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1546422,
+          "width": 2848,
+          "height": 4272,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2813%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 720,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2813%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2813%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 720,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2813%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD,_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_(13).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148475208",
+          "sha1": "e2108d38bc1517a7e7e4c2ccca40dbea5f73b6a6",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-18 13:25:22",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Кыргызстан, нацпарк Ала-Арча (13)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Photos by Elena Zdanovich|Images from Wiki Loves Earth missing SDC location of creation|Ala-Archa National Park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Национальный парк Ала-Арча: Чуйская область",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 11:48:19",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:ElenaLitera\" title=\"User:ElenaLitera\">ElenaLitera</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148475216,
+      "ns": 6,
+      "title": "File:Кыргызстан, нацпарк Ала-Арча (18).jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1921449,
+          "width": 4143,
+          "height": 2762,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2818%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2818%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2818%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2818%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD,_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_(18).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148475216",
+          "sha1": "1e237c67c3714a319e9059c2086dc81f4fed7e2d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-18 13:25:37",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Кыргызстан, нацпарк Ала-Арча (18)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Photos by Elena Zdanovich|Images from Wiki Loves Earth missing SDC location of creation|Ala-Archa National Park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Национальный парк Ала-Арча: Чуйская область",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 11:58:00",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:ElenaLitera\" title=\"User:ElenaLitera\">ElenaLitera</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148475220,
+      "ns": 6,
+      "title": "File:Кыргызстан, нацпарк Ала-Арча (19).jpg",
+      "index": 9,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2705802,
+          "width": 2848,
+          "height": 4272,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2819%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 720,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2819%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2819%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 720,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2819%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD,_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_(19).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148475220",
+          "sha1": "5463f80d5bb0924a38b8f7b3f70ab95a6f5f4a77",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-18 13:25:47",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Кыргызстан, нацпарк Ала-Арча (19)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Photos by Elena Zdanovich|Images from Wiki Loves Earth missing SDC location of creation|Ala-Archa National Park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Национальный парк Ала-Арча: Чуйская область",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 12:48:46",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:ElenaLitera\" title=\"User:ElenaLitera\">ElenaLitera</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 148475194,
+      "ns": 6,
+      "title": "File:Кыргызстан, нацпарк Ала-Арча (7).jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1342546,
+          "width": 4272,
+          "height": 2848,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%287%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%287%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%287%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%287%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD,_%D0%BD%D0%B0%D1%86%D0%BF%D0%B0%D1%80%D0%BA_%D0%90%D0%BB%D0%B0-%D0%90%D1%80%D1%87%D0%B0_(7).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=148475194",
+          "sha1": "b24dcd9627ff01617599a16d91042429155ab888",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-05-18 13:24:59",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Кыргызстан, нацпарк Ала-Арча (7)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Photos by Elena Zdanovich|Images from Wiki Loves Earth missing SDC location of creation|Ala-Archa National Park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Национальный парк Ала-Арча: Чуйская область",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-08-25 10:59:05",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:ElenaLitera\" title=\"User:ElenaLitera\">ElenaLitera</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

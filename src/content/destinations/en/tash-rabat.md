@@ -74,27 +74,18 @@ sources:
       Location in the Kara-Koyun valley, roughly 90 km from Naryn and 60 km from At-Bashy
       village; Nestorian-monastery hypothesis
     retrieved: 2026-09-15
-gallery:
-  - src: ../../../assets/gallery/tash-rabat/tash-rabat-valley-south-of-the-caravanserai.jpg
-    alt: >-
-      A narrow grassy valley seen from high on its side, a stream winding along the floor
-      between smooth golden-brown slopes, with a rocky ridge and pale mountains closing the
-      head of it.
-    caption: >-
-      The Kara-Koyun valley south of Tash Rabat, about 3 400 m, September — the pass at the
-      head of it stands at 3 968 m and drops toward Chatyr-Kul on the far side.
-    location: Above the Kara-Koyun valley
-    elevationM: 3400
-    monthTaken: 9
-    yearTaken: 2016
-    photographer: Laurent de Walick
-    source: wikimedia
-    credit: Laurent de Walick / Wikimedia Commons
-    licence: CC BY 2.0
-    licenceUrl: https://creativecommons.org/licenses/by/2.0
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Landscape_near_Tash_Rabat_Kyrgyzstan.jpg
-    tourSlug: kel-suu-and-naryn-4x4
-heroImage: ../../../assets/gallery/tash-rabat/tash-rabat-valley-south-of-the-caravanserai.jpg
+  - label: UNESCO World Heritage Centre — Silk Roads Sites in Kyrgyzstan
+    url: https://whc.unesco.org/en/tentativelists/5518/
+    confirms: Koshoy-Korgon’s place in the Inner Tien Shan heritage landscape
+    retrieved: 2026-11-04
+  - label: VisitSilkRoad — Naryn
+    url: https://visitsilkroad.org/destination/kyrgyz-republic/naryn/
+    confirms: At-Bashi, Koshoy-Korgon and Shaar Waterfall as regional stops
+    retrieved: 2026-11-04
+  - label: Central Asia Guide — Shaar Waterfall
+    url: https://central-asia.guide/kyrgyzstan/destinations-kg/naryn/shaar-waterfall/
+    confirms: Waterfall location in Bash-Kaindy Gorge and remote approach
+    retrieved: 2026-11-04
 featured: true
 order: 9
 seo:
@@ -166,3 +157,18 @@ We build Tash-Rabat into the route between Naryn and Kel-Suu rather than running
 destination on its own, and we stay the night. A caravanserai visited at two in the afternoon
 from a coach is a ruin. The same building with the valley empty and the light going is something
 else.
+
+## The wider At-Bashy route
+
+At-Bashy (also transliterated At-Bashi) village is the practical service stop before the road turns toward Tash-Rabat and the
+high border country. Koshoy-Korgon, a walled settlement on the old Inner Tien Shan routes, lies
+nearby and gives the journey a second historical layer: its remains are part of the heritage
+landscape proposed for UNESCO’s Tentative List. The wall plan is easier to read from outside
+than from within, so allow time to walk the perimeter and visit the small local museum rather
+than treating it as a quick roadside photograph.
+
+Shaar Waterfall is a separate outing in Bash-Kaindy Gorge, farther east in At-Bashy District.
+It is reached on foot after a remote mountain approach, not from the Tash-Rabat parking area;
+route length, river crossings and weather make local guidance important. These stops can be
+combined into a Naryn-region loop, but they require separate transfers and should not be
+compressed into a single pass-through afternoon.

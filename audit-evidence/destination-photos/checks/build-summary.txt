@@ -1,0 +1,21 @@
+audit: 452 pages, 380 indexable
+
+WARN — 11
+  vague-claim (6)
+     /tours/classic/kyrgyzstan-country-tien-shan/  majestic — replace with a figure
+     /tours/cycling/five-hundred-tien-shan-miles/  unforgettable — replace with a figure
+     /tours/horse-riding/horse-riding-son-kul-lake/  unforgettable — replace with a figure
+     /tours/trekking/aksuu-traverse/  stunning — replace with a figure
+     /tours/trekking/altyn-kungey-trail/  stunning — replace with a figure
+     …and 1 more
+  thin-content (4)
+     /contact/  62 words in <main> with scripts stripped
+     /de/contact/  62 words in <main> with scripts stripped
+     /fr/contact/  72 words in <main> with scripts stripped
+     /ru/contact/  46 words in <main> with scripts stripped
+  title-long (1)
+     /destinations/ala-archa/  68 chars (over 65)
+
+11 warning(s), no errors
+10:41:33 [build] 452 page(s) built in 28.64s
+10:41:33 [build] Complete!

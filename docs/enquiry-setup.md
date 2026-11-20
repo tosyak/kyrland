@@ -1,132 +1,163 @@
-# Enquiry form setup
+# Enquiry setup and native POST contract
 
-The site is static, so the form posts to a third-party endpoint. Nothing about
-the form assumes a particular provider — Formspree, Web3Forms, Netlify Forms,
-Basin or your own handler all accept a plain POST — so swapping one for another
-is an environment variable, not a code change.
+The site is static. No recipient, provider account or external handler is currently
+configured or verified. Setting a URL makes the form available; it does **not**
+prove endpoint compatibility, acceptance or delivery. Do not deploy or send a real
+inquiry as part of the local tests below.
 
-Until `PUBLIC_ENQUIRY_ENDPOINT` is set, the contact page says the form is not
-connected and asks people to write directly. **It does not render a form that
-silently goes nowhere.**
+## Contact states and configuration
 
----
+| State                                               | Visitor sees                                                                                        |
+| --------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| `PUBLIC_ENQUIRY_ENDPOINT` configured                | Native POST form; confirmed direct contacts, if any, remain available                               |
+| No endpoint, but public company contacts configured | No form; only the configured direct links and an explanation                                        |
+| Neither configured                                  | Explicit unavailability, no invitation to use a nonexistent form/email and no response-time promise |
 
-## 1. Environment variables
+Set `PUBLIC_ENQUIRY_ENDPOINT` in the build environment or Astro `.env`. It must
+be an HTTPS URL or a same-origin absolute path to a real POST handler. HTTP
+loopback URLs are accepted only for local testing. Credentials in the URL and
+fragments are rejected. A static Astro page is not itself a POST handler.
 
-Put these in `.env` locally and in your host's environment settings for the
-build. All are read at build time, so **the site must be rebuilt after changing
-them**.
+Only confirmed **public** `email`, `phone`, `whatsapp` and/or `telegram` values
+in `src/content/company/ala-too-guides.md` may be published. At least one confirmed
+fallback contact is recommended before release. Keep the private recipient mailbox,
+provider secrets and routing rules in the handler's private configuration, never
+in `PUBLIC_*`, HTML or JavaScript. No legacy contact details were imported.
 
-| Variable                  | Required    | What it does                                                                                                                                                                      |
-| ------------------------- | ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `PUBLIC_ENQUIRY_ENDPOINT` | yes         | Where the form POSTs. Without it the form does not render.                                                                                                                        |
-| `PUBLIC_STATIC_MAP_URL`   | no          | Static-map template for the contact page. `{lat}`, `{lng}`, `{zoom}`, `{w}` and `{h}` are substituted. Without it the page draws its own locator diagram, which costs no request. |
-| `SITE_URL`                | for deploys | Canonical origin for canonical tags, hreflang and both sitemaps.                                                                                                                  |
+Production `SITE_URL`/`CONTEXT` use the separate process-environment rules in
+[build-environment.md](build-environment.md). `PUBLIC_STATIC_MAP_URL` remains
+optional and unrelated to form delivery. Rebuild after changing configuration.
 
-```bash
-# .env
-PUBLIC_ENQUIRY_ENDPOINT=https://api.web3forms.com/submit
-PUBLIC_STATIC_MAP_URL=https://maps.geoapify.com/v1/staticmap?style=osm-carto&width={w}&height={h}&center=lonlat:{lng},{lat}&zoom={zoom}&marker=lonlat:{lng},{lat};color:%23d08b2c&apiKey=YOUR_KEY
+## What the existing handler contract must accept
+
+The browser sends `application/x-www-form-urlencoded` by native POST to `action`.
+There is no fetch/CORS dependency, iframe, new provider or form framework.
+
+| Field             | Contract                                                                                                               |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| `name`            | Required, nonblank; international and single-character names allowed                                                   |
+| `email`           | Required email reply address; browser `type=email` validation                                                          |
+| `tour`            | Existing content slug or empty for undecided; validate against available tours, including the currently offered drafts |
+| `when`            | Optional free text                                                                                                     |
+| `travellers`      | Required integer, 1–30, `step=1`; retains existing range, now enforced consistently                                    |
+| `country`         | Optional free text                                                                                                     |
+| `channel`         | `email` only                                                                                                           |
+| `message`         | Optional; if entered, at least 10 characters, matching the prior client rule                                           |
+| `locale`          | `en`, `ru`, `de` or `fr`                                                                                               |
+| `source_page`     | Localized contact pathname only, no query or personal data                                                             |
+| `_redirect`       | Absolute localized `/contact/thank-you/` URL; handler must validate against an allowlist                               |
+| `company_website` | Honeypot, must be empty                                                                                                |
+| `started_at`      | Client timestamp in milliseconds; **empty is valid for no-JavaScript visitors**                                        |
+
+This is the project's contract, not a claim that any provider supports these exact
+fields. Verify the configured handler before release. If it needs authentication,
+other field names or a different redirect mechanism, adapt and test that contract
+explicitly; a generic provider URL is insufficient.
+
+The form offers email replies only because this contract collects no messenger
+identifier. WhatsApp/Telegram reply radio buttons have been removed. Confirmed
+company messenger links remain separate direct contact methods. Do not reintroduce
+form options until the handler can retain an international phone number or a usable
+Telegram identifier and those fields have accessible conditional validation plus
+a functional no-JavaScript fallback.
+
+The 1–30 traveler range and optional-message minimum are retained technical rules,
+**not newly verified business limits**. The company must confirm the maximum group
+size and whether the message minimum is useful before release.
+
+## Validation, errors and retry
+
+Native browser validation remains enabled with or without JavaScript. With JS,
+inline errors and a summary supplement it; the browser focuses the first invalid
+field. Existing hint IDs are preserved when adding/removing errors. The localized
+summary is reset on each attempt. Browser constraint messages may use the browser's
+language. The three-second client timing hint is not evidence that a visitor is a
+bot and is not security protection.
+
+Once a valid submission starts, the button and a separate in-flight guard prevent
+a second user submission. `pageshow` restores the original button, icon and state
+on browser Back, including BFCache, without clearing entered values. No names,
+addresses or message text are written to URL parameters or browser storage.
+
+The external handler must:
+
+- Revalidate all fields independently, including integer/range rules, locale,
+  channel and tour allowlists; trim/reject blank names and validate email.
+- Bound payload sizes, escape submitted text in notifications and responses, and
+  restrict `_redirect` to approved origins and localized confirmation paths.
+- Apply server-side abuse/rate controls. Honeypot/timestamp values are untrusted;
+  empty timestamps must not exclude legitimate no-JS visitors. A quick submission
+  may be autofill, not spam. Client timestamps cannot prove elapsed time.
+- On actual acceptance, return a browser response or `303 See Other` to the allowed
+  `_redirect`. Do not return a success redirect when validation or delivery setup
+  fails. Confirm provider-specific redirect behavior before enabling the endpoint.
+- On validation failure, provide accessible field errors and a way to correct or
+  return. On temporary errors, show a clear error page with instructions to use
+  browser Back and retry; do not erase entered values or echo them into URLs.
+- Provide acceptance/delivery tracking and server-side deduplication. During the
+  local abrupt-connection test Chrome retried a native POST automatically; the
+  frontend guard prevents user double-submission, not transport retries. If a
+  connection fails after acceptance, tell the visitor how to check status before
+  resending. Exactly-once processing requires handler support and is unverified.
+
+Native navigation means this page cannot inspect the external response or catch
+network failures as fetch would. An error page/browser error is followed by Back
+and retry. The handler owns error responses and acceptance acknowledgement.
+
+## Acceptance is not delivery
+
+`/contact/thank-you/` is public static HTML and can be opened directly. Its wording
+therefore explains that arrival alone does not confirm acceptance or delivery.
+It no longer asserts that the company received the request or promises an
+unconfigured autoresponder. Only an actual handler response can establish
+acceptance; only the handler/team can confirm delivery and response.
+
+`enquiry_submitted` is an attempted native submission.
+`enquiry_confirmation_viewed` is a page view, replacing the misleading
+`enquiry_completed` event. Neither is a delivery conversion. See
+[analytics.md](analytics.md). Do not infer mailbox receipt from either event.
+
+## Tour context and no-JavaScript behavior
+
+With JavaScript, `?tour=` is matched against generated content options; unknown
+values are ignored. A changed selection updates all contact-page language links.
+Only the validated `tour` parameter is copied; all other parameters and fragments
+are omitted. Available translations are preferred; missing translations use
+English trip names with an explicit explanation and `lang=en` on those options.
+
+Without JavaScript, the native select and POST still work. Static HTML cannot read
+the incoming query: a visible `<noscript>` note asks visitors to select the trip
+manually, including after changing language. This is a documented fallback, not a
+claim of automatic no-JS query preservation. Native Back may restore values as
+supported by the browser; the frontend does not persist personal data itself.
+
+## Local verification only
+
+Use an isolated source copy to keep local fixture builds out of production:
+
+```sh
+PUBLIC_ENQUIRY_ENDPOINT=/mock-enquiry SITE_URL=http://127.0.0.1:4350 pnpm run build
+pnpm run check:enquiry -- /path/to/fixture/dist /path/to/test-evidence
 ```
 
-`.env` is gitignored. Do not commit a key.
+The test serves static files and a mock POST handler on loopback port 4350. It
+refuses to submit if the form action is not that exact local mock. It uses Chrome
+(`CHROME_PATH` if needed) and the existing Lighthouse-installed puppeteer-core;
+no dependencies are downloaded and external DNS is blocked. The mock never sends
+messages. Its success/error responses are simulations, not provider verification.
 
-## 2. What the form sends
+Coverage: required/invalid inputs, traveler boundaries/fractions, email-only reply
+contract, hint restoration, stale summary, native POST, repeated submission,
+303/400/503/connection drop, actual BFCache Back and retry, validated tour context,
+all contact languages, keyboard order, mobile form reflow, axe on the changed
+form, and functional native validation/submission with JavaScript disabled.
 
-Every submission is `application/x-www-form-urlencoded` with these names:
+Also build without endpoint and with only synthetic direct-contact fixtures in a
+temporary company record; do not write test contacts into production content.
+See [stage-two evidence](../audit-evidence/remediation-stage2/README.md).
 
-| Field             | Always sent | Notes                                                                      |
-| ----------------- | ----------- | -------------------------------------------------------------------------- |
-| `name`            | yes         | Required, validated both sides.                                            |
-| `email`           | yes         | Required, validated both sides.                                            |
-| `tour`            | yes         | Tour slug, or empty for "not sure yet".                                    |
-| `when`            | yes         | Free text — a date range or just a month.                                  |
-| `travellers`      | yes         | Number, 1–30.                                                              |
-| `country`         | yes         | Free text.                                                                 |
-| `channel`         | yes         | `email`, `whatsapp` or `telegram` — how they want the reply.               |
-| `message`         | yes         | Free text, may be empty.                                                   |
-| `locale`          | yes         | `en`, `ru`, `de` or `fr`. **Use this to pick the autoresponder language.** |
-| `source_page`     | yes         | Path the enquiry came from.                                                |
-| `_redirect`       | yes         | Where to send the browser afterwards — the localised thank-you page.       |
-| `company_website` | yes         | **Honeypot. Must be empty.** Reject the submission if it has any value.    |
-| `started_at`      | yes         | Millisecond timestamp of when the form was rendered.                       |
-
-Some providers use a different name for the redirect (`_next` on Web3Forms,
-`_redirect` on Basin). If yours differs, change the one hidden input in
-`src/components/EnquiryForm.astro` rather than anything else.
-
-## 3. Spam handling
-
-**There is no CAPTCHA and there should not be one.** A CAPTCHA is a tax on every
-honest visitor to stop a problem two hidden fields stop nearly as well, and on
-this site the form _is_ the conversion.
-
-Two checks, both applied in the browser and both of which **your endpoint should
-re-apply**, because anything client-side can be skipped by a bot posting
-directly:
-
-1. **Honeypot.** `company_website` is invisible and not focusable. A human never
-   fills it. If it arrives non-empty, drop the submission silently — do not
-   return an error, which just tells the bot to try again.
-2. **Timing.** `started_at` is set when the form renders. If
-   `now - started_at < 3000` ms, it was not typed by a person. The browser
-   refuses and asks the visitor to send it again; your endpoint should drop it.
-
-Most providers have a rules or filter feature that can do both. On Web3Forms,
-the built-in `botcheck` field does the honeypot job and can be used instead.
-
-## 4. The autoresponder
-
-Send one, and **send it in the language in the `locale` field.** A visitor who
-wrote in Russian and gets an English acknowledgement has learned something
-about how the reply will go.
-
-It should say:
-
-- what they sent, quoted back — the tour, the dates, the number of travellers;
-- who will answer, by name;
-- within how many hours, matching `responseHours` in the company record;
-- that a proposal is free and carries no obligation;
-- what to do if nothing arrives.
-
-The thank-you page says all of this too. They should agree — if you change the
-response-time promise, change it in `src/content/company/ala-too-guides.md`,
-which is where the page and this document both read it from.
-
-## 5. Where enquiries go
-
-Set the endpoint to deliver to a mailbox the office actually reads, not to a
-dashboard somebody has to remember to open. If the provider supports it, put
-`tour` and `locale` in the subject line so the inbox sorts itself.
-
-## 6. Conversion tracking
-
-The form fires two provider-agnostic signals, so any analytics tool works and
-none is assumed:
-
-| When                              | DOM event           | `dataLayer` event     |
-| --------------------------------- | ------------------- | --------------------- |
-| Submit passes validation          | `enquiry:submitted` | `enquiry_submitted`   |
-| Thank-you page loads              | `enquiry:completed` | `enquiry_completed`   |
-| WhatsApp or Telegram link clicked | `enquiry:chat`      | `enquiry_chat_opened` |
-
-**Count `enquiry_completed`, not `enquiry_submitted`.** A native form post
-navigates away, and an on-submit handler cannot be relied on to have reported
-anything before the page unloads. The submit event is there for funnel analysis;
-the thank-you page is the one that means it arrived.
-
-`enquiry_chat_opened` matters as much as either. In this market a messaging
-thread converts better than a form, and an operator who only counts form
-submissions will conclude their contact page is failing when it is working.
-
-## 7. Testing it
-
-1. Set `PUBLIC_ENQUIRY_ENDPOINT`, rebuild, and submit the form — **with
-   JavaScript disabled first.** It must post and land on the thank-you page.
-   That is the path that has to work; the script is only an enhancement.
-2. Submit again with JavaScript on. Check the validation messages appear in the
-   page language and that focus moves to the first bad field.
-3. Fill the honeypot using dev tools and submit. It should be dropped.
-4. Submit within three seconds. It should be refused.
-5. Check the autoresponder arrives, in the right language.
-6. Check the enquiry reaches the office mailbox.
+Before release the owner still needs to supply the compatible endpoint, private
+recipient/routing configuration, confirmed public fallback contact(s), approved
+production origin, and confirmation of group/message limits. Real acceptance,
+server validation, duplicate handling, autoresponder and delivery require a
+separately authorized end-to-end test. **The inquiry flow is not production-ready.**

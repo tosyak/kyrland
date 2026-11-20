@@ -10,6 +10,8 @@ import { t, localeTags, type UIKey } from '../../../i18n';
 import { localePaths, localizePath } from '../../../i18n/routing';
 import { getDestinations, getToursByDestination } from '../../../lib/content';
 import { destinationItemList } from '../../../lib/schema-org';
+import { usablePhoto } from '../../../lib/photography';
+import { destinationPhotoCredit } from '../../../lib/destination-photos';
 
 /**
  * One flat index. Every destination is a card; the region and month controls
@@ -24,7 +26,19 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
 const tag = localeTags[locale];
-const destinations = await getDestinations(locale);
+// Match the card's gallery/hero visibility, keeping the existing order in each group.
+const destinations = (await getDestinations(locale))
+  .map((destination) => ({
+    destination,
+    hasPhoto: Boolean(
+      destination.data.gallery.length > 0 ||
+      (destination.data.heroImage &&
+        (destinationPhotoCredit(destination.data.heroImage, locale) ||
+          usablePhoto(destination.data.heroImage))),
+    ),
+  }))
+  .sort((a, b) => Number(b.hasPhoto) - Number(a.hasPhoto))
+  .map(({ destination }) => destination);
 const counts = await Promise.all(
   destinations.map(
     async (entry) => (await getToursByDestination(entry.data.slug, locale)).length,
@@ -35,7 +49,7 @@ const monthFormat = new Intl.DateTimeFormat(tag, { month: 'short' });
 const monthName = (m: number) => monthFormat.format(new Date(Date.UTC(2024, m - 1, 1)));
 const bestTime = (months: number[]) =>
   months.length === 0
-    ? '—'
+    ? undefined
     : `${monthName(months[0]!)} – ${monthName(months[months.length - 1]!)}`;
 
 /* The geographic introduction, in reading order. Prose lives in the locale
@@ -125,7 +139,9 @@ const site = Astro.site ?? new URL(Astro.url.origin);
         <li
           class="contents"
           data-place
-          data-region={destination.data.region}
+          data-region={[destination.data.region, ...destination.data.additionalRegions].join(
+            ',',
+          )}
           data-months={destination.data.bestMonths.join(',')}
           data-name={destination.data.name}
         >
@@ -137,8 +153,11 @@ const site = Astro.site ?? new URL(Astro.url.origin);
             tourCount={counts[index] ?? 0}
             bestTime={bestTime(destination.data.bestMonths)}
             elevationM={destination.data.elevationM}
-            region={t(locale, `region.${destination.data.region}` as UIKey)}
+            region={[destination.data.region, ...destination.data.additionalRegions]
+              .map((region) => t(locale, `region.${region}` as UIKey))
+              .join(' · ')}
             image={destination.data.heroImage}
+            images={destination.data.gallery}
           />
         </li>
       ))}

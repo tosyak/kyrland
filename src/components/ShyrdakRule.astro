@@ -11,9 +11,12 @@
  *
  * `contour` swaps the motif for nested survey contours, for use where the
  * topographic register fits better than the textile one.
+ * `shyrdak` is the footer border, redrawn from the supplied reference:
+ * a continuous chain of paired scrolls with a pointed leaf between them,
+ * turned horizontally and drawn as solid shapes rather than thin strokes.
  */
 export interface Props {
-  variant?: 'horn' | 'contour';
+  variant?: 'horn' | 'contour' | 'shyrdak';
   /** Colour role for the stroke. */
   tone?: 'rule' | 'accent' | 'primary';
   class?: string;
@@ -24,6 +27,11 @@ const { variant = 'horn', tone = 'rule', class: className } = Astro.props;
 /* Pattern ids must be unique per instance: two rules on one page sharing an id
    would both resolve to whichever <defs> came first. */
 const uid = `shyrdak-${variant}-${Math.random().toString(36).slice(2, 10)}`;
+const isBorder = variant === 'shyrdak';
+const tileWidth = isBorder ? 80 : 40;
+const height = isBorder ? 72 : 24;
+const motifScale = isBorder ? 0.4 : 1;
+const renderedHeight = height * motifScale;
 
 const tones = {
   rule: 'text-rule-strong',
@@ -46,6 +54,31 @@ const horn = `
   <path d="M38 12 C 38 19, 32 22.5, 26 20.5 C 20.5 18.7, 19.5 13, 23.5 11.2 C 26.8 9.7, 29.4 12.6, 27.6 14.8" />
 `;
 
+/* Redraw one of the reference's broad, tapering curls in its vertical
+   orientation. Its reflection completes the pair. The pair joins the next
+   repeat at matching endpoints and is rotated as a whole so the leaf faces up. */
+const scrollCut = `M20 0
+  C-4 21 -7 46 17 65
+  C33 78 60 74 74 58
+  C90 38 84 10 63 4
+  C43 -3 24 10 27 29
+  C29 46 51 52 61 40
+  C69 30 60 21 51 24
+  C60 30 54 37 46 35
+  C34 32 35 18 46 14
+  C64 8 78 25 72 41
+  C68 56 54 65 39 63
+  C13 61 6 38 16 20
+  L35 0Z`;
+
+const shyrdak = `
+  <g fill="currentColor" stroke="none" transform="matrix(0 -0.5882352941 0.5882352941 0 0 68)">
+    <path d="${scrollCut}" />
+    <path d="${scrollCut}" transform="translate(0 136) scale(1 -1)" />
+    <path d="M64 68 C82 57 98 59 110 68 C98 77 82 79 64 68Z" />
+  </g>
+`;
+
 const contour = `
   <path d="M0 17 C 8 17, 11 8, 20 8 C 29 8, 32 17, 40 17" stroke-width="1" />
   <path d="M0 21 C 8 21, 12 12.5, 20 12.5 C 28 12.5, 32 21, 40 21" stroke-width="1" />
@@ -56,13 +89,13 @@ const contour = `
 <div class:list={['w-full', tones[tone], className]} aria-hidden="true">
   <!--
     No viewBox, deliberately. A viewBox would scale the whole drawing to the
-    element width, stretching one 60-unit tile across the full rule. Without
+    element width, stretching a single tile across the full rule. Without
     one, user units equal CSS pixels, so patternUnits="userSpaceOnUse" tiles
-    the motif every 60px at its true size however wide the container is.
+    the motif at its true size however wide the container is.
   -->
   <svg
     width="100%"
-    height="24"
+    height={renderedHeight}
     fill="none"
     stroke="currentColor"
     stroke-width={variant === 'horn' ? 2.75 : 1}
@@ -70,10 +103,22 @@ const contour = `
     focusable="false"
   >
     <defs>
-      <pattern id={uid} x="0" y="0" width="40" height="24" patternUnits="userSpaceOnUse">
-        <Fragment set:html={variant === 'horn' ? horn : contour} />
+      <pattern
+        id={uid}
+        x={isBorder ? '50%' : 0}
+        y="0"
+        width={tileWidth}
+        height={height}
+        patternUnits="userSpaceOnUse"
+        patternTransform={
+          isBorder
+            ? `translate(${(-tileWidth * motifScale) / 2} 0) scale(${motifScale})`
+            : undefined
+        }
+      >
+        <Fragment set:html={isBorder ? shyrdak : variant === 'horn' ? horn : contour} />
       </pattern>
     </defs>
-    <rect width="100%" height="24" fill={`url(#${uid})`} stroke="none" />
+    <rect width="100%" height={renderedHeight} fill={`url(#${uid})`} stroke="none" />
   </svg>
 </div>

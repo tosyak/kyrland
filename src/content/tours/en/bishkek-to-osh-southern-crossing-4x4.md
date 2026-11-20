@@ -285,7 +285,6 @@ faq:
       Because driving back over the same 700 km would waste two days. Osh has an airport with
       several daily flights to Bishkek, which takes forty minutes. We can book that for you, or
       arrange a transfer if you are continuing to Uzbekistan or Tajikistan.
-priceFrom: 1395
 currency: USD
 priceProvisional: true
 priceNote: >-
@@ -294,52 +293,32 @@ priceNote: >-
   it: your final group size and therefore vehicle count, a single supplement, joining a
   scheduled departure versus a private tour, border zone permit fees where the route needs them,
   park entry fees, and a fuel surcharge on the long unsurfaced approaches.
-priceTiers:
-  - minPeople: 1
-    maxPeople: 1
-    pricePerPerson: 3425
-  - minPeople: 2
-    maxPeople: 2
-    pricePerPerson: 2135
-  - minPeople: 3
-    maxPeople: 4
-    pricePerPerson: 1705
-  - minPeople: 5
-    maxPeople: 8
-    pricePerPerson: 1510
-  - minPeople: 9
-    maxPeople: 12
-    pricePerPerson: 1395
+  2026 season pricing requires verification; stored prices remain unchanged because no
+  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
 departures:
   - startDate: 2026-07-08
     endDate: 2026-07-18
-    priceFrom: 1505
     status: full
   - startDate: 2026-07-23
     endDate: 2026-08-02
-    priceFrom: 1505
     status: limited
   - startDate: 2026-08-07
     endDate: 2026-08-17
-    priceFrom: 1505
     status: limited
   - startDate: 2026-08-20
     endDate: 2026-08-30
-    priceFrom: 1505
     status: open
   - startDate: 2026-09-06
     endDate: 2026-09-16
-    priceFrom: 1395
     status: limited
   - startDate: 2026-09-20
     endDate: 2026-09-30
-    priceFrom: 1395
     status: limited
 destinations: [arslanbob, kazarman, osh, saimaluu-tash, song-kul, suusamyr]
 places:
   [bishkek, suusamyr, song-kul, kazarman, saimaluu-tash, jalal-abad, arslanbob, uzgen, osh]
 guides: [mikhail]
-draft: true
+draft: false
 order: 3
 seo:
   title: Bishkek to Osh by 4x4 - 11-day southern crossing

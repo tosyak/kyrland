@@ -73,7 +73,6 @@ sources:
     confirms: >-
       Высоты перевалов на маршруте Барскоон — Арабель
     retrieved: 2026-09-15
-heroImage: ../../../assets/pass.jpg
 featured: false
 order: 16
 seo:

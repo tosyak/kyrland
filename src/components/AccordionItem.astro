@@ -13,16 +13,17 @@ import Icon from './Icon.astro';
  */
 export interface Props {
   summary: string;
+  lang?: string;
   /** Shared group name; siblings sharing it behave as one accordion. */
   name?: string;
   open?: boolean;
   class?: string;
 }
 
-const { summary, name, open = false, class: className } = Astro.props;
+const { summary, lang, name, open = false, class: className } = Astro.props;
 ---
 
-<details name={name} open={open} class:list={['group', className]}>
+<details lang={lang} name={name} open={open} class:list={['group', className]}>
   <summary class="hover:bg-sunk flex cursor-pointer list-none items-center justify-between gap-4 px-2 py-4 font-medium transition-colors [&::-webkit-details-marker]:hidden">
     <span class="text-base">{summary}</span>
     <Icon

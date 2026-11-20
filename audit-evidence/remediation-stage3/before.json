@@ -1,0 +1,190 @@
+{
+  "index.html": {
+    "title": "Guided treks in the Kyrgyz Tien Shan · Ala-Too Guides",
+    "founders": [
+      {
+        "@context": "https://schema.org",
+        "@type": ["TravelAgency", "LocalBusiness"],
+        "@id": "http://127.0.0.1:4350/#organisation",
+        "name": "Ala-Too Guides",
+        "url": "http://127.0.0.1:4350/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Kyrgyzstan"
+        },
+        "foundingDate": "1997",
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Alexander Danichkin"
+          },
+          {
+            "@type": "Person",
+            "name": "Lyubov Danichkina"
+          },
+          {
+            "@type": "Person",
+            "name": "Mikhail Danichkin"
+          },
+          {
+            "@type": "Person",
+            "name": "Olga Danichkina"
+          },
+          {
+            "@type": "Person",
+            "name": "Vitali Danichkin"
+          }
+        ],
+        "knowsLanguage": ["English", "Русский", "Кыргызча", "Deutsch"],
+        "mainEntityOfPage": "http://127.0.0.1:4350/"
+      }
+    ],
+    "priceSamples": [],
+    "departureDates": []
+  },
+  "tours/trekking/aksuu-traverse/index.html": {
+    "title": "Aksuu Traverse · Ala-Too Guides",
+    "founders": [
+      {
+        "@context": "https://schema.org",
+        "@type": ["TravelAgency", "LocalBusiness"],
+        "@id": "http://127.0.0.1:4350/#organisation",
+        "name": "Ala-Too Guides",
+        "url": "http://127.0.0.1:4350/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Kyrgyzstan"
+        },
+        "foundingDate": "1997",
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Alexander Danichkin"
+          },
+          {
+            "@type": "Person",
+            "name": "Lyubov Danichkina"
+          },
+          {
+            "@type": "Person",
+            "name": "Mikhail Danichkin"
+          },
+          {
+            "@type": "Person",
+            "name": "Olga Danichkina"
+          },
+          {
+            "@type": "Person",
+            "name": "Vitali Danichkin"
+          }
+        ],
+        "knowsLanguage": ["English", "Русский", "Кыргызча", "Deutsch"],
+        "mainEntityOfPage": "http://127.0.0.1:4350/tours/trekking/aksuu-traverse/"
+      }
+    ],
+    "priceSamples": [
+      "$920",
+      "$920",
+      "$920",
+      "$995",
+      "$995",
+      "$995",
+      "$995",
+      "$530",
+      "$1,050",
+      "$760",
+      "$920",
+      "$2,300"
+    ],
+    "departureDates": [
+      "2026-06-07",
+      "2026-06-14",
+      "2026-06-22",
+      "2026-06-29",
+      "2026-07-08",
+      "2026-07-15",
+      "2026-07-21",
+      "2026-07-28",
+      "2026-08-06",
+      "2026-08-13",
+      "2026-08-22",
+      "2026-08-29",
+      "2026-06-07",
+      "2026-06-14",
+      "2026-06-22",
+      "2026-06-29",
+      "2026-07-08",
+      "2026-07-15"
+    ]
+  },
+  "ru/tours/trekking/aksuu-traverse/index.html": {
+    "title": "Траверс Аксуу · Ala-Too Guides",
+    "founders": [
+      {
+        "@context": "https://schema.org",
+        "@type": ["TravelAgency", "LocalBusiness"],
+        "@id": "http://127.0.0.1:4350/#organisation",
+        "name": "Ala-Too Guides",
+        "url": "http://127.0.0.1:4350/",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Kyrgyzstan"
+        },
+        "foundingDate": "1997",
+        "founder": [
+          {
+            "@type": "Person",
+            "name": "Alexander Danichkin"
+          },
+          {
+            "@type": "Person",
+            "name": "Lyubov Danichkina"
+          },
+          {
+            "@type": "Person",
+            "name": "Mikhail Danichkin"
+          },
+          {
+            "@type": "Person",
+            "name": "Olga Danichkina"
+          },
+          {
+            "@type": "Person",
+            "name": "Vitali Danichkin"
+          }
+        ],
+        "knowsLanguage": ["English", "Русский", "Кыргызча", "Deutsch"],
+        "mainEntityOfPage": "http://127.0.0.1:4350/ru/tours/trekking/aksuu-traverse/"
+      }
+    ],
+    "priceSamples": [],
+    "departureDates": [
+      "2026-06-07",
+      "2026-06-14",
+      "2026-06-22",
+      "2026-06-29",
+      "2026-07-08",
+      "2026-07-15",
+      "2026-07-21",
+      "2026-07-28",
+      "2026-08-06",
+      "2026-08-13",
+      "2026-08-22",
+      "2026-08-29",
+      "2026-06-07",
+      "2026-06-14",
+      "2026-06-22",
+      "2026-06-29",
+      "2026-07-08",
+      "2026-07-15"
+    ]
+  },
+  "publisher": {
+    "name": "Ala-Too Guides",
+    "url": "http://127.0.0.1:4350/",
+    "foundingDate": "1997",
+    "country": "KG"
+  },
+  "exportDepartures": [],
+  "llmsHeading": "# Ala-Too Guides"
+}

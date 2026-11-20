@@ -1,11 +1,12 @@
+import { commercial } from '../lib/commercial.mjs';
 import type { APIRoute } from 'astro';
 import {
-  getAllTours,
+  getCompanyName,
+  getTours,
   getCategories,
   getCompare,
   getDestinations,
   getGuides,
-  getPractical,
 } from '../lib/content';
 import { localizePath } from '../i18n/routing';
 import { GLOSSARY_GROUPS, TERMS } from '../data/glossary';
@@ -17,7 +18,7 @@ import { GLOSSARY_GROUPS, TERMS } from '../data/glossary';
  * everything worth reading, in one file, as plain Markdown, so a model that
  * cannot or will not crawl 245 pages can still get the substance in one fetch.
  *
- * What goes in is the text that answers questions — the practical pages, the
+ * What goes in is the text that answers questions — the
  * destination facts, the tour itineraries. What stays out is chrome, navigation
  * and anything that only makes sense as a page.
  */
@@ -25,29 +26,29 @@ export const GET: APIRoute = async ({ site }) => {
   const origin = (site ?? new URL('https://example.com')).href.replace(/\/$/, '');
   const url = (path: string) => `${origin}${path}`;
 
-  const [practical, compare, destinations, categories, tours, guides] = await Promise.all([
-    getPractical('en'),
+  const [compare, destinations, categories, tours, guides] = await Promise.all([
     getCompare('en'),
     getDestinations('en'),
     getCategories('en'),
-    getAllTours('en'),
+    getTours('en'),
     getGuides(),
   ]);
 
   const out: string[] = [];
   const push = (...values: string[]) => out.push(...values);
+  const guideBySlug = new Map(guides.map((guide) => [guide.data.slug, guide]));
 
   /* The rendered Markdown body of an entry, as authored. `body` is the raw
      source, which is what a model wants — no HTML to strip. */
   const body = (entry: { body?: string }) => (entry.body ?? '').trim();
 
   push(
-    '# Ala-Too Guides — full text',
+    `# ${await getCompanyName()} — full text`,
     '',
     `Everything below is from ${origin}, generated at build time on ` +
       `${new Date().toISOString().slice(0, 10)}.`,
     '',
-    'No price on this site is a quote. Every tour is unpriced pending confirmation.',
+    'Only verified prices are published; otherwise request a quote for your dates and group size.',
     'Only Mikhail Danichkin holds an IFMGA carnet; the other guides hold different',
     'qualifications, named individually below.',
     '',
@@ -55,40 +56,22 @@ export const GET: APIRoute = async ({ site }) => {
     '',
   );
 
-  push('# Practical information', '');
-  for (const entry of [...practical].sort((a, b) => a.data.order - b.data.order)) {
-    const d = entry.data;
-    push(
-      `## ${d.question}`,
-      '',
-      `Source: ${url(localizePath(`/practical/${d.slug}/`, 'en'))}`,
-      `Written by: ${d.author}. Last checked: ${(d.updatedDate ?? d.publishDate)
-        .toISOString()
-        .slice(0, 10)}.`,
-      '',
-      `**${d.answer}**`,
-      '',
-      body(entry),
-      '',
-    );
-    for (const q of d.moreQuestions) {
-      push(`### ${q.question}`, '', q.answer, '');
-    }
-    push('---', '');
-  }
-
   /* Comparisons. Reproduced whole — verdict, every option with the case for
      and against it, and the section where the answer is no — because a
      comparison quoted without its downsides is an advertisement. */
   push('# Choosing a trip', '');
   for (const entry of compare) {
     const d = entry.data;
+    const authorName =
+      d.authorName ??
+      (d.author ? guideBySlug.get(d.author)?.data.name : undefined) ??
+      (await getCompanyName());
     push(
       `## ${d.question}`,
       '',
       `Source: ${url(localizePath(`/compare/${d.slug}/`, 'en'))}`,
       `Figures last checked: ${d.lastChecked.toISOString().slice(0, 10)}. ` +
-        `Written by ${d.author}.`,
+        `Written by ${authorName}.`,
       '',
       d.verdict,
       '',
@@ -149,13 +132,33 @@ export const GET: APIRoute = async ({ site }) => {
       '',
       `Source: ${url(localizePath(`/destinations/${d.slug}/`, 'en'))}`,
       ...(d.altNames.length > 0 ? [`Also written: ${d.altNames.join(', ')}.`] : []),
-      `Elevation: ${d.elevationM} m. Coordinates: ${d.coordinates.lat}, ${d.coordinates.lng}. ` +
-        `Region: ${d.region}. Season: months ${d.seasonOpen}–${d.seasonClose}, best ${d.bestMonths.join('/')}.` +
-        `${d.requiresPermit ? ' Border permit required.' : ''}`,
+      [
+        d.elevationM !== undefined ? `Elevation: ${d.elevationM} m.` : undefined,
+        d.elevationNote,
+        d.coordinates ? `Coordinates: ${d.coordinates.lat}, ${d.coordinates.lng}.` : undefined,
+        d.coordinateNote,
+        `Region: ${[d.region, ...d.additionalRegions].join(', ')}.`,
+        d.seasonOpen !== undefined && d.seasonClose !== undefined
+          ? `Season: months ${d.seasonOpen}–${d.seasonClose}.`
+          : undefined,
+        d.bestMonths.length ? `Best months: ${d.bestMonths.join('/')}.` : undefined,
+        d.requiresPermit ? 'Border permit required.' : undefined,
+        d.permitNote,
+      ]
+        .filter(Boolean)
+        .join(' '),
       '',
       `Getting there: ${d.gettingThere
         .map(
-          (route) => `${route.from} — ${route.hours} h, ${route.roadSurface}, ${route.vehicle}`,
+          (route) =>
+            `${route.from} — ${[
+              route.hours !== undefined ? `${route.hours} h` : undefined,
+              route.roadSurface,
+              route.vehicle,
+              route.note,
+            ]
+              .filter(Boolean)
+              .join(', ')}`,
         )
         .join('; ')}.`,
       '',
@@ -168,15 +171,6 @@ export const GET: APIRoute = async ({ site }) => {
       push('First-hand notes from our guides:', '');
       for (const note of d.firstHand) {
         push(`- ${note.note}${note.guide ? ` — ${note.guide}` : ''}`);
-      }
-      push('');
-    }
-    if (d.sources.length > 0) {
-      push('Sources for the figures above:', '');
-      for (const source of d.sources) {
-        push(
-          `- ${source.label}: ${source.url}${source.confirms ? ` — ${source.confirms}` : ''}`,
-        );
       }
       push('');
     }
@@ -211,7 +205,9 @@ export const GET: APIRoute = async ({ site }) => {
         `${d.maxElevationM ? ` Maximum elevation: ${d.maxElevationM} m.` : ''}` +
         `${d.difficulty ? ` Difficulty: ${d.difficulty} of 5.` : ''}` +
         `${d.seasonMonths.length > 0 ? ` Runs in months ${d.seasonMonths.join('/')}.` : ''}` +
-        ' Price: not published.',
+        (commercial(d).price !== undefined
+          ? ` Price from: ${d.currency} ${commercial(d).price}.`
+          : ' Price: on request.'),
       '',
       d.summary,
       '',
@@ -237,9 +233,7 @@ export const GET: APIRoute = async ({ site }) => {
     push(
       `## ${d.name}`,
       '',
-      /* Anastasia is off the /about/ team list, so `#anastasia` no longer
-         resolves there — cite the page itself rather than a dead anchor. */
-      `Source: ${url(localizePath('/about/', 'en'))}${d.slug === 'anastasia' ? '' : `#${d.slug}`}`,
+      `Source: ${url(localizePath('/about/', 'en'))}#${d.slug}`,
       `${d.role}. Guiding since ${d.yearsActive.from}.` +
         `${d.basedIn ? ` Based in ${d.basedIn}.` : ''}` +
         ` Languages: ${d.languages.join(', ')}.`,

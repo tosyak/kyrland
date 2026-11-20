@@ -74,7 +74,6 @@ sources:
       the slopes, cottages/bathhouse/stove-heated yurt accommodation, and routes on the Charkuduk
       pass, Tup valley, Tuz gorge and Urchashka with 300–800 m of vertical
     retrieved: 2026-09-21
-heroImage: ../../../assets/jailoo.jpg
 featured: false
 order: 35
 seo:

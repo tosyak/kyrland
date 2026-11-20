@@ -72,7 +72,6 @@ sources:
     confirms: >-
       Три небольших юрточных лагеря у озера, по три-пять юрт каждый, работают в тёплый сезон
     retrieved: 2026-09-15
-heroImage: ../../../assets/lake.jpg
 featured: false
 order: 19
 seo:

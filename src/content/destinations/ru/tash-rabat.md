@@ -74,26 +74,6 @@ sources:
       Расположение в долине Кара-Коюн, примерно в 90 км от Нарына и 60 км от села Ат-Баши;
       гипотеза несторианского монастыря
     retrieved: 2026-09-15
-gallery:
-  - src: ../../../assets/gallery/tash-rabat/tash-rabat-valley-south-of-the-caravanserai.jpg
-    alt: >-
-      Узкая травянистая долина, снятая с высоты сбоку, ручей вьётся по дну между гладкими
-      золотисто-бурыми склонами, а в верховье её замыкают скалистый гребень и бледные горы.
-    caption: >-
-      Долина Кара-Коюн к югу от Таш-Рабата, около 3400 м, сентябрь — перевал в её верховье стоит
-      на высоте 3968 м и спускается к Чатыр-Кулю на другой стороне.
-    location: Над долиной Кара-Коюн
-    elevationM: 3400
-    monthTaken: 9
-    yearTaken: 2016
-    photographer: Laurent de Walick
-    source: wikimedia
-    credit: Laurent de Walick / Wikimedia Commons
-    licence: CC BY 2.0
-    licenceUrl: https://creativecommons.org/licenses/by/2.0
-    sourceUrl: https://commons.wikimedia.org/wiki/File:Landscape_near_Tash_Rabat_Kyrgyzstan.jpg
-    tourSlug: kel-suu-and-naryn-4x4
-heroImage: ../../../assets/gallery/tash-rabat/tash-rabat-valley-south-of-the-caravanserai.jpg
 featured: true
 order: 9
 seo:

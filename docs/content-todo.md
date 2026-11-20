@@ -1,4 +1,48 @@
+> Update — 24 September 2026: the user approved all 35 current tour programmes
+> (70 EN/RU records). All now use `draft: false`; prices and departure verification
+> remain independent. See [the approval record](tour-programme-approval.md).
+> Earlier draft-status statements below are historical.
+
+> Current publication rules (stage 4): `draft: false` requires explicit editorial
+
+> Stage five (23 September 2026): known scaffold images are omitted from the
+> affected cards, profiles and heroes; approved replacements are still missing.
+> See [photography requirements](photography-requirements.md). Blog and practical
+> records now require explicit editorial permission (`draft: false`); none of the
+> current four articles or twelve practical records has been approved by this
+> change. Journal pages and RSS have since been removed; article records remain
+> internal. Homepage planning
+> uses validated references and intentionally remains empty until approval.
+> Historical notes below are retained; current rules are in
+> [publication and languages](publication-and-languages.md).
+> approval, independently of prices/tiers. Public lists/exports exclude drafts;
+> actual tour records remain unchanged. Older planning notes below are historical;
+> follow [the editor note](publication-and-languages.md) for current behavior.
+
 # Content TODO — migrated tours
+
+## Destination additions — 17 October 2026
+
+Imported 24 missing English destinations from `src/content/destinations/en/new/`.
+Six source entries already have pages: Altyn-Arashan, Arabel, Chon-Kemin,
+Jeti-Oguz, Kol-Ukok, and Enilchek village (covered by Sary-Jaz). Their existing
+pages were retained. Original import files remain unchanged and are not live records.
+
+All 24 additions now also have Russian, German and French translations (72 new
+language records), requested by the user on 17 October 2026. Each locale has 59
+destination records. Slugs, numeric facts, source URLs and retrieval dates are
+shared with English; unverified fields remain omitted in every language.
+
+All 24 additions still need reviewed photographs; their photo-registry counts
+are explicitly zero. No first-hand guide notes were supplied. Missing elevations,
+coordinates, seasons, permit decisions and route times remain omitted rather
+than inferred; source qualifications remain on each record. In particular,
+Ak-Kol near Dungurme needs identity/pin confirmation, Kezhige-Kol has an
+unconfirmed spelling, and the Chon-Kyzyl-Suu identification remains qualified.
+Current route access, permits, lodging and seasonal operations still require
+the local checks described in each entry and the source folder's README.
+
+## Historical tour migration
 
 Generated from migrating the 26 tour pages on kyrgyzland.com into `src/content/tours/`.
 Every field listed here is **empty because the source page does not state it**. Nothing has
@@ -61,17 +105,20 @@ the one that would benefit from being brought up to the English.
 
 ---
 
-## PRICING — every figure below is a placeholder
+## PRICING — stored price sets approved for display
 
-**Nothing in `priceFrom`, `priceTiers` or `departures` is a quoted price.** All 30
-tours carry `priceProvisional: true`, and the schema refuses to publish a tour
-while that flag is set — clearing `draft` without confirming the prices fails the
-build. That is deliberate: it makes it impossible to ship a modelled number as a
-quote by accident.
+The stored amounts were originally modelled from market bands rather than taken
+from the old public price tables. On 5 November 2026, the owner approved the
+existing base prices, exact group-size tiers, price notes and any
+departure-specific price amounts for display. `priceProvisional: false` is set
+on the 120 localized records that have complete price sets (30 per locale).
+Records without price data remain “Price on request.” Departure dates and
+availability are still unverified and hidden because `departuresVerified` is
+false.
 
 ### How the figures were modelled
 
-No prices were supplied, so these were derived from the published market bands:
+The initial draft amounts were derived from the published market bands:
 
 | Anchor                       | Rate                                                   |
 | ---------------------------- | ------------------------------------------------------ |
@@ -80,7 +127,7 @@ No prices were supplied, so these were derived from the published market bands:
 | Jeep tours generally         | $127–165 per person per day                            |
 | Nur's Travel, 11-day 4x4     | $1,399 pp for 8 ($127/day); $2,150 pp for 2 ($195/day) |
 
-Day rate at the largest tier (9–12 people), per person per day: classic $105,
+Day rate at the largest tier (9–12 people), per person per day: roadtrip $105,
 trekking $115, horse-riding $118, cycling $125, mountaineering $132, jeep $127,
 ski touring $148. Add-ons are priced flat rather than per day.
 
@@ -89,17 +136,18 @@ curve is deliberately flatter — a Land Cruiser carries four, so a fifth passen
 means a second vehicle and a second driver, and per-person cost steps rather than
 slides. Our 2-vs-8 spread is 1.53x against Nur's observed 1.54x.
 
-**What the office needs to do:** replace every number, then set
-`priceProvisional: false` on each tour. Until then they stay out of listings.
+These are the figures currently approved for display. The table below records
+their original calculation basis; it is not a transcription of the old public
+price tables.
 
 ### The figures as they stand
 
-| Tour                                              | Category       | Days | 1 pax  | 2 pax  | 3–4    | 5–8    | 9–12 (= priceFrom) | 2026 departures |
+| Tour                                              | Category       | Days | 1 pax  | 2 pax  | 4 pax  | 8 pax  | 12 pax (= priceFrom) | 2026 departures |
 | ------------------------------------------------- | -------------- | ---- | ------ | ------ | ------ | ------ | ------------------ | --------------- |
-| `classic-program`                                 | classic        | 10   | $2,625 | $1,840 | $1,420 | $1,175 | **$1,050**         | 6               |
-| `kyrgyzstan-country-tien-shan`                    | classic        | 10   | $2,625 | $1,840 | $1,420 | $1,175 | **$1,050**         | 6               |
-| `oriental-flavor-kyrgyzstan`                      | classic        | 10   | $2,625 | $1,840 | $1,420 | $1,175 | **$1,050**         | 6               |
-| `snowy-mountains-and-golden-sands-issyk-kul-lake` | classic        | 9    | $2,360 | $1,655 | $1,275 | $1,060 | **$945**           | 6               |
+| `classic-program`                                 | roadtrip        | 10   | $2,625 | $1,840 | $1,420 | $1,175 | **$1,050**         | 6               |
+| `kyrgyzstan-country-tien-shan`                    | roadtrip        | 10   | $2,625 | $1,840 | $1,420 | $1,175 | **$1,050**         | 6               |
+| `oriental-flavor-kyrgyzstan`                      | roadtrip        | 10   | $2,625 | $1,840 | $1,420 | $1,175 | **$1,050**         | 6               |
+| `snowy-mountains-and-golden-sands-issyk-kul-lake` | roadtrip        | 9    | $2,360 | $1,655 | $1,275 | $1,060 | **$945**           | 6               |
 | `five-hundred-tien-shan-miles`                    | cycling        | 14   | $4,375 | $3,060 | $2,360 | $1,960 | **$1,750**         | 6               |
 | `ala-archa-national-park`                         | day-trips      | 2    | $180   | $115   | $85    | $68    | **$60**            | 6               |
 | `eagle-hunting-show`                              | day-trips      | —    | $120   | $70    | $45    | $32    | **$25**            | 0               |
@@ -219,13 +267,11 @@ rather than rendering an empty page.
 
 ## Catalogue decisions that need your sign-off
 
-**The catalogue lists draft tours.** `/tours` and the category pages call
-`getAllTours`, not `getTours`, so all 30 appear. The alternative was a catalogue
-that lists nothing, since every tour is a draft while pricing is provisional.
-Each card says "Price being confirmed", and the schema still refuses to let a
-provisional tour be marked published. **Before launch, confirm the prices, clear
-`priceProvisional`, clear `draft`, and switch these two pages back to
-`getTours`** so the draft gate does its job again.
+**Publication and price approval are separate.** `draft: false` controls whether
+a tour is publicly listed; `priceProvisional: false` controls whether its stored
+price set appears. Tour cards with approved prices show them, while tours without
+a price set continue to say “Price on request.” Price approval does not change a
+tour’s editorial publication status.
 
 **Group cap is on four tours only.** The card contract asks for it, and the four
 jeep programmes state one (1–12, from a fleet of three vehicles at four to six
@@ -248,7 +294,7 @@ destinations collection would turn those into internal links.
 
 ## Per tour
 
-### classic
+### roadtrip
 
 #### `classic-program` — Classic Programme
 
@@ -605,12 +651,12 @@ The homepage is built for ten sections. **Eight render today.** Two are wired,
 tested and waiting on content, and both are held back by a rule rather than by
 an oversight.
 
-## Featured programmes — waiting on prices
+## Featured programmes — price approval is separate from selection
 
-`getFeaturedTours()` is built on `getTours()`, which excludes drafts, so the
-publish gate set during the pricing task applies to the homepage exactly as it
-applies to a listing. Every one of the 30 tours is still `draft: true` and
-`priceProvisional: true`, so nothing qualifies and the section does not render.
+`getFeaturedTours()` is built on `getTours()`, which applies the editorial
+publication gate. Approved prices now display for featured records that have
+them; a featured tour without a price set can still use “Price on request.”
+Changing price approval does not add or reorder featured tours.
 
 Six tours are already flagged and ordered for it:
 
@@ -620,13 +666,11 @@ Six tours are already flagged and ordered for it:
 | 2     | `kel-suu-and-naryn-4x4`            | jeep tours — the hardest logistics, the clearest differentiator |
 | 3     | `issyk-kul-area-ski-tour`          | ski touring — the winter category nobody else leads with        |
 | 4     | `horse-riding-son-kul-lake`        | horse riding — the cultural one                                 |
-| 5     | `classic-program`                  | classic — the broad first-visit trip                            |
+| 5     | `classic-program`                  | roadtrip — the broad first-visit trip                            |
 | 6     | `aksuu-traverse`                   | trekking — the long one                                         |
 
-**To light the section up**, confirm the prices on those six with the office and
-set `draft: false` and `priceProvisional: false` on each. No code changes. The
-schema will refuse the change while `priceFrom` or `priceTiers` is empty, which
-is the point.
+The six entries and their order remain controlled by the featured-tour fields
+and the editorial publication gate. Pricing approval does not change either.
 
 ## Reviews — waiting on reviews
 
@@ -792,12 +836,11 @@ Outstanding, in order:
 4. **Archive stills are the two shared placeholder images.** Both films'
    `stills` point at `archive-pass.jpg` and `archive-felt.jpg`, which are
    synthetic. Real frames should be pulled from the masters with their timecodes
-   recorded. Until then the then-and-now pairing on `/heritage` compares a
-   placeholder to a real 2019 photograph, which is the weakest thing on the page.
+   recorded. The archive pages have been removed from the public site; these
+   records remain internal and should not be republished with placeholder stills.
 5. **More reels.** The brief describes VHS footage from the earliest tours. Two
-   records exist. Every additional tape that gets logged gets a page, and every
-   tape that names a destination we have a page for links itself into that page
-   automatically.
+   records exist. Additional tapes can be logged internally; film records no
+   longer generate public pages or links from destinations and tours.
 
 ## Timeline entries that need confirming
 
@@ -963,17 +1006,17 @@ content is good.
 
 ## Structured data that is real but incomplete
 
-- **No `Offer` on any tour**, because every tour is still draft and
-  provisionally priced. The moment a price is confirmed the Offer appears with
-  `price`, `priceCurrency`, `availability` and `validThrough`, with no code
-  change. Until then a search engine sees a trip it cannot price.
+- An `Offer` is emitted only for a tour with approved pricing and editorial
+  publication. Approved price sets can now qualify; draft records remain
+  excluded. Availability still requires separately verified upcoming
+  departures, which remain hidden. See [commercial approvals](commercial-data.md).
 - **No `AggregateRating` or `Review` anywhere**, because the reviews collection
   is empty. `reviews()` returns undefined rather than inventing a floor. This is
   the single highest-value piece of structured data still missing — star ratings
   in a search result move click-through more than anything else on this list.
 - **No `VideoObject`**, because both tapes are catalogued rather than
   transferred.
-- **`TravelAgency` has founders and a founding date but no address, geo,
+- **`TravelAgency` has a founding date; founders are omitted pending explicit approval. It has no address, geo,
   telephone, opening hours or `sameAs`**, because the company record is still
   empty. `sameAs` is worth filling in as soon as there are social and review
   profiles: it is how a search engine connects a TripAdvisor listing to this
@@ -995,20 +1038,12 @@ None. Every indexable page is linked from at least one other page.
 
 ## Answer-engine pass — gaps logged 2026-09-16
 
-### The blog is scaffolding, and is now `noindex`
+### Journal removed
 
-`/blog/` renders three demo posts from `src/data/catalog.ts` — 47, 51 and 80
-words each — left over from the first scaffold of this site. The real editorial
-collection is `articles` in `src/content`, which currently holds exactly one
-entry (`acclimatising-properly`, in all four locales).
-
-Until the blog is rewired onto that collection and the posts are written, every
-blog page is thin content asking to be indexed, so both templates ship
-`noindex`. Reversing it is one line in each of
-`src/pages/[...lang]/blog/index.astro` and `blog/[slug].astro`.
-
-**To do:** write real posts, point the templates at `getArticles()`, remove the
-two `noindex` flags. The RSS feeds are unaffected either way.
+Journal listings, article pages and RSS have been removed in all four locales.
+The `articles` collection remains internal, including `acclimatising-properly`.
+Demo posts in `src/data/catalog.ts` are only component examples in the noindex
+styleguide. Former Journal URLs and legacy redirects to its hubs are retired.
 
 ### Locales with no content, now `noindex` rather than empty
 
@@ -1079,9 +1114,9 @@ configured, so nothing is being collected yet. Set
 `PUBLIC_GSC_VERIFICATION` is likewise empty, so the Search Console meta tag is
 not emitted. `docs/analytics.md` covers what to do with both.
 
-**`tour_viewed` reports `price_band: "unpriced"` on all 30 tours**, and will keep
-doing so until real prices are set. That is the publish gate working, not a
-broken event.
+`tour_viewed` now reports a price band for records with approved prices; tours
+without a price set continue to report `price_band: "unpriced"`. The band comes
+from the same approved base price used by the page.
 
 ### Two content issues found by the accessibility pass
 
@@ -1091,3 +1126,20 @@ broken event.
 - German `about.timelineLabel` was a verbatim copy of `about.storyHeading`, so
   two sections on `/de/about/` announced the same name. Fixed. Worth a pass over
   the German and French strings for other copied values.
+
+## Tour programme source reconciliation — 2026-11-03
+
+Compared the itinerary documents in `Downloads/Tours_general_new` with the
+English tour catalogue. The Kuilu background description was excluded because
+it is not a programme.
+
+- Refreshed 23 matching English programme records from the source itineraries.
+  Their existing editorial publication state remains in place.
+- Added 37 distinct programmes as English-only drafts, pending editorial review
+  and translation.
+- Marked the 23 corresponding RU, DE and FR records as drafts because their
+  published itinerary text no longer matches the refreshed English programme.
+- Did not import the old source price tables or verify departure availability.
+  The existing modeled price sets were approved for display on 5 November 2026;
+  departure dates and statuses remain unverified and hidden.
+

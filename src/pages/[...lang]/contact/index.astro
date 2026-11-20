@@ -11,8 +11,10 @@ import JsonLd from '../../../components/JsonLd.astro';
 import Icon from '../../../components/Icon.astro';
 import ShyrdakRule from '../../../components/ShyrdakRule.astro';
 import { t, localeTags } from '../../../i18n';
+import { enquiryEndpoint } from '../../../lib/enquiry';
 import { localePaths, localizePath } from '../../../i18n/routing';
-import { getAllTours, getCompany, getGuide, getGuesthouse } from '../../../lib/content';
+import { translationKey } from '../../../lib/publication.mjs';
+import { getTours, getCompany, getGuide, getGuesthouse } from '../../../lib/content';
 import { travelAgency } from '../../../lib/schema-org';
 import { guidePortraits } from '../../../data/images';
 
@@ -34,14 +36,21 @@ const tag = localeTags[locale];
 
 const company = await getCompany();
 const d = company?.data;
-const replier = d?.respondingGuide ? await getGuide(d.respondingGuide) : undefined;
+const endpoint = enquiryEndpoint(import.meta.env.PUBLIC_ENQUIRY_ENDPOINT);
+const hasDirectContact = Boolean(d?.email || d?.phone || d?.whatsapp || d?.telegram);
+const hasContact = Boolean(endpoint || hasDirectContact);
+const replier = d?.respondingGuide ? await getGuide(d.respondingGuide, locale) : undefined;
 const house = await getGuesthouse(locale);
 
-/* Every tour, drafts included: somebody may well be enquiring about a
-   programme precisely because it has no price on it yet. */
-const tours = (await getAllTours(locale)).map((tour) => ({
+/* Approved local programmes plus clearly labelled English fallbacks. */
+const localTours = await getTours(locale);
+const englishTours = locale === 'en' ? localTours : await getTours('en');
+const localSlugs = new Set(localTours.map((tour) => translationKey(tour.data)));
+const fallbackTours = englishTours.filter((tour) => !localSlugs.has(translationKey(tour.data)));
+const tours = [...localTours, ...fallbackTours].map((tour) => ({
   value: tour.data.slug,
   label: tour.data.title,
+  lang: tour.data.locale,
 }));
 
 const site = Astro.site ?? new URL(Astro.url.origin);
@@ -81,73 +90,99 @@ const hasLegal = Boolean(
   <PageHeader
     locale={locale}
     heading={t(locale, 'contact.heading')}
-    lead={t(locale, 'contact.lead')}
+    lead={t(
+      locale,
+      endpoint
+        ? 'contact.formAvailable'
+        : hasDirectContact
+          ? 'contact.directOnly'
+          : 'contact.unavailable',
+    )}
     breadcrumb={[
       { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
       { label: t(locale, 'contact.heading') },
     ]}
   />
 
-  <div class="grid gap-10 lg:grid-cols-[1.35fr_1fr] lg:items-start">
+  <div
+    class:list={['grid gap-10', hasContact && 'lg:grid-cols-[1.35fr_1fr] lg:items-start']}
+    data-contact-context
+    data-tour-values={JSON.stringify(tours.map((tour) => tour.value))}
+    data-tour-map={JSON.stringify(
+      Object.fromEntries(
+        [...localTours, ...fallbackTours].map((tour) => [
+          tour.data.slug,
+          translationKey(tour.data),
+        ]),
+      ),
+    )}
+  >
     <div>
       <h2 class="sr-only">{t(locale, 'enq.legend')}</h2>
+      {endpoint && fallbackTours.length > 0 && (
+        <p class="text-ink-muted mb-4 text-sm">{t(locale, 'enq.tourFallback')}</p>
+      )}
       <EnquiryForm locale={locale} tours={tours} />
     </div>
 
     {/* Expectations, stated rather than implied. */}
-    <aside class="border-rule bg-sunk horn border p-6">
-      {replier && (
-        <>
-          <p class="caps text-ink-faint mb-3">{t(locale, 'enq.whoReplies')}</p>
-          <GuideBadge
-            locale={locale}
-            name={replier.data.name}
-            role={replier.data.role}
-            since={replier.data.yearsActive.from}
-            portrait={guidePortraits[replier.data.slug] ?? replier.data.photo}
-            compact
-          />
-        </>
-      )}
-
-      <dl class="border-rule mt-5 space-y-3 border-t pt-5 text-sm">
-        <div class="flex items-baseline justify-between gap-4">
-          <dt class="caps text-ink-faint">{t(locale, 'enq.within')}</dt>
-          <dd class="text-accent-text font-mono font-semibold">
-            {d?.responseHours ?? 24} {t(locale, 'enq.hours')}
-          </dd>
-        </div>
-        {(d?.replyLanguages.length ?? 0) > 0 && (
-          <div class="flex items-baseline justify-between gap-4">
-            <dt class="caps text-ink-faint shrink-0">{t(locale, 'enq.inLanguages')}</dt>
-            <dd class="text-ink text-right font-mono text-xs">
-              <Foreign items={d!.replyLanguages} locale={locale} />
-            </dd>
-          </div>
+    {hasContact && (
+      <aside class="border-rule bg-sunk horn border p-6">
+        {replier && (
+          <>
+            <p class="caps text-ink-faint mb-3">{t(locale, 'enq.whoReplies')}</p>
+            <GuideBadge
+              locale={locale}
+              name={replier.data.name}
+              role={replier.data.role}
+              since={replier.data.yearsActive.from}
+              portrait={guidePortraits[replier.data.slug] ?? replier.data.photo}
+              compact
+            />
+          </>
         )}
-      </dl>
 
-      <p class="text-ink measure-tight border-rule mt-5 border-t pt-5 text-sm">
-        {t(locale, 'enq.noObligation')}
-      </p>
+        <dl class="border-rule mt-5 space-y-3 border-t pt-5 text-sm">
+          {d?.responseHours && (
+            <div class="flex items-baseline justify-between gap-4">
+              <dt class="caps text-ink-faint">{t(locale, 'enq.within')}</dt>
+              <dd class="text-accent-text font-mono font-semibold">
+                {d.responseHours} {t(locale, 'enq.hours')}
+              </dd>
+            </div>
+          )}
+          {(d?.replyLanguages.length ?? 0) > 0 && (
+            <div class="flex items-baseline justify-between gap-4">
+              <dt class="caps text-ink-faint shrink-0">{t(locale, 'enq.inLanguages')}</dt>
+              <dd class="text-ink text-right font-mono text-xs">
+                <Foreign items={d!.replyLanguages} locale={locale} />
+              </dd>
+            </div>
+          )}
+        </dl>
 
-      <ol class="text-ink-muted mt-4 space-y-2 text-sm">
-        <li class="flex gap-2">
-          <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
-          <span>{t(locale, 'enq.step1')}</span>
-        </li>
-        <li class="flex gap-2">
-          <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
-          <span>{t(locale, 'enq.step2')}</span>
-        </li>
-        <li class="flex gap-2">
-          <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
-          <span>{t(locale, 'enq.step3')}</span>
-        </li>
-      </ol>
+        <p class="text-ink measure-tight border-rule mt-5 border-t pt-5 text-sm">
+          {t(locale, 'enq.noObligation')}
+        </p>
 
-      <ChatButtons locale={locale} company={company} class="border-rule mt-5 border-t pt-5" />
-    </aside>
+        <ol class="text-ink-muted mt-4 space-y-2 text-sm">
+          <li class="flex gap-2">
+            <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
+            <span>{t(locale, 'enq.step1')}</span>
+          </li>
+          <li class="flex gap-2">
+            <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
+            <span>{t(locale, 'enq.step2')}</span>
+          </li>
+          <li class="flex gap-2">
+            <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
+            <span>{t(locale, 'enq.step3')}</span>
+          </li>
+        </ol>
+
+        <ChatButtons locale={locale} company={company} class="border-rule mt-5 border-t pt-5" />
+      </aside>
+    )}
   </div>
 
   <ShyrdakRule variant="contour" class="my-12" />
@@ -345,3 +380,20 @@ const hasLegal = Boolean(
     })();
   </script>
 </BaseLayout>
+
+<style>
+  [data-contact-context] {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  [data-contact-context] > * {
+    min-width: 0;
+  }
+  [data-contact-context] dl > div {
+    flex-wrap: wrap;
+  }
+  [data-contact-context] :is(dt, dd) {
+    min-width: 0;
+    max-width: 100%;
+  }
+</style>

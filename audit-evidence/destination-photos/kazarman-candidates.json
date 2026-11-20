@@ -1,0 +1,2142 @@
+{
+  "slug": "kazarman",
+  "searches": [
+    {
+      "query": "Kazarman",
+      "resultCount": 18,
+      "error": null
+    },
+    {
+      "query": "\"Казарман\" filetype:bitmap",
+      "resultCount": 11,
+      "error": null
+    }
+  ],
+  "pages": [
+    {
+      "pageid": 199847625,
+      "ns": 6,
+      "title": "File:GBIF 2704476 1935726875.jpg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 197969,
+          "width": 1200,
+          "height": 1800,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/GBIF_2704476_1935726875.jpg/500px-GBIF_2704476_1935726875.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 720,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/GBIF_2704476_1935726875.jpg/960px-GBIF_2704476_1935726875.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/GBIF_2704476_1935726875.jpg/500px-GBIF_2704476_1935726875.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 720,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/GBIF_2704476_1935726875.jpg/960px-GBIF_2704476_1935726875.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/GBIF_2704476_1935726875.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:GBIF_2704476_1935726875.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=199847625",
+          "sha1": "2063e3f3799804a1c1f63dbde351e7c06a38b77a",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-09-20 07:40:47",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "GBIF 2704476 1935726875",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Stipa caucasica|Creative Commons Attribution 4.0 missing SDC copyright license|Creative Commons Attribution missing SDC copyright status|Files from GBIF",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<i>Stipa caucasica</i> — Herbarium specimen from Kirgistan, Jalalabad Oblast; Zentraler Tienschan, Moldo Too;  etwa 40 km ENE Kazarman und 44 km NW Baetowo (Baetov), rund 4 km E der Ortschaft Kaindy nördlich des Flusses Naryn; 1855 m,  (41°29'02,8\"N, 74°30'44,7\"E ±100 m), Kyrgyzstan. Collected by Zernig,Kurt 10038 (2015-07-15). Recorded in <a rel=\"nofollow\" class=\"external text\" href=\"https://www.gbif.org/occurrence/1935726875\">GBIF occurrence 1935726875</a>.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2015-07-15",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.gbif.org/occurrence/1935726875\">GBIF Occurrence 1935726875</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Steiermärkisches Landesmuseum Joanneum - Herbarium GJO",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 29595067,
+      "ns": 6,
+      "title": "File:Iran 1879 Sc43.jpg",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 455980,
+          "width": 1336,
+          "height": 763,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Iran_1879_Sc43.jpg/500px-Iran_1879_Sc43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 274,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Iran_1879_Sc43.jpg/960px-Iran_1879_Sc43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Iran_1879_Sc43.jpg/500px-Iran_1879_Sc43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 274,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Iran_1879_Sc43.jpg/960px-Iran_1879_Sc43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Iran_1879_Sc43.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Iran_1879_Sc43.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=29595067",
+          "sha1": "2832b5c15c4a44b6f0ec4d66139e8d7255fe5385",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2013-11-17 09:14:09",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Iran 1879 Sc43",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Author died more than 100 years ago public domain images|Postmarks of Iran|CC-PD-Mark|1879 stamps of Iran|PD-old missing SDC copyright status|Stamps of Naser al-Din Shah Qajar",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Iran / Persia 1879-1880, 1 Shahi red and black, used. Boxed postmark of <a href=\"https://en.wikipedia.org/wiki/Kazarman\" class=\"extiw\" title=\"w:Kazarman\">KAZARMAN</a>.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1880",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "Scan of original",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Government of Persia",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 71803665,
+      "ns": 6,
+      "title": "File:Kazarman.jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2252820,
+          "width": 3264,
+          "height": 2448,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Kazarman.jpg/500px-Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Kazarman.jpg/960px-Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Kazarman.jpg/500px-Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Kazarman.jpg/960px-Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kazarman.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=71803665",
+          "sha1": "99d574029a14a1f901ffaee14328ca5103704e03",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-08-20 17:36:03",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kazarman",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Kazarman|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Kazarman Kirgizië",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-08-19 09:56:36",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ziqo&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ziqo (page does not exist)\">Ziqo</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 98645970,
+      "ns": 6,
+      "title": "File:Kazarman Airport.jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 144960,
+          "width": 1000,
+          "height": 723,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Kazarman_Airport.jpg/500px-Kazarman_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 347,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Kazarman_Airport.jpg/960px-Kazarman_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Kazarman_Airport.jpg/500px-Kazarman_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 347,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Kazarman_Airport.jpg/960px-Kazarman_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Kazarman_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kazarman_Airport.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=98645970",
+          "sha1": "bd0b16b1693d26e7cf0f77d9010431d069d00c5c",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-01-08 11:01:29",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kazarman Airport",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Kazarman Airport",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Kazarman Airport, Toguz-Toro District, Jalal-Abad Region, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-01-08",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Bzestguy&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Bzestguy (page does not exist)\">Bzestguy</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 71760137,
+      "ns": 6,
+      "title": "File:Kirghizistan 2018 - Cinéma de Kazarman.jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6725066,
+          "width": 4752,
+          "height": 3168,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Kirghizistan_2018_-_Cin%C3%A9ma_de_Kazarman.jpg/500px-Kirghizistan_2018_-_Cin%C3%A9ma_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Kirghizistan_2018_-_Cin%C3%A9ma_de_Kazarman.jpg/960px-Kirghizistan_2018_-_Cin%C3%A9ma_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Kirghizistan_2018_-_Cin%C3%A9ma_de_Kazarman.jpg/500px-Kirghizistan_2018_-_Cin%C3%A9ma_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Kirghizistan_2018_-_Cin%C3%A9ma_de_Kazarman.jpg/960px-Kirghizistan_2018_-_Cin%C3%A9ma_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Kirghizistan_2018_-_Cin%C3%A9ma_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kirghizistan_2018_-_Cin%C3%A9ma_de_Kazarman.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=71760137",
+          "sha1": "c85f17dae4ebfec822817e3dc963efe2f583b45c",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-08-19 08:14:30",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kirghizistan 2018 - Cinéma de Kazarman",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Kazarman|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Kazarman, le cinéma",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-08-05 13:14:16",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:JohnNewton8\" title=\"User:JohnNewton8\">JohnNewton8</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 71760136,
+      "ns": 6,
+      "title": "File:Kirghizistan 2018 - Immeubles de centre ville à Kazarman.jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6498098,
+          "width": 4752,
+          "height": 3168,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kirghizistan_2018_-_Immeubles_de_centre_ville_%C3%A0_Kazarman.jpg/500px-Kirghizistan_2018_-_Immeubles_de_centre_ville_%C3%A0_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kirghizistan_2018_-_Immeubles_de_centre_ville_%C3%A0_Kazarman.jpg/960px-Kirghizistan_2018_-_Immeubles_de_centre_ville_%C3%A0_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kirghizistan_2018_-_Immeubles_de_centre_ville_%C3%A0_Kazarman.jpg/500px-Kirghizistan_2018_-_Immeubles_de_centre_ville_%C3%A0_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kirghizistan_2018_-_Immeubles_de_centre_ville_%C3%A0_Kazarman.jpg/960px-Kirghizistan_2018_-_Immeubles_de_centre_ville_%C3%A0_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Kirghizistan_2018_-_Immeubles_de_centre_ville_%C3%A0_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kirghizistan_2018_-_Immeubles_de_centre_ville_%C3%A0_Kazarman.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=71760136",
+          "sha1": "19c4623544796e72bd2399447621f7947a2ee5fe",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-08-19 08:14:30",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kirghizistan 2018 - Immeubles de centre ville à Kazarman",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Kazarman|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Immeubles de centre ville à Kazarman",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-08-05 13:12:49",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:JohnNewton8\" title=\"User:JohnNewton8\">JohnNewton8</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 71760138,
+      "ns": 6,
+      "title": "File:Kirghizistan 2018 - Kazarman, Dom Kulturi.jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 8006256,
+          "width": 4752,
+          "height": 3168,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi.jpg/500px-Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi.jpg/960px-Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi.jpg/500px-Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi.jpg/960px-Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kirghizistan_2018_-_Kazarman,_Dom_Kulturi.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=71760138",
+          "sha1": "76898a86ed368a435a3531267f651b3fa5c83e0d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-08-19 08:14:31",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kirghizistan 2018 - Kazarman, Dom Kulturi",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Kazarman|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Maison de la culture de Kazarman",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-08-05 13:15:35",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:JohnNewton8\" title=\"User:JohnNewton8\">JohnNewton8</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 71760141,
+      "ns": 6,
+      "title": "File:Kirghizistan 2018 - Kazarman, Dom Kulturi (détail façade).jpg",
+      "index": 9,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7056012,
+          "width": 4752,
+          "height": 3168,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi_%28d%C3%A9tail_fa%C3%A7ade%29.jpg/500px-Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi_%28d%C3%A9tail_fa%C3%A7ade%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi_%28d%C3%A9tail_fa%C3%A7ade%29.jpg/960px-Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi_%28d%C3%A9tail_fa%C3%A7ade%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi_%28d%C3%A9tail_fa%C3%A7ade%29.jpg/500px-Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi_%28d%C3%A9tail_fa%C3%A7ade%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi_%28d%C3%A9tail_fa%C3%A7ade%29.jpg/960px-Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi_%28d%C3%A9tail_fa%C3%A7ade%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Kirghizistan_2018_-_Kazarman%2C_Dom_Kulturi_%28d%C3%A9tail_fa%C3%A7ade%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kirghizistan_2018_-_Kazarman,_Dom_Kulturi_(d%C3%A9tail_fa%C3%A7ade).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=71760141",
+          "sha1": "5c4899f6b007bf3c825498720e4313552200a296",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-08-19 08:14:34",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kirghizistan 2018 - Kazarman, Dom Kulturi (détail façade)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Kazarman|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Maison de la culture de Kazarman, détail de la façade",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-08-05 13:16:11",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:JohnNewton8\" title=\"User:JohnNewton8\">JohnNewton8</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 71760374,
+      "ns": 6,
+      "title": "File:Kirghizistan 2018 - Kazarman et la rivière Naryn, vus du nord.jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6419744,
+          "width": 4752,
+          "height": 3168,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kirghizistan_2018_-_Kazarman_et_la_rivi%C3%A8re_Naryn%2C_vus_du_nord.jpg/500px-Kirghizistan_2018_-_Kazarman_et_la_rivi%C3%A8re_Naryn%2C_vus_du_nord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kirghizistan_2018_-_Kazarman_et_la_rivi%C3%A8re_Naryn%2C_vus_du_nord.jpg/960px-Kirghizistan_2018_-_Kazarman_et_la_rivi%C3%A8re_Naryn%2C_vus_du_nord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kirghizistan_2018_-_Kazarman_et_la_rivi%C3%A8re_Naryn%2C_vus_du_nord.jpg/500px-Kirghizistan_2018_-_Kazarman_et_la_rivi%C3%A8re_Naryn%2C_vus_du_nord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kirghizistan_2018_-_Kazarman_et_la_rivi%C3%A8re_Naryn%2C_vus_du_nord.jpg/960px-Kirghizistan_2018_-_Kazarman_et_la_rivi%C3%A8re_Naryn%2C_vus_du_nord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Kirghizistan_2018_-_Kazarman_et_la_rivi%C3%A8re_Naryn%2C_vus_du_nord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kirghizistan_2018_-_Kazarman_et_la_rivi%C3%A8re_Naryn,_vus_du_nord.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=71760374",
+          "sha1": "171cc76856a3459b94d0dcb628cc3955db768173",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-08-19 08:28:12",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kirghizistan 2018 - Kazarman et la rivière Naryn, vus du nord",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Kazarman|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Kazarman et la rivière Naryn, vus du nord",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-08-05 13:54:21",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:JohnNewton8\" title=\"User:JohnNewton8\">JohnNewton8</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 71760383,
+      "ns": 6,
+      "title": "File:Kirghizistan 2018 - le site de Kazarman.jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6097211,
+          "width": 4752,
+          "height": 3168,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Kirghizistan_2018_-_le_site_de_Kazarman.jpg/500px-Kirghizistan_2018_-_le_site_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Kirghizistan_2018_-_le_site_de_Kazarman.jpg/960px-Kirghizistan_2018_-_le_site_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Kirghizistan_2018_-_le_site_de_Kazarman.jpg/500px-Kirghizistan_2018_-_le_site_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Kirghizistan_2018_-_le_site_de_Kazarman.jpg/960px-Kirghizistan_2018_-_le_site_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Kirghizistan_2018_-_le_site_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kirghizistan_2018_-_le_site_de_Kazarman.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=71760383",
+          "sha1": "b86580014733b331292b4726c55d8dba1a079459",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-08-19 08:28:16",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kirghizistan 2018 - le site de Kazarman",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Kazarman|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Le site de Kazarman, vu du nord",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-08-05 14:05:26",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:JohnNewton8\" title=\"User:JohnNewton8\">JohnNewton8</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 71760375,
+      "ns": 6,
+      "title": "File:Kirghizistan 2018 - périphérie de Kazarman.jpg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7685454,
+          "width": 4752,
+          "height": 3168,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Kirghizistan_2018_-_p%C3%A9riph%C3%A9rie_de_Kazarman.jpg/500px-Kirghizistan_2018_-_p%C3%A9riph%C3%A9rie_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Kirghizistan_2018_-_p%C3%A9riph%C3%A9rie_de_Kazarman.jpg/960px-Kirghizistan_2018_-_p%C3%A9riph%C3%A9rie_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Kirghizistan_2018_-_p%C3%A9riph%C3%A9rie_de_Kazarman.jpg/500px-Kirghizistan_2018_-_p%C3%A9riph%C3%A9rie_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Kirghizistan_2018_-_p%C3%A9riph%C3%A9rie_de_Kazarman.jpg/960px-Kirghizistan_2018_-_p%C3%A9riph%C3%A9rie_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Kirghizistan_2018_-_p%C3%A9riph%C3%A9rie_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kirghizistan_2018_-_p%C3%A9riph%C3%A9rie_de_Kazarman.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=71760375",
+          "sha1": "58b8c25fff74cff54969b4be24f1f3e14b1b3bb8",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-08-19 08:28:12",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kirghizistan 2018 - périphérie de Kazarman",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Kazarman|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Périphérie de Kazarman",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-08-05 13:50:31",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:JohnNewton8\" title=\"User:JohnNewton8\">JohnNewton8</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 71760376,
+      "ns": 6,
+      "title": "File:Kirghizistan 2018 - stade de Kazarman.jpg",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5663676,
+          "width": 4752,
+          "height": 3168,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Kirghizistan_2018_-_stade_de_Kazarman.jpg/500px-Kirghizistan_2018_-_stade_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Kirghizistan_2018_-_stade_de_Kazarman.jpg/960px-Kirghizistan_2018_-_stade_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Kirghizistan_2018_-_stade_de_Kazarman.jpg/500px-Kirghizistan_2018_-_stade_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Kirghizistan_2018_-_stade_de_Kazarman.jpg/960px-Kirghizistan_2018_-_stade_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Kirghizistan_2018_-_stade_de_Kazarman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kirghizistan_2018_-_stade_de_Kazarman.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=71760376",
+          "sha1": "043f759066a0cc9c28d0c53ae226093f0a21d12c",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-08-19 08:28:12",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kirghizistan 2018 - stade de Kazarman",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Kazarman|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Stade de Kazarman",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-08-05 13:21:58",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:JohnNewton8\" title=\"User:JohnNewton8\">JohnNewton8</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 127132254,
+      "ns": 6,
+      "title": "File:Lorrain - The Trojan Women Setting Fire to Their Fleet - with frame.jpg",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7047024,
+          "width": 2875,
+          "height": 2134,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lorrain_-_The_Trojan_Women_Setting_Fire_to_Their_Fleet_-_with_frame.jpg/500px-Lorrain_-_The_Trojan_Women_Setting_Fire_to_Their_Fleet_-_with_frame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 356,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lorrain_-_The_Trojan_Women_Setting_Fire_to_Their_Fleet_-_with_frame.jpg/960px-Lorrain_-_The_Trojan_Women_Setting_Fire_to_Their_Fleet_-_with_frame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lorrain_-_The_Trojan_Women_Setting_Fire_to_Their_Fleet_-_with_frame.jpg/500px-Lorrain_-_The_Trojan_Women_Setting_Fire_to_Their_Fleet_-_with_frame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 356,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lorrain_-_The_Trojan_Women_Setting_Fire_to_Their_Fleet_-_with_frame.jpg/960px-Lorrain_-_The_Trojan_Women_Setting_Fire_to_Their_Fleet_-_with_frame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Lorrain_-_The_Trojan_Women_Setting_Fire_to_Their_Fleet_-_with_frame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lorrain_-_The_Trojan_Women_Setting_Fire_to_Their_Fleet_-_with_frame.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=127132254",
+          "sha1": "0183c5a1b45bc7b7154030a64b31b48bfcbcaf25",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2022-12-29 06:13:48",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nThe Trojan Women Setting Fire to Their Fleet</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "The Trojan Women setting Fire to their Fleet (Claude Lorrain, Metropolitan Museum of Art)|PD-old-100-expired|New York City photographs taken on 2008-10-23|Self-published work|PD-Art (PD-old-auto-expired)|Artworks with Wikidata item|Artworks with known accession number|CC-PD-Mark|Artworks with accession number from Wikidata|Fletcher Fund|Artworks with Wikidata item missing genre|Artworks digital representation of 2D work|Framed paintings in the Metropolitan Museum of Art|Paintings by Claude Lorrain in the Metropolitan Museum of Art",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Lorrain\" class=\"extiw\" title=\"w:en:Claude Lorrain\"><span title=\"French painter, draughtsman and etcher (1600–1682)\">Claude Lorrain</span></a></bdi>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1643 <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q19911726#P571\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>, Photo by Szilas in the Metropolitan, 2008-10-23",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 11006203,
+      "ns": 6,
+      "title": "File:Metropolitan Lorrain Tempest.jpg",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3070559,
+          "width": 3372,
+          "height": 2324,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Metropolitan_Lorrain_Tempest.jpg/500px-Metropolitan_Lorrain_Tempest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 331,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Metropolitan_Lorrain_Tempest.jpg/960px-Metropolitan_Lorrain_Tempest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Metropolitan_Lorrain_Tempest.jpg/500px-Metropolitan_Lorrain_Tempest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 331,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Metropolitan_Lorrain_Tempest.jpg/960px-Metropolitan_Lorrain_Tempest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Metropolitan_Lorrain_Tempest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Metropolitan_Lorrain_Tempest.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=11006203",
+          "sha1": "077717744761a64ee533fce403260d952a46b29e",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2010-07-26 09:59:12",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-block\" dir=\"ltr\" lang=\"en\"><i>The Trojan Women Setting Fire to Their Fleet <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q19911726#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span></i></div></div><div style=\"display: none;\">title QS:P1476,en:\"The Trojan Women Setting Fire to Their Fleet <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q19911726#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>\"</div><div style=\"display: none;\">label QS:Len,\"The Trojan Women Setting Fire to Their Fleet <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q19911726#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>\"</div><div style=\"display: none;\">label QS:Les,\"Las troyanas quemando sus naves\"</div><div style=\"display: none;\">label QS:Lja,\"船に火をつけるトロイアの女のいる海景\"</div><div style=\"display: none;\">label QS:Lfr,\"Les Troyennes incendiant leur flotte\"</div><div style=\"display: none;\">label QS:Lit,\"Le donne troiane appiccano il fuoco alla flotta\"</div><div style=\"display: none;\">label QS:Lzh,\"特洛伊女人放火烧船\"</div><div style=\"display: none;\">label QS:Lfa,\"زنان تروا ناوگان خود را به آتش کشیدند (کلود لورن)\"</div><div style=\"display: none;\">label QS:Luk,\"Троянки підпалюють свій флот (Клод Лоррен)\"</div><div style=\"display: none;\">label QS:Lff,\"The Trojan Women Set Fire to their Fleet (Claude Lorrain)\"</div><div style=\"display: none;\">label QS:Lde,\"Die Frauen von Troja setzen ihre Flotte in Brand\"</div><div style=\"display: none;\">label QS:Lpt,\"As troianas queimando seus navios\"</div><div style=\"display: none;\">label QS:Lru,\"Троянские женщины, поджигающие свою флотилию\"</div><div style=\"display: none;\">label QS:Lar,\"حقل القمح\"</div><div style=\"display: none;\">label QS:Lko,\"트로이 여인들이 자신들의 선박에 불을 붙이다\"</div></div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|The Trojan Women setting Fire to their Fleet (Claude Lorrain, Metropolitan Museum of Art)|License migration redundant|Attribution only license|Self-published work|Artworks with Wikidata item|Artworks with known accession number|Files with coordinates missing SDC location of creation|Fletcher Fund|Artworks with Wikidata item missing genre|Artworks digital representation of 2D work|Marine mythological paintings by Claude Lorrain|Paintings by Claude Lorrain in the Metropolitan Museum of Art",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "40.779828",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-73.963394",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Lorrain\" class=\"extiw\" title=\"w:en:Claude Lorrain\"><span title=\"French painter, draughtsman and etcher (1600–1682)\">Claude Lorrain</span></a></bdi>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\n<div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-block\" dir=\"ltr\" lang=\"en\"><i>The Trojan Women Setting Fire to Their Fleet <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q19911726#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span></i></div></div><div style=\"display: none;\">label QS:Lnl,\"De Trojaanse vrouwen steken hun vloot in brand\"</div><div style=\"display: none;\">label QS:Len,\"The Trojan Women setting Fire to their Fleet\"</div></div>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "circa 1643<div style=\"display: none;\">date QS:P571,+1643-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>, <a href=\"//commons.wikimedia.org/wiki/User:AdMeskens\" class=\"mw-redirect\" title=\"User:AdMeskens\">Ad Meskens</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "Notification/copy of publication is appreciated.",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 98763395,
+      "ns": 6,
+      "title": "File:Paz de Arlanstad en Saxonia por el Alexandro del Norte, Carlos 12 Rey de Suecia. 2ª parte (IA A2500892).pdf",
+      "index": 18,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5418216,
+          "width": 445,
+          "height": 616,
+          "pagecount": 116,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Paz_de_Arlanstad_en_Saxonia_por_el_Alexandro_del_Norte%2C_Carlos_12_Rey_de_Suecia._2%C2%AA_parte_%28IA_A2500892%29.pdf/page1-330px-Paz_de_Arlanstad_en_Saxonia_por_el_Alexandro_del_Norte%2C_Carlos_12_Rey_de_Suecia._2%C2%AA_parte_%28IA_A2500892%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 664,
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Paz_de_Arlanstad_en_Saxonia_por_el_Alexandro_del_Norte%2C_Carlos_12_Rey_de_Suecia._2%C2%AA_parte_%28IA_A2500892%29.pdf/page1-330px-Paz_de_Arlanstad_en_Saxonia_por_el_Alexandro_del_Norte%2C_Carlos_12_Rey_de_Suecia._2%C2%AA_parte_%28IA_A2500892%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 664
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Paz_de_Arlanstad_en_Saxonia_por_el_Alexandro_del_Norte%2C_Carlos_12_Rey_de_Suecia._2%C2%AA_parte_%28IA_A2500892%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Paz_de_Arlanstad_en_Saxonia_por_el_Alexandro_del_Norte,_Carlos_12_Rey_de_Suecia._2%C2%AA_parte_(IA_A2500892).pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=98763395",
+          "sha1": "44ba0b264f1d622e70dc6f0dca0ac8d68b7befe4",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-01-11 22:36:23",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nPaz de Arlanstad en Saxonia por el Alexandro del Norte, Carlos 12 Rey de Suecia. 2ª parte</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Files with no machine-readable author|PD-old-100-expired|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Old books in Internet Archive additional collections",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\n<div>Más detalles</div><div>PUBLICACIÓN<span class=\"Apple-tab-span\"></span></div><div>16??-17??</div><div>DESCR. FÍSICA<span class=\"Apple-tab-span\"></span></div><div>h. 80-134 ; 21 cm</div><div>COLECCIÓN<span class=\"Apple-tab-span\"></span></div><div>Comedias varias ; 35</div><div><br></div><div>SIGNATURA</div><div>A 250/089(2)</div><div><br></div><div><a rel=\"nofollow\" class=\"external text\" href=\"http://encore.fama.us.es/iii/encore/record/C__Rb2121339?lang=spi\">Catálogo Fama</a></div><div><br></div>\n<br>Subjects: Fondo Antiguo; Libros del Siglo XVIII; Tomos de varios; Teatro; Manuscritos</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<dl><dd><a href=\"//archive.org/details/A2500892\" class=\"extiw\" title=\"iarchive:A2500892\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier</bdi>: A2500892</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/A2500892/A2500892.pdf\">https://archive.org/download/A2500892/A2500892.pdf</a></dd></dl>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 17344347,
+      "ns": 6,
+      "title": "File:The Trojan Women Set Fire to their Flee.jpg",
+      "index": 16,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2103976,
+          "width": 3827,
+          "height": 2616,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/The_Trojan_Women_Set_Fire_to_their_Flee.jpg/500px-The_Trojan_Women_Set_Fire_to_their_Flee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 328,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/The_Trojan_Women_Set_Fire_to_their_Flee.jpg/960px-The_Trojan_Women_Set_Fire_to_their_Flee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/The_Trojan_Women_Set_Fire_to_their_Flee.jpg/500px-The_Trojan_Women_Set_Fire_to_their_Flee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 328,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/The_Trojan_Women_Set_Fire_to_their_Flee.jpg/960px-The_Trojan_Women_Set_Fire_to_their_Flee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/The_Trojan_Women_Set_Fire_to_their_Flee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Trojan_Women_Set_Fire_to_their_Flee.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=17344347",
+          "sha1": "7491305e7017780075eb5b95193fc7ab582aa466",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2016-05-05 15:23:06",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\">The Trojan Women Set Fire to their Fleet</div></div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "The Trojan Women setting Fire to their Fleet (Claude Lorrain, Metropolitan Museum of Art)|PD-old-100-expired|PD-Art (PD-old-100-expired)|Artworks with Wikidata item|Artworks with known accession number|People at the beach in art|CC-PD-Mark|17th-century paintings of events of the Trojan War|Fletcher Fund|Artworks with Wikidata item missing genre|PD-Art missing SDC copyright status|PD-old missing SDC copyright status|Artworks digital representation of 2D work|Metropolitan Museum of Art works with link to Collection Database|Marine mythological paintings by Claude Lorrain|French paintings in the Metropolitan Museum of Art",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Lorrain\" class=\"extiw\" title=\"w:en:Claude Lorrain\"><span title=\"French painter, draughtsman and etcher (1600–1682)\">Claude Lorrain</span></a></bdi>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\nThe Trojan women set fire to their ships in an effort to end years of wandering after the fall of Troy. The clouds and rain in the distance presage the storm sent by Jupiter at Aeneas's request to quench the blaze. Claude noted in his \"Liber Veritatis\" that the picture was painted in Rome for Girolamo Farnese. The learned prelate, who returned to the city in 1643, must have chosen this episode from Virgil's \"Aeneid\" (V:604–710) to allude to his years of itinerant service as papal nuncio combating Calvinism in remote Alpine cantons of the Swiss Confederation.</div>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "circa 1643<div style=\"display: none;\">date QS:P571,+1643-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://asteriskpix.blogspot.com/2010/07/trojan-women-set-fire-to-their-fleet.html\">https://asteriskpix.blogspot.com/2010/07/trojan-women-set-fire-to-their-fleet.html</a>\n</p>\n<ul><li><a rel=\"nofollow\" class=\"external text\" href=\"https://www.metmuseum.org/art/collection/search/110000341\">Metropolitan Museum of Art, online collection (The Met object ID 110000341)</a></li></ul>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 57398400,
+      "ns": 6,
+      "title": "File:The Trojan Women Setting Fire to Their Fleet MET DP226145.jpg",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2255445,
+          "width": 3915,
+          "height": 2719,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/The_Trojan_Women_Setting_Fire_to_Their_Fleet_MET_DP226145.jpg/500px-The_Trojan_Women_Setting_Fire_to_Their_Fleet_MET_DP226145.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 333,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/The_Trojan_Women_Setting_Fire_to_Their_Fleet_MET_DP226145.jpg/960px-The_Trojan_Women_Setting_Fire_to_Their_Fleet_MET_DP226145.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/The_Trojan_Women_Setting_Fire_to_Their_Fleet_MET_DP226145.jpg/500px-The_Trojan_Women_Setting_Fire_to_Their_Fleet_MET_DP226145.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 333,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/The_Trojan_Women_Setting_Fire_to_Their_Fleet_MET_DP226145.jpg/960px-The_Trojan_Women_Setting_Fire_to_Their_Fleet_MET_DP226145.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/The_Trojan_Women_Setting_Fire_to_Their_Fleet_MET_DP226145.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Trojan_Women_Setting_Fire_to_Their_Fleet_MET_DP226145.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=57398400",
+          "sha1": "9e0593c00aa0da120678f28445a6cb7f3f272d07",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2017-03-25 17:46:39",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nThe Trojan Women Setting Fire to Their Fleet</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "CC-Zero|The Trojan Women setting Fire to their Fleet (Claude Lorrain, Metropolitan Museum of Art)|Artworks with Wikidata item|Artworks with known accession number|Images from Metropolitan Museum of Art|Artworks with accession number from Wikidata|GWToolset Batch Upload|Fletcher Fund|Artworks with Wikidata item missing genre|Artworks digital representation of 2D work|Artworks with digital representation of different depicts|Paintings by Claude Lorrain in the Metropolitan Museum of Art",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Lorrain\" class=\"extiw\" title=\"w:en:Claude Lorrain\"><span title=\"French painter, draughtsman and etcher (1600–1682)\">Claude Lorrain</span></a></bdi>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1643 <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q19911726#P571\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "This file was donated to Wikimedia Commons as part of a project by the <a href=\"//commons.wikimedia.org/wiki/Commons:Met\" title=\"Commons:Met\">Metropolitan Museum of Art</a>. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://metmuseum.org/about-the-met/policies-and-documents/image-resources\">Image and Data Resources Open Access Policy</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table style=\"width:100%; clear:both; text-align:center; margin:0.5em auto; background-color:var(--background-color-neutral-subtle, #f8f9fa); border:var(--border-subtle, 2px solid #c8ccd1); padding: 0; border-spacing: 8px; color:var(--color-base, #202122);\" dir=\"ltr\" class=\"layouttemplate licensetpl\" lang=\"en\">\n<tbody><tr>\n<td style=\"width:90px;\" rowspan=\"2\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"Creative Commons\"><img alt=\"Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cc.logo.circle.svg/40px-Cc.logo.circle.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"28\" height=\"28\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cc.logo.circle.svg/60px-Cc.logo.circle.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"CC-Zero\"><img alt=\"CC-Zero\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cc-zero.svg/40px-Cc-zero.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"28\" height=\"28\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cc-zero.svg/60px-Cc-zero.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span>\n</td>\n<td>This file is made available under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"https://creativecommons.org/publicdomain/zero/1.0/deed.en\" class=\"extiw\" title=\"ccorg:publicdomain/zero/1.0/deed.en\">CC0 1.0 Universal Public Domain Dedication</a>.\n</td></tr>\n<tr style=\"text-align:left;\">\n<td>The person who associated a work with this deed has dedicated the work to the <a href=\"https://en.wikipedia.org/wiki/en:public_domain\" class=\"extiw\" title=\"w:en:public domain\">public domain</a> by waiving all of their rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law. You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.\n<p><span class=\"licensetpl_link\" style=\"display:none;\">http://creativecommons.org/publicdomain/zero/1.0/deed.en</span><span class=\"licensetpl_short\" style=\"display:none;\">CC0</span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Zero, Public Domain Dedication</span><span class=\"licensetpl_link_req\" style=\"display:none;\">false</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">false</span>\n</p>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 7850373,
+      "ns": 6,
+      "title": "File:The Trojan Women Setting Fire to Their Fleet c1643 Claude Lorrain.jpg",
+      "index": 17,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 74922,
+          "width": 640,
+          "height": 438,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Trojan_Women_Setting_Fire_to_Their_Fleet_c1643_Claude_Lorrain.jpg/500px-The_Trojan_Women_Setting_Fire_to_Their_Fleet_c1643_Claude_Lorrain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 329,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Trojan_Women_Setting_Fire_to_Their_Fleet_c1643_Claude_Lorrain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Trojan_Women_Setting_Fire_to_Their_Fleet_c1643_Claude_Lorrain.jpg/500px-The_Trojan_Women_Setting_Fire_to_Their_Fleet_c1643_Claude_Lorrain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 329,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Trojan_Women_Setting_Fire_to_Their_Fleet_c1643_Claude_Lorrain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Trojan_Women_Setting_Fire_to_Their_Fleet_c1643_Claude_Lorrain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Trojan_Women_Setting_Fire_to_Their_Fleet_c1643_Claude_Lorrain.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=7850373",
+          "sha1": "5cf1909abcfc90dfa8e966d01caecdf8e6c60dfe",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2009-09-19 19:15:01",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-block\" dir=\"ltr\" lang=\"en\"><i>The Trojan Women Setting Fire to Their Fleet <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q19911726#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span></i></div></div><div style=\"display: none;\">title QS:P1476,en:\"The Trojan Women Setting Fire to Their Fleet <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q19911726#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>\"</div><div style=\"display: none;\">label QS:Len,\"The Trojan Women Setting Fire to Their Fleet <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q19911726#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>\"</div><div style=\"display: none;\">label QS:Les,\"Las troyanas quemando sus naves\"</div><div style=\"display: none;\">label QS:Lja,\"船に火をつけるトロイアの女のいる海景\"</div><div style=\"display: none;\">label QS:Lfr,\"Les Troyennes incendiant leur flotte\"</div><div style=\"display: none;\">label QS:Lit,\"Le donne troiane appiccano il fuoco alla flotta\"</div><div style=\"display: none;\">label QS:Lzh,\"特洛伊女人放火烧船\"</div><div style=\"display: none;\">label QS:Lfa,\"زنان تروا ناوگان خود را به آتش کشیدند (کلود لورن)\"</div><div style=\"display: none;\">label QS:Luk,\"Троянки підпалюють свій флот (Клод Лоррен)\"</div><div style=\"display: none;\">label QS:Lff,\"The Trojan Women Set Fire to their Fleet (Claude Lorrain)\"</div><div style=\"display: none;\">label QS:Lde,\"Die Frauen von Troja setzen ihre Flotte in Brand\"</div><div style=\"display: none;\">label QS:Lpt,\"As troianas queimando seus navios\"</div><div style=\"display: none;\">label QS:Lru,\"Троянские женщины, поджигающие свою флотилию\"</div><div style=\"display: none;\">label QS:Lar,\"حقل القمح\"</div><div style=\"display: none;\">label QS:Lko,\"트로이 여인들이 자신들의 선박에 불을 붙이다\"</div></div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "The Trojan Women setting Fire to their Fleet (Claude Lorrain, Metropolitan Museum of Art)|PD-old-100-expired|PD-Art (PD-old-auto-expired)|Artworks with Wikidata item|Artworks with known accession number|CC-PD-Mark|Artworks with accession number from Wikidata|Artworks with Wikidata item missing genre|PD-Art missing SDC copyright status|PD-old missing SDC copyright status|Artworks digital representation of 2D work|Marine mythological paintings by Claude Lorrain|Aeneid Book 5|Paintings by Claude Lorrain in the Metropolitan Museum of Art",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Claude_Lorrain\" class=\"extiw\" title=\"w:en:Claude Lorrain\"><span title=\"French painter, draughtsman and etcher (1600–1682)\">Claude Lorrain</span></a></bdi>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1643 <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q19911726#P571\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.getty.edu/art/exhibitions/claude_installation/trojan_women.html\">http://www.getty.edu/art/exhibitions/claude_installation/trojan_women.html</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table cellspacing=\"8\" cellpadding=\"0\" style=\"clear:both; margin:0.5em auto; background-color: var(--background-color-interactive, #f0f0f0); color: inherit; border: 2px solid var(--border-color-subtle, #e0e0e0); width:100%;\" class=\"layouttemplate\" dir=\"ltr\" lang=\"en\">\n<tbody><tr>\n<td>\n<div class=\"center\">This is a faithful photographic reproduction of a two-dimensional, <a href=\"//commons.wikimedia.org/wiki/Public_domain\" class=\"mw-redirect\" title=\"Public domain\">public domain</a> work of art. The work of art itself is in the public domain for the following reason:</div>\n<div dir=\"auto\">\n<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td>\n<p>The author died in 1682, so this work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"en:public domain\">public domain</a></b> in its country of origin and other countries and areas where the <a href=\"https://en.wikipedia.org/wiki/List_of_countries%27_copyright_lengths\" class=\"extiw\" title=\"w:List of countries' copyright lengths\">copyright term</a> is the author's <b>life plus 100 years or fewer</b>.\n</p>\n<hr>\n<p>This work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"en:public domain\">public domain</a></b> in the <a href=\"https://en.wikipedia.org/wiki/United_States\" class=\"extiw\" title=\"en:United States\">United States</a> because it was <a href=\"//commons.wikimedia.org/wiki/Commons:Publication\" title=\"Commons:Publication\">published</a> (or registered with the <a href=\"https://en.wikipedia.org/wiki/United_States_Copyright_Office\" class=\"extiw\" title=\"en:United States Copyright Office\">U.S. Copyright Office</a>) before January 1, 1931.\n</p>\n</td></tr>\n<tr>\n<td colspan=\"2\" style=\"text-align:center;font-size:x-small;line-height:140%;\"><a href=\"https://creativecommons.org/publicdomain/mark/1.0/deed.en\" class=\"extiw\" title=\"ccorg:publicdomain/mark/1.0/deed.en\">This file has been identified as being free of known restrictions under copyright law, including all related and neighboring rights.</a>\n</td></tr></tbody></table><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/publicdomain/mark/1.0/</span><span class=\"licensetpl_short\" style=\"display:none;\">PDM</span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Public Domain Mark 1.0</span><span class=\"licensetpl_link_req\" style=\"display:none;\">false</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">false</span></div>\n<div class=\"center\">The official position taken by the Wikimedia Foundation is that \"<i>faithful reproductions of two-dimensional public domain works of art are public domain</i>\".<br><b>This photographic reproduction is therefore also considered to be in the public domain in the United States.</b> In other jurisdictions, re-use of this content may be restricted; <b>see <a href=\"//commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs\" title=\"Commons:Reuse of PD-Art photographs\">Reuse of PD-Art photographs</a> for details.</b></div> \n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 165936984,
+      "ns": 6,
+      "title": "File:Казарман аэропорту.jpg",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 169924,
+          "width": 2000,
+          "height": 1125,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9A%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D0%B0%D0%BD_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg/500px-%D0%9A%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D0%B0%D0%BD_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 270,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9A%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D0%B0%D0%BD_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg/960px-%D0%9A%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D0%B0%D0%BD_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9A%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D0%B0%D0%BD_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg/500px-%D0%9A%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D0%B0%D0%BD_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 270,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9A%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D0%B0%D0%BD_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg/960px-%D0%9A%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D0%B0%D0%BD_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%9A%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D0%B0%D0%BD_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D1%80%D0%BC%D0%B0%D0%BD_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=165936984",
+          "sha1": "cb3278aa5d6a5708a23081c201cb2e9e7f6de5b3",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2025-05-24 19:18:01",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Казарман аэропорту",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "All media needing categories as of 2025|Media needing categories as of 24 May 2025",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Казарман аэропорту",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-08-12",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "Economist.kg",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Economist.kg",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 195286234,
+      "ns": 6,
+      "title": "File:Кыргыз Республикасынын Президенти Садыр Жапаров.jpg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1939461,
+          "width": 7560,
+          "height": 5040,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%81%D1%8B%D0%BD%D1%8B%D0%BD_%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8_%D0%A1%D0%B0%D0%B4%D1%8B%D1%80_%D0%96%D0%B0%D0%BF%D0%B0%D1%80%D0%BE%D0%B2.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%81%D1%8B%D0%BD%D1%8B%D0%BD_%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8_%D0%A1%D0%B0%D0%B4%D1%8B%D1%80_%D0%96%D0%B0%D0%BF%D0%B0%D1%80%D0%BE%D0%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%81%D1%8B%D0%BD%D1%8B%D0%BD_%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8_%D0%A1%D0%B0%D0%B4%D1%8B%D1%80_%D0%96%D0%B0%D0%BF%D0%B0%D1%80%D0%BE%D0%B2.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%81%D1%8B%D0%BD%D1%8B%D0%BD_%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8_%D0%A1%D0%B0%D0%B4%D1%8B%D1%80_%D0%96%D0%B0%D0%BF%D0%B0%D1%80%D0%BE%D0%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%81%D1%8B%D0%BD%D1%8B%D0%BD_%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8_%D0%A1%D0%B0%D0%B4%D1%8B%D1%80_%D0%96%D0%B0%D0%BF%D0%B0%D1%80%D0%BE%D0%B2.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%81%D1%8B%D0%BD%D1%8B%D0%BD_%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8_%D0%A1%D0%B0%D0%B4%D1%8B%D1%80_%D0%96%D0%B0%D0%BF%D0%B0%D1%80%D0%BE%D0%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%81%D1%8B%D0%BD%D1%8B%D0%BD_%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8_%D0%A1%D0%B0%D0%B4%D1%8B%D1%80_%D0%96%D0%B0%D0%BF%D0%B0%D1%80%D0%BE%D0%B2.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%81%D1%8B%D0%BD%D1%8B%D0%BD_%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8_%D0%A1%D0%B0%D0%B4%D1%8B%D1%80_%D0%96%D0%B0%D0%BF%D0%B0%D1%80%D0%BE%D0%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%81%D1%8B%D0%BD%D1%8B%D0%BD_%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8_%D0%A1%D0%B0%D0%B4%D1%8B%D1%80_%D0%96%D0%B0%D0%BF%D0%B0%D1%80%D0%BE%D0%B2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%81%D1%8B%D0%BD%D1%8B%D0%BD_%D0%9F%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B8_%D0%A1%D0%B0%D0%B4%D1%8B%D1%80_%D0%96%D0%B0%D0%BF%D0%B0%D1%80%D0%BE%D0%B2.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=195286234",
+          "sha1": "a4e6c3bdc6cce8eb81d9bfa5dc76bf765a9ea6d6",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-07-07 10:59:34",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Кыргыз Республикасынын Президенти Садыр Жапаров",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "All media needing categories as of 2026|Media needing categories as of 7 July 2026",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "«Казарман ГЭСтер каскады» долбоорун башталышына карата мезгил кутусун салуу аземи",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2026-06-25",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://president.kg/ru/news/all/40558\">https://president.kg/ru/news/all/40558</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Кыргыз Республикасынын Президентинин Протокол кызматы",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

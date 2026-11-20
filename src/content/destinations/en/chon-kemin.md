@@ -75,7 +75,6 @@ sources:
       Distance from Bishkek of roughly 135–150 km; homestay and horse-trekking network in the
       valley villages
     retrieved: 2026-09-15
-heroImage: ../../../assets/jailoo.jpg
 featured: false
 order: 23
 seo:

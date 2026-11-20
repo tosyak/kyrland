@@ -72,7 +72,6 @@ sources:
     confirms: >-
       Touring elevations from about 2 200 m to 3 400 m; December to March season
     retrieved: 2026-09-15
-heroImage: ../../../assets/ridge-now.jpg
 featured: false
 order: 18
 seo:

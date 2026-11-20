@@ -2,7 +2,7 @@
 slug: oriental-flavor-kyrgyzstan
 locale: en
 title: Oriental Flavour of Kyrgyzstan
-category: classic
+category: roadtrip
 summary: >-
   Ten days in southern Kyrgyzstan, taking the high road that joins north to south and ending
   among the walnut forests, mosques and bazaars on the rim of the Fergana valley around Osh.
@@ -149,7 +149,6 @@ equipment:
   - Sun hat or scarf
   - Warm fleece hat or light balaclava
   - Trekking/Hiking boots with spare laces
-priceFrom: 1050
 currency: USD
 priceProvisional: true
 priceNote: >-
@@ -157,51 +156,31 @@ priceNote: >-
   same whether two people travel or ten. What moves it: which tier your final group size lands
   in, a single supplement if you want your own room, whether you join a scheduled departure or
   book the tour privately, hotel category in Bishkek, and national park entry fees.
-priceTiers:
-  - minPeople: 1
-    maxPeople: 1
-    pricePerPerson: 2625
-  - minPeople: 2
-    maxPeople: 2
-    pricePerPerson: 1840
-  - minPeople: 3
-    maxPeople: 4
-    pricePerPerson: 1420
-  - minPeople: 5
-    maxPeople: 8
-    pricePerPerson: 1175
-  - minPeople: 9
-    maxPeople: 12
-    pricePerPerson: 1050
+  2026 season pricing requires verification; stored prices remain unchanged because no
+  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
 departures:
   - startDate: 2026-04-09
     endDate: 2026-04-18
-    priceFrom: 1050
     status: open
   - startDate: 2026-04-21
     endDate: 2026-04-30
-    priceFrom: 1050
     status: limited
   - startDate: 2026-05-06
     endDate: 2026-05-15
-    priceFrom: 1050
     status: open
   - startDate: 2026-05-20
     endDate: 2026-05-29
-    priceFrom: 1050
     status: open
   - startDate: 2026-06-09
     endDate: 2026-06-18
-    priceFrom: 1050
     status: limited
   - startDate: 2026-06-23
     endDate: 2026-07-02
-    priceFrom: 1050
     status: open
 destinations: [ala-archa, arslanbob, osh, sary-chelek]
 places: [osh, jalal-abad, bishkek, ala-archa, sary-chelek, arslanbob]
-guides: [anastasia, mikhail]
-draft: true
+guides: [mikhail]
+draft: false
 sourceUrl: https://kyrgyzland.com/en/tours/oriental-flavor-kyrgyzstan
 seo:
   title: Oriental Flavour of Kyrgyzstan

@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getImage } from 'astro:assets';
-import { getAllTours, getDestinations, type GalleryImage } from '../lib/content';
+import { getTours, getDestinations, type GalleryImage } from '../lib/content';
 import { locales } from '../i18n';
 import { localizePath } from '../i18n/routing';
 
@@ -64,7 +64,7 @@ export const GET: APIRoute = async ({ site }) => {
      and listing an image against a URL we are asking the crawler not to index
      is a mixed signal rather than a helpful one. */
   for (const locale of locales) {
-    for (const tour of await getAllTours(locale)) {
+    for (const tour of await getTours(locale)) {
       if (tour.data.draft || tour.data.gallery.length === 0) continue;
       entries.push({
         page: new URL(

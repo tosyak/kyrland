@@ -1,7 +1,8 @@
+import { commercial } from '../../lib/commercial.mjs';
 import type { APIRoute } from 'astro';
 import { createRequire } from 'node:module';
-import { getAllTours, getCategories, getDestinations } from '../../lib/content';
-import { locales, localeTags } from '../../i18n';
+import { getAllTours, getCategories, getDestinations, getCompanyName } from '../../lib/content';
+import { locales, localeTags, t, type Locale } from '../../i18n';
 import { seasonWindow } from '../../lib/tour';
 
 const require = createRequire(import.meta.url);
@@ -13,7 +14,7 @@ const sharp = require('sharp');
  * A share card is the only part of this site many people will ever see — it is
  * what appears in a WhatsApp thread, a Slack channel or a search preview — so
  * it carries the facts rather than a logo: the title, the duration, the
- * altitude, the season and, where a tour is actually on sale, the price.
+ * altitude, the season and, where a price is explicitly verified, that price.
  *
  * Drawn as SVG and rasterised with Sharp. No headless browser, no font service,
  * no runtime cost.
@@ -33,23 +34,30 @@ export async function getStaticPaths() {
 
     for (const tour of await getAllTours(locale)) {
       const d = tour.data;
+      const { price } = commercial(d);
       const category = categories.find((entry) => entry.data.slug === d.category);
       const facts = [
-        d.durationDays !== undefined ? `${d.durationDays} days` : undefined,
+        d.durationDays !== undefined
+          ? `${d.durationDays} ${t(locale, 'units.days')}`
+          : undefined,
         d.maxElevationM !== undefined
           ? `${new Intl.NumberFormat(tag).format(d.maxElevationM)} m`
           : undefined,
         seasonWindow(d.seasonMonths, tag),
-        /* Price only when the tour is genuinely on sale — the same gate that
-           keeps modelled figures out of listings and out of the JSON-LD. */
-        !d.draft && !d.priceProvisional && d.priceFrom !== undefined
-          ? `from ${d.currency} ${new Intl.NumberFormat(tag).format(d.priceFrom)}`
+        /* Verification is independent of editorial draft status. */
+        price !== undefined
+          ? `${t(locale, 'price.from')} ${d.currency} ${new Intl.NumberFormat(tag).format(price)}`
           : undefined,
       ].filter(Boolean) as string[];
 
       paths.push({
         params: { slug: `${locale}/tours/${d.slug}` },
-        props: { kind: category?.data.name ?? 'Tour', title: d.title, facts },
+        props: {
+          locale,
+          kind: category?.data.name ?? t(locale, 'nav.tours'),
+          title: d.title,
+          facts,
+        },
       });
     }
 
@@ -58,10 +66,13 @@ export async function getStaticPaths() {
       paths.push({
         params: { slug: `${locale}/destinations/${d.slug}` },
         props: {
-          kind: 'Destination',
+          locale,
+          kind: t(locale, 'nav.destinations'),
           title: d.name,
           facts: [
-            `${new Intl.NumberFormat(tag).format(d.elevationM)} m`,
+            d.elevationM !== undefined
+              ? `${new Intl.NumberFormat(tag).format(d.elevationM)} m`
+              : undefined,
             seasonWindow(d.bestMonths, tag),
           ].filter(Boolean) as string[],
         },
@@ -70,15 +81,16 @@ export async function getStaticPaths() {
   }
 
   /* One default card per locale, for every page without a subject of its own —
-     the homepage, the hub pages, the journal. A page with no og:image at all
+     the homepage and hub pages. A page with no og:image at all
      shares as a bare link. */
   for (const locale of locales) {
     paths.push({
       params: { slug: `${locale}/default` },
       props: {
-        kind: 'Kyrgyzstan',
-        title: 'Ala-Too Guides',
-        facts: ['guiding since 1997', 'IFMGA', 'Tien Shan · Pamir'],
+        locale,
+        kind: t(locale, 'og.country'),
+        title: await getCompanyName(),
+        facts: [`${t(locale, 'guide.since')} 1997`, 'IFMGA', 'Tien Shan · Pamir'],
       },
     });
   }
@@ -112,7 +124,12 @@ function wrap(text: string, perLine: number, maxLines: number): string[] {
 }
 
 export const GET: APIRoute = async ({ props }) => {
-  const { kind, title, facts } = props as { kind: string; title: string; facts: string[] };
+  const { locale, kind, title, facts } = props as {
+    locale: Locale;
+    kind: string;
+    title: string;
+    facts: string[];
+  };
 
   const W = 1200;
   const H = 630;
@@ -135,7 +152,7 @@ export const GET: APIRoute = async ({ props }) => {
     .join('')}
   <line x1="72" y1="${H - 132}" x2="${W - 72}" y2="${H - 132}" stroke="#2a2f3d" stroke-width="2"/>
   <text x="72" y="${H - 88}" font-family="'Courier New',monospace" font-size="28" fill="#b9b3a6" letter-spacing="1">${escape(facts.join('   ·   '))}</text>
-  <text x="72" y="${H - 42}" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#6f6a60" letter-spacing="2">ALA-TOO GUIDES  ·  SINCE 1997</text>
+  <text x="72" y="${H - 42}" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#6f6a60" letter-spacing="2">${escape((await getCompanyName()).toUpperCase())}  ·  ${escape(t(locale, 'og.since').toUpperCase())} 1997</text>
 </svg>`;
 
   const png = await sharp(Buffer.from(svg)).png({ compressionLevel: 9 }).toBuffer();

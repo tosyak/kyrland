@@ -19,8 +19,10 @@ src/content/
   destinations/  en/  ru/  de/  fr/
   articles/      en/  ru/  de/  fr/
   practical/     en/  ru/  de/  fr/
-  films/                                 no locale folders
-  guides/                                no locale folders
+  compare/       en/  ru/  de/  fr/
+  guesthouse/    en/  ru/  de/  fr/
+  films/         en/  ru/  de/  fr/
+  guides/        en/  ru/  de/  fr/
   reviews/                               no locale folders
 ```
 
@@ -33,9 +35,9 @@ mapping table.
 The **file name must equal the `slug`** in the frontmatter, and the **folder must
 equal the `locale`**. If they disagree the build stops and tells you which file.
 
-Three collections have no locale folders. Films, guides and reviews are kept in
-one language on purpose: a review stays in the words the reviewer wrote, and a
-guide's name and certifications are the same in every language.
+Reviews retain the reviewer's original language. Films and guides have localized
+records: translate biographies, descriptions and transcripts while keeping media
+assets, people IDs, certifications and factual details consistent.
 
 ### Adding a translation
 
@@ -43,9 +45,9 @@ Copy the English file into the target locale folder, change `locale:`, and
 translate the prose. Leave the slug, the numbers, the dates and the enum values
 exactly as they are — those are the same fact in every language.
 
-Until a translation exists, that language is **not** advertised: it is left out of
-the `hreflang` cluster and shown struck through in the language switcher rather
-than linking to a page that would 404. A half-translated catalogue is a normal
+Until a translation exists, it is left out of the `hreflang` cluster. The language
+switcher labels an available English fallback with `→EN`; if no equivalent exists,
+that language is disabled. A half-translated catalogue is a normal
 state, not a broken build. `/content-check` lists exactly what is missing.
 
 ---
@@ -84,7 +86,7 @@ gallery:
     elevationM: 3560 # optional
     monthTaken: 7 # optional, 1–12
     photographer: Baktybek Sarybaev # optional
-    credit: Ala-Too Guides archive # optional
+    credit: Kyrgyzland archive # optional
     licence: CC BY-NC 4.0 # optional
     tourSlug: ala-kul-traverse # optional, must be a real tour
 ```
@@ -124,7 +126,7 @@ The fullest schema. `src/content/tours/en/aksuu-traverse.md` is the reference
 file — a real migrated tour with a full day-by-day programme in English and
 Russian.
 
-**All 26 tours are currently `draft: true`** because they have no pricing yet.
+**All 70 EN/RU tour records (35 programmes) are approved with `draft: false`** by the user on 24 September 2026. See [the approval record](tour-programme-approval.md); pricing and departure verification remain independent.
 See `docs/content-todo.md` for exactly which fields are empty and why.
 
 ### Identity
@@ -138,7 +140,7 @@ See `docs/content-todo.md` for exactly which fields are empty and why.
 | `category` | one of the seven, below                      |
 | `summary`  | **max 200** — see below                      |
 
-The seven categories: `classic`, `trekking`, `horse-riding`, `cycling`,
+The seven categories: `roadtrip`, `trekking`, `horse-riding`, `cycling`,
 `ski-touring`, `mountaineering`, `day-trips`.
 
 **`summary` is lifted verbatim into listing cards and search results.** Write it
@@ -162,15 +164,22 @@ priceFrom: 690
 currency: EUR # EUR, USD or KGS
 priceNote: >-
   Price falls as the group grows; the tier you pay is set by the final group
-  size, not the size at booking.
+  size, not the size at booking. Prices below are per person for these exact
+  group sizes.
 priceTiers:
+  - minPeople: 1
+    maxPeople: 1
+    pricePerPerson: 1450
   - minPeople: 2
-    maxPeople: 3
+    maxPeople: 2
     pricePerPerson: 890
   - minPeople: 4
-    maxPeople: 6
+    maxPeople: 4
     pricePerPerson: 760
-  - minPeople: 7
+  - minPeople: 8
+    maxPeople: 8
+    pricePerPerson: 720
+  - minPeople: 12
     maxPeople: 12
     pricePerPerson: 690
 
@@ -178,13 +187,17 @@ groupSizeMin: 4
 groupSizeMax: 12
 ```
 
-`maxPeople` must not be below `minPeople`, and `groupSizeMax` must not be below
-`groupSizeMin`.
+Each price tier is a per-person amount for exactly 1, 2, 4, 8, or 12 people;
+repeat `minPeople` and `maxPeople` with that same value. `groupSizeMax` must not
+be below `groupSizeMin`.
 
-**Pricing is the publish gate.** A tour with no `priceFrom` or no price tiers must
-be `draft: true`; clearing the draft flag without adding pricing fails the build
-rather than shipping a blank price. Drafts are filtered out of every listing by
-`getTours()`, but stay reachable at their own URL so they can be checked.
+**Editorial permission is the publication gate.** Set `draft: false` only after
+review and explicit approval. A route can be published without `priceFrom` or
+`priceTiers`; it then says “Price on request”. Commercial numbers still need
+`priceProvisional: false`, and departure dates/statuses need
+`departuresVerified: true`. Drafts remain previewable with noindex and without
+promotional inquiry buttons; they are excluded from public lists and exports.
+See [publication and language rules](publication-and-languages.md).
 
 ### Difficulty and season
 
@@ -311,12 +324,15 @@ seo: { ... }
 
 One flat list, one page per place. **There are deliberately no destination
 sub-categories** — `region` is a filter, not a hierarchy, and nothing nests.
+Records live directly in each locale folder. Nested folders such as `en/new/`
+are import source material and are excluded from the collection.
 
 ```yaml
 slug: ala-kul
 locale: en
 name: Ala-Kul
 region: issyk-kul # issyk-kul naryn chuy talas osh jalal-abad batken
+additionalRegions: [naryn] # optional, for places spanning more than one oblast
 elevationM: 3560
 coordinates:
   lat: 42.4083
@@ -372,6 +388,15 @@ seo: { ... }
 Setting `requiresPermit: true` without a `permitNote` fails the build — a permit
 requirement with no explanation of how to get one is worse than not mentioning it.
 
+Omit unverified `elevationM`, `coordinates`, `accessDifficulty`, `requiresPermit`,
+`seasonOpen`/`seasonClose`, route `hours`/`roadSurface`/`vehicle`, and `heroImage`
+rather than setting them to `null` or guessing. An omitted permit flag means
+unknown; `false` means confirmed unnecessary. `bestMonths: []` is allowed when
+no window is established. `elevationNote`, `coordinateNote` and a route's `note`
+preserve qualifications in the page and text exports. Activities, accommodation,
+road surfaces and vehicles still use the closed vocabulary. The page template
+provides the H1, destination lead and caveat; do not duplicate those in the body.
+
 ### The three fields that make a destination page worth having
 
 **`sources` (at least two, or the build fails).** Every number on the page —
@@ -395,9 +420,10 @@ it is the reason the section exists. Do not write one unless it is true.
 600–900 words of body per page, covering, in order: what it is and why it matters
 with elevation and geography as actual numbers; best months and exactly when the
 road or pass opens and closes; how you get there; any permit and its lead time; what
-you do there and where you sleep. The tours that visit, the neighbouring places, the
-sources and the gallery are rendered from the frontmatter — do not repeat them in
-prose.
+you do there and where you sleep. The tours that visit, neighbouring places and the
+gallery are rendered from the frontmatter — do not repeat them in prose. Source
+records stay in frontmatter for editorial verification and are not shown as links
+on destination pages.
 
 ### The cross-link is bidirectional and derived
 
@@ -411,17 +437,18 @@ pages must exist before tours can reference them.
 
 ## `films`
 
-Archive film. No locale folders.
+Archive film. One record per language under `films/{locale}/`.
 
 ```yaml
 slug: ala-kul-1998
+locale: en
 title: Ala-Kul, second season
 year: 1998
 description: >- # max 300
 videoSrc:
   mp4: /media/films/ala-kul-1998.mp4 # both encodings required
   webm: /media/films/ala-kul-1998.webm
-posterImage: ../../assets/archive-pass.jpg
+posterImage: ../../../assets/archive-pass.jpg
 durationSeconds: 671
 captionsVtt: /media/films/ala-kul-1998.en.vtt
 transcript: >-
@@ -446,6 +473,7 @@ is why it is a fixed list rather than free text like "VHS 1997".
 
 ```yaml
 slug: baktybek
+locale: en
 name: Baktybek Sarybaev
 role: Founder, lead guide
 certifications:
@@ -455,7 +483,7 @@ yearsActive:
   to: 2019 # omit while still guiding
 bio: >-
 languages: [Кыргызча, Русский, English] # at least one
-photo: ../../assets/portrait-1.jpg
+photo: ../../../assets/portrait-1.jpg
 order: 1
 seo: { ... }
 ```
@@ -464,14 +492,22 @@ seo: { ... }
 
 ## `articles`
 
+This collection retains internal article records. Journal listings, detail
+pages and RSS have been removed; these records do not generate public URLs.
+`draft` defaults to true; only explicit, recorded editorial approval permits
+`draft: false`. Actual current records are short drafts, including material that
+needs specialist review. See [publication rules](publication-and-languages.md).
+
 ```yaml
 slug: acclimatising-properly
 locale: en
+draft: true # set false only after documented editorial approval
+translationKey: acclimatising-properly # optional, for differing localized slugs
 title: Acclimatising properly # max 90
 excerpt: >- # max 200
 publishDate: 2026-08-11
 updatedDate: 2026-08-19 # optional, not before publishDate
-author: baktybek # a guide slug, not a free-text name
+author: mikhail # must reference an existing guide; approval still required
 category: practical # field-notes heritage route-report archive practical
 heroImage: ../../../assets/pass.jpg
 order: 1
@@ -482,27 +518,27 @@ seo: { ... }
 
 ## `practical`
 
-Question-and-answer fragments grouped onto the practical-information page. No
-`seo`, because they are not pages.
+The Practical information hub and detail pages have been removed in all locales,
+along with related reading links and text exports. Source records remain available
+for approved FAQ answers, without links to standalone pages. `draft` defaults
+to true. Set `draft: false` only after the relevant editorial/specialist approval;
+translation availability and a date in frontmatter are not approval.
 
-```yaml
-slug: sleeping-bag
-locale: en
-title: Sleeping bags
-question: >-
-  Do you provide a sleeping bag?
-answer: >-
-  No. We provide tents, mats and all cooking equipment, but not sleeping bags.
-category: on-the-trail
-order: 1
-```
+Homepage planning validates three required English identities: `visas-and-entry`,
+`when-to-visit`, `money-and-costs`. Use a shared `translationKey` if a translated
+slug differs. Missing references fail the build; unapproved references remain
+absent from public planning links with a clear empty state.
 
-Categories: `before-you-go`, `visas-and-permits`, `health-and-safety`, `money`,
-`transport`, `on-the-trail`, `accommodation`, `responsible-travel`.
+Use an existing practical record as the schema example, keeping its specialist
+claims in draft until reviewed. Do not copy its advice or dates into a new record
+as though they had been approved.
 
 ---
 
 ## `reviews`
+
+The standalone Reviews page has been removed in every locale. This collection
+still supports review sections on individual tour pages.
 
 Left in the language the reviewer wrote in, which is why there are no locale
 folders. `language` sets the `lang` attribute so a screen reader pronounces it

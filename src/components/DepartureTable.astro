@@ -1,4 +1,5 @@
 ---
+import { commercial } from '../lib/commercial.mjs';
 import Badge from './Badge.astro';
 import { t, localeTags, type Locale, type UIKey } from '../i18n';
 import type { TourEntry } from '../lib/content';
@@ -25,17 +26,19 @@ export interface Props {
 const { tour, locale, limit, compact = false, class: className } = Astro.props;
 
 const tag = localeTags[locale];
-const dateFormat = new Intl.DateTimeFormat(tag, { day: 'numeric', month: 'short' });
-const longFormat = new Intl.DateTimeFormat(tag, { dateStyle: 'medium' });
+const dateFormat = new Intl.DateTimeFormat(tag, {
+  day: 'numeric',
+  month: 'short',
+  timeZone: 'UTC',
+});
+const longFormat = new Intl.DateTimeFormat(tag, { dateStyle: 'medium', timeZone: 'UTC' });
 const money = new Intl.NumberFormat(tag, {
   style: 'currency',
   currency: tour.data.currency,
   maximumFractionDigits: 0,
 });
 
-const all = [...tour.data.departures].sort(
-  (a, b) => a.startDate.getTime() - b.startDate.getTime(),
-);
+const all = commercial(tour.data).departures;
 const rows = limit === undefined ? all : all.slice(0, limit);
 
 const tone = { open: 'success', limited: 'accent', full: 'neutral' } as const;
@@ -94,7 +97,9 @@ const tone = { open: 'success', limited: 'accent', full: 'neutral' } as const;
                     sold ? 'text-ink-faint line-through' : 'text-accent-text font-semibold',
                   ]}
                 >
-                  {money.format(departure.priceFrom)}
+                  {departure.priceFrom !== undefined
+                    ? money.format(departure.priceFrom)
+                    : t(locale, 'price.onRequest')}
                 </span>
               </td>
             )}

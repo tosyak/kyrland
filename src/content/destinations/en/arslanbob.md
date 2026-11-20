@@ -52,7 +52,6 @@ firstHand:
       village is in the forest — families camping under their own trees, nets, poles, donkeys,
       sacks. It is not staged for anybody and it is the most interesting time to be here by a
       wide margin.
-    guide: anastasia
   - note: >-
       There are two waterfalls and they are very different. The small one, about 23 m, is a
       twenty-minute walk from the village and gets the crowds. The big one, around 80 m, is two
@@ -76,7 +75,6 @@ sources:
       Scale of the walnut-fruit forest and its position on the southern slopes of the Fergana
       range
     retrieved: 2026-09-15
-heroImage: ../../../assets/hero.jpg
 featured: false
 order: 27
 seo:

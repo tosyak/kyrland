@@ -1,0 +1,250 @@
+{
+  "nativeZoom": [
+    {
+      "phase": "before",
+      "route": "/",
+      "innerWidth": 320,
+      "outerWidth": 640,
+      "dpr": 2,
+      "scale": 1,
+      "rootFont": "16px",
+      "scrollWidth": 320
+    },
+    {
+      "phase": "before",
+      "route": "/contact/",
+      "innerWidth": 320,
+      "outerWidth": 640,
+      "dpr": 2,
+      "scale": 1,
+      "rootFont": "16px",
+      "scrollWidth": 320
+    },
+    {
+      "phase": "before",
+      "route": "/ru/contact/",
+      "innerWidth": 320,
+      "outerWidth": 640,
+      "dpr": 2,
+      "scale": 1,
+      "rootFont": "16px",
+      "scrollWidth": 320
+    },
+    {
+      "phase": "before",
+      "route": "/about/",
+      "innerWidth": 320,
+      "outerWidth": 640,
+      "dpr": 2,
+      "scale": 1,
+      "rootFont": "16px",
+      "scrollWidth": 320
+    },
+    {
+      "phase": "before",
+      "route": "/tours/",
+      "innerWidth": 320,
+      "outerWidth": 640,
+      "dpr": 2,
+      "scale": 1,
+      "rootFont": "16px",
+      "scrollWidth": 320
+    },
+    {
+      "phase": "before",
+      "route": "/blog/acclimatising-properly/",
+      "innerWidth": 320,
+      "outerWidth": 640,
+      "dpr": 2,
+      "scale": 1,
+      "rootFont": "16px",
+      "scrollWidth": 320
+    },
+    {
+      "phase": "after",
+      "route": "/",
+      "innerWidth": 320,
+      "outerWidth": 640,
+      "dpr": 2,
+      "scale": 1,
+      "rootFont": "16px",
+      "scrollWidth": 320
+    },
+    {
+      "phase": "after",
+      "route": "/contact/",
+      "innerWidth": 320,
+      "outerWidth": 640,
+      "dpr": 2,
+      "scale": 1,
+      "rootFont": "16px",
+      "scrollWidth": 320
+    },
+    {
+      "phase": "after",
+      "route": "/ru/contact/",
+      "innerWidth": 320,
+      "outerWidth": 640,
+      "dpr": 2,
+      "scale": 1,
+      "rootFont": "16px",
+      "scrollWidth": 320
+    },
+    {
+      "phase": "after",
+      "route": "/about/",
+      "innerWidth": 320,
+      "outerWidth": 640,
+      "dpr": 2,
+      "scale": 1,
+      "rootFont": "16px",
+      "scrollWidth": 320
+    },
+    {
+      "phase": "after",
+      "route": "/tours/",
+      "innerWidth": 320,
+      "outerWidth": 640,
+      "dpr": 2,
+      "scale": 1,
+      "rootFont": "16px",
+      "scrollWidth": 320
+    },
+    {
+      "phase": "after",
+      "route": "/blog/acclimatising-properly/",
+      "innerWidth": 320,
+      "outerWidth": 640,
+      "dpr": 2,
+      "scale": 1,
+      "rootFont": "16px",
+      "scrollWidth": 320
+    }
+  ],
+  "themes": [
+    {
+      "system": "light",
+      "choice": "light",
+      "theme": "light",
+      "color": "oklch(0.865 0.105 82)",
+      "background": "oklch(0.19 0.01 70)",
+      "rgb": [245, 204, 128],
+      "backgroundRgb": [23, 19, 15],
+      "opacity": "1",
+      "contrast": 12.17035238796488,
+      "font": "10.4px"
+    },
+    {
+      "system": "light",
+      "choice": "dark",
+      "theme": "dark",
+      "color": "oklch(0.445 0.095 66)",
+      "background": "oklch(0.975 0.006 255)",
+      "rgb": [119, 71, 8],
+      "backgroundRgb": [244, 247, 251],
+      "opacity": "1",
+      "contrast": 7.267592460059081,
+      "font": "10.4px"
+    },
+    {
+      "system": "light",
+      "choice": "system",
+      "theme": "system",
+      "color": "oklch(0.865 0.105 82)",
+      "background": "oklch(0.19 0.01 70)",
+      "rgb": [245, 204, 128],
+      "backgroundRgb": [23, 19, 15],
+      "opacity": "1",
+      "contrast": 12.17035238796488,
+      "font": "10.4px"
+    },
+    {
+      "system": "dark",
+      "choice": "light",
+      "theme": "light",
+      "color": "oklch(0.865 0.105 82)",
+      "background": "oklch(0.19 0.01 70)",
+      "rgb": [245, 204, 128],
+      "backgroundRgb": [23, 19, 15],
+      "opacity": "1",
+      "contrast": 12.17035238796488,
+      "font": "10.4px"
+    },
+    {
+      "system": "dark",
+      "choice": "dark",
+      "theme": "dark",
+      "color": "oklch(0.445 0.095 66)",
+      "background": "oklch(0.975 0.006 255)",
+      "rgb": [119, 71, 8],
+      "backgroundRgb": [244, 247, 251],
+      "opacity": "1",
+      "contrast": 7.267592460059081,
+      "font": "10.4px"
+    },
+    {
+      "system": "dark",
+      "choice": "system",
+      "theme": "system",
+      "color": "oklch(0.445 0.095 66)",
+      "background": "oklch(0.975 0.006 255)",
+      "rgb": [119, 71, 8],
+      "backgroundRgb": [244, 247, 251],
+      "opacity": "1",
+      "contrast": 7.267592460059081,
+      "font": "10.4px"
+    }
+  ],
+  "keyboard": [
+    {
+      "theme": "light",
+      "focus": {
+        "label": "Тёмное",
+        "outline": "solid",
+        "width": "2px",
+        "color": "oklch(0.505 0.135 262)",
+        "visible": true
+      }
+    },
+    {
+      "theme": "dark",
+      "focus": {
+        "label": "Как в системе",
+        "outline": "solid",
+        "width": "2px",
+        "color": "oklch(0.88 0.048 228)",
+        "visible": true
+      }
+    }
+  ],
+  "enlargedValidation": [
+    {
+      "locale": "en",
+      "width": 320,
+      "scroll": 320,
+      "errors": 2,
+      "focus": "enq-name"
+    },
+    {
+      "locale": "ru",
+      "width": 320,
+      "scroll": 320,
+      "errors": 2,
+      "focus": "enq-name"
+    },
+    {
+      "locale": "de",
+      "width": 320,
+      "scroll": 320,
+      "errors": 2,
+      "focus": "enq-name"
+    },
+    {
+      "locale": "fr",
+      "width": 320,
+      "scroll": 320,
+      "errors": 2,
+      "focus": "enq-name"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-09-27",
+  "destinationSlug": "issyk-kul",
+  "sourceUrl": "https://unsplash.com/photos/aerial-view-of-body-of-water-near-trees-during-daytime-2QOzZDO_1oo",
+  "downloadUrl": "https://unsplash.com/photos/2QOzZDO_1oo/download?force=true",
+  "fileMetadata": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "creator": {
+      "@type": "Person",
+      "name": "Mike Dudin"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Mike Dudin"
+    },
+    "creditText": "Mike Dudin",
+    "copyrightNotice": "Mike Dudin",
+    "license": "https://unsplash.com/license",
+    "acquireLicensePage": "https://unsplash.com/photos/aerial-view-of-body-of-water-near-trees-during-daytime-2QOzZDO_1oo",
+    "contentUrl": "https://images.unsplash.com/photo-1626767507695-7165523a5372?auto=format&fit=crop&q=60&crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NTQ0fA&ixlib=rb-4.1.0",
+    "thumbnail": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1626767507695-7165523a5372?auto=format&fit=crop&q=60&crop=entropy&cs=tinysrgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NTQ0fA&ixlib=rb-4.1.0&w=200"
+    },
+    "datePublished": "2021-07-20T07:52:36.000Z",
+    "description": "aerial view of body of water near trees during daytime",
+    "name": "aerial view of body of water near trees during daytime",
+    "width": "4000px",
+    "height": "3000px",
+    "isAccessibleForFree": true,
+    "isFamilyFriendly": true,
+    "caption": "Issyk-Kul (Kyrgyzstan) lake in winter",
+    "representativeOfPage": true
+  },
+  "originalPath": "photos/verified/issyk-kul/unsplash-2QOzZDO_1oo.jpg",
+  "locationEvidence": "Issyk-Kul (Kyrgyzstan) lake in winter"
+}

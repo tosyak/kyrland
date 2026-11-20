@@ -35,10 +35,10 @@ moreQuestions:
       the host before you photograph the interior — it is their home rather than an
       exhibit.
     faqGroup: on-tour
-author: anastasia
+authorName: Anastasia Yahno
 publishDate: 2026-09-16
 updatedDate: 2026-09-16
-relatedCategories: [horse-riding, classic, trekking, jeep-tours]
+relatedCategories: [horse-riding, roadtrip, trekking, jeep-tours]
 alwaysRelevant: true
 order: 10
 seo:

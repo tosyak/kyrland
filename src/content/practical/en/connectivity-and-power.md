@@ -34,7 +34,7 @@ moreQuestions:
       small solar panel for a few hours after dark, shared between everyone there. Bring a
       power bank, and a second one if you shoot a lot.
     faqGroup: on-tour
-author: anastasia
+authorName: Anastasia Yahno
 publishDate: 2026-09-16
 updatedDate: 2026-09-16
 alwaysRelevant: true

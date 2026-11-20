@@ -57,7 +57,6 @@ sources:
       Position in the Chu river floodplain off the Bishkek–Issyk-Kul highway; access as a short
       detour rather than a standalone destination
     retrieved: 2026-09-19
-heroImage: ../../../assets/ridge-now.jpg
 featured: false
 order: 32
 seo:

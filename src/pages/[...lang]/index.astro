@@ -1,13 +1,15 @@
 ---
+import { destinationPhotos } from '../../lib/destination-photos';
+import { usablePhoto } from '../../lib/photography';
 import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Button from '../../components/Button.astro';
 import Picture from '../../components/Picture.astro';
 import TourCard from '../../components/TourCard.astro';
+import CategoryCard from '../../components/CategoryCard.astro';
 import DestinationCard from '../../components/DestinationCard.astro';
 import ShyrdakRule from '../../components/ShyrdakRule.astro';
 import Icon from '../../components/Icon.astro';
-import SeasonStrip from '../../components/SeasonStrip.astro';
 import { t, localeTags, type UIKey } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
 import { heroImage, seasonWindow } from '../../lib/tour';
@@ -16,12 +18,10 @@ import {
   getFeaturedDestinations,
   getFeaturedTours,
   getGuides,
-  getPractical,
   getReviews,
   getToursByDestination,
 } from '../../lib/content';
 import { guidePortraits } from '../../data/images';
-import homeHero from '../../assets/gallery/ala-kul/ala-kul-walker-on-moraine-above-lake.jpg';
 
 /**
  * Homepage.
@@ -32,17 +32,14 @@ import homeHero from '../../assets/gallery/ala-kul/ala-kul-walker-on-moraine-abo
  * An empty flagship section is worse than no section, and a fabricated one is
  * worse than both.
  *
- * Everything above the fold is static markup and an eager image with explicit
- * dimensions. No script runs up there, nothing is measured at runtime, and the
- * only client-side code on the page corrects the season strip if the build is
- * older than the month — far below the fold.
+ * The opening video has a reserved aspect ratio so loading the player cannot
+ * shift the surrounding layout. Playback is controlled by the visitor.
  */
 export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
 const tag = localeTags[locale];
-const nf = new Intl.NumberFormat(tag);
 
 const categories = await getCategories(locale);
 const featuredTours = await getFeaturedTours(locale, 6);
@@ -50,18 +47,15 @@ const destinations = await getFeaturedDestinations(locale, 4);
 const destinationTourCounts = await Promise.all(
   destinations.map(async (d) => (await getToursByDestination(d.data.slug, locale)).length),
 );
-const guides = await getGuides();
+const homePhoto = destinationPhotos('ala-kul', locale)[0];
+if (!homePhoto?.sourceUrl || !homePhoto.licenceUrl)
+  throw new Error('Homepage photo requires its documented credit and licence.');
+const homeHero = homePhoto.src;
+const guides = await getGuides(locale);
 const reviews = (await getReviews()).slice(0, 3);
-const practical = await getPractical(locale);
 
 const categoryName = (slug: string) =>
   categories.find((entry) => entry.data.slug === slug)?.data.name ?? slug;
-
-/* Practical entry points: visa, when to come, what it costs. Linked only if
-   the entry exists, so a deleted one leaves a gap rather than a dead link. */
-const entryPoints = ['visa-free-entry', 'when-to-come', 'what-a-trip-costs']
-  .map((slug) => practical.find((entry) => entry.data.slug === slug))
-  .filter((entry): entry is NonNullable<typeof entry> => entry !== undefined);
 
 const dateFormat = new Intl.DateTimeFormat(tag, { dateStyle: 'medium' });
 const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
@@ -74,38 +68,32 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
   ogImage={homeHero}
   bare
 >
-  {/* 1 — The opening. One image, one claim, one action. */}
+  {/* 1 — The opening. One video, one claim, one action. */}
   <section class="mx-auto grid max-w-6xl gap-8 px-4 pt-10 pb-12 lg:grid-cols-[1fr_1.1fr] lg:items-center">
     <div>
       <h1 class="text-5xl leading-snug text-balance">{t(locale, 'home.claim')}</h1>
 
       <div class="mt-8 flex flex-wrap gap-3">
-        <Button variant="primary" href={localizePath('/tours/', locale)} iconEnd="arrow-right">
+        <Button
+          variant="primary"
+          href={localizePath('/contact/', locale)}
+          iconEnd="arrow-right"
+        >
           {t(locale, 'home.planTrip')}
         </Button>
       </div>
     </div>
 
-    <figure class="m-0">
-      <Picture
-        src={homeHero}
-        alt="A walker in a red jacket standing on a boulder on the grey moraine above Ala-Kul, with the turquoise lake below and a line of glaciated peaks across the far side."
-        priority
-        widths={[560, 860, 1160, 1400]}
-        sizes="(min-width: 64rem) 38rem, 92vw"
-        class="horn border-rule w-full border object-cover"
-        pictureClass="block"
-      />
-      <figcaption class="text-ink-faint mt-2 flex flex-wrap gap-x-4 gap-y-1 font-mono text-xs">
-        <span>Ala-Kul</span>
-        <span aria-hidden="true">·</span>
-        <span>42.408° N 78.539° E</span>
-        <span aria-hidden="true">·</span>
-        <span class="text-accent-text font-semibold">
-          {nf.format(3532)}&nbsp;{t(locale, 'units.m')}
-        </span>
-      </figcaption>
-    </figure>
+    <iframe
+      src={`https://www.youtube-nocookie.com/embed/5pd6-cLzYFk?hl=${locale}&playsinline=1`}
+      title={t(locale, 'home.videoTitle')}
+      width="732"
+      height="576"
+      class="border-rule bg-sunk aspect-[732/576] h-auto w-full border"
+      allow="encrypted-media; fullscreen; picture-in-picture"
+      allowfullscreen
+      referrerpolicy="strict-origin-when-cross-origin"
+    ></iframe>
   </section>
 
   {/* 2 — What we run. Three weighted, five compact. */}
@@ -120,30 +108,12 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
 
       <ul role="list" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {categories.map((category) => (
-          <li class="group border-rule bg-surface horn hover:border-rule-strong hover:shadow-raised focus-within:border-rule-strong relative flex flex-col overflow-hidden border transition-[box-shadow,border-color]">
-            <div class="bg-sunk aspect-[3/2] overflow-hidden">
-              <Picture
-                src={category.data.heroImage}
-                alt=""
-                widths={[400, 720]}
-                sizes="(min-width: 64rem) 16rem, (min-width: 40rem) 45vw, 92vw"
-                class="h-full w-full object-cover"
-                pictureClass="block h-full"
-              />
-            </div>
-            <div class="flex flex-1 flex-col p-5">
-              <h3 class="text-xl">
-                <a
-                  href={localizePath(`/tours/${category.data.slug}/`, locale)}
-                  class="hover:text-accent-text no-underline transition-colors after:absolute after:inset-0 after:content-['']"
-                >
-                  {category.data.name}
-                </a>
-              </h3>
-              <p class="text-ink-muted mt-2 flex-1 text-sm leading-relaxed">
-                {category.data.intro}
-              </p>
-            </div>
+          <li class="contents">
+            <CategoryCard
+              category={category}
+              locale={locale}
+              sizes="(min-width: 72rem) 16.375rem, (min-width: 64rem) calc((100vw - 6.5rem) / 4), (min-width: 40rem) calc((100vw - 3.5rem) / 2), calc(100vw - 2rem)"
+            />
           </li>
         ))}
       </ul>
@@ -162,12 +132,12 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
           <li class="contents">
             <TourCard
               locale={locale}
+              categorySlug={tour.data.category}
               href={localizePath(`/tours/${tour.data.category}/${tour.data.slug}/`, locale)}
               categoryHref={localizePath(`/tours/${tour.data.category}/`, locale)}
               title={tour.data.title}
               summary={tour.data.summary}
               category={categoryName(tour.data.category)}
-              difficulty={tour.data.difficulty}
               days={tour.data.durationDays}
               maxAltitudeM={tour.data.maxElevationM}
               priceFrom={tour.data.priceFrom}
@@ -262,56 +232,22 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
     </section>
   )}
 
-  {/* 6 — Planning. The season strip and the three practical entry points, as
-       one band: both answer "can I go, and when". Two sections here would be
-       one more than the page can carry. */}
-  <section aria-labelledby="planning-heading" class="border-rule bg-sunk border-y">
-    <div class="mx-auto grid max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[1.3fr_1fr]">
-      <div>
-        <h2 id="planning-heading" class="text-2xl mb-4">
-          {t(locale, 'home.planningHeading')}
-        </h2>
-        <SeasonStrip locale={locale} categories={categories} />
-      </div>
-
-      <div>
-        <ul role="list" class="border-rule border-t">
-          {entryPoints.map((entry) => (
-            <li class="border-rule border-b">
-              <a
-                href={`${localizePath('/practical/', locale)}#${entry.data.slug}`}
-                class="group hover:bg-surface block px-1 py-4 no-underline transition-colors"
-              >
-                <span class="text-ink group-hover:text-accent-text flex items-baseline justify-between gap-3 font-medium transition-colors">
-                  {entry.data.title}
-                  <Icon name="arrow-right" size={13} class="shrink-0 translate-y-0.5" />
-                </span>
-                <span class="text-ink-muted mt-1 block text-sm leading-relaxed">
-                  {entry.data.question}
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  {/* 7 — Closing. A named person and a response time we already promise. */}
+  {/* 6 — Closing. Invite specific questions and link to the enquiry form. */}
   <section aria-labelledby="closing-heading" class="mx-auto max-w-6xl px-4 py-12">
-    <div class="border-rule bg-surface horn grid gap-8 border p-6 sm:grid-cols-[auto_1fr] sm:items-start sm:p-8">
-      {guides[0] && (
-        <div class="max-w-[8rem]">
-          <Picture
-            src={guidePortraits[guides[0].data.slug] ?? guides[0].data.photo}
-            alt={`${guides[0].data.name} — ${guides[0].data.role}`}
-            widths={[128, 256]}
-            sizes="8rem"
-            class="horn border-rule w-full border object-cover"
-            pictureClass="block"
-          />
-        </div>
-      )}
+    <div class="border-rule bg-surface horn grid gap-8 border p-6 sm:items-start sm:p-8">
+      {guides[0] &&
+        usablePhoto(guidePortraits[guides[0].data.slug] ?? guides[0].data.photo) && (
+          <div class="max-w-[8rem]">
+            <Picture
+              src={guidePortraits[guides[0].data.slug] ?? guides[0].data.photo}
+              alt={`${guides[0].data.name} — ${guides[0].data.role}`}
+              widths={[128, 256]}
+              sizes="8rem"
+              class="horn border-rule w-full border object-cover"
+              pictureClass="block"
+            />
+          </div>
+        )}
       <div>
         <h2 id="closing-heading" class="text-2xl">
           {t(locale, 'home.closingHeading')}
@@ -319,17 +255,6 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
         <p class="text-ink-muted measure mt-3 leading-relaxed">
           {t(locale, 'home.closingBody')}
         </p>
-        {guides[0] && (
-          <p class="text-ink-faint mt-4 font-mono text-sm">
-            <span class="text-ink font-semibold">{guides[0].data.name}</span>
-            {' — '}
-            {guides[0].data.role}
-            <span aria-hidden="true"> · </span>
-            {t(locale, 'home.writesBack')}
-            <span aria-hidden="true"> · </span>
-            {t(locale, 'contact.lead')}
-          </p>
-        )}
         <div class="mt-6 flex flex-wrap gap-3">
           <Button
             variant="primary"

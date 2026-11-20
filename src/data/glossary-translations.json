@@ -1,0 +1,734 @@
+{
+  "ru": {
+    "groups": [
+      {
+        "id": "kyrgyz",
+        "title": "Кыргызские и русские слова",
+        "blurb": "Слова, не имеющие английского эквивалента, которые мы используем без перевода, потому что перевод будет неправильным."
+      },
+      {
+        "id": "geography",
+        "title": "Элементы географии и топонимов",
+        "blurb": "Повторяющиеся части кыргызских топонимов. Знание четырех из них делает большую часть карты читабельной."
+      },
+      {
+        "id": "mountain",
+        "title": "Горные условия",
+        "blurb": "Термины из треккинга, альпинизма и лыжного туризма, как мы их используем."
+      },
+      {
+        "id": "trade",
+        "title": "Торговые и квалификационные условия",
+        "blurb": "Что означают сертификаты и отраслевые слова и что они не означают."
+      }
+    ],
+    "terms": [
+      {
+        "term": "jailoo",
+        "altNames": ["jailoo", "jayloo", "zhailoo", "жайлоо"],
+        "group": "kyrgyz",
+        "definition": "Джайлоо — летнее пастбище в горах Кыргызстана, обычно на высоте от 2 000 до 3 500 м. Семьи скотоводов живут здесь примерно с июня по сентябрь; в остальное время пастбища пустуют. Это место сезонной работы: юрты ставят с появлением травы и убирают до снегопадов.",
+        "seeAlso": [
+          {
+            "label": "Сон-Куль",
+            "href": "/ru/destinations/song-kul/"
+          },
+          {
+            "label": "Суусамыр",
+            "href": "/ru/destinations/suusamyr/"
+          }
+        ],
+        "label": "Джайлоо"
+      },
+      {
+        "term": "yurt",
+        "altNames": ["boz üy", "boz uy", "yurta", "бозүй", "юрта"],
+        "group": "kyrgyz",
+        "definition": "Юрта — переносное круглое жилище из войлока на разборном деревянном каркасе; по-кыргызски — боз үй. Семье скотоводов требуется около двух часов, чтобы её установить. В туристических лагерях используют такую же конструкцию, но с кроватями и толстыми одеялами вместо постелей на полу. После того как печь гаснет примерно в полночь, отопления обычно нет.",
+        "label": "Юрта"
+      },
+      {
+        "term": "shyrdak",
+        "altNames": ["shirdak", "sirdak", "шырдак"],
+        "group": "kyrgyz",
+        "definition": "Шырдак — это киргизский войлочный ковер, изготовленный путем разрезания двух контрастных листов войлока по одному и тому же рисунку и вложения друг в друга, чтобы ничего не тратилось зря и рисунок читался дважды. В 2012 году ЮНЕСКО включила кыргызское войлочное производство в список нематериального культурного наследия, нуждающегося в срочной охране.",
+        "label": "Шырдак"
+      },
+      {
+        "term": "kumys",
+        "altNames": ["kymyz", "kumiss", "кымыз", "кумыс"],
+        "group": "kyrgyz",
+        "definition": "Кумыс — кисломолочный напиток из кобыльего молока с небольшим содержанием алкоголя и выраженным кислым вкусом. На джайлоо его пьют с конца весны до начала осени и предлагают гостям. Отказ не считается грубостью. С непривычки напиток может вызвать расстройство желудка, поэтому начните с небольшой порции.",
+        "label": "Кумыс"
+      },
+      {
+        "term": "marshrutka",
+        "altNames": ["marshrutki", "маршрутка"],
+        "group": "kyrgyz",
+        "definition": "Маршрутка — это общий микроавтобус, курсирующий по фиксированному маршруту без фиксированного расписания и отправляющийся по мере заполнения. Это самый дешевый способ передвижения между городами Кыргызстана, и поэтому самостоятельное путешествие здесь скорее медленное, чем дорогое.",
+        "label": "Маршрутка"
+      },
+      {
+        "term": "ak-sakal",
+        "altNames": ["aksakal", "ак сакал"],
+        "group": "kyrgyz",
+        "definition": "Ак-сакал — буквально «белая борода» — это сельский старейшина, авторитет которого носит скорее социальный, чем официальный характер. В районах выпаса скота именно он часто решает, где разбить лагерь посетителей.",
+        "label": "Аксакал"
+      },
+      {
+        "term": "kul",
+        "altNames": ["köl", "kol", "kul", "куль", "көл"],
+        "group": "geography",
+        "definition": "Көл по-кыргызски означает озеро. Этот элемент встречается в названиях озёр, например Иссык-Куль, Сон-Куль и Чатыр-Куль. В латинских названиях на сайте используется форма -Kul, распространённая на картах и происходящая от русской транслитерации; кыргызский вариант -Köl указывается среди альтернативных написаний.",
+        "label": "Көл"
+      },
+      {
+        "term": "suu",
+        "altNames": ["su", "суу"],
+        "group": "geography",
+        "definition": "Суу по-кыргызски означает вода или река, как и в Кел-Суу и Ак-Суу.",
+        "label": "Суу"
+      },
+      {
+        "term": "too",
+        "altNames": ["tau", "тоо"],
+        "group": "geography",
+        "definition": "Тоо означает гора по-кыргызски, тау по-казахски — как и Ала-Тоо, хребет на южном горизонте Бишкека и название, которое взяла эта компания.",
+        "label": "Тоо"
+      },
+      {
+        "term": "ashuu",
+        "altNames": ["ashu", "ашуу"],
+        "group": "geography",
+        "definition": "Ашуу означает горный перевал. Оно присутствует в названиях большинства переходов, используемых в походе: Ала-Куль Ашуу, Тосор Ашуу.",
+        "label": "Ашуу"
+      },
+      {
+        "term": "syrt",
+        "altNames": ["syrts", "сырт"],
+        "group": "geography",
+        "definition": "Сырт — это высокое плоское безлесное плато между хребтами, обычно высотой 3000–4000 м в Центральном Тянь-Шане. Сырты — это зимние пастбища, слишком холодные для летнего использования и слишком открытые для деревьев; Чаще всего путешественники посещают Арабель.",
+        "seeAlso": [
+          {
+            "label": "Плато Арабель",
+            "href": "/ru/destinations/arabel/"
+          }
+        ],
+        "label": "Сырт"
+      },
+      {
+        "term": "Tien Shan",
+        "altNames": ["Tian Shan", "Tengri Tagh", "Тянь-Шань", "Теңир-Тоо"],
+        "group": "geography",
+        "definition": "Тянь-Шань — горная система длиной около 2 500 км, простирающаяся от Узбекистана через Кыргызстан до Китая и занимающая большую часть Кыргызстана. Высшая точка — Дженгиш Чокусу, или пик Победы, 7 439 м, на границе с Китаем. В латинских названиях мы используем Tien Shan; вариант Tian Shan, происходящий от китайской транслитерации, обозначает ту же горную систему.",
+        "label": "Тянь-Шань"
+      },
+      {
+        "term": "Pamir-Alay",
+        "altNames": ["Pamir-Alai", "Alai", "Памиро-Алай"],
+        "group": "geography",
+        "definition": "Памиро-Алай — горная система на юго-западе Кыргызстана, отделенная от Тянь-Шаня и отделенная от него Ферганской долиной. Его самой известной особенностью в Кыргызстане является Алайская долина, которая проходит с востока на запад ниже пика Ленина высотой 7134 метра.",
+        "seeAlso": [
+          {
+            "label": "Алайская долина",
+            "href": "/ru/destinations/alay-valley/"
+          }
+        ],
+        "label": "Памиро-Алай"
+      },
+      {
+        "term": "acclimatisation",
+        "altNames": ["acclimatization"],
+        "group": "mountain",
+        "definition": "Акклиматизация — физиологическая адаптация к недостатку кислорода на высоте, которая занимает дни, а не часы. Ориентир выше 3 000 м — увеличивать высоту ночёвки не более чем на 500 м в сутки и делать день отдыха через каждые 1 000 м набора. Дневные выходы выше с возвращением на ночёвку ниже помогают постепенно набирать высоту.",
+        "label": "Акклиматизация"
+      },
+      {
+        "term": "scree",
+        "group": "mountain",
+        "definition": "Осыпь — скопление рыхлых обломков горных пород на склоне. На кыргызских перевалах одна из сторон часто покрыта осыпью: спуск занимает больше времени и сильнее нагружает колени, чем подъём. На таком участке особенно полезны треккинговые палки.",
+        "label": "Осыпь"
+      },
+      {
+        "term": "moraine",
+        "group": "mountain",
+        "definition": "Морена — скопление камней и других обломков, перенесённых и оставленных ледником. По боковой морене часто проходят подходы к ледникам Тянь-Шаня. Под ногами здесь неровные, неустойчивые камни, а не обустроенная тропа.",
+        "label": "Морена"
+      },
+      {
+        "term": "ski touring",
+        "altNames": ["ski-touring", "skitouring"],
+        "group": "mountain",
+        "definition": "Скитур — подъём на лыжах своим ходом с камусами и спуск вне подготовленных трасс, без подъёмников. В Кыргызстане сезон обычно длится с января по март; типичный дневной набор высоты составляет 800–1 200 м.",
+        "seeAlso": [
+          {
+            "label": "Программы лыжных туров",
+            "href": "/ru/tours/ski-touring/"
+          }
+        ],
+        "label": "Скитур"
+      },
+      {
+        "term": "skins",
+        "altNames": ["climbing skins"],
+        "group": "mountain",
+        "definition": "Камусы — полосы материала с направленным ворсом, которые крепятся к скользящей поверхности лыж для скитура. Они позволяют лыже двигаться вперёд и препятствуют соскальзыванию назад на подъёме. Перед спуском камусы снимают.",
+        "label": "Камусы"
+      },
+      {
+        "term": "via ferrata",
+        "group": "mountain",
+        "definition": "Виа феррата — скальный маршрут, оборудованный постоянным страховочным тросом и металлическими ступенями. Участник идёт в обвязке, пристёгиваясь к тросу. В Кыргызстане таких маршрутов мало. Верёвочные перила в наших программах устанавливает гид для страховки; это не виа феррата.",
+        "label": "Виа феррата"
+      },
+      {
+        "term": "grade",
+        "altNames": ["Russian grade", "alpine grade"],
+        "group": "mountain",
+        "definition": "Сложность восхождений в Кыргызстане оценивают по российской системе от 1Б до 6Б. Она не взаимозаменяема с французскими или альпийскими категориями. Для приблизительного сравнения: 2А близка к PD, а 4Б — к TD, но системы по-разному учитывают высоту и удалённость. Выбирать маршрут только по такому сопоставлению нельзя.",
+        "label": "Категория сложности"
+      },
+      {
+        "term": "IFMGA",
+        "altNames": ["UIAGM", "IVBV", "IFMGA/UIAGM"],
+        "group": "trade",
+        "definition": "IFMGA — Международная федерация ассоциаций горных гидов. Её удостоверение подтверждает международную квалификацию гида для работы на скалах, льду и лыжных маршрутах. Во французском языке используется сокращение UIAGM, в немецком — IVBV. Обучение занимает несколько лет, квалификация признаётся во всех странах — членах федерации. Михаил Даничкин имеет её с 1997 года.",
+        "seeAlso": [
+          {
+            "label": "Наши гиды",
+            "href": "/ru/about/"
+          }
+        ],
+        "label": "IFMGA"
+      },
+      {
+        "term": "Master of Sports",
+        "altNames": ["Master of Sport", "MS", "мастер спорта"],
+        "group": "trade",
+        "definition": "Мастер спорта — звание в советской и постсоветской спортивной классификации, присуждаемое за спортивные результаты. Оно свидетельствует о личном уровне спортсмена и само по себе не является квалификацией гида. Александр Даничкин — мастер спорта по скалолазанию, Любовь Даничкина — кандидат в мастера спорта по альпинизму.",
+        "seeAlso": [
+          {
+            "label": "Наши гиды",
+            "href": "/ru/about/"
+          }
+        ],
+        "label": "Мастер спорта"
+      },
+      {
+        "term": "CBT",
+        "altNames": ["Community Based Tourism"],
+        "group": "trade",
+        "definition": "CBT (Community Based Tourism) — сеть местных туристических объединений в Кыргызстане. Через неё можно договориться с семьями о проживании, лошадях и услугах водителей. Это один из вариантов организации самостоятельного путешествия. В некоторых долинах мы также обращаемся к семьям сети CBT за лошадьми.",
+        "label": "CBT"
+      },
+      {
+        "term": "full board",
+        "altNames": ["fullboard", "FB"],
+        "group": "trade",
+        "definition": "Полный пансион — трёхразовое питание. В наших треккинговых и автомобильных программах повар едет с группой, в гостевых домах готовят хозяева. Если указан полный пансион, отдельно оплачивается только еда в городском ресторане во время свободного вечера.",
+        "label": "Полный пансион"
+      },
+      {
+        "term": "border permit",
+        "altNames": ["border zone permit", "frontier permit"],
+        "group": "trade",
+        "definition": "Пограничное разрешение — это документ, выдаваемый пограничной службой Кыргызстана, необходимый для въезда в зону ограниченного доступа вблизи границ Китая и Таджикистана, включая Кель-Суу, Чатыр-Куль, Иныльчек и дорогу Торугарт. Для этого нужны паспортные данные, это занимает от десяти до четырнадцати рабочих дней и не может быть получено по прибытии. Мы подаем на него заявку в рамках любой программы, входящей в зону.",
+        "seeAlso": [
+          {
+            "label": "Кель-Суу",
+            "href": "/ru/destinations/kel-suu/"
+          }
+        ],
+        "label": "Пограничный пропуск"
+      }
+    ]
+  },
+  "de": {
+    "groups": [
+      {
+        "id": "kyrgyz",
+        "title": "Kirgisische und russische Wörter",
+        "blurb": "Wörter ohne englische Entsprechung, die wir unübersetzt verwenden, da die Übersetzung falsch wäre."
+      },
+      {
+        "id": "geography",
+        "title": "Geographie und Ortsnamenelemente",
+        "blurb": "Die wiederkehrenden Teile kirgisischer Ortsnamen. Wenn man vier davon kennt, ist der größte Teil der Karte lesbar."
+      },
+      {
+        "id": "mountain",
+        "title": "Bergbegriffe",
+        "blurb": "Begriffe aus dem Trekking, Bergsteigen und Skitourengehen, wie wir sie verwenden."
+      },
+      {
+        "id": "trade",
+        "title": "Handels- und Qualifikationsbedingungen",
+        "blurb": "Was die Zertifizierungen und Branchenbegriffe bedeuten und was sie nicht bedeuten."
+      }
+    ],
+    "terms": [
+      {
+        "term": "jailoo",
+        "altNames": ["jailoo", "jayloo", "zhailoo", "жайлоо"],
+        "group": "kyrgyz",
+        "definition": "Eine Sommeralm ist eine kirgisische Sommerweide, die typischerweise zwischen 2.000 und 3.500 m liegt und etwa von Juni bis September von Hirtenfamilien bewohnt wird und den Rest des Jahres leer bleibt. Es ist ein Arbeitsplatz, keine Siedlung: Die Jurten werden aufgebaut, wenn das Gras reif ist, und wieder abgebaut, bevor der Schnee fällt.",
+        "seeAlso": [
+          {
+            "label": "Song-Kul",
+            "href": "/de/destinations/song-kul/"
+          },
+          {
+            "label": "Suusamyr",
+            "href": "/de/destinations/suusamyr/"
+          }
+        ],
+        "label": "Jailoo"
+      },
+      {
+        "term": "yurt",
+        "altNames": ["boz üy", "boz uy", "yurta", "бозүй", "юрта"],
+        "group": "kyrgyz",
+        "definition": "Eine Jurte ist eine transportable, runde Filzbehausung auf einem zerlegbaren Holzgerüst, auf Kirgisisch boz üy. Eine Hirtenfamilie braucht etwa zwei Stunden, um sie aufzubauen. Touristencamps verwenden dieselbe Konstruktion mit Betten und dicken Decken statt Schlafplätzen am Boden. Wenn der Ofen gegen Mitternacht ausgeht, wird meist nicht weiter geheizt.",
+        "label": "Jurte"
+      },
+      {
+        "term": "shyrdak",
+        "altNames": ["shirdak", "sirdak", "шырдак"],
+        "group": "kyrgyz",
+        "definition": "Ein Shyrdak ist ein kirgisischer Filzteppich, der aus zwei kontrastierenden Filzschichten mit dem gleichen Muster hergestellt und ineinander gelegt wird, sodass nichts verschwendet wird und das Design doppelt gelesen wird. Die kirgisische Filzteppichherstellung wurde 2012 von der UNESCO zum immateriellen Kulturerbe erklärt, das dringend geschützt werden muss.",
+        "label": "Shyrdak"
+      },
+      {
+        "term": "kumys",
+        "altNames": ["kymyz", "kumiss", "кымыз", "кумыс"],
+        "group": "kyrgyz",
+        "definition": "Kumys ist vergorene Stutenmilch, leicht alkoholisch und scharf säuerlich, die vom späten Frühling bis zum frühen Herbst auf der Sommeralm getrunken wird. Es wird den Gästen angeboten und es abzulehnen ist nicht unhöflich, aber das erste Glas verärgert viele Mägen, die es nicht gewohnt sind – nehmen Sie ein kleines.",
+        "label": "Kumys"
+      },
+      {
+        "term": "marshrutka",
+        "altNames": ["marshrutki", "маршрутка"],
+        "group": "kyrgyz",
+        "definition": "Eine Marshrutka ist ein gemeinsamer Kleinbus, der eine feste Route ohne festen Fahrplan fährt und abfährt, wenn er voll ist. Es ist die günstigste Möglichkeit, sich zwischen kirgisischen Städten fortzubewegen, und der Grund dafür, dass unabhängige Reisen hier eher langsam als teuer sind.",
+        "label": "Marschrutka"
+      },
+      {
+        "term": "ak-sakal",
+        "altNames": ["aksakal", "ак сакал"],
+        "group": "kyrgyz",
+        "definition": "Ein Ak-Sakal – wörtlich „weißer Bart“ – ist ein Dorfältester, dessen Autorität eher gesellschaftlicher als offizieller Natur ist. In Hütegebieten ist er oft die Person, die entscheidet, wo Besucher campen.",
+        "label": "Aksakal"
+      },
+      {
+        "term": "kul",
+        "altNames": ["köl", "kol", "kul", "куль", "көл"],
+        "group": "geography",
+        "definition": "Kul (kirgisisch köl) bedeutet See. Es beendet die meisten kirgisischen Seenamen: Issyk-Kul, Song-Kul, Chatyr-Kul, Kel-Suu. Wir buchstabieren es durchgehend -Kul, die aus dem Russischen abgeleitete Form, die auf den meisten Karten und Visa verwendet wird, und führen als Alternative die kirgisische Schreibweise -Köl auf.",
+        "label": "Kul"
+      },
+      {
+        "term": "suu",
+        "altNames": ["su", "суу"],
+        "group": "geography",
+        "definition": "Suu bedeutet auf Kirgisisch Wasser oder Fluss – wie in Kel-Suu und Ak-Suu.",
+        "label": "Suu"
+      },
+      {
+        "term": "too",
+        "altNames": ["tau", "тоо"],
+        "group": "geography",
+        "definition": "Too bedeutet Berg auf Kirgisisch, Tau auf Kasachisch – wie in Ala-Too, der Bergkette am südlichen Horizont von Bischkek und dem Namen, den dieses Unternehmen annahm.",
+        "label": "Too"
+      },
+      {
+        "term": "ashuu",
+        "altNames": ["ashu", "ашуу"],
+        "group": "geography",
+        "definition": "Ashuu bedeutet Gebirgspass. Es erscheint in den Namen der meisten Übergänge, die eine Wanderung nutzt: Ala-Kul Ashuu, Tosor Ashuu.",
+        "label": "Ashuu"
+      },
+      {
+        "term": "syrt",
+        "altNames": ["syrts", "сырт"],
+        "group": "geography",
+        "definition": "Ein Syrt ist ein hohes, flaches, baumloses Plateau zwischen Gebirgszügen, typischerweise 3.000–4.000 m im zentralen Tien Shan. Syrts sind Winterweiden, die für den Sommergebrauch zu kalt und für Bäume zu exponiert sind. Das Arabel ist das, was die meisten Besucher sehen.",
+        "seeAlso": [
+          {
+            "label": "Arabel-Plateau",
+            "href": "/de/destinations/arabel/"
+          }
+        ],
+        "label": "Syrt"
+      },
+      {
+        "term": "Tien Shan",
+        "altNames": ["Tian Shan", "Tengri Tagh", "Тянь-Шань", "Теңир-Тоо"],
+        "group": "geography",
+        "definition": "Der Tien Shan ist das 2.500 km lange Gebirgssystem, das von Usbekistan über Kirgisistan bis nach China verläuft und den größten Teil Kirgisistans bedeckt. Sein höchster Punkt ist Jengish Chokusu (Pik Pobeda) auf 7.439 m an der chinesischen Grenze. Wir buchstabieren es Tien Shan; Tian Shan ist die gebräuchlichere aus dem Chinesischen abgeleitete Transliteration und bedeutet dasselbe Gebirge.",
+        "label": "Tien Shan"
+      },
+      {
+        "term": "Pamir-Alay",
+        "altNames": ["Pamir-Alai", "Alai", "Памиро-Алай"],
+        "group": "geography",
+        "definition": "Der Pamir-Alay ist das Gebirgssystem im Südwesten Kirgisistans, getrennt vom Tien Shan und von diesem durch das Fergana-Tal getrennt. Das bekannteste kirgisische Merkmal ist das Alay-Tal, das von Ost nach West unterhalb des 7.134 m hohen Pik Lenin verläuft.",
+        "seeAlso": [
+          {
+            "label": "Alay-Tal",
+            "href": "/de/destinations/alay-valley/"
+          }
+        ],
+        "label": "Pamir-Alay"
+      },
+      {
+        "term": "acclimatisation",
+        "altNames": ["acclimatization"],
+        "group": "mountain",
+        "definition": "Akklimatisierung ist die körperliche Anpassung an den Sauerstoffmangel in der Höhe und dauert Tage statt Stunden. Oberhalb von 3.000 m gilt als Orientierung: die Schlafhöhe um höchstens 500 m täglich steigern und nach jeweils 1.000 m einen Ruhetag einlegen. Tagsüber höher aufzusteigen und zur Übernachtung wieder abzusteigen hilft beim allmählichen Höhengewinn.",
+        "label": "Akklimatisierung"
+      },
+      {
+        "term": "scree",
+        "group": "mountain",
+        "definition": "Geröll ist loses, gebrochenes Gestein an einem Hang. Kirgisische Pässe sind häufig auf einer Seite mit Geröll bedeckt, was den Abstieg langsamer macht und die Knie stärker beansprucht als den Aufstieg – Stöcke sind dabei wichtiger als Stiefel.",
+        "label": "Geröll"
+      },
+      {
+        "term": "moraine",
+        "group": "mountain",
+        "definition": "Eine Moräne besteht aus Gesteinsschutt, den ein Gletscher transportiert, zu Wällen aufgeschoben und zurückgelassen hat. Der Zustieg zu einem Gletscher im Tien Shan führt häufig über eine Seitenmoräne: raues, instabiles Gelände statt eines ausgebauten Weges.",
+        "label": "Moräne"
+      },
+      {
+        "term": "ski touring",
+        "altNames": ["ski-touring", "skitouring"],
+        "group": "mountain",
+        "definition": "Beim Skitourengehen geht es darum, aus eigener Kraft mit Fellen auf den Skiern aufzusteigen und abseits der Piste ohne Lift abzufahren. In Kirgisistan dauert die Saison ungefähr von Januar bis März; Ein Tourentag umfasst typischerweise 800–1.200 Höhenmeter.",
+        "seeAlso": [
+          {
+            "label": "Skitourenprogramme",
+            "href": "/de/tours/ski-touring/"
+          }
+        ],
+        "label": "Skitouren"
+      },
+      {
+        "term": "skins",
+        "altNames": ["climbing skins"],
+        "group": "mountain",
+        "definition": "Felle sind Streifen aus gerichtetem Plüsch, die auf die Basis eines Tourenskis geklebt werden, damit er beim Aufstieg Halt bietet und beim Abstieg gleitet. Sie werden am oberen Ende des Aufstiegs entfernt.",
+        "label": "Steigfelle"
+      },
+      {
+        "term": "via ferrata",
+        "group": "mountain",
+        "definition": "Ein Klettersteig ist eine mit festem Stahlseil und Trittbügeln gesicherte Kletterroute. Man trägt einen Klettergurt und sichert sich am Seil. In Kirgisistan gibt es nur wenige Klettersteige. Die Fixseile unserer Programme werden vom Bergführer zur Sicherung eingerichtet und sind keine Klettersteiganlage.",
+        "label": "Klettersteig"
+      },
+      {
+        "term": "grade",
+        "altNames": ["Russian grade", "alpine grade"],
+        "group": "mountain",
+        "definition": "Kirgisische Gipfel werden nach dem russischen System 1B bis 6B bewertet, das nicht mit den französischen oder alpinen Noten austauschbar ist. Als grobe Orientierung ist Russisch 2A mit alpinem PD und 4B mit alpinem TD vergleichbar, allerdings gewichten die Systeme Höhe und Abgeschiedenheit unterschiedlich und der Vergleich sollte nicht zur Routenwahl herangezogen werden.",
+        "label": "Schwierigkeitsgrad"
+      },
+      {
+        "term": "IFMGA",
+        "altNames": ["UIAGM", "IVBV", "IFMGA/UIAGM"],
+        "group": "trade",
+        "definition": "IFMGA ist die International Federation of Mountain Guides Associations, die Organisation, deren Carnet den internationalen Standard für einen qualifizierten Bergführer in Fels, Eis und Ski darstellt. Die gleiche Qualifikation heißt auf Französisch UIAGM und auf Deutsch IVBV. Der Erwerb dauert mehrere Jahre und ist die einzige in allen Mitgliedsländern anerkannte Führungsqualifikation. Mikhail Danichkin hat es seit 1997 inne.",
+        "seeAlso": [
+          {
+            "label": "Unsere Guides",
+            "href": "/de/about/"
+          }
+        ],
+        "label": "IFMGA / IVBV"
+      },
+      {
+        "term": "Master of Sports",
+        "altNames": ["Master of Sport", "MS", "мастер спорта"],
+        "group": "trade",
+        "definition": "Meister des Sports ist ein Titel der sowjetischen und postsowjetischen Sportklassifikation, verliehen für Wettkampfergebnisse. Er belegt ein hohes persönliches Leistungsniveau, ersetzt aber keine Bergführerqualifikation. Alexander Danichkin trägt den Titel im Klettern; Lyubov Danichkina hat im Bergsteigen den niedrigeren Rang Kandidatin zum Meister des Sports.",
+        "seeAlso": [
+          {
+            "label": "Unsere Guides",
+            "href": "/de/about/"
+          }
+        ],
+        "label": "Meister des Sports"
+      },
+      {
+        "term": "CBT",
+        "altNames": ["Community Based Tourism"],
+        "group": "trade",
+        "definition": "CBT – Community Based Tourism – ist ein kirgisisches Netzwerk von Tourismusverbänden auf Dorfebene, das Gastfamilien, Pferde und Fahrer direkt bei einheimischen Familien vermittelt. Es ist eine gängige Alternative zu einem Reiseveranstalter und eine wirklich gute Option für einen unabhängigen Reisenden; In einigen Tälern verwenden wir selbst CBT-Familien für Pferde.",
+        "label": "CBT"
+      },
+      {
+        "term": "full board",
+        "altNames": ["fullboard", "FB"],
+        "group": "trade",
+        "definition": "Vollpension bedeutet, dass alle drei Mahlzeiten bereitgestellt werden. Bei unseren Trekking- und Jeep-Programmen bedeutet das, dass der Koch mit der Gruppe reist; In Pensionen bedeutet es, dass das Haus kocht. Wenn im Programm Vollpension vorgesehen ist, ist keine Mahlzeit auf eigene Kosten erhältlich, außer in einem Stadtrestaurant an einem freien Abend.",
+        "label": "Vollpension"
+      },
+      {
+        "term": "border permit",
+        "altNames": ["border zone permit", "frontier permit"],
+        "group": "trade",
+        "definition": "Eine Grenzerlaubnis ist ein vom kirgisischen Grenzdienst ausgestelltes Dokument, das für die Einreise in die Sperrzone nahe der chinesischen und tadschikischen Grenze – einschließlich Kel-Suu, Chatyr-Kul, Inylchek und der Torugart-Straße – erforderlich ist. Für die Beantragung sind Passdaten erforderlich, die Bearbeitung dauert zehn bis vierzehn Arbeitstage und ist nicht bei der Ankunft erhältlich. Wir beantragen es im Rahmen jedes Programms, das in die Zone gelangt.",
+        "seeAlso": [
+          {
+            "label": "Kel-Suu",
+            "href": "/de/destinations/kel-suu/"
+          }
+        ],
+        "label": "Grenzgebietsgenehmigung"
+      }
+    ]
+  },
+  "fr": {
+    "groups": [
+      {
+        "id": "kyrgyz",
+        "title": "Mots kirghizes et russes",
+        "blurb": "Les mots sans équivalent anglais que nous utilisons ne sont pas traduits, car la traduction serait fausse."
+      },
+      {
+        "id": "geography",
+        "title": "Éléments de géographie et de toponymie",
+        "blurb": "Les parties récurrentes des noms de lieux kirghizes. En connaître quatre rend la majeure partie de la carte lisible."
+      },
+      {
+        "id": "mountain",
+        "title": "Termes de montagne",
+        "blurb": "Termes issus du trekking, de l'alpinisme et du ski de randonnée, tels que nous les utilisons."
+      },
+      {
+        "id": "trade",
+        "title": "Conditions de métier et de qualification",
+        "blurb": "Ce que signifient et ce qu'ils ne signifient pas les certifications et les termes de l'industrie."
+      }
+    ],
+    "terms": [
+      {
+        "term": "jailoo",
+        "altNames": ["jailoo", "jayloo", "zhailoo", "жайлоо"],
+        "group": "kyrgyz",
+        "definition": "Un jailoo est un pâturage d’été kirghize, généralement entre 2 000 et 3 500 m d’altitude. Les familles d’éleveurs y séjournent de juin à septembre environ ; il reste vide le reste de l’année. C’est un lieu de travail saisonnier : les yourtes sont montées lorsque l’herbe pousse et démontées avant la neige.",
+        "seeAlso": [
+          {
+            "label": "Chanson-Kul",
+            "href": "/fr/destinations/song-kul/"
+          },
+          {
+            "label": "Soussamyr",
+            "href": "/fr/destinations/suusamyr/"
+          }
+        ],
+        "label": "Jailoo"
+      },
+      {
+        "term": "yurt",
+        "altNames": ["boz üy", "boz uy", "yurta", "бозүй", "юрта"],
+        "group": "kyrgyz",
+        "definition": "Une yourte est une habitation ronde et transportable, faite de feutre sur une ossature en bois démontable ; en kirghize, boz üy. Une famille d’éleveurs la monte en deux heures environ. Les camps touristiques utilisent la même structure avec des lits et de grosses couettes plutôt que des couchages au sol. Le chauffage cesse généralement lorsque le poêle s’éteint vers minuit.",
+        "label": "Yourte"
+      },
+      {
+        "term": "shyrdak",
+        "altNames": ["shirdak", "sirdak", "шырдак"],
+        "group": "kyrgyz",
+        "definition": "Un shyrdak est un tapis kirghize en feutre fabriqué en découpant deux feuilles de feutre contrastées selon le même motif et en les incrustant l'une dans l'autre, de sorte que rien n'est gaspillé et que le dessin se lit deux fois. L'UNESCO a inscrit la fabrication de tapis en feutre kirghize sur la liste du patrimoine culturel immatériel nécessitant une sauvegarde urgente en 2012.",
+        "label": "Shyrdak"
+      },
+      {
+        "term": "kumys",
+        "altNames": ["kymyz", "kumiss", "кымыз", "кумыс"],
+        "group": "kyrgyz",
+        "definition": "Le Kumys est du lait de jument fermenté, légèrement alcoolisé et très acidulé, bu à l'alpage d'été de la fin du printemps au début de l'automne. On l'offre aux convives et le refuser n'est pas impoli, mais un premier verre dérange bon nombre d'estomacs qui n'y sont pas habitués : prenez-en un petit.",
+        "label": "Kumys"
+      },
+      {
+        "term": "marshrutka",
+        "altNames": ["marshrutki", "маршрутка"],
+        "group": "kyrgyz",
+        "definition": "Une marshrutka est un minibus partagé qui effectue un itinéraire fixe sans horaire fixe et part lorsqu'il est plein. C'est le moyen le moins cher de se déplacer entre les villes kirghizes et c'est la raison pour laquelle les voyages indépendants ici sont lents plutôt que coûteux.",
+        "label": "Marchroutka"
+      },
+      {
+        "term": "ak-sakal",
+        "altNames": ["aksakal", "ак сакал"],
+        "group": "kyrgyz",
+        "definition": "Un ak-sakal – littéralement « barbe blanche » – est un ancien du village dont l'autorité est sociale plutôt qu'officielle. Dans les zones de berger, c'est souvent lui qui décide où campent les visiteurs.",
+        "label": "Aksakal"
+      },
+      {
+        "term": "kul",
+        "altNames": ["köl", "kol", "kul", "куль", "көл"],
+        "group": "geography",
+        "definition": "Kul (Kirghize köl) signifie lac. Il termine la plupart des noms de lacs kirghizes : Issyk-Kul, Song-Kul, Chatyr-Kul, Kel-Suu. Nous l'épelons -Kul partout, qui est la forme dérivée du russe utilisée par la plupart des cartes et des visas, et indiquons l'orthographe kirghize -Köl comme alternative.",
+        "label": "Kul"
+      },
+      {
+        "term": "suu",
+        "altNames": ["su", "суу"],
+        "group": "geography",
+        "definition": "Suu signifie eau ou rivière en kirghize – comme en Kel-Suu et Ak-Suu.",
+        "label": "Suu"
+      },
+      {
+        "term": "too",
+        "altNames": ["tau", "тоо"],
+        "group": "geography",
+        "definition": "Too signifie montagne en kirghize, tau en kazakh – comme dans Ala-Too, la chaîne à l'horizon sud de Bichkek et le nom que cette société a pris.",
+        "label": "Too"
+      },
+      {
+        "term": "ashuu",
+        "altNames": ["ashu", "ашуу"],
+        "group": "geography",
+        "definition": "Ashuu signifie col de montagne. Il apparaît dans les noms de la plupart des passages empruntés par un trek : Ala-Kul Ashuu, Tosor Ashuu.",
+        "label": "Ashuu"
+      },
+      {
+        "term": "syrt",
+        "altNames": ["syrts", "сырт"],
+        "group": "geography",
+        "definition": "Un syrt est un plateau haut, plat et sans arbres entre des chaînes, généralement de 3 000 à 4 000 m dans le centre du Tien Shan. Les Syrts sont des pâturages hivernaux trop froids pour une utilisation estivale et trop exposés pour les arbres ; l'Arabel est celui que la plupart des visiteurs voient.",
+        "seeAlso": [
+          {
+            "label": "Plateau Arabel",
+            "href": "/fr/destinations/arabel/"
+          }
+        ],
+        "label": "Syrt"
+      },
+      {
+        "term": "Tien Shan",
+        "altNames": ["Tian Shan", "Tengri Tagh", "Тянь-Шань", "Теңир-Тоо"],
+        "group": "geography",
+        "definition": "Le Tien Shan est un système montagneux de 2 500 km qui s'étend de l'Ouzbékistan au Kirghizistan jusqu'en Chine et couvre la majeure partie du Kirghizistan. Son point culminant est le Jengish Chokusu (Pik Pobeda) à 7 439 m à la frontière chinoise. Nous l'épelons Tien Shan ; Tian Shan est la translittération dérivée du chinois la plus courante et signifie le même massif.",
+        "label": "Tien Shan"
+      },
+      {
+        "term": "Pamir-Alay",
+        "altNames": ["Pamir-Alai", "Alai", "Памиро-Алай"],
+        "group": "geography",
+        "definition": "Le Pamir-Alay est le système montagneux du sud-ouest du Kirghizistan, séparé du Tien Shan et séparé de celui-ci par la vallée de Fergana. Sa caractéristique kirghize la plus connue est la vallée d'Alay, qui s'étend d'est en ouest sous le Pik Lénine de 7 134 m.",
+        "seeAlso": [
+          {
+            "label": "Vallée de l'Alay",
+            "href": "/fr/destinations/alay-valley/"
+          }
+        ],
+        "label": "Pamir-Alay"
+      },
+      {
+        "term": "acclimatisation",
+        "altNames": ["acclimatization"],
+        "group": "mountain",
+        "definition": "L’acclimatation est l’adaptation physiologique au manque d’oxygène en altitude ; elle prend des jours, pas des heures. Au-dessus de 3 000 m, le repère est de ne pas augmenter l’altitude de nuitée de plus de 500 m par jour et de prévoir un jour de repos tous les 1 000 m. Monter plus haut dans la journée puis redescendre dormir aide à progresser graduellement.",
+        "label": "Acclimatation"
+      },
+      {
+        "term": "scree",
+        "group": "mountain",
+        "definition": "L'éboulis est une roche brisée et meuble sur une pente. Les cols kirghizes sont souvent recouverts d'éboulis d'un côté, ce qui rend la descente plus lente et plus difficile pour les genoux que la montée - les bâtons comptent plus que les bottes.",
+        "label": "Éboulis"
+      },
+      {
+        "term": "moraine",
+        "group": "mountain",
+        "definition": "Une moraine est un amas de débris rocheux transportés, accumulés puis abandonnés par un glacier. L’approche des glaciers du Tien Shan emprunte souvent une moraine latérale : un terrain accidenté et instable, plutôt qu’un sentier aménagé.",
+        "label": "Moraine"
+      },
+      {
+        "term": "ski touring",
+        "altNames": ["ski-touring", "skitouring"],
+        "group": "mountain",
+        "definition": "Le ski de randonnée, c'est grimper par ses propres moyens avec les peaux sur les skis et descendre hors-piste, sans remontée mécanique. Au Kirghizistan, la saison s'étend approximativement de janvier à mars ; une journée de randonnée représente généralement 800 à 1 200 m de dénivelé.",
+        "seeAlso": [
+          {
+            "label": "Programmes de ski de randonnée",
+            "href": "/fr/tours/ski-touring/"
+          }
+        ],
+        "label": "Ski de randonnée"
+      },
+      {
+        "term": "skins",
+        "altNames": ["climbing skins"],
+        "group": "mountain",
+        "definition": "Les peaux de phoque sont des bandes de matière à poils orientés fixées sous les skis de randonnée. Elles permettent d’avancer tout en empêchant le ski de reculer dans la montée. On les retire au sommet avant de descendre.",
+        "label": "Peaux de phoque"
+      },
+      {
+        "term": "via ferrata",
+        "group": "mountain",
+        "definition": "Une via ferrata est un parcours d'escalade protégé avec câble fixe et échelons, grimpé dans un harnais clipsé sur le câble. Le Kirghizistan en compte très peu ; lorsque nos programmes utilisent une corde fixe, il s'agit d'une ligne de sécurité placée par un guide et non d'une via ferrata.",
+        "label": "Via ferrata"
+      },
+      {
+        "term": "grade",
+        "altNames": ["Russian grade", "alpine grade"],
+        "group": "mountain",
+        "definition": "Les sommets kirghizes sont classés selon le système russe, de 1B à 6B, qui n'est pas interchangeable avec les niveaux français ou alpins. À titre d'orientation approximative, le russe 2A est comparable au PD alpin et le 4B au TD alpin, mais les systèmes évaluent différemment l'altitude et l'éloignement et la comparaison ne doit pas être utilisée pour choisir un itinéraire.",
+        "label": "Cotation"
+      },
+      {
+        "term": "IFMGA",
+        "altNames": ["UIAGM", "IVBV", "IFMGA/UIAGM"],
+        "group": "trade",
+        "definition": "IFMGA est la Fédération Internationale des Associations de Guides de Montagne, l'organisme dont le carnet est la norme internationale pour un guide de montagne qualifié sur roche, glace et ski. Le même diplôme est appelé UIAGM en français et IVBV en allemand. Son obtention prend plusieurs années et constitue la seule qualification de guide reconnue dans tous les pays membres. Mikhail Danichkin la détient depuis 1997.",
+        "seeAlso": [
+          {
+            "label": "Nos guides",
+            "href": "/fr/about/"
+          }
+        ],
+        "label": "IFMGA / UIAGM"
+      },
+      {
+        "term": "Master of Sports",
+        "altNames": ["Master of Sport", "MS", "мастер спорта"],
+        "group": "trade",
+        "definition": "Master of Sports est un titre de la classification sportive soviétique et post-soviétique, décerné pour les résultats en compétition plutôt que pour l'enseignement. Il s'agit d'une preuve d'un niveau personnel élevé dans la discipline, et non d'une licence de guide, et il ne faut pas confondre les deux. Alexander Danichkin le détient en escalade ; Lyubov Danichkina est titulaire du niveau inférieur de candidat Master of Sport en alpinisme.",
+        "seeAlso": [
+          {
+            "label": "Nos guides",
+            "href": "/fr/about/"
+          }
+        ],
+        "label": "Maître des sports"
+      },
+      {
+        "term": "CBT",
+        "altNames": ["Community Based Tourism"],
+        "group": "trade",
+        "definition": "CBT – Community Based Tourism – est un réseau kirghize d’associations touristiques villageoises qui organise des séjours chez l’habitant, des chevaux et des chauffeurs directement avec les familles locales. Il s'agit d'une alternative courante à un voyagiste et d'une véritable bonne option pour un voyageur indépendant ; nous utilisons nous-mêmes les familles CBT pour les chevaux dans certaines vallées.",
+        "label": "CBT"
+      },
+      {
+        "term": "full board",
+        "altNames": ["fullboard", "FB"],
+        "group": "trade",
+        "definition": "La pension complète signifie que les trois repas sont fournis. Dans nos programmes de trekking et de jeep, cela signifie que le cuisinier voyage avec le groupe ; dans les maisons d'hôtes, cela signifie que la maison cuisine. Là où un programme prévoit la pension complète, aucun repas n'est à votre charge sauf dans un restaurant de ville lors d'une soirée libre.",
+        "label": "Pension complète"
+      },
+      {
+        "term": "border permit",
+        "altNames": ["border zone permit", "frontier permit"],
+        "group": "trade",
+        "definition": "Un permis de frontière est un document délivré par les services frontaliers kirghizes requis pour entrer dans la zone réglementée proche des frontières chinoise et tadjike, notamment Kel-Suu, Chatyr-Kul, Inylchek et la route de Torugart. Cela nécessite les détails du passeport, prend dix à quatorze jours ouvrables et ne peut être obtenu à l'arrivée. Nous en faisons la demande dans le cadre de tout programme entrant dans la zone.",
+        "seeAlso": [
+          {
+            "label": "Kel Suu",
+            "href": "/fr/destinations/kel-suu/"
+          }
+        ],
+        "label": "Permis de zone frontalière"
+      }
+    ]
+  }
+}

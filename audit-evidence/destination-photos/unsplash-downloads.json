@@ -1,0 +1,330 @@
+[
+  {
+    "checkedAt": "2026-09-27",
+    "destinationSlug": "ala-archa",
+    "sourceUrl": "https://unsplash.com/photos/snow-covered-mountain-A3AMRHgC9PY",
+    "downloadUrl": "https://unsplash.com/photos/A3AMRHgC9PY/download?force=true",
+    "fileMetadata": {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "creator": {
+        "@type": "Person",
+        "name": "Curioso Photography"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Curioso Photography"
+      },
+      "creditText": "Curioso Photography",
+      "copyrightNotice": "Curioso Photography",
+      "license": "https://unsplash.com/license",
+      "acquireLicensePage": "https://unsplash.com/photos/snow-covered-mountain-A3AMRHgC9PY",
+      "contentUrl": "https://images.unsplash.com/photo-1484507842654-d54de2d07723?auto=format&fit=crop&q=60&crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDc0MzIzfA&ixlib=rb-4.1.0",
+      "thumbnail": {
+        "@type": "ImageObject",
+        "url": "https://images.unsplash.com/photo-1484507842654-d54de2d07723?auto=format&fit=crop&q=60&crop=entropy&cs=tinysrgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDc0MzIzfA&ixlib=rb-4.1.0&w=200"
+      },
+      "datePublished": "2017-01-15T19:19:55.000Z",
+      "description": "snow covered mountain",
+      "name": "snow covered mountain",
+      "width": "2800px",
+      "height": "2800px",
+      "isAccessibleForFree": true,
+      "isFamilyFriendly": true,
+      "caption": "The panorama of mountain landscape of Ala-Archa gorge in the summer’s day, Kyrgyzstan.",
+      "representativeOfPage": true
+    },
+    "originalPath": "photos/verified/ala-archa/unsplash-A3AMRHgC9PY.jpg",
+    "locationEvidence": "The panorama of mountain landscape of Ala-Archa gorge in the summer’s day, Kyrgyzstan."
+  },
+  {
+    "checkedAt": "2026-09-27",
+    "destinationSlug": "ala-kul",
+    "sourceUrl": "https://unsplash.com/photos/lake-in-the-middle-of-mountains-under-blue-sky-and-white-clouds-during-daytime-o8OCCwVMtG8",
+    "downloadUrl": "https://unsplash.com/photos/o8OCCwVMtG8/download?force=true",
+    "fileMetadata": {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "creator": {
+        "@type": "Person",
+        "name": "Marek Brzóska"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Marek Brzóska"
+      },
+      "creditText": "Marek Brzóska",
+      "copyrightNotice": "Marek Brzóska",
+      "license": "https://unsplash.com/license",
+      "acquireLicensePage": "https://unsplash.com/photos/lake-in-the-middle-of-mountains-under-blue-sky-and-white-clouds-during-daytime-o8OCCwVMtG8",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Ala-Kul Lake, Kirgistan"
+      },
+      "contentUrl": "https://images.unsplash.com/photo-1583665470170-92eb0972a9ce?auto=format&fit=crop&q=60&crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NTMzfA&ixlib=rb-4.1.0",
+      "thumbnail": {
+        "@type": "ImageObject",
+        "url": "https://images.unsplash.com/photo-1583665470170-92eb0972a9ce?auto=format&fit=crop&q=60&crop=entropy&cs=tinysrgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NTMzfA&ixlib=rb-4.1.0&w=200"
+      },
+      "datePublished": "2020-03-08T11:04:57.000Z",
+      "description": "lake in the middle of mountains under blue sky and white clouds during daytime",
+      "name": "lake in the middle of mountains under blue sky and white clouds during daytime",
+      "width": "4608px",
+      "height": "2592px",
+      "isAccessibleForFree": true,
+      "isFamilyFriendly": true,
+      "caption": "The view of Ala-Kul Lake in Kyrgyzstan",
+      "representativeOfPage": true
+    },
+    "originalPath": "photos/verified/ala-kul/unsplash-o8OCCwVMtG8.jpg",
+    "locationEvidence": "The view of Ala-Kul Lake in Kyrgyzstan"
+  },
+  {
+    "checkedAt": "2026-09-27",
+    "destinationSlug": "karakol",
+    "sourceUrl": "https://unsplash.com/photos/a-scenic-view-of-a-mountain-range-with-pine-trees-in-the-foreground-t6uNlvkz3sM",
+    "downloadUrl": "https://unsplash.com/photos/t6uNlvkz3sM/download?force=true",
+    "fileMetadata": {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "creator": {
+        "@type": "Person",
+        "name": "Meder Adabaev"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Meder Adabaev"
+      },
+      "creditText": "Meder Adabaev",
+      "copyrightNotice": "Meder Adabaev",
+      "license": "https://unsplash.com/license",
+      "acquireLicensePage": "https://unsplash.com/photos/a-scenic-view-of-a-mountain-range-with-pine-trees-in-the-foreground-t6uNlvkz3sM",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Karakol, Kyrgyzstan"
+      },
+      "contentUrl": "https://images.unsplash.com/photo-1716058928663-dda190290630?auto=format&fit=crop&q=60&crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NDYzfA&ixlib=rb-4.1.0",
+      "thumbnail": {
+        "@type": "ImageObject",
+        "url": "https://images.unsplash.com/photo-1716058928663-dda190290630?auto=format&fit=crop&q=60&crop=entropy&cs=tinysrgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NDYzfA&ixlib=rb-4.1.0&w=200"
+      },
+      "datePublished": "2024-05-18T19:02:34.000Z",
+      "description": "a scenic view of a mountain range with pine trees in the foreground",
+      "name": "a scenic view of a mountain range with pine trees in the foreground",
+      "width": "3072px",
+      "height": "4080px",
+      "isAccessibleForFree": true,
+      "isFamilyFriendly": true,
+      "caption": "a scenic view of a mountain range with pine trees in the foreground",
+      "representativeOfPage": true
+    },
+    "originalPath": "photos/verified/karakol/unsplash-t6uNlvkz3sM.jpg",
+    "locationEvidence": "a scenic view of a mountain range with pine trees in the foreground"
+  },
+  {
+    "checkedAt": "2026-09-27",
+    "destinationSlug": "issyk-kul",
+    "sourceUrl": "https://unsplash.com/photos/aerial-view-of-body-of-water-near-trees-during-daytime-2QOzZDO_1oo",
+    "downloadUrl": "https://unsplash.com/photos/2QOzZDO_1oo/download?force=true",
+    "fileMetadata": {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "creator": {
+        "@type": "Person",
+        "name": "Mike Dudin"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Mike Dudin"
+      },
+      "creditText": "Mike Dudin",
+      "copyrightNotice": "Mike Dudin",
+      "license": "https://unsplash.com/license",
+      "acquireLicensePage": "https://unsplash.com/photos/aerial-view-of-body-of-water-near-trees-during-daytime-2QOzZDO_1oo",
+      "contentUrl": "https://images.unsplash.com/photo-1626767507695-7165523a5372?auto=format&fit=crop&q=60&crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NTQ0fA&ixlib=rb-4.1.0",
+      "thumbnail": {
+        "@type": "ImageObject",
+        "url": "https://images.unsplash.com/photo-1626767507695-7165523a5372?auto=format&fit=crop&q=60&crop=entropy&cs=tinysrgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NTQ0fA&ixlib=rb-4.1.0&w=200"
+      },
+      "datePublished": "2021-07-20T07:52:36.000Z",
+      "description": "aerial view of body of water near trees during daytime",
+      "name": "aerial view of body of water near trees during daytime",
+      "width": "4000px",
+      "height": "3000px",
+      "isAccessibleForFree": true,
+      "isFamilyFriendly": true,
+      "caption": "Issyk-Kul (Kyrgyzstan) lake in winter",
+      "representativeOfPage": true
+    },
+    "originalPath": "photos/verified/issyk-kul/unsplash-2QOzZDO_1oo.jpg",
+    "locationEvidence": "Issyk-Kul (Kyrgyzstan) lake in winter"
+  },
+  {
+    "checkedAt": "2026-09-27",
+    "destinationSlug": "skazka",
+    "sourceUrl": "https://unsplash.com/photos/a-mountain-with-a-few-trees-and-bushes-on-the-side-of-it-IkTIUZ2Ei4c",
+    "downloadUrl": "https://unsplash.com/photos/IkTIUZ2Ei4c/download?force=true",
+    "fileMetadata": {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "creator": {
+        "@type": "Person",
+        "name": "Oliver Klamt"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Oliver Klamt"
+      },
+      "creditText": "Oliver Klamt",
+      "copyrightNotice": "Oliver Klamt",
+      "license": "https://unsplash.com/license",
+      "acquireLicensePage": "https://unsplash.com/photos/a-mountain-with-a-few-trees-and-bushes-on-the-side-of-it-IkTIUZ2Ei4c",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Fairytale canyon \"Skazka\", Tosor, Kirgisistan"
+      },
+      "contentUrl": "https://images.unsplash.com/photo-1691219571875-edbc9ae22c50?auto=format&fit=crop&q=60&crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NTQ5fA&ixlib=rb-4.1.0",
+      "thumbnail": {
+        "@type": "ImageObject",
+        "url": "https://images.unsplash.com/photo-1691219571875-edbc9ae22c50?auto=format&fit=crop&q=60&crop=entropy&cs=tinysrgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NTQ5fA&ixlib=rb-4.1.0&w=200"
+      },
+      "datePublished": "2023-08-05T07:13:42.000Z",
+      "description": "a mountain with a few trees and bushes on the side of it",
+      "name": "a mountain with a few trees and bushes on the side of it",
+      "width": "3000px",
+      "height": "2001px",
+      "isAccessibleForFree": true,
+      "isFamilyFriendly": true,
+      "caption": "a mountain with a few trees and bushes on the side of it",
+      "representativeOfPage": true
+    },
+    "originalPath": "photos/verified/skazka/unsplash-IkTIUZ2Ei4c.jpg",
+    "locationEvidence": "a mountain with a few trees and bushes on the side of it"
+  },
+  {
+    "checkedAt": "2026-09-27",
+    "destinationSlug": "burana",
+    "sourceUrl": "https://unsplash.com/photos/a-tall-brick-tower-sitting-on-top-of-a-lush-green-field-b9BWLFonvwo",
+    "downloadUrl": "https://unsplash.com/photos/b9BWLFonvwo/download?force=true",
+    "fileMetadata": {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "creator": {
+        "@type": "Person",
+        "name": "Etienne Dayer"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Etienne Dayer"
+      },
+      "creditText": "Etienne Dayer",
+      "copyrightNotice": "Etienne Dayer",
+      "license": "https://unsplash.com/license",
+      "acquireLicensePage": "https://unsplash.com/photos/a-tall-brick-tower-sitting-on-top-of-a-lush-green-field-b9BWLFonvwo",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Burana, Kyrgyzstan"
+      },
+      "contentUrl": "https://images.unsplash.com/photo-1689027614175-f96522c98ac0?auto=format&fit=crop&q=60&crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg4MDMyfA&ixlib=rb-4.1.0",
+      "thumbnail": {
+        "@type": "ImageObject",
+        "url": "https://images.unsplash.com/photo-1689027614175-f96522c98ac0?auto=format&fit=crop&q=60&crop=entropy&cs=tinysrgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg4MDMyfA&ixlib=rb-4.1.0&w=200"
+      },
+      "datePublished": "2023-07-10T22:21:00.000Z",
+      "description": "a tall brick tower sitting on top of a lush green field",
+      "name": "a tall brick tower sitting on top of a lush green field",
+      "width": "4992px",
+      "height": "2808px",
+      "isAccessibleForFree": true,
+      "isFamilyFriendly": true,
+      "caption": "a tall brick tower sitting on top of a lush green field",
+      "representativeOfPage": true
+    },
+    "originalPath": "photos/verified/burana/unsplash-b9BWLFonvwo.jpg",
+    "locationEvidence": "a tall brick tower sitting on top of a lush green field"
+  },
+  {
+    "checkedAt": "2026-09-27",
+    "destinationSlug": "tash-rabat",
+    "sourceUrl": "https://unsplash.com/photos/ancient-stone-caravanserai-in-a-dry-mountainous-landscape-VErj50zan8o",
+    "downloadUrl": "https://unsplash.com/photos/VErj50zan8o/download?force=true",
+    "fileMetadata": {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "creator": {
+        "@type": "Person",
+        "name": "Nursultan Abakirov"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Nursultan Abakirov"
+      },
+      "creditText": "Nursultan Abakirov",
+      "copyrightNotice": "Nursultan Abakirov",
+      "license": "https://unsplash.com/license",
+      "acquireLicensePage": "https://unsplash.com/photos/ancient-stone-caravanserai-in-a-dry-mountainous-landscape-VErj50zan8o",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Tash Rabat Caravan Palace, Kyrgyzstan"
+      },
+      "contentUrl": "https://images.unsplash.com/photo-1758016861151-68bc79351c19?auto=format&fit=crop&q=60&crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NDYzfA&ixlib=rb-4.1.0",
+      "thumbnail": {
+        "@type": "ImageObject",
+        "url": "https://images.unsplash.com/photo-1758016861151-68bc79351c19?auto=format&fit=crop&q=60&crop=entropy&cs=tinysrgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NDYzfA&ixlib=rb-4.1.0&w=200"
+      },
+      "datePublished": "2025-09-16T10:02:15.000Z",
+      "description": "Ancient stone caravanserai in a dry, mountainous landscape",
+      "name": "Ancient stone caravanserai in a dry, mountainous landscape",
+      "width": "5709px",
+      "height": "3211px",
+      "isAccessibleForFree": true,
+      "isFamilyFriendly": true,
+      "caption": "Ancient stone caravanserai in a dry, mountainous landscape",
+      "representativeOfPage": true
+    },
+    "originalPath": "photos/verified/tash-rabat/unsplash-VErj50zan8o.jpg",
+    "locationEvidence": "Ancient stone caravanserai in a dry, mountainous landscape"
+  },
+  {
+    "checkedAt": "2026-09-27",
+    "destinationSlug": "sary-chelek",
+    "sourceUrl": "https://unsplash.com/photos/green-trees-near-river-during-daytime-3oUdMjZjPfo",
+    "downloadUrl": "https://unsplash.com/photos/3oUdMjZjPfo/download?force=true",
+    "fileMetadata": {
+      "@context": "https://schema.org",
+      "@type": "ImageObject",
+      "creator": {
+        "@type": "Person",
+        "name": "Syrgakbek Abdyrasov"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Syrgakbek Abdyrasov"
+      },
+      "creditText": "Syrgakbek Abdyrasov",
+      "copyrightNotice": "Syrgakbek Abdyrasov",
+      "license": "https://unsplash.com/license",
+      "acquireLicensePage": "https://unsplash.com/photos/green-trees-near-river-during-daytime-3oUdMjZjPfo",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Sary-Chelek, Киргизия"
+      },
+      "contentUrl": "https://images.unsplash.com/photo-1592221499388-7a044154da02?auto=format&fit=crop&q=60&crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NDYzfA&ixlib=rb-4.1.0",
+      "thumbnail": {
+        "@type": "ImageObject",
+        "url": "https://images.unsplash.com/photo-1592221499388-7a044154da02?auto=format&fit=crop&q=60&crop=entropy&cs=tinysrgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NDYzfA&ixlib=rb-4.1.0&w=200"
+      },
+      "datePublished": "2020-06-15T11:48:07.000Z",
+      "description": "green trees near river during daytime",
+      "name": "green trees near river during daytime",
+      "width": "3456px",
+      "height": "2304px",
+      "isAccessibleForFree": true,
+      "isFamilyFriendly": true,
+      "caption": "Кыргызстан Kyrgyzstan",
+      "representativeOfPage": true
+    },
+    "originalPath": "photos/verified/sary-chelek/unsplash-3oUdMjZjPfo.jpg",
+    "locationEvidence": "Кыргызстан Kyrgyzstan"
+  }
+]

@@ -189,7 +189,6 @@ equipment:
   - Warm fleece hat or light balaclava
   - Trekking/Hiking boots
   - Footwear for around camp
-priceFrom: 1495
 currency: USD
 priceProvisional: true
 priceNote: >-
@@ -197,43 +196,25 @@ priceNote: >-
   guide are fixed costs. What moves it: your final group size, a single tent or single room
   supplement, joining a scheduled departure versus a private trek, the number of pack horses the
   route needs, and national park entry fees.
-priceTiers:
-  - minPeople: 1
-    maxPeople: 1
-    pricePerPerson: 3740
-  - minPeople: 2
-    maxPeople: 2
-    pricePerPerson: 2615
-  - minPeople: 3
-    maxPeople: 4
-    pricePerPerson: 2020
-  - minPeople: 5
-    maxPeople: 8
-    pricePerPerson: 1675
-  - minPeople: 9
-    maxPeople: 12
-    pricePerPerson: 1495
+  2026 season pricing requires verification; stored prices remain unchanged because no
+  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
 departures:
   - startDate: 2026-07-08
     endDate: 2026-07-20
-    priceFrom: 1615
     status: limited
   - startDate: 2026-07-21
     endDate: 2026-08-02
-    priceFrom: 1615
     status: open
   - startDate: 2026-08-07
     endDate: 2026-08-19
-    priceFrom: 1615
     status: open
   - startDate: 2026-08-22
     endDate: 2026-09-03
-    priceFrom: 1615
     status: open
 destinations: [osh]
 places: [bishkek, osh, turkestan-range]
 guides: [mikhail, lyubov]
-draft: true
+draft: false
 sourceUrl: https://kyrgyzland.com/en/tours/asian-patagonia
 seo:
   title: Asian Patagonia

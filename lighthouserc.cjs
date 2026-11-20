@@ -22,8 +22,6 @@ const templates = [
   '/tours/trekking/aksuu-traverse/',
   '/destinations/',
   '/destinations/kel-suu/',
-  '/practical/',
-  '/practical/altitude-and-acclimatisation/',
   '/faq/',
   '/compare/',
   '/compare/song-kul-or-kel-suu/',
@@ -32,11 +30,7 @@ const templates = [
   '/guides/',
   '/guides/mikhail/',
   '/guesthouse/',
-  '/heritage/',
-  '/heritage/ala-kul-1998/',
   '/contact/',
-  '/blog/',
-  '/reviews/',
   '/404.html',
   /* One page per other locale, to catch anything locale-shaped. */
   '/ru/',
@@ -86,8 +80,8 @@ module.exports = {
         'categories:performance': ['error', { minScore: 0.9 }],
         'categories:accessibility': ['error', { minScore: 1 }],
         'categories:best-practices': ['error', { minScore: 0.95 }],
-        /* SEO is warn, not error: the deliberately noindex pages — the demo
-           blog, the empty reviews page — score in the sixties on is-crawlable
+        /* SEO is warn, not error: deliberately noindex draft pages
+           score in the sixties on is-crawlable
            by design. Every reason is recorded in docs/content-todo.md. */
         'categories:seo': ['warn', { minScore: 0.9 }],
 

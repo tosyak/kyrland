@@ -61,6 +61,7 @@ export function getAlternates(
   pathname: string,
   site: URL | string,
   available: readonly Locale[] = locales,
+  routes?: Partial<Record<Locale, string>>,
 ): { hreflang: string; href: string }[] {
   const route = stripLocale(pathname);
   const present = locales.filter((locale) => available.includes(locale));
@@ -71,9 +72,12 @@ export function getAlternates(
   return [
     ...present.map((locale) => ({
       hreflang: locale,
-      href: new URL(localizePath(route, locale), site).href,
+      href: new URL(routes?.[locale] ?? localizePath(route, locale), site).href,
     })),
-    { hreflang: 'x-default', href: new URL(localizePath(route, fallback), site).href },
+    {
+      hreflang: 'x-default',
+      href: new URL(routes?.[fallback] ?? localizePath(route, fallback), site).href,
+    },
   ];
 }
 

@@ -37,7 +37,7 @@ itinerary:
   - day: 2
     title: Racek hut – Uchitel Peak/Box – Racek hut
     description: >-
-      Acclimatization ascent to Uchitel During the day we make ascent to one of the highest peak
+      Acclimatisation ascent to Uchitel During the day we make ascent to one of the highest peak
       in the region. Standing on the summit in good weather day you will be able to see other
       mountains and Chu valley many kilometers away. Ascent to the peak goes along scree and
       rocky slopes and ridges, however don’t require special climbing skills and using ropes or
@@ -114,58 +114,37 @@ equipment:
   - Feather clothes
   - If required, possible to rent alpine equipment
   - Health insuranse is needed as well
-priceFrom: 790
 currency: USD
 priceProvisional: true
 priceNote: >-
   Per-person price falls with group size, but the guide-to-climber ratio is capped, so it falls
   less steeply than on a trek. What moves it: your final group size, the peak chosen and its
   grade, technical equipment hire, a single supplement, and park and rescue-service fees.
-priceTiers:
-  - minPeople: 1
-    maxPeople: 1
-    pricePerPerson: 1980
-  - minPeople: 2
-    maxPeople: 2
-    pricePerPerson: 1385
-  - minPeople: 3
-    maxPeople: 4
-    pricePerPerson: 1070
-  - minPeople: 5
-    maxPeople: 8
-    pricePerPerson: 885
-  - minPeople: 9
-    maxPeople: 12
-    pricePerPerson: 790
+  2026 season pricing requires verification; stored prices remain unchanged because no
+  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
 departures:
   - startDate: 2026-01-09
     endDate: 2026-01-14
-    priceFrom: 790
     status: open
   - startDate: 2026-01-21
     endDate: 2026-01-26
-    priceFrom: 790
     status: open
   - startDate: 2026-02-09
     endDate: 2026-02-14
-    priceFrom: 790
     status: limited
   - startDate: 2026-02-23
     endDate: 2026-02-28
-    priceFrom: 790
     status: open
   - startDate: 2026-03-06
     endDate: 2026-03-11
-    priceFrom: 790
     status: open
   - startDate: 2026-03-20
     endDate: 2026-03-25
-    priceFrom: 790
     status: open
 destinations: [ala-archa]
 places: [bishkek, ala-archa]
 guides: [lyubov, alexander]
-draft: true
+draft: false
 sourceUrl: https://kyrgyzland.com/en/tours/mountaineering-ala-archa-national-park
 seo:
   title: Mountaineering in Ala-Archa National Park

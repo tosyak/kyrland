@@ -1,4 +1,6 @@
 ---
+import { isPublished } from '../../../../lib/publication.mjs';
+import { commercial } from '../../../../lib/commercial.mjs';
 import type { InferGetStaticPropsType } from 'astro';
 import { render } from 'astro:content';
 
@@ -11,7 +13,6 @@ import TourStickyBar from '../../../../components/TourStickyBar.astro';
 import ItineraryAccordion from '../../../../components/ItineraryAccordion.astro';
 import DepartureTable from '../../../../components/DepartureTable.astro';
 import ElevationProfile from '../../../../components/ElevationProfile.astro';
-import GuideBadge from '../../../../components/GuideBadge.astro';
 import Accordion from '../../../../components/Accordion.astro';
 import AccordionItem from '../../../../components/AccordionItem.astro';
 import TourCard from '../../../../components/TourCard.astro';
@@ -20,7 +21,7 @@ import ShyrdakRule from '../../../../components/ShyrdakRule.astro';
 import Badge from '../../../../components/Badge.astro';
 import JsonLd from '../../../../components/JsonLd.astro';
 
-import { t, localeTags } from '../../../../i18n';
+import { locales, t, localeTags } from '../../../../i18n';
 import { langParam, localizePath } from '../../../../i18n/routing';
 import {
   getAllTours,
@@ -28,14 +29,11 @@ import {
   getCategory,
   getGuide,
   getDestination,
-  getFilmsForTour,
-  getPracticalForTour,
   getRelatedTours,
   getReviews,
 } from '../../../../lib/content';
 import { elevationDays, heroAlt, heroImage, seasonWindow } from '../../../../lib/tour';
 import { touristTrip } from '../../../../lib/schema-org';
-import { guidePortraits } from '../../../../data/images';
 
 /**
  * Tour detail page.
@@ -44,14 +42,12 @@ import { guidePortraits } from '../../../../data/images';
  * a URL so it can be checked before it goes on sale. Listings exclude drafts;
  * this page does not.
  *
- * Locales are taken from the content rather than assumed. Tours exist in
- * English and Russian only, so German and French pages are simply not built,
- * and `availableLocales` keeps them out of the hreflang cluster and shows them
- * struck through in the language switcher instead of linking to a 404.
+ * Paths are generated for every supported locale from its actual records.
+ * Translation relationships determine the language links and hreflang cluster.
  */
 export async function getStaticPaths() {
   const entries = await Promise.all(
-    (['en', 'ru'] as const).map(async (locale) => {
+    locales.map(async (locale) => {
       const tours = await getAllTours(locale);
       return Promise.all(
         tours.map(async (tour) => ({
@@ -85,11 +81,8 @@ const profile = elevationDays(d.itinerary);
 const image = heroImage(tour, category);
 const alt = heroAlt(tour);
 
-const guides = (await Promise.all(d.guides.map((slug) => getGuide(slug)))).filter(
-  (guide): guide is NonNullable<typeof guide> => guide !== undefined,
-);
 const reviews = await getReviews(d.slug);
-const related = await getRelatedTours(tour, locale, { limit: 3, includeDrafts: d.draft });
+const related = await getRelatedTours(tour, locale, { limit: 3 });
 
 /* Destination pages exist per locale; a tour in a locale without them simply
    shows no places rather than linking into a 404. */
@@ -97,14 +90,11 @@ const visits = (
   await Promise.all(d.destinations.map((slug) => getDestination(slug, locale)))
 ).filter((place): place is NonNullable<typeof place> => place !== undefined);
 
-/* Archive footage of the same ground. The earliest reel dates the route. */
-const archiveFilms = await getFilmsForTour(tour);
 /* Practical reading for this programme, derived from its category. */
-const practical = (await getPracticalForTour(tour, locale)).slice(0, 4);
 
 /* The trip as structured data. Offers are emitted only when the tour is
    actually on sale — see touristTrip(). */
-const tripGuides = (await Promise.all(d.guides.map((slug) => getGuide(slug)))).filter(
+const tripGuides = (await Promise.all(d.guides.map((slug) => getGuide(slug, locale)))).filter(
   (guide): guide is NonNullable<typeof guide> => guide !== undefined,
 );
 const site = Astro.site ?? new URL(Astro.url.origin);
@@ -119,7 +109,6 @@ const trip = touristTrip(tour, {
   guides: tripGuides,
   image: image?.src,
 });
-const firstFilmed = archiveFilms[0];
 
 const reviewDate = new Intl.DateTimeFormat(localeTags[locale], { dateStyle: 'medium' });
 const regionNames = new Intl.DisplayNames([localeTags[locale]], { type: 'region' });
@@ -132,10 +121,11 @@ const regionNames = new Intl.DisplayNames([localeTags[locale]], { type: 'region'
  * largest group size, matching what the card shows.
  */
 const priceBand = (): string => {
-  if (d.draft || d.priceProvisional || d.priceFrom === undefined) return 'unpriced';
-  if (d.priceFrom < 1000) return 'under-1000';
-  if (d.priceFrom < 2000) return '1000-1999';
-  if (d.priceFrom < 3000) return '2000-2999';
+  const price = commercial(d).price;
+  if (price === undefined) return 'unpriced';
+  if (price < 1000) return 'under-1000';
+  if (price < 2000) return '1000-1999';
+  if (price < 3000) return '2000-2999';
   return '3000-plus';
 };
 
@@ -152,12 +142,12 @@ const viewProps: Record<string, string> = {
   availableLocales={available}
   title={d.seo.title}
   description={d.seo.description}
-  noindex={d.draft}
+  noindex={!isPublished(d)}
   bare
   ogImage={ogCard}
   trackView={{ name: 'tour_viewed', props: viewProps }}
 >
-  <JsonLd data={trip} />
+  {isPublished(d) && <JsonLd data={trip} />}
 
   {/* 1 — Breadcrumb, title, tagline */}
   <div class="mx-auto max-w-6xl px-4 pt-6 pb-5">
@@ -337,31 +327,7 @@ const viewProps: Record<string, string> = {
         </section>
       )}
 
-      {/* 10 — Guides */}
-      {guides.length > 0 && (
-        <section aria-labelledby="guides" class="mt-12">
-          <h2 id="guides" class="text-2xl mb-4">
-            {t(locale, 'tour.guides')}
-          </h2>
-          <ul role="list" class="grid gap-4 sm:grid-cols-2">
-            {guides.map((guide) => (
-              <li class="contents">
-                <GuideBadge
-                  locale={locale}
-                  name={guide.data.name}
-                  role={guide.data.role}
-                  since={guide.data.yearsActive.from}
-                  languages={guide.data.languages}
-                  certifications={guide.data.certifications}
-                  portrait={guidePortraits[guide.data.slug]}
-                />
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-      {/* 11 — Tour-specific FAQ */}
+      {/* 10 — Tour-specific FAQ */}
       {d.faq.length > 0 && (
         <section aria-labelledby="faq" class="mt-12">
           <h2 id="faq" class="text-2xl mb-4">
@@ -377,7 +343,7 @@ const viewProps: Record<string, string> = {
         </section>
       )}
 
-      {/* 12 — Reviews for this tour only */}
+      {/* 11 — Reviews for this tour only */}
       {reviews.length > 0 && (
         <section aria-labelledby="reviews" class="mt-12">
           <h2 id="reviews" class="text-2xl mb-4">
@@ -406,27 +372,7 @@ const viewProps: Record<string, string> = {
         </section>
       )}
 
-      {/* 12a — The archive marker. Small, factual, and a link rather than a
-           claim: we have footage of this ground and here is the year. */}
-      {firstFilmed && (
-        <p class="border-accent bg-accent-soft mt-10 flex flex-wrap items-baseline gap-x-2 gap-y-1 border-l-4 px-4 py-3 text-sm">
-          <Icon name="tape" size={15} class="text-accent-text translate-y-0.5" />
-          <span class="text-ink">
-            {t(locale, 'archive.firstRan')}{' '}
-            <span class="text-accent-text font-mono font-semibold">
-              {String(firstFilmed.data.year)}
-            </span>
-          </span>
-          <a
-            href={localizePath(`/heritage/${firstFilmed.data.slug}/`, locale)}
-            class="text-ink-muted hover:text-accent-text"
-          >
-            {t(locale, 'archive.watchFilm')}
-          </a>
-        </p>
-      )}
-
-      {/* 12b — The places this tour visits. The other half of the destination
+      {/* 12 — The places this tour visits. The other half of the destination
            graph: every destination page lists its tours, and every tour lists
            its destinations, so the two link in both directions. */}
       {visits.length > 0 && (
@@ -443,34 +389,12 @@ const viewProps: Record<string, string> = {
                 >
                   <Icon name="pin" size={13} class="translate-y-0.5" />
                   {place.data.name}
-                  <span class="text-ink-faint font-mono text-xs">
-                    {new Intl.NumberFormat(localeTags[locale]).format(place.data.elevationM)}
-                    &nbsp;{t(locale, 'units.m')}
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-      {/* 12c — The practical reading for this programme. */}
-      {practical.length > 0 && (
-        <section aria-labelledby="practical-here" class="mt-12">
-          <h2 id="practical-here" class="text-2xl mb-4">
-            {t(locale, 'practical.beforeYouGo')}
-          </h2>
-          <ul role="list" class="border-rule border-t">
-            {practical.map((entry) => (
-              <li class="border-rule border-b">
-                <a
-                  href={localizePath(`/practical/${entry.data.slug}/`, locale)}
-                  class="group hover:bg-sunk block px-1 py-3 no-underline transition-colors"
-                >
-                  <span class="text-ink group-hover:text-accent-text flex items-baseline justify-between gap-3 font-medium transition-colors">
-                    {entry.data.question}
-                    <Icon name="arrow-right" size={13} class="shrink-0 translate-y-0.5" />
-                  </span>
+                  {place.data.elevationM !== undefined && (
+                    <span class="text-ink-faint font-mono text-xs">
+                      {new Intl.NumberFormat(localeTags[locale]).format(place.data.elevationM)}
+                      &nbsp;{t(locale, 'units.m')}
+                    </span>
+                  )}
                 </a>
               </li>
             ))}
@@ -489,6 +413,7 @@ const viewProps: Record<string, string> = {
               <li class="contents">
                 <TourCard
                   locale={locale}
+                  categorySlug={other.data.category}
                   href={localizePath(
                     `/tours/${other.data.category}/${other.data.slug}/`,
                     locale,
@@ -500,7 +425,6 @@ const viewProps: Record<string, string> = {
                   maxAltitudeM={other.data.maxElevationM}
                   priceFrom={other.data.priceFrom}
                   currency={other.data.currency}
-                  difficulty={other.data.difficulty}
                   season={seasonWindow(other.data.seasonMonths, localeTags[locale])}
                   groupMax={other.data.groupSizeMax}
                   places={other.data.places}
@@ -517,5 +441,5 @@ const viewProps: Record<string, string> = {
     <TourEnquiryCard tour={tour} locale={locale} class="lg:sticky lg:top-28" />
   </div>
 
-  <TourStickyBar tour={tour} locale={locale} />
+  {isPublished(d) && <TourStickyBar tour={tour} locale={locale} />}
 </BaseLayout>

@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-09-27",
+  "destinationSlug": "ala-kul",
+  "sourceUrl": "https://unsplash.com/photos/lake-in-the-middle-of-mountains-under-blue-sky-and-white-clouds-during-daytime-o8OCCwVMtG8",
+  "downloadUrl": "https://unsplash.com/photos/o8OCCwVMtG8/download?force=true",
+  "fileMetadata": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "creator": {
+      "@type": "Person",
+      "name": "Marek Brzóska"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Marek Brzóska"
+    },
+    "creditText": "Marek Brzóska",
+    "copyrightNotice": "Marek Brzóska",
+    "license": "https://unsplash.com/license",
+    "acquireLicensePage": "https://unsplash.com/photos/lake-in-the-middle-of-mountains-under-blue-sky-and-white-clouds-during-daytime-o8OCCwVMtG8",
+    "contentLocation": {
+      "@type": "Place",
+      "name": "Ala-Kul Lake, Kirgistan"
+    },
+    "contentUrl": "https://images.unsplash.com/photo-1583665470170-92eb0972a9ce?auto=format&fit=crop&q=60&crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NTMzfA&ixlib=rb-4.1.0",
+    "thumbnail": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1583665470170-92eb0972a9ce?auto=format&fit=crop&q=60&crop=entropy&cs=tinysrgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NTMzfA&ixlib=rb-4.1.0&w=200"
+    },
+    "datePublished": "2020-03-08T11:04:57.000Z",
+    "description": "lake in the middle of mountains under blue sky and white clouds during daytime",
+    "name": "lake in the middle of mountains under blue sky and white clouds during daytime",
+    "width": "4608px",
+    "height": "2592px",
+    "isAccessibleForFree": true,
+    "isFamilyFriendly": true,
+    "caption": "The view of Ala-Kul Lake in Kyrgyzstan",
+    "representativeOfPage": true
+  },
+  "originalPath": "photos/verified/ala-kul/unsplash-o8OCCwVMtG8.jpg",
+  "locationEvidence": "The view of Ala-Kul Lake in Kyrgyzstan"
+}

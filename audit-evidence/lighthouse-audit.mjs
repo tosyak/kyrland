@@ -1,0 +1,10 @@
+import lighthouse from '../node_modules/.pnpm/lighthouse@12.6.1_supports-color@5.5.0/node_modules/lighthouse/core/index.js';
+import puppeteer from '../node_modules/.pnpm/puppeteer-core@24.43.1_supports-color@5.5.0/node_modules/puppeteer-core/lib/esm/puppeteer/puppeteer-core.js';
+import{writeFileSync,mkdirSync}from'node:fs';
+const out=decodeURIComponent(new URL('./lighthouse/',import.meta.url).pathname);mkdirSync(out,{recursive:true});const summary=[];
+for(const [name,path]of [['home','/'],['catalogue','/tours/'],['tour','/tours/trekking/aksuu-traverse/'],['destination','/destinations/kel-suu/'],['contact','/contact/']]){
+ const b=await puppeteer.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:true});
+ try{const port=Number(new URL(b.wsEndpoint()).port);const result=await lighthouse('http://127.0.0.1:4322'+path,{port,output:['json','html'],logLevel:'error',onlyCategories:['performance','accessibility','best-practices','seo'],formFactor:'mobile',throttlingMethod:'simulate',screenEmulation:{mobile:true,width:412,height:823,deviceScaleFactor:1.75,disabled:false},throttling:{rttMs:150,throughputKbps:1638.4,cpuSlowdownMultiplier:4,requestLatencyMs:562.5,downloadThroughputKbps:1638.4,uploadThroughputKbps:675}});
+ writeFileSync(out+name+'.json',result.report[0]);writeFileSync(out+name+'.html',result.report[1]);const l=result.lhr;summary.push({name,url:l.finalDisplayedUrl,version:l.lighthouseVersion,date:l.fetchTime,environment:l.environment,categories:Object.fromEntries(Object.entries(l.categories).map(([k,v])=>[k,v.score])),metrics:Object.fromEntries(['largest-contentful-paint','cumulative-layout-shift','total-blocking-time','first-contentful-paint','total-byte-weight'].map(k=>[k,l.audits[k]?.numericValue])),failed:Object.values(l.audits).filter(x=>x.score!==null&&x.score<1).map(x=>({id:x.id,title:x.title,score:x.score,value:x.displayValue})),warnings:l.runWarnings});console.log(name,JSON.stringify(summary.at(-1).metrics));
+ }catch(e){summary.push({name,error:e.message});console.log(name,e.message);}finally{await b.close();writeFileSync(out+'summary.json',JSON.stringify(summary,null,2));}
+}

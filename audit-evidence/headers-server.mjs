@@ -1,0 +1,10 @@
+// Local audit emulation of emitted exact redirects and header rules, not a production host.
+import {createServer} from 'node:http';
+import {readFileSync,existsSync,statSync} from 'node:fs';
+import {join,extname} from 'node:path';
+const root=readFileSync(new URL('./workspace.txt',import.meta.url),'utf8').trim()+'/dist';
+const redirects=readFileSync(join(root,'_redirects'),'utf8').split('\n').filter(l=>l&&!l.startsWith('#')).map(l=>l.trim().split(/\s+/));
+const headerRules=[];let current;
+for(const line of readFileSync(join(root,'_headers'),'utf8').split('\n')){if(!line.trim()||line.startsWith('#'))continue;if(line.startsWith('/')){current={path:line,headers:{}};headerRules.push(current);}else{const i=line.indexOf(':');if(i>0)current.headers[line.slice(0,i).trim()]=line.slice(i+1).trim();}}
+const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.xml':'application/xml','.txt':'text/plain','.png':'image/png','.jpeg':'image/jpeg','.jpg':'image/jpeg','.avif':'image/avif','.webp':'image/webp','.woff2':'font/woff2','.svg':'image/svg+xml'};
+createServer((req,res)=>{const path=new URL(req.url,'http://localhost').pathname;const headers={};for(const rule of headerRules){const re=new RegExp('^'+rule.path.split('*').map(s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('.*')+'$');if(re.test(path))Object.assign(headers,rule.headers);}const redir=redirects.find(r=>r[0]===path);if(redir){res.writeHead(Number(redir[2]),{...headers,Location:redir[1]});res.end();return;}let file=join(root,decodeURIComponent(path));if(!file.startsWith(root)){res.writeHead(403);res.end();return;}if(existsSync(file)&&statSync(file).isDirectory())file=join(file,'index.html');let status=200;if(!existsSync(file)){file=join(root,'404.html');status=404;}res.writeHead(status,{...headers,'Content-Type':types[extname(file)]||'application/octet-stream'});res.end(readFileSync(file));}).listen(4323,'127.0.0.1',()=>console.log('audit header emulation http://127.0.0.1:4323'));

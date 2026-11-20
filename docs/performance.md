@@ -34,8 +34,8 @@ frames has no paint timings, so LCP comes back as 0. The harness reports
 
 Harnesses live in the scratchpad: `budget.mjs` (LCP/CLS/bytes), `lh/run.mjs`
 (Lighthouse, every template × locale), `lh/axe.mjs` (axe, every template ×
-locale × theme), `focus.mjs`, `fm2.mjs` (font metrics), `payload.mjs` (static
-per-page JS/CSS weight).
+locale in the fixed light colour scheme), `focus.mjs`, `fm2.mjs` (font metrics),
+`payload.mjs` (static per-page JS/CSS weight).
 
 ## What produced the numbers
 
@@ -178,8 +178,8 @@ filter). There is no bundled JS at all; every island is a small inline script
 that upgrades markup which already works.
 
 Each island was reviewed in this pass. All of them earn their place — mobile
-nav, theme persistence, catalogue filtering, the gallery lightbox, the itinerary
-collapse, form validation, the season strip's month correction, and the chat
+nav, catalogue filtering, the gallery lightbox, the itinerary collapse, form
+validation, the season strip's month correction, and the chat
 click event. What came out was five `astro:after-swap` listeners: nothing in this
 project renders `<ClientRouter />`, so that event has never fired. Dead code that
 reads as live is worse than dead code that looks dead.

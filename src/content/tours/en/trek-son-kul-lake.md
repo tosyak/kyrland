@@ -45,8 +45,7 @@ itinerary:
       Karagai pass. Trail is moderate difficulty, wide and safe, however slope get steep from
       the middle part of ascent. Every climbed step gives you a new view and excellent panorama
       to Kyrgyz Range Mountains in the South. Top of the pass is nicely decorated with granite
-      rock ribs. Slopes on the other side slowly runs down to Son Kul Lake. Chain of smooth
-      mountain range surround blue mirror of the lake creating unforgettable picture. Many nomad
+      rock ribs. Slopes on the other side slowly runs down to Son Kul Lake. From the pass, the route descends to Son-Kul Lake and the yurt camps at Jaman-Echki. Many nomad
       camps come across along the way. End of the way in Jaman Echki area. Dinner and overnight
       in yurts.
     overnight: tent
@@ -92,59 +91,55 @@ equipment:
   - Warm fleece hat or light balaclava
   - Trekking/Hiking boots
   - Footwear for around camp
-priceFrom: 345
 currency: USD
-priceProvisional: true
-priceNote: >-
-  Per-person price falls sharply with group size, because pack horses, the horseman and the
-  guide are fixed costs. What moves it: your final group size, a single tent or single room
-  supplement, joining a scheduled departure versus a private trek, the number of pack horses the
-  route needs, and national park entry fees.
+priceFrom: 400
 priceTiers:
   - minPeople: 1
     maxPeople: 1
-    pricePerPerson: 860
+    pricePerPerson: 975
   - minPeople: 2
     maxPeople: 2
-    pricePerPerson: 605
-  - minPeople: 3
+    pricePerPerson: 600
+  - minPeople: 4
     maxPeople: 4
-    pricePerPerson: 465
-  - minPeople: 5
+    pricePerPerson: 475
+  - minPeople: 8
     maxPeople: 8
-    pricePerPerson: 385
-  - minPeople: 9
+    pricePerPerson: 450
+  - minPeople: 12
     maxPeople: 12
-    pricePerPerson: 345
+    pricePerPerson: 400
+priceProvisional: false
+priceNote: >-
+  Per-person price falls sharply with group size, because pack horses, the horseman and the guide
+  are fixed costs. What moves it: your final group size, a single tent or single room supplement,
+  joining a scheduled departure versus a private trek, the number of pack horses the route needs,
+  and national park entry fees. Indicative 2026 planning estimate: USD per person, rounded to $25,
+  based on proxy supplier costs plus 30% markup. Final prices depend on the confirmed services,
+  group size, and current supplier rates.
 departures:
   - startDate: 2026-06-07
     endDate: 2026-06-09
-    priceFrom: 345
     status: open
   - startDate: 2026-06-22
     endDate: 2026-06-24
-    priceFrom: 345
     status: open
   - startDate: 2026-07-07
     endDate: 2026-07-09
-    priceFrom: 375
     status: full
   - startDate: 2026-07-20
     endDate: 2026-07-22
-    priceFrom: 375
     status: open
   - startDate: 2026-08-06
     endDate: 2026-08-08
-    priceFrom: 375
     status: open
   - startDate: 2026-08-20
     endDate: 2026-08-22
-    priceFrom: 375
     status: limited
 destinations: [song-kul]
 places: [kochkor, song-kul]
 guides: [mikhail, lyubov]
-draft: true
+draft: false
 sourceUrl: https://kyrgyzland.com/en/tours/trek-son-kul-lake
 seo:
   title: Trek to Son-Kul Lake
@@ -153,6 +148,6 @@ seo:
     small family yurt camp on the Kilemche summer pasture before the lake
 ---
 
-Moderate horse riding or trekking by foot to the Son Kul Lake (3016m).
+The route reaches Son-Kul Lake (3,016 m) by moderate horseback ride or on foot. The first night is at a small camp on Kilemche Jailoo, a summer pasture with three or four yurts. One yurt has a dining area with low tables; guests sit on floor cushions called jer toshok. Tea, sweets, nuts and bread are available, and bedding is provided in the sleeping yurt, which has no beds.
 
-One night will be at the nomad yurt camp at Kilemche Jailoo (summer pasture). Full immersion into the real atmosphere of Nomads’ life. The camp is small. It consists of 3-4 yurts. One of the yurt has a dining room with low tables. Guests are located on “jer toshoks” (Kyrgyz traditional quilt cover, it uses for many purposes) around the table on the floor. There is an opportunity to come at any time to drink tea. On the table there are always sweets, nuts, special bread. There are no beds at the sleeping yurt. Guests are accommodated on “jer toshoks” with a full set of bedding. The hosts are very hospitable. On the second day of the trekking we overcome the Djalgyz Karagay pass. From the top there will be a beautiful panoramic view of the Lake surrounded by two ridges, endless pastures. On the way there will be yurts of nomads, grazing herds of horses, cows, rams. Smooth descent to the Northern shore of the Lake. Overnight at the yurt camp. This camp is adapted to all tourist’s needs. In the dining yurt there are ordinary tables with chairs. There are small beds in the sleeping yurts. Accommodation are for up to five people in one yurt. It is possible to organize a shower. Also, there is home yak (ox) at the camp territory. Kyrgyz traditional swings are installed. You may try on traditional Kyrgyz clothes and take photos for a keepsake.
+On the second day, cross Djalgyz-Karagay Pass and descend to the lake’s north shore, passing nomad yurts and grazing horses, cattle and sheep. The next yurt camp has tables and chairs in its dining yurt, small beds and space for up to five guests per yurt. A shower can be arranged. The camp also has domestic yaks, traditional Kyrgyz swings and clothing guests can try on.

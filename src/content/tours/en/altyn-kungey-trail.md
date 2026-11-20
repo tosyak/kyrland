@@ -29,7 +29,7 @@ itinerary:
       orchards First stop at one of the Tamga Tash rock, which is an ancient historical monument
       with Buddhist inscriptions engraved by Tibetian monks in X-XI cc. Continue driving along
       semi-desert terrain of lower part Tamga valley and soon come to forest zone. Start of
-      hiking. You will enjoy the way in the shade of Tien-Shan firs, birches, rowans, many other
+      hiking. You will enjoy the way in the shade of Tien Shan firs, birches, rowans, many other
       trees and berry-bushes. Ascent along Chegedek stream and reach the beginning of Altyn
       Kungey plateu. Here you pass last forest “islands” and step into alpine meadows area.
       Footstep of the plateau is located at 2900m and gradually rises to 3200-3400m.Overnight in
@@ -110,59 +110,55 @@ equipment:
   - Warm fleece hat or light balaclava
   - Trekking/Hiking boots
   - Footwear for around camp
-priceFrom: 460
 currency: USD
-priceProvisional: true
-priceNote: >-
-  Per-person price falls sharply with group size, because pack horses, the horseman and the
-  guide are fixed costs. What moves it: your final group size, a single tent or single room
-  supplement, joining a scheduled departure versus a private trek, the number of pack horses the
-  route needs, and national park entry fees.
+priceFrom: 400
 priceTiers:
   - minPeople: 1
     maxPeople: 1
-    pricePerPerson: 1150
+    pricePerPerson: 900
   - minPeople: 2
     maxPeople: 2
-    pricePerPerson: 805
-  - minPeople: 3
+    pricePerPerson: 600
+  - minPeople: 4
     maxPeople: 4
-    pricePerPerson: 620
-  - minPeople: 5
+    pricePerPerson: 475
+  - minPeople: 8
     maxPeople: 8
-    pricePerPerson: 515
-  - minPeople: 9
+    pricePerPerson: 450
+  - minPeople: 12
     maxPeople: 12
-    pricePerPerson: 460
+    pricePerPerson: 400
+priceProvisional: false
+priceNote: >-
+  Per-person price falls sharply with group size, because pack horses, the horseman and the guide
+  are fixed costs. What moves it: your final group size, a single tent or single room supplement,
+  joining a scheduled departure versus a private trek, the number of pack horses the route needs,
+  and national park entry fees. Indicative 2026 planning estimate: USD per person, rounded to $25,
+  based on proxy supplier costs plus 30% markup. Final prices depend on the confirmed services,
+  group size, and current supplier rates.
 departures:
   - startDate: 2026-05-09
     endDate: 2026-05-12
-    priceFrom: 460
     status: open
   - startDate: 2026-05-21
     endDate: 2026-05-24
-    priceFrom: 460
     status: open
   - startDate: 2026-06-09
     endDate: 2026-06-12
-    priceFrom: 460
     status: limited
   - startDate: 2026-06-23
     endDate: 2026-06-26
-    priceFrom: 460
     status: limited
   - startDate: 2026-07-09
     endDate: 2026-07-12
-    priceFrom: 495
     status: open
   - startDate: 2026-07-21
     endDate: 2026-07-24
-    priceFrom: 495
     status: open
 destinations: [tamga]
 places: [tamga]
 guides: [mikhail, lyubov]
-draft: true
+draft: false
 sourceUrl: https://kyrgyzland.com/en/tours/altyn-kungey-trail
 seo:
   title: Altyn-Kungey Trail

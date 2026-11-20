@@ -2,7 +2,7 @@
 import Icon from './Icon.astro';
 import { t, localeTags, type Locale } from '../i18n';
 import { localizePath } from '../i18n/routing';
-import { getAllTours } from '../lib/content';
+import { getTours } from '../lib/content';
 import type { CategoryEntry } from '../lib/content';
 
 /**
@@ -10,9 +10,8 @@ import type { CategoryEntry } from '../lib/content';
  *
  * The months come from the tours themselves — the union of every programme's
  * `seasonMonths` per category — rather than from a hand-kept table that would
- * be wrong the first time a programme's window changed. Draft tours are
- * included on purpose: a draft is unpriced, not unreal, and the question this
- * answers is "is the pass open in June", not "what does it cost".
+ * be wrong the first time a programme's window changed. Only editorially
+ * approved programmes contribute; seasonal windows do not assert departures.
  *
  * Rendered for the build month so it is correct with no JavaScript, then
  * recalculated client-side from a small month map in case the site has not
@@ -30,7 +29,7 @@ const monthFormat = new Intl.DateTimeFormat(tag, { month: 'long' });
 const monthName = (m: number) =>
   monthFormat.format(new Date(Date.UTC(2024, (m - 1 + 12) % 12, 1)));
 
-const tours = await getAllTours(locale);
+const tours = await getTours(locale);
 
 /* category slug -> the months any of its programmes run */
 const monthsByCategory = new Map<string, Set<number>>();

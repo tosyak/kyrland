@@ -36,10 +36,10 @@ moreQuestions:
       twin rooms take an extra bed. Guesthouses elsewhere are flexible about this; yurt
       camps sleep everyone together on the floor, which children generally prefer.
     faqGroup: booking
-author: anastasia
+authorName: Anastasia Yahno
 publishDate: 2026-09-16
 updatedDate: 2026-09-16
-relatedCategories: [classic, day-trips, horse-riding]
+relatedCategories: [roadtrip, day-trips, horse-riding]
 order: 11
 seo:
   title: Kyrgyzstan with children — what works at what age

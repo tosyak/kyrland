@@ -6,9 +6,8 @@ import { localizePath, stripLocale } from '../i18n/routing';
  * Four locales, shown inline rather than behind a dropdown — at four options
  * a disclosure costs a click and buys nothing.
  *
- * Switching keeps the reader on the same route (/tours/ becomes /ru/tours/),
- * derived from the URL, so it works on every page including the dynamic ones
- * with no per-page wiring.
+ * Content relationships supply real localized URLs, including different slugs.
+ * Missing translations offer a labelled English equivalent when one exists.
  *
  * Each option carries `lang` and `hreflang`, so a screen reader pronounces
  * "Русский" in Russian rather than reading it as mangled English. The current
@@ -21,11 +20,11 @@ export interface Props {
    * `getAvailableLocales(collection, slug)`; omitting it means all four, which
    * is correct for pages generated from `localePaths()`.
    *
-   * A locale that is not available is rendered as text rather than as a link —
-   * the language is still shown, because hiding it would suggest the site has
-   * no Russian at all, but it is not clickable, because it would 404.
+   * Missing locales link to the known English equivalent with a fallback label.
+   * Without an English equivalent they remain unavailable text.
    */
   availableLocales?: readonly Locale[];
+  languageRoutes?: Partial<Record<Locale, string>>;
   /**
    * Which label this instance announces.
    *
@@ -38,7 +37,13 @@ export interface Props {
   class?: string;
 }
 
-const { locale, availableLocales, labelKey = 'lang.label', class: className } = Astro.props;
+const {
+  locale,
+  availableLocales,
+  languageRoutes,
+  labelKey = 'lang.label',
+  class: className,
+} = Astro.props;
 const route = stripLocale(Astro.url.pathname);
 ---
 
@@ -50,38 +55,34 @@ const route = stripLocale(Astro.url.pathname);
       const name = t(candidate, `lang.${candidate}` as UIKey);
       const base = 'border-b-2 px-2 py-1 font-mono text-xs uppercase transition-colors';
 
-      /* An untranslated locale is shown but not linked. Hiding it would imply
-         the site has no Russian at all; linking it would 404. */
-      if (!available) {
+      const fallback = !available;
+      const target = languageRoutes?.[candidate] ?? languageRoutes?.en;
+      if (fallback && !target)
         return (
           <li class="contents">
             <span
-              lang={localeTags[candidate]}
+              class:list={[base, 'text-ink-faint']}
               aria-disabled="true"
-              title={`${name} — ${t(locale, 'lang.notAvailable')}`}
-              class:list={[base, 'text-ink-faint border-b-transparent line-through opacity-50']}
+              title={t(locale, 'lang.notAvailable')}
             >
               {candidate}
-              <span class="sr-only">
-                {' '}
-                — {name}, {t(locale, 'lang.notAvailable')}
-              </span>
             </span>
           </li>
         );
-      }
 
       return (
         <li class="contents">
           <a
-            href={localizePath(route, candidate)}
+            href={target ?? localizePath(route, candidate)}
             lang={localeTags[candidate]}
-            hreflang={localeTags[candidate]}
+            hreflang={fallback ? 'en' : localeTags[candidate]}
             data-track="language_switched"
             data-track-to={candidate}
             data-track-from={locale}
             aria-current={current ? 'true' : undefined}
-            title={name}
+            title={fallback ? `${name}: ${t(locale, 'lang.englishFallback')}` : name}
+            data-language-base={target ?? localizePath(route, candidate)}
+            data-language-fallback={fallback ? 'en' : undefined}
             class:list={[
               base,
               'no-underline',
@@ -91,7 +92,12 @@ const route = stripLocale(Astro.url.pathname);
             ]}
           >
             {candidate}
-            <span class="sr-only"> — {name}</span>
+            {fallback && <span aria-hidden="true">→EN</span>}
+            <span class="sr-only">
+              {' '}
+              — {name}
+              {fallback && `: ${t(locale, 'lang.englishFallback')}`}
+            </span>
           </a>
         </li>
       );

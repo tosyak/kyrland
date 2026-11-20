@@ -57,7 +57,26 @@ sources:
       Capital of Kyrgyzstan, planned Soviet layout, position at the northern foot of the Kyrgyz
       Ala-Too
     retrieved: 2026-09-19
-heroImage: ../../../assets/hero.jpg
+  - label: Borboru Travel — Alamedin Gorge
+    url: https://travel.borboru.kg/places/alamedin/
+    confirms: Lower-gorge day access and the Teke-Tor waterfall route
+    retrieved: 2026-11-04
+  - label: Hiking.kg — Shamsi Gorge
+    url: https://hiking.kg/en/chuy/shamsi
+    confirms: Forested gorge landscape and hiking context east of Bishkek
+    retrieved: 2026-11-04
+  - label: Borboru Travel — Chunkurchak Gorge
+    url: https://travel.borboru.kg/en/places/chunkurchak/
+    confirms: The gorge as a day trip from Bishkek
+    retrieved: 2026-11-04
+  - label: Hiking.kg — Tashtar-Ata
+    url: https://hiking.kg/en/bishkek/tashtar-ata
+    confirms: Hilltop spiritual complex, visitor features and walking access
+    retrieved: 2026-11-04
+  - label: Open.kg — Belogorka Gorge
+    url: https://open.kg/en/about-kyrgyzstan/nature/mountains-and-glaciers/gorges/print%3Apage%2C1%2C33735-uschele-belogorka.html
+    confirms: Gorge setting and Belogorka waterfall
+    retrieved: 2026-11-04
 featured: false
 order: 30
 seo:
@@ -116,3 +135,21 @@ We use Bishkek as the hinge of a trip rather than a destination in itself: a nig
 acclimatise at a comfortable 800 m before heading into the mountains, and a night to decompress
 and shop for the flight home. Two or three days here is rarely time well spent when the
 mountains are the reason anyone came.
+
+## Short escapes from the city
+
+Several nearby valleys make a useful second day when the mountains are calling but a full
+expedition is not. Alamedin is the simplest introduction: the lower gorge follows a river toward
+Teke-Tor waterfall, while higher routes quickly become steeper and more exposed. Chunkurchak is
+another close option, with a broad pasture valley and short walks; its resort facilities are
+separate businesses, so check what is operating before building a day around them. Shamsi is
+quieter and more wooded, but the upper valley is a mountain route rather than a city park.
+
+Tashtar-Ata sits on the southern edge of Bishkek and combines a short climb with a contemporary
+pilgrimage complex. Visitors leave stones at the hilltop mound and encounter small chapels
+representing different faiths. It is a living spiritual place, so a visit should be quiet and
+respectful rather than treated as a photo stop. Farther west, Belogorka Gorge is known for a
+waterfall reached on foot from the Sokuluk side. Water levels and trail conditions change with
+the season; confirm the route locally, especially after rain or snowmelt. These are distinct
+outings, not one connected trail system, and the last stretch for each may need a private car or
+an arranged transfer.

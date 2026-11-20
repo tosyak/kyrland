@@ -1,0 +1,120 @@
+{
+  "checkedAt": "2026-09-27",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeti-%C3%96g%C3%BCz.jpg",
+  "pageId": 142980837,
+  "title": "File:Jeti-Ögüz.jpg",
+  "metadata": {
+    "size": 10192160,
+    "width": 5184,
+    "height": 3266,
+    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Jeti-%C3%96g%C3%BCz.jpg/500px-Jeti-%C3%96g%C3%BCz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbwidth": 480,
+    "thumbheight": 302,
+    "responsiveUrls": {
+      "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Jeti-%C3%96g%C3%BCz.jpg/960px-Jeti-%C3%96g%C3%BCz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "thumbattribs": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Jeti-%C3%96g%C3%BCz.jpg/500px-Jeti-%C3%96g%C3%BCz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "decoding": "async",
+      "loading": "lazy",
+      "width": 480,
+      "height": 302,
+      "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Jeti-%C3%96g%C3%BCz.jpg/960px-Jeti-%C3%96g%C3%BCz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+    },
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Jeti-%C3%96g%C3%BCz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jeti-%C3%96g%C3%BCz.jpg",
+    "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=142980837",
+    "sha1": "3e94fc47b2da270f4d37cd178d8635d3304997d1",
+    "extmetadata": {
+      "DateTime": {
+        "value": "2023-12-27 17:10:28",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Jeti-Ögüz",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "CC-Zero|Jeti-Ögüz resort|Self-published work|Files with coordinates missing SDC location of creation",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "GPSLatitude": {
+        "value": "42.331314",
+        "source": "commons-desc-page"
+      },
+      "GPSLongitude": {
+        "value": "78.238367",
+        "source": "commons-desc-page"
+      },
+      "GPSMapDatum": {
+        "value": "WGS-84",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Jeti-Ögüz, Kyrgyzstan",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2023-09-23",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "Bgag",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Zero, Public Domain Dedication",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    }
+  },
+  "filePageLicenseExcerpt": "id=\"Summary\">Summary [ edit ] Description Jeti-Ögüz.jpg Français : Jeti-Ögüz, Kirghizistan English: Jeti-Ögüz, Kyrgyzstan Date 23 September 2023 Source Own work Author Bgag Camera location 42° 19′ 52.73″ N, 78° 14′ 18.12″ E View this and other nearby images on: OpenStreetMap 42.331314; 78.238367 Licensing [ edit ] I, the copyright holder of this work, hereby publish it under the following license: This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication . The person who associated a work with this deed has dedicated the work to the public domain by waiving all of their rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law. You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission. http://creativecommons.org/publicdomain/zero/1.0/deed.en CC0 Creative Commons Zero, Public Domain Dedication false false <h2",
+  "originalPath": "photos/verified/jeti-oguz/commons-142980837.jpg",
+  "sha256": "c62e606f1547ae050a32f2696491932236ba5d30dede4f6661186b67df9497b3"
+}

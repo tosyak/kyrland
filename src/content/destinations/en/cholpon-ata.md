@@ -50,7 +50,6 @@ firstHand:
       centre on the way to the mountains, 42 hectares of glacial boulders with carvings on them
       from roughly 2000 BC to 800 AD, and in August there will be four people in it while ten
       thousand are on the beach below.
-    guide: anastasia
   - note: >-
       The lake is not warm. Issyk-Kul does not freeze, which is where the name comes from, but
       it is a 1 600-metre lake and in June it is around 15 °C. It gets to something like 20 °C
@@ -72,7 +71,14 @@ sources:
     confirms: >-
       Carvings dated from roughly 2000 BC to 800 AD; site about 3 km from the town centre
     retrieved: 2026-09-15
-heroImage: ../../../assets/lake.jpg
+  - label: Rock Art in Kyrgyzstan — International Scientific Committee on Rock Art
+    url: https://isc-car.org/wp-content/uploads/2023/10/rock-art-in-central-asia-2011a.pdf
+    confirms: Ornok petroglyph field and its archaeological clusters
+    retrieved: 2026-11-04
+  - label: DWC — Ornok Archaeological Complex
+    url: https://dwc.kg/en/places/ornok-archaeological-complex/
+    confirms: Archaeological features near the village of Ornok
+    retrieved: 2026-11-04
 featured: false
 order: 14
 seo:
@@ -149,3 +155,5 @@ a flat lake into something a pedalo has no business being on within twenty minut
 
 We use Cholpon-Ata as a stop rather than a base — the petroglyphs in the morning, then on east.
 The north shore's value for us is the road, and what the road makes reachable.
+
+Ornok is a separate petroglyph landscape west of Cholpon-Ata. Archaeological surveys describe several clusters of carved stones alongside traces of other historic activity, so the site is broader and less compact than the familiar open-air field above town. There is no marked visitor circuit established in the sources used here; ask locally which panels can be reached and avoid moving stones or walking across fragile archaeological surfaces. It is best treated as a guided cultural outing, not as an unplanned extension of the resort beach.

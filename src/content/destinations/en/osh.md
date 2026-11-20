@@ -50,7 +50,6 @@ firstHand:
       river, it has been trading on roughly that spot for two millennia, and it is a Fergana
       valley bazaar rather than a tourist one — knives from Uzgen, hats, dried apricots, pomegranates
       and live chickens.
-    guide: anastasia
   - note: >-
       Osh is where the Alay trips start. It is a one-hour flight from Bishkek, which means a
       group can be at Sary-Mogol under Lenin Peak by the evening of the day they land. Driving
@@ -74,7 +73,6 @@ sources:
       Position at the eastern edge of the Fergana valley and the city's role as the southern
       transport hub
     retrieved: 2026-09-15
-heroImage: ../../../assets/archive-felt.jpg
 featured: false
 order: 28
 seo:

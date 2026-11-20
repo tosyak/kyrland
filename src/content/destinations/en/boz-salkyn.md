@@ -58,7 +58,6 @@ sources:
     confirms: >-
       Trail distance and an elevation gain of about 180 m from the valley floor to the overlook
     retrieved: 2026-09-19
-heroImage: ../../../assets/lake.jpg
 featured: false
 order: 33
 seo:

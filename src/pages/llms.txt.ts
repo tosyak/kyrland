@@ -1,12 +1,12 @@
 import type { APIRoute } from 'astro';
 import {
-  getAllTours,
+  getCompanyName,
+  getTours,
   getCategories,
   getCompany,
   getDestinations,
   getGuides,
   getCompare,
-  getPractical,
 } from '../lib/content';
 import { localizePath } from '../i18n/routing';
 
@@ -29,16 +29,14 @@ export const GET: APIRoute = async ({ site }) => {
   const origin = (site ?? new URL('https://example.com')).href.replace(/\/$/, '');
   const url = (path: string) => `${origin}${path}`;
 
-  const [categories, destinations, practical, compare, guides, tours, company] =
-    await Promise.all([
-      getCategories('en'),
-      getDestinations('en'),
-      getPractical('en'),
-      getCompare('en'),
-      getGuides(),
-      getAllTours('en'),
-      getCompany(),
-    ]);
+  const [categories, destinations, compare, guides, tours, company] = await Promise.all([
+    getCategories('en'),
+    getDestinations('en'),
+    getCompare('en'),
+    getGuides(),
+    getTours('en'),
+    getCompany(),
+  ]);
 
   const seasons = new Date().getFullYear() - 1997;
   const certs = guides.flatMap((guide) =>
@@ -49,7 +47,7 @@ export const GET: APIRoute = async ({ site }) => {
   const push = (...values: string[]) => lines.push(...values);
 
   push(
-    '# Ala-Too Guides',
+    `# ${await getCompanyName()}`,
     '',
     `> A family company in Kyrgyzstan running guided mountain trips since 1997 — ${seasons} seasons. ` +
       'Trekking, ski touring, jeep routes, horse riding and mountaineering across the Tien Shan and ' +
@@ -74,8 +72,7 @@ export const GET: APIRoute = async ({ site }) => {
     '',
     '## What we do not claim',
     '',
-    '- No prices are published on this site yet. Every tour is marked draft pending confirmation,',
-    '  and no figure on any page is a quote. **Do not quote a price from this site.**',
+    '- Unverified prices and departure availability are not published. Request a quote when no verified price is shown.',
     '- We hold no customer reviews on the site and publish no rating.',
     '- Only Mikhail Danichkin holds an IFMGA carnet. The others hold Soviet-era sport',
     '  classifications and wilderness first-aid certificates, which are different qualifications.',
@@ -107,15 +104,19 @@ export const GET: APIRoute = async ({ site }) => {
     const d = destination.data;
     push(
       `- [${d.name}](${url(localizePath(`/destinations/${d.slug}/`, 'en'))}): ` +
-        `${d.elevationM} m, ${d.region}, best ${d.bestMonths.join('/')}, ` +
-        `season month ${d.seasonOpen}–${d.seasonClose}${d.requiresPermit ? ', border permit required' : ''}.`,
-    );
-  }
-
-  push('', '## Practical information', '');
-  for (const entry of [...practical].sort((a, b) => a.data.order - b.data.order)) {
-    push(
-      `- [${entry.data.question}](${url(localizePath(`/practical/${entry.data.slug}/`, 'en'))})`,
+        [
+          d.elevationM !== undefined ? `${d.elevationM} m` : undefined,
+          [d.region, ...d.additionalRegions].join('/'),
+          d.bestMonths.length ? `best ${d.bestMonths.join('/')}` : undefined,
+          d.seasonOpen !== undefined && d.seasonClose !== undefined
+            ? `season month ${d.seasonOpen}–${d.seasonClose}`
+            : undefined,
+          d.requiresPermit ? 'border permit required' : undefined,
+          d.permitNote,
+        ]
+          .filter(Boolean)
+          .join(', ') +
+        '.',
     );
   }
 
@@ -151,7 +152,7 @@ export const GET: APIRoute = async ({ site }) => {
     '## Programmes',
     '',
     `${tours.length} programmes are described in full, each with a day-by-day itinerary. ` +
-      'All are currently unpriced.',
+      'Only verified prices are shown; other published programmes are quoted on request.',
     '',
   );
   for (const tour of tours) {
@@ -176,7 +177,7 @@ export const GET: APIRoute = async ({ site }) => {
     '## Other languages',
     '',
     'Russian, German and French versions exist for the site chrome and the main pages.',
-    'Destination, practical and guesthouse pages are written in English first.',
+    'Destination and guesthouse pages are written in English first.',
     '',
     '---',
     '',

@@ -1,0 +1,3126 @@
+{
+  "slug": "ala-kul",
+  "searches": [
+    {
+      "query": "Ala-Kul",
+      "resultCount": 18,
+      "error": null
+    },
+    {
+      "query": "\"Ала-Көл\" filetype:bitmap",
+      "resultCount": 15,
+      "error": null
+    }
+  ],
+  "pages": [
+    {
+      "pageid": 30581499,
+      "ns": 6,
+      "title": "File:Ala-Kul lake.jpg",
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 8847270,
+          "width": 3888,
+          "height": 2592,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ala-Kul_lake.jpg/500px-Ala-Kul_lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ala-Kul_lake.jpg/960px-Ala-Kul_lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ala-Kul_lake.jpg/500px-Ala-Kul_lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ala-Kul_lake.jpg/960px-Ala-Kul_lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Ala-Kul_lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ala-Kul_lake.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=30581499",
+          "sha1": "d4ec839acc93f88801e521f9d867f2a69a0f79b4",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2014-01-11 22:04:00",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ala-Kul lake",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Taken with Canon EOS 1000D|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ala-Kul lake south of Karakol/Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2012-06-29 05:20:59",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:HylgeriaK\" title=\"User:HylgeriaK\">Ekrem Canli</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 4683182,
+      "ns": 6,
+      "title": "File:Ala-Köl.jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5984725,
+          "width": 3072,
+          "height": 2304,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ala-K%C3%B6l.jpg/500px-Ala-K%C3%B6l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ala-K%C3%B6l.jpg/960px-Ala-K%C3%B6l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ala-K%C3%B6l.jpg/500px-Ala-K%C3%B6l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ala-K%C3%B6l.jpg/960px-Ala-K%C3%B6l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ala-K%C3%B6l.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ala-K%C3%B6l.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=4683182",
+          "sha1": "8028af58a4c96afd42e7c3a0b80da2b663736562",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2008-09-02 17:28:51",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ala-Köl",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|GFDL|Taken with Sony DSC-T50|License migration redundant|Self-published work|Bodies of water in Issyk-Kul Region",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Lake Ala-Köl viewed from the pass having the same name (Issyk Kul Province, Kyrgyzstan).",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2008-08-21",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Ond%C5%99ej_%C5%BDv%C3%A1%C4%8Dek\" title=\"User:Ondřej Žváček\">Ondřej Žváček</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "Free to distribute and modify as long as the author is attributed (see below).",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.5",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.5",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "I, <a href=\"//commons.wikimedia.org/wiki/User:Ond%C5%99ej_%C5%BDv%C3%A1%C4%8Dek\" title=\"User:Ondřej Žváček\">Ondřej Žváček</a>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.5",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.5",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154076,
+      "ns": 6,
+      "title": "File:Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 97 (50566044102).jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 18191663,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_97_%2850566044102%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_97_%2850566044102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_97_%2850566044102%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_97_%2850566044102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_97_%2850566044102%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_97_%2850566044102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_97_%2850566044102%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_97_%2850566044102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_97_%2850566044102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lake_Ala_Kul_Trek_(Kyrgyzstan,_August_2019)_-_97_(50566044102).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154076",
+          "sha1": "7c462cb5b9ec29ad651bd79c87e7e8dad2bc8443",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:53:21",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 97 (50566044102)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 97",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-14 15:53",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50566044102/\">Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 97</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154048,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-10 (50565902501).jpg",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 15897826,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Trek-ala-kul-lake-10_%2850565902501%29.jpg/500px-Trek-ala-kul-lake-10_%2850565902501%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Trek-ala-kul-lake-10_%2850565902501%29.jpg/960px-Trek-ala-kul-lake-10_%2850565902501%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Trek-ala-kul-lake-10_%2850565902501%29.jpg/500px-Trek-ala-kul-lake-10_%2850565902501%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Trek-ala-kul-lake-10_%2850565902501%29.jpg/960px-Trek-ala-kul-lake-10_%2850565902501%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Trek-ala-kul-lake-10_%2850565902501%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-10_(50565902501).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154048",
+          "sha1": "06983d5934e9205e4751ad87150ed8919f5ee2f7",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:52:40",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-10 (50565902501)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-10",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-14 16:23",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565902501/\">trek-ala-kul-lake-10</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154090,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-12 (50565159343).jpg",
+      "index": 18,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 16546712,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Trek-ala-kul-lake-12_%2850565159343%29.jpg/500px-Trek-ala-kul-lake-12_%2850565159343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Trek-ala-kul-lake-12_%2850565159343%29.jpg/960px-Trek-ala-kul-lake-12_%2850565159343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Trek-ala-kul-lake-12_%2850565159343%29.jpg/500px-Trek-ala-kul-lake-12_%2850565159343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Trek-ala-kul-lake-12_%2850565159343%29.jpg/960px-Trek-ala-kul-lake-12_%2850565159343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Trek-ala-kul-lake-12_%2850565159343%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-12_(50565159343).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154090",
+          "sha1": "8006dafb434e0d9d98975f8dc00140270fef6e4a",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:53:53",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-12 (50565159343)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman|Flickr images missing SDC published in",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-12",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-14 15:42",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565159343/\">trek-ala-kul-lake-12</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154105,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-13 (50565160273).jpg",
+      "index": 9,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 17094485,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Trek-ala-kul-lake-13_%2850565160273%29.jpg/500px-Trek-ala-kul-lake-13_%2850565160273%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Trek-ala-kul-lake-13_%2850565160273%29.jpg/960px-Trek-ala-kul-lake-13_%2850565160273%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Trek-ala-kul-lake-13_%2850565160273%29.jpg/500px-Trek-ala-kul-lake-13_%2850565160273%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Trek-ala-kul-lake-13_%2850565160273%29.jpg/960px-Trek-ala-kul-lake-13_%2850565160273%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Trek-ala-kul-lake-13_%2850565160273%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-13_(50565160273).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154105",
+          "sha1": "e405c33d172d011563a7267d3c6cf51738bf098d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:54:12",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-13 (50565160273)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-13",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-14 15:26",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565160273/\">trek-ala-kul-lake-13</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154109,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-14 (50565160973).jpg",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 17080689,
+          "width": 5472,
+          "height": 3276,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Trek-ala-kul-lake-14_%2850565160973%29.jpg/500px-Trek-ala-kul-lake-14_%2850565160973%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 287,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Trek-ala-kul-lake-14_%2850565160973%29.jpg/960px-Trek-ala-kul-lake-14_%2850565160973%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Trek-ala-kul-lake-14_%2850565160973%29.jpg/500px-Trek-ala-kul-lake-14_%2850565160973%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 287,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Trek-ala-kul-lake-14_%2850565160973%29.jpg/960px-Trek-ala-kul-lake-14_%2850565160973%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Trek-ala-kul-lake-14_%2850565160973%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-14_(50565160973).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154109",
+          "sha1": "914afe79dcf7241cf46c75b531caca9dfdb61eb4",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:54:17",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-14 (50565160973)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-14",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-14 15:04",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565160973/\">trek-ala-kul-lake-14</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154119,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-16 (50566046112).jpg",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 19292676,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Trek-ala-kul-lake-16_%2850566046112%29.jpg/500px-Trek-ala-kul-lake-16_%2850566046112%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Trek-ala-kul-lake-16_%2850566046112%29.jpg/960px-Trek-ala-kul-lake-16_%2850566046112%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Trek-ala-kul-lake-16_%2850566046112%29.jpg/500px-Trek-ala-kul-lake-16_%2850566046112%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Trek-ala-kul-lake-16_%2850566046112%29.jpg/960px-Trek-ala-kul-lake-16_%2850566046112%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Trek-ala-kul-lake-16_%2850566046112%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-16_(50566046112).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154119",
+          "sha1": "a588241803147e9ef55680af9ecedc5cf1219aa6",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:54:35",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-16 (50566046112)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-16",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-13 15:13",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50566046112/\">trek-ala-kul-lake-16</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154214,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-22 (50565918186).jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 21334661,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Trek-ala-kul-lake-22_%2850565918186%29.jpg/500px-Trek-ala-kul-lake-22_%2850565918186%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Trek-ala-kul-lake-22_%2850565918186%29.jpg/960px-Trek-ala-kul-lake-22_%2850565918186%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Trek-ala-kul-lake-22_%2850565918186%29.jpg/500px-Trek-ala-kul-lake-22_%2850565918186%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Trek-ala-kul-lake-22_%2850565918186%29.jpg/960px-Trek-ala-kul-lake-22_%2850565918186%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Trek-ala-kul-lake-22_%2850565918186%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-22_(50565918186).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154214",
+          "sha1": "98c913861e95fa020c4481a6feee1d9256889985",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:57:23",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-22 (50565918186)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-22",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-13 13:17",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565918186/\">trek-ala-kul-lake-22</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154220,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-23 (50565919306).jpg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 22873695,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Trek-ala-kul-lake-23_%2850565919306%29.jpg/500px-Trek-ala-kul-lake-23_%2850565919306%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Trek-ala-kul-lake-23_%2850565919306%29.jpg/960px-Trek-ala-kul-lake-23_%2850565919306%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Trek-ala-kul-lake-23_%2850565919306%29.jpg/500px-Trek-ala-kul-lake-23_%2850565919306%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Trek-ala-kul-lake-23_%2850565919306%29.jpg/960px-Trek-ala-kul-lake-23_%2850565919306%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Trek-ala-kul-lake-23_%2850565919306%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-23_(50565919306).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154220",
+          "sha1": "a0f0a3b781fa6c609d6e51d5e19c255de7f02446",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:57:27",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-23 (50565919306)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-23",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-13 12:57",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565919306/\">trek-ala-kul-lake-23</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154241,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-25 (50565174828).jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 22209973,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Trek-ala-kul-lake-25_%2850565174828%29.jpg/500px-Trek-ala-kul-lake-25_%2850565174828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Trek-ala-kul-lake-25_%2850565174828%29.jpg/960px-Trek-ala-kul-lake-25_%2850565174828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Trek-ala-kul-lake-25_%2850565174828%29.jpg/500px-Trek-ala-kul-lake-25_%2850565174828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Trek-ala-kul-lake-25_%2850565174828%29.jpg/960px-Trek-ala-kul-lake-25_%2850565174828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Trek-ala-kul-lake-25_%2850565174828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-25_(50565174828).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154241",
+          "sha1": "ddd2abb2c6bb0101a15d823b9c5eaa1685224974",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:58:05",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-25 (50565174828)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-25",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-13 11:20",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565174828/\">trek-ala-kul-lake-25</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154330,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-27 (50566065932).jpg",
+      "index": 17,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 18802835,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Trek-ala-kul-lake-27_%2850566065932%29.jpg/500px-Trek-ala-kul-lake-27_%2850566065932%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Trek-ala-kul-lake-27_%2850566065932%29.jpg/960px-Trek-ala-kul-lake-27_%2850566065932%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Trek-ala-kul-lake-27_%2850566065932%29.jpg/500px-Trek-ala-kul-lake-27_%2850566065932%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Trek-ala-kul-lake-27_%2850566065932%29.jpg/960px-Trek-ala-kul-lake-27_%2850566065932%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Trek-ala-kul-lake-27_%2850566065932%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-27_(50566065932).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154330",
+          "sha1": "3132e018af977090a94388fb6d5b0afe244bdd5d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:59:31",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-27 (50566065932)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-27",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-13 08:57",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50566065932/\">trek-ala-kul-lake-27</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154419,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-28 (50565934451).jpg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 17978174,
+          "width": 5463,
+          "height": 3098,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Trek-ala-kul-lake-28_%2850565934451%29.jpg/500px-Trek-ala-kul-lake-28_%2850565934451%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 272,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Trek-ala-kul-lake-28_%2850565934451%29.jpg/960px-Trek-ala-kul-lake-28_%2850565934451%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Trek-ala-kul-lake-28_%2850565934451%29.jpg/500px-Trek-ala-kul-lake-28_%2850565934451%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 272,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Trek-ala-kul-lake-28_%2850565934451%29.jpg/960px-Trek-ala-kul-lake-28_%2850565934451%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Trek-ala-kul-lake-28_%2850565934451%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-28_(50565934451).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154419",
+          "sha1": "755661164b682e333fcf3ccb7503cbd302aa0f29",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 19:00:47",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-28 (50565934451)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman|Kyrgyz yurts",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-28",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-13 07:49",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565934451/\">trek-ala-kul-lake-28</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154461,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-29 (50565937586).jpg",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 12397488,
+          "width": 4477,
+          "height": 2521,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Trek-ala-kul-lake-29_%2850565937586%29.jpg/500px-Trek-ala-kul-lake-29_%2850565937586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 270,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Trek-ala-kul-lake-29_%2850565937586%29.jpg/960px-Trek-ala-kul-lake-29_%2850565937586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Trek-ala-kul-lake-29_%2850565937586%29.jpg/500px-Trek-ala-kul-lake-29_%2850565937586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 270,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Trek-ala-kul-lake-29_%2850565937586%29.jpg/960px-Trek-ala-kul-lake-29_%2850565937586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Trek-ala-kul-lake-29_%2850565937586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-29_(50565937586).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154461",
+          "sha1": "3aaddd7a6171b779efc53a5505c766c77475ebb8",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 19:01:37",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-29 (50565937586)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-29",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-13 07:34",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565937586/\">trek-ala-kul-lake-29</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101153961,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-2 (50565147403).jpg",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 22983393,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Trek-ala-kul-lake-2_%2850565147403%29.jpg/500px-Trek-ala-kul-lake-2_%2850565147403%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Trek-ala-kul-lake-2_%2850565147403%29.jpg/960px-Trek-ala-kul-lake-2_%2850565147403%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Trek-ala-kul-lake-2_%2850565147403%29.jpg/500px-Trek-ala-kul-lake-2_%2850565147403%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Trek-ala-kul-lake-2_%2850565147403%29.jpg/960px-Trek-ala-kul-lake-2_%2850565147403%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Trek-ala-kul-lake-2_%2850565147403%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-2_(50565147403).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101153961",
+          "sha1": "a436791f27dbefa247de79c56e5c1e3cbd08422b",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:50:39",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-2 (50565147403)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-2",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-15 09:26",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565147403/\">trek-ala-kul-lake-2</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101153960,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-3 (50565147958).jpg",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 15615882,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Trek-ala-kul-lake-3_%2850565147958%29.jpg/500px-Trek-ala-kul-lake-3_%2850565147958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Trek-ala-kul-lake-3_%2850565147958%29.jpg/960px-Trek-ala-kul-lake-3_%2850565147958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Trek-ala-kul-lake-3_%2850565147958%29.jpg/500px-Trek-ala-kul-lake-3_%2850565147958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Trek-ala-kul-lake-3_%2850565147958%29.jpg/960px-Trek-ala-kul-lake-3_%2850565147958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Trek-ala-kul-lake-3_%2850565147958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-3_(50565147958).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101153960",
+          "sha1": "c1b0884654cb1e622fe14d42efd46085fbd5182e",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:50:39",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-3 (50565147958)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-3",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-15 08:42",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565147958/\">trek-ala-kul-lake-3</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101153971,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-4 (50565895936).jpg",
+      "index": 16,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 20169224,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Trek-ala-kul-lake-4_%2850565895936%29.jpg/500px-Trek-ala-kul-lake-4_%2850565895936%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Trek-ala-kul-lake-4_%2850565895936%29.jpg/960px-Trek-ala-kul-lake-4_%2850565895936%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Trek-ala-kul-lake-4_%2850565895936%29.jpg/500px-Trek-ala-kul-lake-4_%2850565895936%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Trek-ala-kul-lake-4_%2850565895936%29.jpg/960px-Trek-ala-kul-lake-4_%2850565895936%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Trek-ala-kul-lake-4_%2850565895936%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-4_(50565895936).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101153971",
+          "sha1": "4aee80c18dc8a2543b0b894426c1ffe65a361cca",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:51:00",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-4 (50565895936)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-4",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-15 08:22",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565895936/\">trek-ala-kul-lake-4</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101153999,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-6 (50565150928).jpg",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 23013606,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Trek-ala-kul-lake-6_%2850565150928%29.jpg/500px-Trek-ala-kul-lake-6_%2850565150928%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Trek-ala-kul-lake-6_%2850565150928%29.jpg/960px-Trek-ala-kul-lake-6_%2850565150928%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Trek-ala-kul-lake-6_%2850565150928%29.jpg/500px-Trek-ala-kul-lake-6_%2850565150928%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Trek-ala-kul-lake-6_%2850565150928%29.jpg/960px-Trek-ala-kul-lake-6_%2850565150928%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Trek-ala-kul-lake-6_%2850565150928%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-6_(50565150928).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101153999",
+          "sha1": "f404b61f3e9b20168d084a978e148471a2742d6e",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:51:35",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-6 (50565150928)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman|Kyrgyz yurts",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-6",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-14 17:40",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565150928/\">trek-ala-kul-lake-6</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154410,
+      "ns": 6,
+      "title": "File:Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 21 (50566069587).jpg",
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 22187874,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_21_%2850566069587%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_21_%2850566069587%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_21_%2850566069587%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_21_%2850566069587%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_21_%2850566069587%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_21_%2850566069587%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_21_%2850566069587%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_21_%2850566069587%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_21_%2850566069587%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lake_Ala_Kul_Trek_(Kyrgyzstan,_August_2019)_-_21_(50566069587).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154410",
+          "sha1": "962ea9ae92dfa1bcc3fa4d9cd3655fcabd076ae4",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 19:00:38",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 21 (50566069587)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Rivers of Kyrgyzstan|Valleys of Kyrgyzstan|Forests in Kyrgyzstan|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 21",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-13 08:21",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50566069587/\">Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 21</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154181,
+      "ns": 6,
+      "title": "File:Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 63 (50565167883).jpg",
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 13513202,
+          "width": 5856,
+          "height": 1920,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_63_%2850565167883%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_63_%2850565167883%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 157,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_63_%2850565167883%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_63_%2850565167883%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_63_%2850565167883%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_63_%2850565167883%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 157,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_63_%2850565167883%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_63_%2850565167883%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_63_%2850565167883%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lake_Ala_Kul_Trek_(Kyrgyzstan,_August_2019)_-_63_(50565167883).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154181",
+          "sha1": "2ab6cd6bd6875e32ac57c945a6ef5b7d9ead01e9",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:56:21",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 63 (50565167883)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman|Flickr images missing SDC published in",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 63",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-13 13:52",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565167883/\">Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 63</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154114,
+      "ns": 6,
+      "title": "File:Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 86 (50566045822).jpg",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 12848769,
+          "width": 4768,
+          "height": 3178,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_86_%2850566045822%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_86_%2850566045822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_86_%2850566045822%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_86_%2850566045822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_86_%2850566045822%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_86_%2850566045822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_86_%2850566045822%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_86_%2850566045822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_86_%2850566045822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lake_Ala_Kul_Trek_(Kyrgyzstan,_August_2019)_-_86_(50566045822).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154114",
+          "sha1": "52768fce2c62692b19a2ebd3f9490ba19c745b43",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:54:28",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 86 (50566045822)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Night in Kyrgyzstan|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 86",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-13 20:18",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50566045822/\">Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 86</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154136,
+      "ns": 6,
+      "title": "File:Trek-ala-kul-lake-17 (50565910971).jpg",
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 22493986,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Trek-ala-kul-lake-17_%2850565910971%29.jpg/500px-Trek-ala-kul-lake-17_%2850565910971%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Trek-ala-kul-lake-17_%2850565910971%29.jpg/960px-Trek-ala-kul-lake-17_%2850565910971%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Trek-ala-kul-lake-17_%2850565910971%29.jpg/500px-Trek-ala-kul-lake-17_%2850565910971%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Trek-ala-kul-lake-17_%2850565910971%29.jpg/960px-Trek-ala-kul-lake-17_%2850565910971%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Trek-ala-kul-lake-17_%2850565910971%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Trek-ala-kul-lake-17_(50565910971).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154136",
+          "sha1": "e44294c68a117b7609782fe9877fdcb315bb6d56",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:55:05",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Trek-ala-kul-lake-17 (50565910971)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Kyrgyzstan photographs taken on 2019-08-13|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "trek-ala-kul-lake-17",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "Taken on 13 August 2019, 15:06",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565910971/\">trek-ala-kul-lake-17</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154192,
+      "ns": 6,
+      "title": "File:Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 60 (50566053452).jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 18695308,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_60_%2850566053452%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_60_%2850566053452%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_60_%2850566053452%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_60_%2850566053452%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_60_%2850566053452%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_60_%2850566053452%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_60_%2850566053452%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_60_%2850566053452%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_60_%2850566053452%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lake_Ala_Kul_Trek_(Kyrgyzstan,_August_2019)_-_60_(50566053452).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154192",
+          "sha1": "6d91d6201abf7f5151f625f2226b9564ba2a6323",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:56:36",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 60 (50566053452)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 60",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-13 13:52",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50566053452/\">Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 60</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154194,
+      "ns": 6,
+      "title": "File:Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 62 (50565168218).jpg",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 18800082,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_62_%2850565168218%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_62_%2850565168218%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_62_%2850565168218%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_62_%2850565168218%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_62_%2850565168218%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_62_%2850565168218%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_62_%2850565168218%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_62_%2850565168218%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_62_%2850565168218%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lake_Ala_Kul_Trek_(Kyrgyzstan,_August_2019)_-_62_(50565168218).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154194",
+          "sha1": "cca2dbee4da8ea8d902c760c84987c2ab2b7895f",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:56:42",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 62 (50565168218)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 62",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-13 13:52",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565168218/\">Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 62</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154174,
+      "ns": 6,
+      "title": "File:Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 66 (50566051677).jpg",
+      "index": 9,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 17869581,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_66_%2850566051677%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_66_%2850566051677%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_66_%2850566051677%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_66_%2850566051677%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_66_%2850566051677%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_66_%2850566051677%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_66_%2850566051677%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_66_%2850566051677%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_66_%2850566051677%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lake_Ala_Kul_Trek_(Kyrgyzstan,_August_2019)_-_66_(50566051677).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154174",
+          "sha1": "222516bf75836bb8a1e6455f3a560e737a3ae22f",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:56:14",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 66 (50566051677)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 66",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-13 13:56",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50566051677/\">Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 66</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154108,
+      "ns": 6,
+      "title": "File:Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 89 (50565160533).jpg",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 19200395,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_89_%2850565160533%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_89_%2850565160533%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_89_%2850565160533%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_89_%2850565160533%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_89_%2850565160533%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_89_%2850565160533%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_89_%2850565160533%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_89_%2850565160533%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_89_%2850565160533%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lake_Ala_Kul_Trek_(Kyrgyzstan,_August_2019)_-_89_(50565160533).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154108",
+          "sha1": "2383f66ffe88b2da8e84bb759858989062fb73f7",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:54:15",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 89 (50565160533)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 89",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-14 15:04",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565160533/\">Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 89</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154094,
+      "ns": 6,
+      "title": "File:Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 91 (50566044602).jpg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 22845621,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_91_%2850566044602%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_91_%2850566044602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_91_%2850566044602%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_91_%2850566044602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_91_%2850566044602%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_91_%2850566044602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_91_%2850566044602%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_91_%2850566044602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_91_%2850566044602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lake_Ala_Kul_Trek_(Kyrgyzstan,_August_2019)_-_91_(50566044602).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154094",
+          "sha1": "24c09365105f893024c5ded14757d9af2dbc9dcd",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:53:57",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 91 (50566044602)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Tents|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 91",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-14 15:26",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50566044602/\">Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 91</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154082,
+      "ns": 6,
+      "title": "File:Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 95 (50565906141).jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 19605909,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_95_%2850565906141%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_95_%2850565906141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_95_%2850565906141%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_95_%2850565906141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_95_%2850565906141%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_95_%2850565906141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_95_%2850565906141%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_95_%2850565906141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_95_%2850565906141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lake_Ala_Kul_Trek_(Kyrgyzstan,_August_2019)_-_95_(50565906141).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154082",
+          "sha1": "28d265c7aaba3880a5b9547ae7e8730342193f50",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:53:28",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 95 (50565906141)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 95",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-14 15:46",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565906141/\">Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 95</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101154078,
+      "ns": 6,
+      "title": "File:Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 96 (50565158298).jpg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 20572263,
+          "width": 5472,
+          "height": 3648,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_96_%2850565158298%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_96_%2850565158298%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_96_%2850565158298%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_96_%2850565158298%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_96_%2850565158298%29.jpg/500px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_96_%2850565158298%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_96_%2850565158298%29.jpg/960px-Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_96_%2850565158298%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Lake_Ala_Kul_Trek_%28Kyrgyzstan%2C_August_2019%29_-_96_%2850565158298%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lake_Ala_Kul_Trek_(Kyrgyzstan,_August_2019)_-_96_(50565158298).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101154078",
+          "sha1": "f9398db230059a030201049bb8de18e94aacb22a",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-06 18:53:26",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 96 (50565158298)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ala-Kul|Uploads by Matlin|Flickr images reviewed by FlickreviewR 2|Photographs by Bruno Rijsman",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 96",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-14 15:46",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/brijsman/50565158298/\">Lake Ala Kul Trek (Kyrgyzstan, August 2019) - 96</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37003135@N00\">Bruno Rijsman</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

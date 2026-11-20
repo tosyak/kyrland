@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-09-27",
+  "selection": {
+    "ala-archa": [83900515, 83486135, 83486142, 83486148, 193841809],
+    "ala-kul": [101154076, 30581499, 101154181, 101154114, 101154410],
+    "alay-valley": [9044439, 7707962, 23288526],
+    "altyn-arashan": [116041570, 97383974, 97383977, 97383968, 97383962],
+    "arslanbob": [30581506, 200206599, 195684151, 144928367, 13480554],
+    "barskoon": [148350774, 124260481, 136195331, 4714110, 196240784],
+    "bishkek": [5511478, 193249648, 161609615],
+    "bokonbayevo": [59106642, 71364718],
+    "burana": [141685917, 143151606, 143151614, 143152349],
+    "chatyr-kul": [5979754, 48667784, 48667790, 54059573],
+    "cholpon-ata": [143073393, 143073387, 143074159, 143074180, 143074845],
+    "chon-kemin": [19827545, 49675103, 126796303, 165595446, 149171822, 149171823],
+    "inylchek": [25062997, 113006837, 113006839, 25062895],
+    "issyk-kul": [143368663, 148988667, 85887486, 149442451, 85887488],
+    "jeti-oguz": [142980835, 142980836, 142980837, 131677422, 131677420],
+    "jyrgalan": [],
+    "karakol": [1482318, 143067088, 132140662, 132065442],
+    "kyrchyn": [199103635],
+    "kazarman": [71760374, 71760383, 71760375, 71760376, 71803665],
+    "kel-suu": [57084288, 153049669, 112351706, 129874523, 57084346, 57084374],
+    "kol-ukok": [194466852, 194466855, 194466847, 194466845, 194466851],
+    "karkara": [168120903, 173154798],
+    "kyzyl-oi": [74266943, 74266953],
+    "saimaluu-tash": [198005562, 198005523, 198005531, 198005553, 198005577],
+    "sary-chelek": [62320133, 196483433, 149564307, 62320344, 62320346],
+    "sary-jaz": [138280995, 115683148],
+    "skazka": [131654000, 196237715, 196186415, 74267064, 74267073],
+    "song-kul": [
+      168012595, 61917697, 196054453, 196054459, 62320627, 55217694, 62320625, 1911233
+    ],
+    "suusamyr": [148815635, 193806417, 163671702, 149562518, 194926215],
+    "tash-rabat": [132124345, 54059521, 54059507, 27795731, 6216702],
+    "osh": [25828300, 2473097, 11689122, 49531149],
+    "tamga": [74267063, 59657735, 74267059, 74267062, 59657750]
+  },
+  "unsplashIds": [
+    "A3AMRHgC9PY",
+    "o8OCCwVMtG8",
+    "t6uNlvkz3sM",
+    "2QOzZDO_1oo",
+    "IkTIUZ2Ei4c",
+    "b9BWLFonvwo",
+    "VErj50zan8o",
+    "3oUdMjZjPfo"
+  ],
+  "shortageNotes": {
+    "arabel": "No selected photograph with both a precise plateau location and verified free commercial licence. Arabel / Ara-Bel / Арабель searched.",
+    "boz-salkyn": "Specific jailoo photographs on tourism sources lack free commercial-use grants; many name results refer to the film, not the place.",
+    "jyrgalan": "Identifiable skiing-group photograph without model release excluded; no selected replacement with verified location and rights.",
+    "kok-moinok": "Commons village/railway photographs are not evidence for the canyon attraction. No selected canyon frame with verified rights.",
+    "osh": "Bread-seller close-up excluded because recognizable people are central to the advertising image; four landscape/market-environment views selected.",
+    "kyrchyn": "One verified landscape/yurt-camp view; other candidates have embedded presentation bars or insufficient quality."
+  }
+}

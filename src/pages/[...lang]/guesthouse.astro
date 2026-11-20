@@ -1,4 +1,5 @@
 ---
+import { usablePhoto } from '../../lib/photography';
 import type { InferGetStaticPropsType } from 'astro';
 import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -14,7 +15,7 @@ import ShyrdakRule from '../../components/ShyrdakRule.astro';
 import { t, localeTags, type UIKey } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
 import {
-  getAllTours,
+  getTours,
   getCategories,
   getDestination,
   getGuesthouse,
@@ -49,14 +50,16 @@ const categories = await getCategories(locale);
    in a list by hand: a day whose overnightName names the house is the fact. */
 const HOUSE_NAMES = /tamga/i;
 const staying = house
-  ? (await getAllTours(locale)).filter((tour) =>
+  ? (await getTours(locale)).filter((tour) =>
       tour.data.itinerary.some(
         (day) => day.overnightName !== undefined && HOUSE_NAMES.test(day.overnightName),
       ),
     )
   : [];
 
-const designer = house?.data.designedBy ? await getGuide(house.data.designedBy) : undefined;
+const designer = house?.data.designedBy
+  ? await getGuide(house.data.designedBy, locale)
+  : undefined;
 const place = house ? await getDestination(house.data.destination, locale) : undefined;
 
 const site = Astro.site ?? new URL(Astro.url.origin);
@@ -87,7 +90,7 @@ function travelTime(minutes: number): string {
   locale={locale}
   title={house?.data.seo.title ?? t(locale, 'house.title')}
   description={house?.data.seo.description ?? t(locale, 'house.description')}
-  ogImage={house?.data.heroImage}
+  ogImage={usablePhoto(house?.data.heroImage)}
   noindex={house === undefined}
 >
   {house && (
@@ -115,15 +118,17 @@ function travelTime(minutes: number): string {
     </p>
   ) : (
     <>
-      <Picture
-        src={house.data.heroImage}
-        alt={`${house.data.name} — ${house.data.intro}`}
-        priority
-        widths={[640, 960, 1280]}
-        sizes="(min-width: 64rem) 64rem, 100vw"
-        class="horn border-rule aspect-[16/9] w-full border object-cover"
-        pictureClass="block"
-      />
+      {usablePhoto(house.data.heroImage) && (
+        <Picture
+          src={house.data.heroImage}
+          alt={`${house.data.name} — ${house.data.intro}`}
+          priority
+          widths={[640, 960, 1280]}
+          sizes="(min-width: 64rem) 64rem, 100vw"
+          class="horn border-rule aspect-[16/9] w-full border object-cover"
+          pictureClass="block"
+        />
+      )}
 
       <dl class="border-rule mt-8 grid grid-cols-2 gap-6 border-y py-6 sm:grid-cols-4">
         <StatPair
@@ -303,6 +308,7 @@ function travelTime(minutes: number): string {
               <li class="contents">
                 <TourCard
                   locale={locale}
+                  categorySlug={tour.data.category}
                   href={localizePath(`/tours/${tour.data.category}/${tour.data.slug}/`, locale)}
                   categoryHref={localizePath(`/tours/${tour.data.category}/`, locale)}
                   title={tour.data.title}
@@ -311,7 +317,6 @@ function travelTime(minutes: number): string {
                     categories.find((c) => c.data.slug === tour.data.category)?.data.name ??
                     tour.data.category
                   }
-                  difficulty={tour.data.difficulty}
                   days={tour.data.durationDays}
                   maxAltitudeM={tour.data.maxElevationM}
                   priceFrom={tour.data.priceFrom}

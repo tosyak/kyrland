@@ -6,6 +6,7 @@ import Icon from '../../../components/Icon.astro';
 import JsonLd from '../../../components/JsonLd.astro';
 import { t, localeTags } from '../../../i18n';
 import { localePaths, localizePath } from '../../../i18n/routing';
+import { translationKey } from '../../../lib/publication.mjs';
 import { getCompare } from '../../../lib/content';
 import { breadcrumbList, faqPage } from '../../../lib/schema-org';
 
@@ -24,9 +25,12 @@ const { locale } = Astro.props;
 const dateFormat = new Intl.DateTimeFormat(localeTags[locale], { dateStyle: 'medium' });
 
 const entries = await getCompare(locale);
-const fallback = entries.length === 0 ? await getCompare('en') : [];
-const shown = entries.length > 0 ? entries : fallback;
-const isFallback = entries.length === 0 && fallback.length > 0;
+const localKeys = new Set(entries.map((entry) => translationKey(entry.data)));
+const fallback = (await getCompare('en')).filter(
+  (entry) => !localKeys.has(translationKey(entry.data)),
+);
+const shown = [...entries, ...fallback];
+const isFallback = fallback.length > 0;
 
 const site = Astro.site ?? new URL(Astro.url.origin);
 const crumbs = [
@@ -68,17 +72,21 @@ const crumbs = [
   <ul role="list" class="space-y-10">
     {shown.map((entry) => (
       <li class="border-rule border-b pb-10 last:border-b-0">
-        <h2 class="text-2xl text-balance">
+        <h2 lang={entry.data.locale} class="text-2xl text-balance">
           <a
-            href={localizePath(`/compare/${entry.data.slug}/`, locale)}
+            href={localizePath(`/compare/${entry.data.slug}/`, entry.data.locale)}
+            hreflang={entry.data.locale}
             class="hover:text-accent-text no-underline transition-colors"
           >
             {entry.data.question}
+            {entry.data.locale !== locale && ' (English)'}
           </a>
         </h2>
 
         {/* The whole verdict. */}
-        <p class="text-ink measure mt-3 leading-relaxed">{entry.data.verdict}</p>
+        <p class="text-ink measure mt-3 leading-relaxed">
+          <span lang={entry.data.locale}>{entry.data.verdict}</span>
+        </p>
 
         <p class="text-ink-faint mt-3 font-mono text-xs">
           {entry.data.options.map((option) => option.name).join('  ·  ')}
@@ -86,7 +94,8 @@ const crumbs = [
 
         <p class="mt-3 flex flex-wrap items-baseline gap-x-5 gap-y-1">
           <a
-            href={localizePath(`/compare/${entry.data.slug}/`, locale)}
+            href={localizePath(`/compare/${entry.data.slug}/`, entry.data.locale)}
+            hreflang={entry.data.locale}
             class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm"
           >
             {t(locale, 'compare.readFull')}

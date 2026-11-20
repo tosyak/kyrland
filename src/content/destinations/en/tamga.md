@@ -56,7 +56,6 @@ firstHand:
       Tibetan Buddhist inscription cut into it — om mani padme hum — from a period when this was
       Oirat and Dzungar country. It is a twenty-minute walk up the valley behind the sanatorium
       and there is no sign.
-    guide: anastasia
 sources:
   - label: Wikivoyage — Tamga
     url: https://en.wikivoyage.org/wiki/Tamga
@@ -75,7 +74,14 @@ sources:
     confirms: >-
       Lake surface elevation 1 607 m, which the village sits immediately above
     retrieved: 2026-09-15
-heroImage: ../../../assets/felt.jpg
+  - label: KyrgyzMap — Tuz-Kol salt lake
+    url: https://kyrgyzmap.com/place/tuz-kol-issyk-kul/
+    confirms: Tuz-Kol location and landscape on the southern Issyk-Kul shore
+    retrieved: 2026-11-04
+  - label: Trip to Kyrgyzstan — Tuz-Kol, Dead Lake
+    url: https://triptokyrgyzstan.com/en/destinations/places/tuz-kol-dead-lake
+    confirms: Common names and its separate shoreline setting
+    retrieved: 2026-11-04
 featured: true
 order: 5
 seo:
@@ -155,3 +161,5 @@ morning from the beach at the end of the village, not at five in the afternoon.
 
 If you want a beach holiday with restaurants, go to Cholpon-Ata. If you want the south shore as
 it actually is, this is where to sleep.
+
+Tuz-Kol is another distinct south-shore water feature, west of the village, and is also called the Dead Lake or Salt Lake. Its mineral-rich water is unlike the open freshwater edge of Issyk-Kul, and the name should not be read as a swimming recommendation: conditions, access and local facilities need checking before a visit. It is a separate stop from Tamga Tash and from the beach by the village, so allow for the detour instead of assuming it lies on the same short walk.

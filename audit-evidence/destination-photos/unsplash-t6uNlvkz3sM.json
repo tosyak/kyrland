@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-09-27",
+  "destinationSlug": "karakol",
+  "sourceUrl": "https://unsplash.com/photos/a-scenic-view-of-a-mountain-range-with-pine-trees-in-the-foreground-t6uNlvkz3sM",
+  "downloadUrl": "https://unsplash.com/photos/t6uNlvkz3sM/download?force=true",
+  "fileMetadata": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "creator": {
+      "@type": "Person",
+      "name": "Meder Adabaev"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Meder Adabaev"
+    },
+    "creditText": "Meder Adabaev",
+    "copyrightNotice": "Meder Adabaev",
+    "license": "https://unsplash.com/license",
+    "acquireLicensePage": "https://unsplash.com/photos/a-scenic-view-of-a-mountain-range-with-pine-trees-in-the-foreground-t6uNlvkz3sM",
+    "contentLocation": {
+      "@type": "Place",
+      "name": "Karakol, Kyrgyzstan"
+    },
+    "contentUrl": "https://images.unsplash.com/photo-1716058928663-dda190290630?auto=format&fit=crop&q=60&crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NDYzfA&ixlib=rb-4.1.0",
+    "thumbnail": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1716058928663-dda190290630?auto=format&fit=crop&q=60&crop=entropy&cs=tinysrgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NDYzfA&ixlib=rb-4.1.0&w=200"
+    },
+    "datePublished": "2024-05-18T19:02:34.000Z",
+    "description": "a scenic view of a mountain range with pine trees in the foreground",
+    "name": "a scenic view of a mountain range with pine trees in the foreground",
+    "width": "3072px",
+    "height": "4080px",
+    "isAccessibleForFree": true,
+    "isFamilyFriendly": true,
+    "caption": "a scenic view of a mountain range with pine trees in the foreground",
+    "representativeOfPage": true
+  },
+  "originalPath": "photos/verified/karakol/unsplash-t6uNlvkz3sM.jpg",
+  "locationEvidence": "a scenic view of a mountain range with pine trees in the foreground"
+}

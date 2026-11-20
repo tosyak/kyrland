@@ -49,7 +49,6 @@ firstHand:
       Come in late September or early October. The reserve is a fruit and nut forest — walnut,
       apple, pistachio, cherry plum — and in autumn it turns and the harvest is on. In July it
       is green, hot and much less interesting, and that is when everybody comes.
-    guide: anastasia
   - note: >-
       There are seven lakes, not one. Most visitors see the big one, photograph it from the
       viewpoint above the car park and leave. Kyla-Kol and the smaller upper lakes are an easy
@@ -73,7 +72,6 @@ sources:
       Reserve area about 23 868 ha in Aksy district, Jalal-Abad region; headquarters at Arkyt,
       about 14 km from the main lake
     retrieved: 2026-09-15
-heroImage: ../../../assets/lake.jpg
 featured: false
 order: 26
 seo:

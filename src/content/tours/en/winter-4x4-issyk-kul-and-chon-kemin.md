@@ -201,7 +201,6 @@ faq:
       these tracks in snow for years, and somewhere warm to end the day that will actually be
       open in February. Most operators put their fleet away in November. Our guesthouse in Tamga
       stays open, which is what makes the last two days of this itinerary possible.
-priceFrom: 760
 currency: USD
 priceProvisional: true
 priceNote: >-
@@ -210,46 +209,26 @@ priceNote: >-
   it: your final group size and therefore vehicle count, a single supplement, joining a
   scheduled departure versus a private tour, border zone permit fees where the route needs them,
   park entry fees, and a fuel surcharge on the long unsurfaced approaches.
-priceTiers:
-  - minPeople: 1
-    maxPeople: 1
-    pricePerPerson: 1865
-  - minPeople: 2
-    maxPeople: 2
-    pricePerPerson: 1165
-  - minPeople: 3
-    maxPeople: 4
-    pricePerPerson: 930
-  - minPeople: 5
-    maxPeople: 8
-    pricePerPerson: 825
-  - minPeople: 9
-    maxPeople: 12
-    pricePerPerson: 760
+  2026 season pricing requires verification; stored prices remain unchanged because no
+  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
 departures:
   - startDate: 2026-01-07
     endDate: 2026-01-12
-    priceFrom: 760
     status: limited
   - startDate: 2026-01-22
     endDate: 2026-01-27
-    priceFrom: 760
     status: limited
   - startDate: 2026-02-07
     endDate: 2026-02-12
-    priceFrom: 760
     status: limited
   - startDate: 2026-02-20
     endDate: 2026-02-25
-    priceFrom: 760
     status: limited
   - startDate: 2026-03-08
     endDate: 2026-03-13
-    priceFrom: 760
     status: limited
   - startDate: 2026-03-21
     endDate: 2026-03-26
-    priceFrom: 760
     status: limited
 destinations:
   [
@@ -277,7 +256,7 @@ places:
     issyk-kul,
   ]
 guides: [mikhail]
-draft: true
+draft: false
 order: 4
 seo:
   title: Winter 4x4 in Kyrgyzstan - 6 days, Issyk-Kul

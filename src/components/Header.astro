@@ -2,7 +2,6 @@
 import Icon from './Icon.astro';
 import SiteMark from './SiteMark.astro';
 import LanguageSwitcher from './LanguageSwitcher.astro';
-import ThemeToggle from './ThemeToggle.astro';
 import { t, type Locale, type UIKey } from '../i18n';
 import { localizePath, stripLocale } from '../i18n/routing';
 
@@ -22,21 +21,16 @@ export interface Props {
   locale: Locale;
   /** Locales this page exists in; forwarded to the language switcher. */
   availableLocales?: readonly Locale[];
+  languageRoutes?: Partial<Record<Locale, string>>;
   /** Omit the switcher entirely, for pages with no locale variants. */
   hideLanguageSwitcher?: boolean;
-  /** Base coordinates shown in the top strip. */
-  coordinates?: string;
-  basecampAltitudeM?: number;
-  establishedYear?: number;
 }
 
 const {
   locale,
   availableLocales,
+  languageRoutes,
   hideLanguageSwitcher = false,
-  coordinates = '42.8766° N 74.6070° E',
-  basecampAltitudeM = 748,
-  establishedYear = 1997,
 } = Astro.props;
 
 const links: { path: string; key: UIKey }[] = [
@@ -59,25 +53,7 @@ const linkClass = (path: string) =>
 ---
 
 <header class="border-rule bg-canvas sticky top-0 z-50 border-b">
-  <!-- Survey strip -->
-  <div class="bg-inverse-surface text-ink-inverse">
-    <p class="text-accent-text-inverse mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-1 px-4 py-1 font-mono text-[0.65rem] tracking-wide uppercase">
-      <span>{coordinates}</span>
-      <span aria-hidden="true" class="opacity-40">
-        ·
-      </span>
-      <span>
-        <span class="opacity-80">{t(locale, 'stat.altitude')}</span>
-        {basecampAltitudeM}&nbsp;{t(locale, 'units.m')}
-      </span>
-      <span aria-hidden="true" class="opacity-40">
-        ·
-      </span>
-      <span>Est. {establishedYear}</span>
-    </p>
-  </div>
-
-  <div class="mx-auto flex max-w-6xl items-center gap-4 px-4 py-2">
+  <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-4 px-4 py-2">
     <SiteMark locale={locale} href={localizePath('/', locale)} class="shrink-0" />
 
     <!-- Desktop navigation -->
@@ -97,16 +73,15 @@ const linkClass = (path: string) =>
       </ul>
     </nav>
 
-    <div class="ms-auto flex items-center gap-2 lg:ms-0">
+    <div class="ms-auto flex min-w-0 flex-wrap items-center gap-2 lg:ms-0">
       {!hideLanguageSwitcher && (
         <LanguageSwitcher
           locale={locale}
           availableLocales={availableLocales}
+          languageRoutes={languageRoutes}
           class="hidden sm:block"
         />
       )}
-      <ThemeToggle locale={locale} />
-
       <button
         type="button"
         class="border-rule text-ink hover:bg-sunk inline-flex items-center justify-center border p-1 transition-colors lg:hidden"
@@ -147,6 +122,7 @@ const linkClass = (path: string) =>
         <LanguageSwitcher
           locale={locale}
           availableLocales={availableLocales}
+          languageRoutes={languageRoutes}
           labelKey="lang.labelMenu"
           class="mt-4 sm:hidden"
         />

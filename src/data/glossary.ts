@@ -79,7 +79,6 @@ export const TERMS: Term[] = [
     group: 'kyrgyz',
     definition:
       'A yurt is a portable round felt dwelling on a collapsible wooden frame, called boz üy in Kyrgyz. A herding family takes about two hours to raise one. A tourist yurt camp uses the same structure with beds and thick quilts instead of floor bedding, and is generally unheated after the stove goes out around midnight.',
-    seeAlso: [{ label: 'Where you sleep', href: '/practical/what-to-pack/' }],
   },
   {
     term: 'shyrdak',
@@ -101,7 +100,6 @@ export const TERMS: Term[] = [
     group: 'kyrgyz',
     definition:
       'A marshrutka is a shared minibus running a fixed route without a fixed timetable, leaving when it is full. It is the cheapest way to move between Kyrgyz towns and the reason independent travel here is slow rather than expensive.',
-    seeAlso: [{ label: 'Getting there', href: '/practical/getting-there/' }],
   },
   {
     term: 'ak-sakal',
@@ -170,12 +168,6 @@ export const TERMS: Term[] = [
     group: 'mountain',
     definition:
       'Acclimatisation is the physiological adjustment to reduced oxygen at altitude, and it takes days rather than hours. The working rule above 3,000 m is to raise the sleeping altitude by no more than 500 m a day and take a rest day every 1,000 m; going higher during the day and returning to sleep low is how a trek buys altitude safely.',
-    seeAlso: [
-      {
-        label: 'Altitude and acclimatisation',
-        href: '/practical/altitude-and-acclimatisation/',
-      },
-    ],
   },
   {
     term: 'scree',
@@ -255,10 +247,7 @@ export const TERMS: Term[] = [
     group: 'trade',
     definition:
       'A border permit is a document issued by the Kyrgyz border service required to enter the restricted zone near the Chinese and Tajik frontiers — including Kel-Suu, Chatyr-Kul, Inylchek and the Torugart road. It needs passport details, takes ten to fourteen working days, and cannot be obtained on arrival. We apply for it as part of any programme that enters the zone.',
-    seeAlso: [
-      { label: 'Kel-Suu', href: '/destinations/kel-suu/' },
-      { label: 'Visas and entry', href: '/practical/visas-and-entry/' },
-    ],
+    seeAlso: [{ label: 'Kel-Suu', href: '/destinations/kel-suu/' }],
   },
 ];
 
@@ -292,8 +281,8 @@ export interface SpellingRule {
 export const CANONICAL: SpellingRule[] = [
   /* The company and the family. A surname does not translate. */
   {
-    use: 'Ala-Too Guides',
-    instead: ['Ala Too Guides', 'AlaToo Guides', 'Alatoo Guides'],
+    use: 'Kyrgyzland',
+    instead: ['Ala-Too Guides', 'Ala Too Guides', 'AlaToo Guides', 'Alatoo Guides'],
     scope: 'all',
   },
   { use: 'Danichkin', instead: ['Danichkine', 'Danitchkin', 'Danychkin'], scope: 'all' },
@@ -322,6 +311,6 @@ export const CANONICAL: SpellingRule[] = [
   { use: 'Pamir-Alay', instead: ['Pamir Alai', 'Pamir-Alai'], scope: 'en' },
   { use: 'acclimatisation', instead: ['acclimatization'], scope: 'en' },
   /* Not listed at all: Bischkek (correct German) and Frunze (the city's real
-     name until 1991, which the heritage pages use deliberately). A variant that
+     name until 1991, used in historical material). A variant that
      is right in some context does not belong on a list that fails builds. */
 ];

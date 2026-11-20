@@ -1,0 +1,496 @@
+{
+  "researchDate": "2026-11-16",
+  "records": 36,
+  "newDestinations": 8,
+  "updatedDestinations": [
+    "ak-tuz"
+  ],
+  "newlyAssignedPhotos": 47,
+  "assignedPhotos": 419,
+  "unassignedPhotos": 5,
+  "typecheck": "passed",
+  "contentBuild": "Completed rendering with noop image service in isolated /tmp output; sitewide audit exits1",
+  "globalAuditErrors": {
+    "h1-multiple": 90
+  },
+  "requestedPageErrors": [],
+  "requestedPageWarningsAtBuild": [
+    {
+      "page": "/destinations/papan-reservoir/",
+      "rule": "answer-not-first",
+      "detail": "\"One honest caveat\" is followed by \"This is operational water infrastructure. Follow access and …\" — name the subject"
+    }
+  ],
+  "warningCorrection": "Papan EN caveat now names Papan Reservoir explicitly; fixed after this audit snapshot.",
+  "productionSharpBuild": "not run",
+  "pages": [
+    {
+      "locale": "en",
+      "slug": "ara-kol-kochkor",
+      "photos": 2,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "en",
+      "slug": "ak-tuz",
+      "photos": 15,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "en",
+      "slug": "baetov",
+      "photos": 6,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "en",
+      "slug": "boirok-birch-grove",
+      "photos": 8,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "en",
+      "slug": "borulu-lake",
+      "photos": 4,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "en",
+      "slug": "chon-ashuu-pass",
+      "photos": 11,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "en",
+      "slug": "itagar-gorge",
+      "photos": 7,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "en",
+      "slug": "papan-reservoir",
+      "photos": 5,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "en",
+      "slug": "soek-pass",
+      "photos": 3,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "ru",
+      "slug": "ara-kol-kochkor",
+      "photos": 2,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "ru",
+      "slug": "ak-tuz",
+      "photos": 15,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "ru",
+      "slug": "baetov",
+      "photos": 6,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "ru",
+      "slug": "boirok-birch-grove",
+      "photos": 8,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "ru",
+      "slug": "borulu-lake",
+      "photos": 4,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "ru",
+      "slug": "chon-ashuu-pass",
+      "photos": 11,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "ru",
+      "slug": "itagar-gorge",
+      "photos": 7,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "ru",
+      "slug": "papan-reservoir",
+      "photos": 5,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "ru",
+      "slug": "soek-pass",
+      "photos": 3,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "de",
+      "slug": "ara-kol-kochkor",
+      "photos": 2,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "de",
+      "slug": "ak-tuz",
+      "photos": 15,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "de",
+      "slug": "baetov",
+      "photos": 6,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "de",
+      "slug": "boirok-birch-grove",
+      "photos": 8,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "de",
+      "slug": "borulu-lake",
+      "photos": 4,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "de",
+      "slug": "chon-ashuu-pass",
+      "photos": 11,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "de",
+      "slug": "itagar-gorge",
+      "photos": 7,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "de",
+      "slug": "papan-reservoir",
+      "photos": 5,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "de",
+      "slug": "soek-pass",
+      "photos": 3,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "fr",
+      "slug": "ara-kol-kochkor",
+      "photos": 2,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "fr",
+      "slug": "ak-tuz",
+      "photos": 15,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "fr",
+      "slug": "baetov",
+      "photos": 6,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "fr",
+      "slug": "boirok-birch-grove",
+      "photos": 8,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "fr",
+      "slug": "borulu-lake",
+      "photos": 4,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "fr",
+      "slug": "chon-ashuu-pass",
+      "photos": 11,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "fr",
+      "slug": "itagar-gorge",
+      "photos": 7,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "fr",
+      "slug": "papan-reservoir",
+      "photos": 5,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    },
+    {
+      "locale": "fr",
+      "slug": "soek-pass",
+      "photos": 3,
+      "h1": 1,
+      "hreflang": [
+        "en",
+        "ru",
+        "de",
+        "fr",
+        "x-default"
+      ]
+    }
+  ]
+}

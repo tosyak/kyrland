@@ -72,7 +72,6 @@ sources:
     confirms: >-
       Pass elevations on the Barskoon–Arabel route
     retrieved: 2026-09-15
-heroImage: ../../../assets/pass.jpg
 featured: false
 order: 16
 seo:
@@ -88,7 +87,7 @@ seo:
 ---
 
 Arabel — properly the Arabel syrt, _syrt_ being the Kyrgyz word for these high, flat, cold
-inner-Tien-Shan basins — is a plateau at around 3 800 m lying behind the Terskey Ala-Too, above
+inner-Tien Shan basins — is a plateau at around 3 800 m lying behind the Terskey Ala-Too, above
 and south of the Barskoon gorge. It is treeless, almost featureless, and scattered with dozens
 of small shallow lakes that sit in the peat like spilt mercury. In July there is grass and there
 are flowers two centimetres high. In every other month it is brown or white.

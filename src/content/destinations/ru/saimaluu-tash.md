@@ -74,7 +74,6 @@ sources:
       Изображения на более чем 10 000 базальтовых валунах; доступ ограничен коротким окном
       июль–август
     retrieved: 2026-09-15
-heroImage: ../../../assets/archive-felt.jpg
 featured: false
 order: 25
 seo:

@@ -38,7 +38,7 @@ moreQuestions:
       guide and about half that for the driver, given at the end and in som. Tipping a
       yurt host directly is unusual and can be awkward; buy something instead.
     faqGroup: on-tour
-author: anastasia
+authorName: Anastasia Yahno
 publishDate: 2026-09-16
 updatedDate: 2026-09-16
 alwaysRelevant: true

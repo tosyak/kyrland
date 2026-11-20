@@ -1,0 +1,2208 @@
+{
+  "phase": "before",
+  "checks": [
+    {
+      "name": "home",
+      "theme": "light",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "catalogue",
+      "theme": "light",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "category",
+      "theme": "light",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "tour",
+      "theme": "light",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": " Elevation data   Day Distance Altitude      1. Karakol city – Je",
+          "width": 635.578125
+        },
+        {
+          "tag": "CAPTION",
+          "class": "",
+          "text": "Elevation data",
+          "width": 635.578125
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "  Day Distance Altitude  ",
+          "width": 635.578125
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": " Day Distance Altitude ",
+          "width": 635.578125
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Day",
+          "width": 458.234375
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Distance",
+          "width": 64.6875
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Altitude",
+          "width": 112.65625
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "   1. Karakol city – Jergalan village (60 km by car), start trekk",
+          "width": 635.578125
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "  1. Karakol city – Jergalan village (60 km by car), start trekki",
+          "width": 635.578125
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": " 1. Karakol city – Jergalan village (60 km by car), start trekkin",
+          "width": 458.234375
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": " 1 km ",
+          "width": 64.6875
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": " 3,000–3,000 m  ",
+          "width": 112.65625
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "about",
+      "theme": "light",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "contact",
+      "theme": "light",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [
+        {
+          "tag": "LABEL",
+          "class": "",
+          "text": "Leave this field empty",
+          "width": 45.546875
+        },
+        {
+          "tag": "INPUT",
+          "class": "",
+          "text": "",
+          "width": 171
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "blog",
+      "theme": "light",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "guesthouse",
+      "theme": "light",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "home",
+      "theme": "light",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "catalogue",
+      "theme": "light",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "category",
+      "theme": "light",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "tour",
+      "theme": "light",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": " Elevation data   Day Distance Altitude      1. Karakol city – Je",
+          "width": 635.578125
+        },
+        {
+          "tag": "CAPTION",
+          "class": "",
+          "text": "Elevation data",
+          "width": 635.578125
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "  Day Distance Altitude  ",
+          "width": 635.578125
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": " Day Distance Altitude ",
+          "width": 635.578125
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Day",
+          "width": 458.234375
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Distance",
+          "width": 64.6875
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Altitude",
+          "width": 112.65625
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "   1. Karakol city – Jergalan village (60 km by car), start trekk",
+          "width": 635.578125
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "  1. Karakol city – Jergalan village (60 km by car), start trekki",
+          "width": 635.578125
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": " 1. Karakol city – Jergalan village (60 km by car), start trekkin",
+          "width": 458.234375
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": " 1 km ",
+          "width": 64.6875
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": " 3,000–3,000 m  ",
+          "width": 112.65625
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "about",
+      "theme": "light",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "contact",
+      "theme": "light",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [
+        {
+          "tag": "LABEL",
+          "class": "",
+          "text": "Leave this field empty",
+          "width": 45.546875
+        },
+        {
+          "tag": "INPUT",
+          "class": "",
+          "text": "",
+          "width": 171
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "blog",
+      "theme": "light",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "guesthouse",
+      "theme": "light",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "home",
+      "theme": "light",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "catalogue",
+      "theme": "light",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "category",
+      "theme": "light",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "tour",
+      "theme": "light",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": " Elevation data   Day Distance Altitude      1. Karakol city – Je",
+          "width": 635.578125
+        },
+        {
+          "tag": "CAPTION",
+          "class": "",
+          "text": "Elevation data",
+          "width": 635.578125
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "  Day Distance Altitude  ",
+          "width": 635.578125
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": " Day Distance Altitude ",
+          "width": 635.578125
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Day",
+          "width": 458.234375
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Distance",
+          "width": 64.6875
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Altitude",
+          "width": 112.65625
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "   1. Karakol city – Jergalan village (60 km by car), start trekk",
+          "width": 635.578125
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "  1. Karakol city – Jergalan village (60 km by car), start trekki",
+          "width": 635.578125
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": " 1. Karakol city – Jergalan village (60 km by car), start trekkin",
+          "width": 458.234375
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": " 1 km ",
+          "width": 64.6875
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": " 3,000–3,000 m  ",
+          "width": 112.65625
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "about",
+      "theme": "light",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "contact",
+      "theme": "light",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [
+        {
+          "tag": "LABEL",
+          "class": "",
+          "text": "Leave this field empty",
+          "width": 45.546875
+        },
+        {
+          "tag": "INPUT",
+          "class": "",
+          "text": "",
+          "width": 171
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "blog",
+      "theme": "light",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "guesthouse",
+      "theme": "light",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "home",
+      "theme": "light",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "catalogue",
+      "theme": "light",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "category",
+      "theme": "light",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "tour",
+      "theme": "light",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "about",
+      "theme": "light",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "contact",
+      "theme": "light",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [
+        {
+          "tag": "LABEL",
+          "class": "",
+          "text": "Leave this field empty",
+          "width": 45.546875
+        },
+        {
+          "tag": "INPUT",
+          "class": "",
+          "text": "",
+          "width": 171
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "blog",
+      "theme": "light",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "guesthouse",
+      "theme": "light",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "home",
+      "theme": "light",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "catalogue",
+      "theme": "light",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "category",
+      "theme": "light",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "tour",
+      "theme": "light",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "about",
+      "theme": "light",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "contact",
+      "theme": "light",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [
+        {
+          "tag": "LABEL",
+          "class": "",
+          "text": "Leave this field empty",
+          "width": 45.546875
+        },
+        {
+          "tag": "INPUT",
+          "class": "",
+          "text": "",
+          "width": 171
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "blog",
+      "theme": "light",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "guesthouse",
+      "theme": "light",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.865 0.105 82)",
+        "opacity": "0.8",
+        "background": "oklch(0.19 0.01 70)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "home",
+      "theme": "dark",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "catalogue",
+      "theme": "dark",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "category",
+      "theme": "dark",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "tour",
+      "theme": "dark",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": " Elevation data   Day Distance Altitude      1. Karakol city – Je",
+          "width": 635.578125
+        },
+        {
+          "tag": "CAPTION",
+          "class": "",
+          "text": "Elevation data",
+          "width": 635.578125
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "  Day Distance Altitude  ",
+          "width": 635.578125
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": " Day Distance Altitude ",
+          "width": 635.578125
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Day",
+          "width": 458.234375
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Distance",
+          "width": 64.6875
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Altitude",
+          "width": 112.65625
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "   1. Karakol city – Jergalan village (60 km by car), start trekk",
+          "width": 635.578125
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "  1. Karakol city – Jergalan village (60 km by car), start trekki",
+          "width": 635.578125
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": " 1. Karakol city – Jergalan village (60 km by car), start trekkin",
+          "width": 458.234375
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": " 1 km ",
+          "width": 64.6875
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": " 3,000–3,000 m  ",
+          "width": 112.65625
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "about",
+      "theme": "dark",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "contact",
+      "theme": "dark",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [
+        {
+          "tag": "LABEL",
+          "class": "",
+          "text": "Leave this field empty",
+          "width": 45.546875
+        },
+        {
+          "tag": "INPUT",
+          "class": "",
+          "text": "",
+          "width": 171
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "blog",
+      "theme": "dark",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "guesthouse",
+      "theme": "dark",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 320,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "home",
+      "theme": "dark",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "catalogue",
+      "theme": "dark",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "category",
+      "theme": "dark",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "tour",
+      "theme": "dark",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": " Elevation data   Day Distance Altitude      1. Karakol city – Je",
+          "width": 635.578125
+        },
+        {
+          "tag": "CAPTION",
+          "class": "",
+          "text": "Elevation data",
+          "width": 635.578125
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "  Day Distance Altitude  ",
+          "width": 635.578125
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": " Day Distance Altitude ",
+          "width": 635.578125
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Day",
+          "width": 458.234375
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Distance",
+          "width": 64.6875
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Altitude",
+          "width": 112.65625
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "   1. Karakol city – Jergalan village (60 km by car), start trekk",
+          "width": 635.578125
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "  1. Karakol city – Jergalan village (60 km by car), start trekki",
+          "width": 635.578125
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": " 1. Karakol city – Jergalan village (60 km by car), start trekkin",
+          "width": 458.234375
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": " 1 km ",
+          "width": 64.6875
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": " 3,000–3,000 m  ",
+          "width": 112.65625
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "about",
+      "theme": "dark",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "contact",
+      "theme": "dark",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [
+        {
+          "tag": "LABEL",
+          "class": "",
+          "text": "Leave this field empty",
+          "width": 45.546875
+        },
+        {
+          "tag": "INPUT",
+          "class": "",
+          "text": "",
+          "width": 171
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "blog",
+      "theme": "dark",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "guesthouse",
+      "theme": "dark",
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "home",
+      "theme": "dark",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "catalogue",
+      "theme": "dark",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "category",
+      "theme": "dark",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "tour",
+      "theme": "dark",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [
+        {
+          "tag": "TABLE",
+          "class": "",
+          "text": " Elevation data   Day Distance Altitude      1. Karakol city – Je",
+          "width": 635.578125
+        },
+        {
+          "tag": "CAPTION",
+          "class": "",
+          "text": "Elevation data",
+          "width": 635.578125
+        },
+        {
+          "tag": "THEAD",
+          "class": "",
+          "text": "  Day Distance Altitude  ",
+          "width": 635.578125
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": " Day Distance Altitude ",
+          "width": 635.578125
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Day",
+          "width": 458.234375
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Distance",
+          "width": 64.6875
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": "Altitude",
+          "width": 112.65625
+        },
+        {
+          "tag": "TBODY",
+          "class": "",
+          "text": "   1. Karakol city – Jergalan village (60 km by car), start trekk",
+          "width": 635.578125
+        },
+        {
+          "tag": "TR",
+          "class": "",
+          "text": "  1. Karakol city – Jergalan village (60 km by car), start trekki",
+          "width": 635.578125
+        },
+        {
+          "tag": "TH",
+          "class": "",
+          "text": " 1. Karakol city – Jergalan village (60 km by car), start trekkin",
+          "width": 458.234375
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": " 1 km ",
+          "width": 64.6875
+        },
+        {
+          "tag": "TD",
+          "class": "",
+          "text": " 3,000–3,000 m  ",
+          "width": 112.65625
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "about",
+      "theme": "dark",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "contact",
+      "theme": "dark",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [
+        {
+          "tag": "LABEL",
+          "class": "",
+          "text": "Leave this field empty",
+          "width": 45.546875
+        },
+        {
+          "tag": "INPUT",
+          "class": "",
+          "text": "",
+          "width": 171
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "blog",
+      "theme": "dark",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "guesthouse",
+      "theme": "dark",
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "home",
+      "theme": "dark",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "catalogue",
+      "theme": "dark",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "category",
+      "theme": "dark",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "tour",
+      "theme": "dark",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "about",
+      "theme": "dark",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "contact",
+      "theme": "dark",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [
+        {
+          "tag": "LABEL",
+          "class": "",
+          "text": "Leave this field empty",
+          "width": 45.546875
+        },
+        {
+          "tag": "INPUT",
+          "class": "",
+          "text": "",
+          "width": 171
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "blog",
+      "theme": "dark",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "guesthouse",
+      "theme": "dark",
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "home",
+      "theme": "dark",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "catalogue",
+      "theme": "dark",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "category",
+      "theme": "dark",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "tour",
+      "theme": "dark",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "about",
+      "theme": "dark",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "contact",
+      "theme": "dark",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [
+        {
+          "tag": "LABEL",
+          "class": "",
+          "text": "Leave this field empty",
+          "width": 45.546875
+        },
+        {
+          "tag": "INPUT",
+          "class": "",
+          "text": "",
+          "width": 171
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "blog",
+      "theme": "dark",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "guesthouse",
+      "theme": "dark",
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "overflow": [],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "10.4px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "contact-text200-approximation",
+      "locale": "en",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 469,
+      "overflow": [
+        {
+          "tag": "DIV",
+          "class": "ms-auto flex items-center gap-2 lg:ms-0",
+          "text": "     en    \n— English      ru    \n— Русский      de    \n— Deutsch",
+          "width": 132
+        },
+        {
+          "tag": "DIV",
+          "class": "border-rule inline-flex items-center border",
+          "text": "              ",
+          "width": 98
+        },
+        {
+          "tag": "BUTTON",
+          "class": "text-ink-faint hover:text-ink hover:bg-sunk data-[active]:text-ink data-[active]:bg-sunk data-[active]:border-b-accent inline-flex items-center justify-center border-b-2 border-b-transparent px-2 py-1 transition-colors",
+          "text": "    ",
+          "width": 32
+        },
+        {
+          "tag": "circle",
+          "class": {},
+          "text": "",
+          "width": 8
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 2.5
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 2.5
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "BUTTON",
+          "class": "text-ink-faint hover:text-ink hover:bg-sunk data-[active]:text-ink data-[active]:bg-sunk data-[active]:border-b-accent inline-flex items-center justify-center border-b-2 border-b-transparent px-2 py-1 transition-colors",
+          "text": "    ",
+          "width": 32
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 16.589080810546875
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "20.8px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "contact-text200-approximation",
+      "locale": "ru",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 452,
+      "overflow": [
+        {
+          "tag": "DIV",
+          "class": "ms-auto flex items-center gap-2 lg:ms-0",
+          "text": "     en    \n— English      ru    \n— Русский      de    \n— Deutsch",
+          "width": 132
+        },
+        {
+          "tag": "DIV",
+          "class": "border-rule inline-flex items-center border",
+          "text": "              ",
+          "width": 98
+        },
+        {
+          "tag": "BUTTON",
+          "class": "text-ink-faint hover:text-ink hover:bg-sunk data-[active]:text-ink data-[active]:bg-sunk data-[active]:border-b-accent inline-flex items-center justify-center border-b-2 border-b-transparent px-2 py-1 transition-colors",
+          "text": "    ",
+          "width": 32
+        },
+        {
+          "tag": "circle",
+          "class": {},
+          "text": "",
+          "width": 8
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 2.5
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 2.5
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "BUTTON",
+          "class": "text-ink-faint hover:text-ink hover:bg-sunk data-[active]:text-ink data-[active]:bg-sunk data-[active]:border-b-accent inline-flex items-center justify-center border-b-2 border-b-transparent px-2 py-1 transition-colors",
+          "text": "    ",
+          "width": 32
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 16.589080810546875
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "20.8px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "contact-text200-approximation",
+      "locale": "de",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 467,
+      "overflow": [
+        {
+          "tag": "DIV",
+          "class": "ms-auto flex items-center gap-2 lg:ms-0",
+          "text": "     en    \n— English      ru    \n— Русский      de    \n— Deutsch",
+          "width": 132
+        },
+        {
+          "tag": "DIV",
+          "class": "border-rule inline-flex items-center border",
+          "text": "              ",
+          "width": 98
+        },
+        {
+          "tag": "BUTTON",
+          "class": "text-ink-faint hover:text-ink hover:bg-sunk data-[active]:text-ink data-[active]:bg-sunk data-[active]:border-b-accent inline-flex items-center justify-center border-b-2 border-b-transparent px-2 py-1 transition-colors",
+          "text": "    ",
+          "width": 32
+        },
+        {
+          "tag": "circle",
+          "class": {},
+          "text": "",
+          "width": 8
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 2.5
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 2.5
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "BUTTON",
+          "class": "text-ink-faint hover:text-ink hover:bg-sunk data-[active]:text-ink data-[active]:bg-sunk data-[active]:border-b-accent inline-flex items-center justify-center border-b-2 border-b-transparent px-2 py-1 transition-colors",
+          "text": "    ",
+          "width": 32
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 16.589080810546875
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "20.8px"
+      },
+      "brokenImages": []
+    },
+    {
+      "name": "contact-text200-approximation",
+      "locale": "fr",
+      "width": 320,
+      "viewport": 320,
+      "scroll": 452,
+      "overflow": [
+        {
+          "tag": "DIV",
+          "class": "ms-auto flex items-center gap-2 lg:ms-0",
+          "text": "     en    \n— English      ru    \n— Русский      de    \n— Deutsch",
+          "width": 132
+        },
+        {
+          "tag": "DIV",
+          "class": "border-rule inline-flex items-center border",
+          "text": "              ",
+          "width": 98
+        },
+        {
+          "tag": "BUTTON",
+          "class": "text-ink-faint hover:text-ink hover:bg-sunk data-[active]:text-ink data-[active]:bg-sunk data-[active]:border-b-accent inline-flex items-center justify-center border-b-2 border-b-transparent px-2 py-1 transition-colors",
+          "text": "    ",
+          "width": 32
+        },
+        {
+          "tag": "circle",
+          "class": {},
+          "text": "",
+          "width": 8
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 2.5
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 2.5
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 1.800018310546875
+        },
+        {
+          "tag": "BUTTON",
+          "class": "text-ink-faint hover:text-ink hover:bg-sunk data-[active]:text-ink data-[active]:bg-sunk data-[active]:border-b-accent inline-flex items-center justify-center border-b-2 border-b-transparent px-2 py-1 transition-colors",
+          "text": "    ",
+          "width": 32
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "text": "",
+          "width": 16.589080810546875
+        }
+      ],
+      "caption": {
+        "color": "oklch(0.445 0.095 66)",
+        "opacity": "0.8",
+        "background": "oklch(0.975 0.006 255)",
+        "fontSize": "20.8px"
+      },
+      "brokenImages": []
+    }
+  ],
+  "axe": [
+    {
+      "name": "home",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "name": "about",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "name": "contact",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "name": "blog",
+      "theme": "light",
+      "violations": []
+    },
+    {
+      "name": "home",
+      "theme": "dark",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [".opacity-80"],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #906b39, background color: #f4f7fb, font size: 7.8pt (10.4px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "about",
+      "theme": "dark",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [".opacity-80"],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #906b39, background color: #f4f7fb, font size: 7.8pt (10.4px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "contact",
+      "theme": "dark",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [".opacity-80"],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #906b39, background color: #f4f7fb, font size: 7.8pt (10.4px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "blog",
+      "theme": "dark",
+      "violations": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            {
+              "target": [".opacity-80"],
+              "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #906b39, background color: #f4f7fb, font size: 7.8pt (10.4px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "consoleErrors": []
+}

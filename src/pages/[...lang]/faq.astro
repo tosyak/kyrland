@@ -15,9 +15,9 @@ import { faqPage } from '../../lib/schema-org';
 /**
  * The FAQ.
  *
- * Every answer comes from a practical page rather than being written twice, so
- * the two can never disagree — the page's own question and answer, plus its
- * shorter follow-ups. Grouped by when a reader needs the answer rather than by
+ * Travel answers come from approved practical records and their follow-ups.
+ * These records no longer have standalone pages.
+ * Grouped by when a reader needs the answer rather than by
  * subject, because that is the order people actually ask them in.
  *
  * A handful of questions are about us rather than about the country, and those
@@ -36,20 +36,21 @@ interface Item {
   answer: string;
   group: FaqGroup;
   href?: string;
+  lang?: string;
 }
 
 const fromPages: Item[] = source.flatMap((entry) => [
   {
+    lang: entry.data.locale,
     question: entry.data.question,
     answer: entry.data.answer,
     group: entry.data.faqGroup,
-    href: localizePath(`/practical/${entry.data.slug}/`, locale),
   },
   ...entry.data.moreQuestions.map((q) => ({
+    lang: entry.data.locale,
     question: q.question,
     answer: q.answer,
     group: q.faqGroup ?? entry.data.faqGroup,
-    href: localizePath(`/practical/${entry.data.slug}/`, locale),
   })),
 ]);
 
@@ -59,7 +60,7 @@ const aboutUs: Item[] = [
   {
     group: 'our-company',
     question: 'Who are you?',
-    answer: `A family company based in Kyrgyzstan, guiding since 1997 — ${seasons} seasons. Four of us: Mikhail, an IFMGA mountain guide and the founder; Alexander, a former USSR champion in climbing; Lyubov, Candidate Master of Sport in mountaineering; and Anastasia, who writes the itineraries and files the permits. We run our own vehicles and own a guesthouse at Tamga on the Issyk-Kul south shore.`,
+    answer: `A family company based in Kyrgyzstan, guiding since 1997 — ${seasons} seasons. Four of us: Mikhail, an IFMGA mountain guide and company head; Alexander, a former USSR champion in climbing; Lyubov, Candidate Master of Sport in mountaineering; and Anastasia, who writes the itineraries and files the permits. We run our own vehicles and own a guesthouse at Tamga on the Issyk-Kul south shore.`,
     href: localizePath('/about/', locale),
   },
   {
@@ -73,12 +74,6 @@ const aboutUs: Item[] = [
     question: 'Do you run the trips yourselves or subcontract them?',
     answer: `Ourselves. One of the four of us leads every trip, we use our own drivers and vehicles, and we book and pay the yurt camps, horsemen and craft families directly rather than through an agency in the capital. The felt programme has used the same two households in Bokonbayevo since 2003.`,
     href: localizePath('/about/', locale),
-  },
-  {
-    group: 'our-company',
-    question: 'Why is there archive film on a tour company website?',
-    answer: `Because we have been filming since the first season and a clip of a valley in 1998 tells you more about whether we know it than any amount of copy. The tapes are catalogued and being transferred one at a time from the originals; each film lists where it was shot, who is in it, and which of today's tours covers the same ground.`,
-    href: localizePath('/heritage/', locale),
   },
   {
     group: 'booking',
@@ -133,6 +128,9 @@ const heading: Record<FaqGroup, UIKey> = {
     ]}
   />
 
+  {locale !== 'en' && (
+    <p class="text-ink-muted mb-6 text-sm">{t(locale, 'lang.englishContent')}</p>
+  )}
   <div class="space-y-12">
     {grouped.map((section) => (
       <section aria-labelledby={`faq-${section.group}`}>
@@ -144,7 +142,7 @@ const heading: Record<FaqGroup, UIKey> = {
         </h2>
         <Accordion>
           {section.items.map((item) => (
-            <AccordionItem summary={item.question}>
+            <AccordionItem summary={item.question} lang={item.lang ?? 'en'}>
               <p class="text-ink-muted measure leading-relaxed">{item.answer}</p>
               {item.href && (
                 <p class="mt-3">
@@ -163,14 +161,4 @@ const heading: Record<FaqGroup, UIKey> = {
       </section>
     ))}
   </div>
-
-  <p class="border-rule mt-12 border-t pt-6">
-    <a
-      href={localizePath('/practical/', locale)}
-      class="text-ink hover:text-accent-text inline-flex items-center gap-1"
-    >
-      {t(locale, 'practical.heading')}
-      <Icon name="arrow-right" size={14} />
-    </a>
-  </p>
 </BaseLayout>

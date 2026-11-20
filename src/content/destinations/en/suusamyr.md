@@ -75,7 +75,14 @@ sources:
       Three-kilometre road tunnel at over 3 100 m beneath the Too-Ashuu pass, linking the Chuy
       valley to Suusamyr
     retrieved: 2026-09-15
-heroImage: ../../../assets/jailoo.jpg
+  - label: Open.kg — Museum of Kozhomkul
+    url: https://open.kg/en/tourist/leisure-and-entertainment/museums/print%3Apage%2C1%2C32992-muzey-kozhomkula.html
+    confirms: Museum context and its association with Suusamyr Valley
+    retrieved: 2026-11-04
+  - label: DWC — Kojomkul Museum
+    url: https://dwc.kg/en/places/kozhomkul-museum/
+    confirms: Museum dedicated to Kaba uulu Kojomkul in the Suusamyr area
+    retrieved: 2026-11-04
 featured: false
 order: 21
 seo:
@@ -142,3 +149,5 @@ We use Suusamyr as the pivot of the north–south itineraries rather than as a s
 of Bishkek ends here, and from here the routes fork south-east to Kyzyl-Oi and Song-Kul or south
 over Ala-Bel toward Osh. It is also where a group finds out what 2 200 m feels like before
 anything harder.
+
+The village of Kojomkul has a small museum dedicated to Kaba uulu Kojomkul, the strongman whose name is woven into local stories of the valley. It is a modest regional stop rather than a large national museum, and opening arrangements should be checked locally. The visit makes most sense as part of a slower day through Suusamyr: the valley’s history is carried by its villages and pasture routes as much as by the mountain scenery.

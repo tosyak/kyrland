@@ -73,7 +73,6 @@ sources:
     confirms: >-
       Названные водопады, памятник Гагарину и доступ с дороги южного берега
     retrieved: 2026-09-15
-heroImage: ../../../assets/pass.jpg
 featured: false
 order: 15
 seo:

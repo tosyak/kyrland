@@ -75,7 +75,6 @@ sources:
     confirms: >-
       Community-based tourism homestays and horse treks operating from the village
     retrieved: 2026-09-15
-heroImage: ../../../assets/hero.jpg
 featured: false
 order: 22
 seo:

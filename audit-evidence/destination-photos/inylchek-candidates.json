@@ -1,0 +1,3227 @@
+{
+  "slug": "inylchek",
+  "searches": [
+    {
+      "query": "Inylchek and Lake Merzbacher",
+      "resultCount": 13,
+      "error": null
+    },
+    {
+      "query": "\"Эңилчек\" filetype:bitmap",
+      "resultCount": 15,
+      "error": null
+    }
+  ],
+  "pages": [
+    {
+      "pageid": 111196741,
+      "ns": 6,
+      "title": "File:ISS021-E-5649 - View of Kyrgyzstan.jpg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 788717,
+          "width": 3072,
+          "height": 2040,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/ISS021-E-5649_-_View_of_Kyrgyzstan.jpg/500px-ISS021-E-5649_-_View_of_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 319,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/ISS021-E-5649_-_View_of_Kyrgyzstan.jpg/960px-ISS021-E-5649_-_View_of_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/ISS021-E-5649_-_View_of_Kyrgyzstan.jpg/500px-ISS021-E-5649_-_View_of_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 319,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/ISS021-E-5649_-_View_of_Kyrgyzstan.jpg/960px-ISS021-E-5649_-_View_of_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/ISS021-E-5649_-_View_of_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:ISS021-E-5649_-_View_of_Kyrgyzstan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=111196741",
+          "sha1": "eb6d15947ef2847cbdaaee2c0a7e63ddd34ad9be",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2022-10-11 08:36:36",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "ISS021-E-5649 - View of Kyrgyzstan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Inylchek|Taken with Nikon D2Xs|PD NASA|Images with annotations|Photos of Kyrgyzstan from ISS|ISS Expedition 21 Crew Earth Observations (dump)|Files from NASA with known IDs|Images from the Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center|ISS photographs taken on 2009-10-12",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.200000",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "79.900000",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "View of Kyrgyzstan taken during ISS Expedition 21.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2009-10-12 06:17:26",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS021&amp;roll=E&amp;frame=5649\">JSC Gateway to Astronaut Photography of Earth</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/en:Earth_Science_and_Remote_Sensing_Unit\" class=\"extiw\" title=\"w:en:Earth Science and Remote Sensing Unit\">Earth Science and Remote Sensing Unit</a>, <a href=\"https://en.wikipedia.org/wiki/en:Johnson_Space_Center\" class=\"extiw\" title=\"w:en:Johnson Space Center\"><span title=\"NASA field center in Houston, Texas, United States\">Lyndon B. Johnson Space Center</span></a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 111196726,
+      "ns": 6,
+      "title": "File:ISS021-E-5654 - View of Kyrgyzstan.jpg",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 740778,
+          "width": 3072,
+          "height": 2040,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/ISS021-E-5654_-_View_of_Kyrgyzstan.jpg/500px-ISS021-E-5654_-_View_of_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 319,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/ISS021-E-5654_-_View_of_Kyrgyzstan.jpg/960px-ISS021-E-5654_-_View_of_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/ISS021-E-5654_-_View_of_Kyrgyzstan.jpg/500px-ISS021-E-5654_-_View_of_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 319,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/ISS021-E-5654_-_View_of_Kyrgyzstan.jpg/960px-ISS021-E-5654_-_View_of_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/ISS021-E-5654_-_View_of_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:ISS021-E-5654_-_View_of_Kyrgyzstan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=111196726",
+          "sha1": "0665fb8827c45aa363e57d602fee2c51c700e4e5",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2022-10-11 08:00:38",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "ISS021-E-5654 - View of Kyrgyzstan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Inylchek|Taken with Nikon D2Xs|PD NASA|Images with annotations|Photos of Kyrgyzstan from ISS|ISS Expedition 21 Crew Earth Observations (dump)|Files from NASA with known IDs|Images from the Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center|ISS photographs taken on 2009-10-12",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.200000",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "79.900000",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "View of Kyrgyzstan taken during ISS Expedition 21.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2009-10-12 06:17:34",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS021&amp;roll=E&amp;frame=5654\">JSC Gateway to Astronaut Photography of Earth</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/en:Earth_Science_and_Remote_Sensing_Unit\" class=\"extiw\" title=\"w:en:Earth Science and Remote Sensing Unit\">Earth Science and Remote Sensing Unit</a>, <a href=\"https://en.wikipedia.org/wiki/en:Johnson_Space_Center\" class=\"extiw\" title=\"w:en:Johnson Space Center\"><span title=\"NASA field center in Houston, Texas, United States\">Lyndon B. Johnson Space Center</span></a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 191871569,
+      "ns": 6,
+      "title": "File:ISS021-E-5957 - View of China and Kyrgystan - Tian Shan - Inylchek (Engilchek, Enylcek) - Northern Inylchek Glacier - Musketov Glacier - Semijonov glacier - bingchuân glaciers - Pobeda Peak (Jengish Chokusu) (cropped).jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1916638,
+          "width": 2657,
+          "height": 2102,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/ISS021-E-5957_-_View_of_China_and_Kyrgystan_-_Tian_Shan_-_Inylchek_%28Engilchek%2C_Enylcek%29_-_Northern_Inylchek_Glacier_-_Musketov_Glacier_-_Semijonov_glacier_-_bingchu%C3%A2n_glaciers_-_Pobeda_Peak_%28Jengish_Chokusu%29_%28cropped%29.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 380,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/ISS021-E-5957_-_View_of_China_and_Kyrgystan_-_Tian_Shan_-_Inylchek_%28Engilchek%2C_Enylcek%29_-_Northern_Inylchek_Glacier_-_Musketov_Glacier_-_Semijonov_glacier_-_bingchu%C3%A2n_glaciers_-_Pobeda_Peak_%28Jengish_Chokusu%29_%28cropped%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/ISS021-E-5957_-_View_of_China_and_Kyrgystan_-_Tian_Shan_-_Inylchek_%28Engilchek%2C_Enylcek%29_-_Northern_Inylchek_Glacier_-_Musketov_Glacier_-_Semijonov_glacier_-_bingchu%C3%A2n_glaciers_-_Pobeda_Peak_%28Jengish_Chokusu%29_%28cropped%29.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 380,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/ISS021-E-5957_-_View_of_China_and_Kyrgystan_-_Tian_Shan_-_Inylchek_%28Engilchek%2C_Enylcek%29_-_Northern_Inylchek_Glacier_-_Musketov_Glacier_-_Semijonov_glacier_-_bingchu%C3%A2n_glaciers_-_Pobeda_Peak_%28Jengish_Chokusu%29_%28cropped%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/ISS021-E-5957_-_View_of_China_and_Kyrgystan_-_Tian_Shan_-_Inylchek_%28Engilchek%2C_Enylcek%29_-_Northern_Inylchek_Glacier_-_Musketov_Glacier_-_Semijonov_glacier_-_bingchu%C3%A2n_glaciers_-_Pobeda_Peak_%28Jengish_Chokusu%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:ISS021-E-5957_-_View_of_China_and_Kyrgystan_-_Tian_Shan_-_Inylchek_(Engilchek,_Enylcek)_-_Northern_Inylchek_Glacier_-_Musketov_Glacier_-_Semijonov_glacier_-_bingchu%C3%A2n_glaciers_-_Pobeda_Peak_(Jengish_Chokusu)_(cropped).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=191871569",
+          "sha1": "6963aac9b8a63bb14831b0daf6ee7e47a2a95395",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-05-12 20:47:01",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "ISS021-E-5957 - View of China and Kyrgystan - Tian Shan - Inylchek (Engilchek, Enylcek) - Northern Inylchek Glacier - Musketov Glacier - Semijonov glacier - bingchuân glaciers - Pobeda Peak (Jengish Chokusu) (cropped)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Jengish Chokusu|Saryjaz Range|Inylchek|Taken with Nikon D3|PD NASA|Images with annotations|Photos of China from ISS|Extracted images|Images with 10+ annotations|ISS Expedition 21 Crew Earth Observations (dump)|PD-USGov missing SDC copyright status|Files from NASA with known IDs|Images from the Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center|ISS photographs taken on 2009-10-12",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "View of China taken during ISS Expedition 21. (South is up)",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2009-10-12 06:17:07",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS021&amp;roll=E&amp;frame=5957\">JSC Gateway to Astronaut Photography of Earth</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/en:Earth_Science_and_Remote_Sensing_Unit\" class=\"extiw\" title=\"w:en:Earth Science and Remote Sensing Unit\">Earth Science and Remote Sensing Unit</a>, <a href=\"https://en.wikipedia.org/wiki/en:Johnson_Space_Center\" class=\"extiw\" title=\"w:en:Johnson Space Center\"><span title=\"NASA field center in Houston, Texas, United States\">Lyndon B. Johnson Space Center</span></a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 25162434,
+      "ns": 6,
+      "title": "File:Inylchek.png",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2030565,
+          "width": 1294,
+          "height": 654,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Inylchek.png/500px-Inylchek.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 243,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Inylchek.png/960px-Inylchek.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Inylchek.png/500px-Inylchek.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 243,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Inylchek.png/960px-Inylchek.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Inylchek.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Inylchek.png",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=25162434",
+          "sha1": "011e8d5ca75976518f60d3821e8124b7b1b99b9c",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2014-01-07 16:57:15",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Inylchek",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Old maps of China|Maps of Kazakhstan|Maps of Kyrgyzstan|Glaciers of China|Jengish Chokusu|Khan Tengri|Inylchek|OpenStreetMap maps|Glaciers of Kyrgyzstan|Lake Merzbacher|Maps of Tian Shan|Glaciers of Kazakhstan|Glaciers of the Tian Shan|Maps of glaciers of Asia",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Map of <a href=\"https://en.wikipedia.org/wiki/Engil%27chek_Glacier\" class=\"extiw\" title=\"en:Engil'chek Glacier\">Inylchek-Glacier</a> in central <a href=\"https://en.wikipedia.org/wiki/Tian_Shan\" class=\"extiw\" title=\"en:Tian Shan\">Tian Shan</a>. L.M. - Lake Merzbacher",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.opencyclemap.org/\">OpenCycleMap</a> data",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Contributors @ <a rel=\"nofollow\" class=\"external text\" href=\"http://www.openstreetmap.org/\">OpenStreetMap</a> - <a rel=\"nofollow\" class=\"external text\" href=\"http://www.opencyclemap.org/\">OpenCycleMap</a> - <a href=\"//commons.wikimedia.org/wiki/User:Watzmann\" title=\"User:Watzmann\">Watzmann</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 25062997,
+      "ns": 6,
+      "title": "File:Inylchek with Merzbacher Lake after Outburst.jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 4927341,
+          "width": 2304,
+          "height": 3072,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Inylchek_with_Merzbacher_Lake_after_Outburst.jpg/500px-Inylchek_with_Merzbacher_Lake_after_Outburst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 640,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Inylchek_with_Merzbacher_Lake_after_Outburst.jpg/960px-Inylchek_with_Merzbacher_Lake_after_Outburst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Inylchek_with_Merzbacher_Lake_after_Outburst.jpg/500px-Inylchek_with_Merzbacher_Lake_after_Outburst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 640,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Inylchek_with_Merzbacher_Lake_after_Outburst.jpg/960px-Inylchek_with_Merzbacher_Lake_after_Outburst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Inylchek_with_Merzbacher_Lake_after_Outburst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Inylchek_with_Merzbacher_Lake_after_Outburst.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=25062997",
+          "sha1": "dea53c7f6e1c14fe89a9b4543c87ae18c5485bfb",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2013-03-10 15:18:48",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Inylchek with Merzbacher Lake after Outburst",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Saryjaz Range|Inylchek|Taken with Sony DSC-W110|Glacial lakes|Lake Merzbacher|Images with annotations|Valley glaciers|Items with VRTS permission confirmed|Medial moraines in Kyrgyzstan|Confluences of glaciers",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/Engil%27chek_Glacier\" class=\"extiw\" title=\"en:Engil'chek Glacier\">Inylchek Glacier</a> with Lake Merzbacher after outburst in central <a href=\"https://en.wikipedia.org/wiki/Tian_Shan\" class=\"extiw\" title=\"en:Tian Shan\">Tian Shan</a>, Asia.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2012-03-10",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "Julia Neelmeijer",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Julia Neelmeijer",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=PermissionTicket 1%3Dhttps%3A%2F%2Fticket.wikimedia.org%2Fotrs%2Findex.pl%3FAction%3DAgentTicketZoom%26TicketNumber%3D2013031310007895 2%3D2013031310007895\"> </span>\n</p>\n<style data-mw-deduplicate=\"TemplateStyles:r1254222110\">.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}</style><table class=\"plainlinks messagebox mbox-notice layouttemplate\" role=\"presentation\" style=\"margin:0.3em 0;width:100%;\"><tbody><tr><td class=\"mbox-image\"><span typeof=\"mw:File\"><span title=\"VRT Wikimedia\"><img alt=\"VRT Wikimedia\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/120px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"75\" height=\"48\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/250px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"935\" data-file-height=\"600\"></span></span></td><td class=\"mbox-text\">This work is <a href=\"https://freedomdefined.org/Definition\" class=\"extiw\" title=\"freedomdefined:Definition\">free</a> and may be used by anyone for any purpose. If you wish to <b><a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">use this content</a></b>, you do not need to request permission as long as you follow any licensing requirements mentioned on this page.\n<p>The Wikimedia Foundation has received an e-mail confirming that the copyright holder has approved publication under the terms mentioned on this page. This correspondence has been <b><span style=\"background:transparent;color:#0f7f1f;font-weight:400;\" title=\"transparent\">reviewed</span></b> by a <a href=\"//commons.wikimedia.org/wiki/Template:PermissionTicket/Users\" title=\"Template:PermissionTicket/Users\">Volunteer Response Team (VRT) member</a> and stored in our <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team\" title=\"Commons:Volunteer Response Team\">permission archive</a>. The correspondence is available to trusted volunteers as <b><a href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2013031310007895\" class=\"extiw\" title=\"ticket:2013031310007895\">ticket #2013031310007895</a></b>.\n</p><p><small>If you have questions about the archived correspondence, please use the <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team/Noticeboard\" title=\"Commons:Volunteer Response Team/Noticeboard\">VRT noticeboard</a>.</small>\n<small>Ticket link: <a class=\"external free\" href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2013031310007895\">https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2013031310007895</a></small>\n<br><small>Find other files from the same ticket:</small> <span typeof=\"mw:File\"><a href=\"https://wcqs-beta.wmflabs.org/#%23defaultView%3AImageGrid%09%0ASELECT%20%3Fimage%20%20%20%7B%0A%20%20%3Ffile%20wdt%3AP6305%20%222013031310007895%22%20.%0A%20%20%3Ffile%20schema%3Aurl%20%3Fimage.%0A%7D%20%0A\" title=\"SDC query (SPARQL)\" rel=\"nofollow\"><img alt=\"SDC query (SPARQL)\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/20px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"15\" height=\"20\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/40px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"688\"></a></span>\n</p>\n<span id=\"field-otrs\" title=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2013031310007895\"></span></td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0 de",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0 de",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "Julia Neelmeijer",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0-de",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 113006837,
+      "ns": 6,
+      "title": "File:Khan Tengri 87 (202) Озеро Мерцбахера на Тянь-Шане.jpg",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 589264,
+          "width": 1600,
+          "height": 941,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Khan_Tengri_87_%28202%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/500px-Khan_Tengri_87_%28202%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 282,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Khan_Tengri_87_%28202%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/960px-Khan_Tengri_87_%28202%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Khan_Tengri_87_%28202%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/500px-Khan_Tengri_87_%28202%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 282,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Khan_Tengri_87_%28202%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/960px-Khan_Tengri_87_%28202%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Khan_Tengri_87_%28202%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Khan_Tengri_87_(202)_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=113006837",
+          "sha1": "22e457ded6fac0ba35f066561fb1a98dd45421ff",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-12-02 17:53:14",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Khan Tengri 87 (202) Озеро Мерцбахера на Тянь-Шане",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Saryjaz Range|Inylchek|Lake Merzbacher|Images with annotations|Self-published work|Khan Tengri expedition in 1987 by Jaan Künnap",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Khan Tengri 87. Озеро Мерцбахера на Тянь-Шане",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1987",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kynnap\" title=\"User:Kynnap\">Jaan Künnap</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 113006836,
+      "ns": 6,
+      "title": "File:Khan Tengri 87 (203) Озеро Мерцбахера на Тянь-Шане.jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 600592,
+          "width": 1600,
+          "height": 1054,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Khan_Tengri_87_%28203%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/500px-Khan_Tengri_87_%28203%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 316,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Khan_Tengri_87_%28203%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/960px-Khan_Tengri_87_%28203%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Khan_Tengri_87_%28203%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/500px-Khan_Tengri_87_%28203%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 316,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Khan_Tengri_87_%28203%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/960px-Khan_Tengri_87_%28203%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Khan_Tengri_87_%28203%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Khan_Tengri_87_(203)_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=113006836",
+          "sha1": "8ab679cbade583c72c5a67bf895508aaac6bafb1",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-12-02 17:53:14",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Khan Tengri 87 (203) Озеро Мерцбахера на Тянь-Шане",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Inylchek|Lake Merzbacher|Self-published work|Khan Tengri expedition in 1987 by Jaan Künnap",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Khan Tengri 87. Озеро Мерцбахера на Тянь-Шане",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1987",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kynnap\" title=\"User:Kynnap\">Jaan Künnap</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 113006838,
+      "ns": 6,
+      "title": "File:Khan Tengri 87 (204) Озеро Мерцбахера на Тянь-Шане.jpg",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 817589,
+          "width": 1600,
+          "height": 1058,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Khan_Tengri_87_%28204%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/500px-Khan_Tengri_87_%28204%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 317,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Khan_Tengri_87_%28204%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/960px-Khan_Tengri_87_%28204%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Khan_Tengri_87_%28204%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/500px-Khan_Tengri_87_%28204%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 317,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Khan_Tengri_87_%28204%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/960px-Khan_Tengri_87_%28204%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Khan_Tengri_87_%28204%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Khan_Tengri_87_(204)_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=113006838",
+          "sha1": "511099d44cee16e635d85624b64c7444cc2f5578",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-12-02 17:53:16",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Khan Tengri 87 (204) Озеро Мерцбахера на Тянь-Шане",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Saryjaz Range|Inylchek|Lake Merzbacher|Images with annotations|Self-published work|Khan Tengri expedition in 1987 by Jaan Künnap|Medial moraines in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Khan Tengri 87. Озеро Мерцбахера на Тянь-Шане",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1987",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kynnap\" title=\"User:Kynnap\">Jaan Künnap</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 113006839,
+      "ns": 6,
+      "title": "File:Khan Tengri 87 (205) Озеро Мерцбахера на Тянь-Шане.jpg",
+      "index": 9,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 572305,
+          "width": 1600,
+          "height": 1015,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Khan_Tengri_87_%28205%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/500px-Khan_Tengri_87_%28205%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 305,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Khan_Tengri_87_%28205%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/960px-Khan_Tengri_87_%28205%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Khan_Tengri_87_%28205%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/500px-Khan_Tengri_87_%28205%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 305,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Khan_Tengri_87_%28205%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/960px-Khan_Tengri_87_%28205%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Khan_Tengri_87_%28205%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Khan_Tengri_87_(205)_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=113006839",
+          "sha1": "aeef6ee9eec729f818ec6e5c57949a601726a952",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-12-02 17:53:16",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Khan Tengri 87 (205) Озеро Мерцбахера на Тянь-Шане",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Mountains of Kyrgyzstan|Inylchek|Lake Merzbacher|Self-published work|Khan Tengri expedition in 1987 by Jaan Künnap|Medial moraines in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Khan Tengri 87. Озеро Мерцбахера на Тянь-Шане",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1987",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kynnap\" title=\"User:Kynnap\">Jaan Künnap</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 113006840,
+      "ns": 6,
+      "title": "File:Khan Tengri 87 (206) Озеро Мерцбахера на Тянь-Шане.jpg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 654987,
+          "width": 1600,
+          "height": 1038,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Khan_Tengri_87_%28206%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/500px-Khan_Tengri_87_%28206%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 311,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Khan_Tengri_87_%28206%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/960px-Khan_Tengri_87_%28206%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Khan_Tengri_87_%28206%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/500px-Khan_Tengri_87_%28206%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 311,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Khan_Tengri_87_%28206%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/960px-Khan_Tengri_87_%28206%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Khan_Tengri_87_%28206%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Khan_Tengri_87_(206)_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=113006840",
+          "sha1": "0b3e770ee9d9458677f9d6b5b617fe74c5005a01",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-12-02 17:53:17",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Khan Tengri 87 (206) Озеро Мерцбахера на Тянь-Шане",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Inylchek|Lake Merzbacher|Self-published work|Khan Tengri expedition in 1987 by Jaan Künnap|Medial moraines in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Khan Tengri 87. Озеро Мерцбахера на Тянь-Шане",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1987",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kynnap\" title=\"User:Kynnap\">Jaan Künnap</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 113006842,
+      "ns": 6,
+      "title": "File:Khan Tengri 87 (207) Озеро Мерцбахера на Тянь-Шане.jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 665987,
+          "width": 1600,
+          "height": 1052,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Khan_Tengri_87_%28207%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/500px-Khan_Tengri_87_%28207%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 316,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Khan_Tengri_87_%28207%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/960px-Khan_Tengri_87_%28207%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Khan_Tengri_87_%28207%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/500px-Khan_Tengri_87_%28207%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 316,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Khan_Tengri_87_%28207%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg/960px-Khan_Tengri_87_%28207%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Khan_Tengri_87_%28207%29_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Khan_Tengri_87_(207)_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9C%D0%B5%D1%80%D1%86%D0%B1%D0%B0%D1%85%D0%B5%D1%80%D0%B0_%D0%BD%D0%B0_%D0%A2%D1%8F%D0%BD%D1%8C-%D0%A8%D0%B0%D0%BD%D0%B5.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=113006842",
+          "sha1": "758e2d06280f205dfa7106794a6d29ac329b3ccc",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-12-02 17:53:18",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Khan Tengri 87 (207) Озеро Мерцбахера на Тянь-Шане",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Inylchek|Lake Merzbacher|Self-published work|Khan Tengri expedition in 1987 by Jaan Künnap",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Khan Tengri 87. Озеро Мерцбахера на Тянь-Шане",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1987",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kynnap\" title=\"User:Kynnap\">Jaan Künnap</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 25062895,
+      "ns": 6,
+      "title": "File:Merzbacher Lake after Outburst.jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 4156595,
+          "width": 2592,
+          "height": 1944,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Merzbacher_Lake_after_Outburst.jpg/500px-Merzbacher_Lake_after_Outburst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Merzbacher_Lake_after_Outburst.jpg/960px-Merzbacher_Lake_after_Outburst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Merzbacher_Lake_after_Outburst.jpg/500px-Merzbacher_Lake_after_Outburst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Merzbacher_Lake_after_Outburst.jpg/960px-Merzbacher_Lake_after_Outburst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Merzbacher_Lake_after_Outburst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Merzbacher_Lake_after_Outburst.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=25062895",
+          "sha1": "a98ca0dfa6938b5a6c344de219601011374b1a7b",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2013-03-10 15:10:28",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Merzbacher Lake after Outburst",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Saryjaz Range|Inylchek|Taken with Sony DSC-W110|Lake Merzbacher|Images with annotations|Items with VRTS permission confirmed|Landslide scars in Kyrgyzstan|Glacial outburst floods",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/Engil%27chek_Glacier\" class=\"extiw\" title=\"en:Engil'chek Glacier\">Inylchek Glacier</a> with Lake Merzbacher after outburst in central <a href=\"https://en.wikipedia.org/wiki/Tian_Shan\" class=\"extiw\" title=\"en:Tian Shan\">Tian Shan</a>, Asia.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2012-03-10",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "Julia Neelmeijer",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Julia Neelmeijer",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=PermissionTicket 1%3Dhttps%3A%2F%2Fticket.wikimedia.org%2Fotrs%2Findex.pl%3FAction%3DAgentTicketZoom%26TicketNumber%3D2013031310007895 2%3D2013031310007895\"> </span>\n</p>\n<style data-mw-deduplicate=\"TemplateStyles:r1254222110\">.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}</style><table class=\"plainlinks messagebox mbox-notice layouttemplate\" role=\"presentation\" style=\"margin:0.3em 0;width:100%;\"><tbody><tr><td class=\"mbox-image\"><span typeof=\"mw:File\"><span title=\"VRT Wikimedia\"><img alt=\"VRT Wikimedia\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/120px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"75\" height=\"48\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/250px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"935\" data-file-height=\"600\"></span></span></td><td class=\"mbox-text\">This work is <a href=\"https://freedomdefined.org/Definition\" class=\"extiw\" title=\"freedomdefined:Definition\">free</a> and may be used by anyone for any purpose. If you wish to <b><a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">use this content</a></b>, you do not need to request permission as long as you follow any licensing requirements mentioned on this page.\n<p>The Wikimedia Foundation has received an e-mail confirming that the copyright holder has approved publication under the terms mentioned on this page. This correspondence has been <b><span style=\"background:transparent;color:#0f7f1f;font-weight:400;\" title=\"transparent\">reviewed</span></b> by a <a href=\"//commons.wikimedia.org/wiki/Template:PermissionTicket/Users\" title=\"Template:PermissionTicket/Users\">Volunteer Response Team (VRT) member</a> and stored in our <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team\" title=\"Commons:Volunteer Response Team\">permission archive</a>. The correspondence is available to trusted volunteers as <b><a href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2013031310007895\" class=\"extiw\" title=\"ticket:2013031310007895\">ticket #2013031310007895</a></b>.\n</p><p><small>If you have questions about the archived correspondence, please use the <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team/Noticeboard\" title=\"Commons:Volunteer Response Team/Noticeboard\">VRT noticeboard</a>.</small>\n<small>Ticket link: <a class=\"external free\" href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2013031310007895\">https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2013031310007895</a></small>\n<br><small>Find other files from the same ticket:</small> <span typeof=\"mw:File\"><a href=\"https://wcqs-beta.wmflabs.org/#%23defaultView%3AImageGrid%09%0ASELECT%20%3Fimage%20%20%20%7B%0A%20%20%3Ffile%20wdt%3AP6305%20%222013031310007895%22%20.%0A%20%20%3Ffile%20schema%3Aurl%20%3Fimage.%0A%7D%20%0A\" title=\"SDC query (SPARQL)\" rel=\"nofollow\"><img alt=\"SDC query (SPARQL)\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/20px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"15\" height=\"20\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/40px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"688\"></a></span>\n</p>\n<span id=\"field-otrs\" title=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2013031310007895\"></span></td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0 de",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0 de",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "Julia Neelmeijer",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0-de",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 94912803,
+      "ns": 6,
+      "title": "File:The central Tian-Shan mountains 1902-1903 (IA centraltianshanm00merz).pdf",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 16426946,
+          "width": 731,
+          "height": 1216,
+          "pagecount": 348,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/The_central_Tian-Shan_mountains_1902-1903_%28IA_centraltianshanm00merz%29.pdf/page1-500px-The_central_Tian-Shan_mountains_1902-1903_%28IA_centraltianshanm00merz%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 798,
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/The_central_Tian-Shan_mountains_1902-1903_%28IA_centraltianshanm00merz%29.pdf/page1-500px-The_central_Tian-Shan_mountains_1902-1903_%28IA_centraltianshanm00merz%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 798
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/The_central_Tian-Shan_mountains_1902-1903_%28IA_centraltianshanm00merz%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_central_Tian-Shan_mountains_1902-1903_(IA_centraltianshanm00merz).pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=94912803",
+          "sha1": "4c3383d03ba439263e4be9d4358e37ca58090161",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2020-10-10 06:19:18",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nThe central Tian-Shan mountains 1902-1903</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books published in London|Books uploaded by Fæ|Books without Wikidata item|California Digital Library",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\nMerzbacher, Gottfried, 1843-1926</div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\nSubjects: Tien Shan</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<dl><dd><a href=\"//archive.org/details/centraltianshanm00merz\" class=\"extiw\" title=\"iarchive:centraltianshanm00merz\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier</bdi>: centraltianshanm00merz</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/centraltianshanm00merz/centraltianshanm00merz.pdf\">https://archive.org/download/centraltianshanm00merz/centraltianshanm00merz.pdf</a></dd></dl>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 194889956,
+      "ns": 6,
+      "title": "File:Aerial view from a helicopter of glaciated peaks above South Engilchek Glacier, Central Tian Shan, Kyrgyzstan.jpg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 18240838,
+          "width": 6000,
+          "height": 4000,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Aerial_view_from_a_helicopter_of_glaciated_peaks_above_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Aerial_view_from_a_helicopter_of_glaciated_peaks_above_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Aerial_view_from_a_helicopter_of_glaciated_peaks_above_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Aerial_view_from_a_helicopter_of_glaciated_peaks_above_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Aerial_view_from_a_helicopter_of_glaciated_peaks_above_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Aerial_view_from_a_helicopter_of_glaciated_peaks_above_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Aerial_view_from_a_helicopter_of_glaciated_peaks_above_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Aerial_view_from_a_helicopter_of_glaciated_peaks_above_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Aerial_view_from_a_helicopter_of_glaciated_peaks_above_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Aerial_view_from_a_helicopter_of_glaciated_peaks_above_South_Engilchek_Glacier,_Central_Tian_Shan,_Kyrgyzstan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=194889956",
+          "sha1": "0b728153e8f3e3d371babe764e5fa9bc94b88751",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-06-30 16:50:31",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Aerial view from a helicopter of glaciated peaks above South Engilchek Glacier, Central Tian Shan, Kyrgyzstan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Saryjaz Range|Glaciers of Kyrgyzstan|Images with annotations|Self-published work|Files with coordinates missing SDC location of creation|Mountains of Kyrgyzstan between 5500 and 5999 meters|Aerial photographs of Issyk-Kul Region|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC participant in|Mountains of the Tian Shan|Images from Wiki Loves Earth 2026|Images from Wiki Loves Earth 2026 in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.275990",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "79.802975",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Aerial view from a helicopter over the South Engilchek Glacier area in the Central Tian Shan, Kyrgyzstan. The photograph shows snow-covered mountain peaks, steep glaciated slopes, and glacier tributaries descending toward the main glacier valley.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-08-01",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Maryliflower\" title=\"User:Maryliflower\">Maryliflower</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 194889948,
+      "ns": 6,
+      "title": "File:Aerial view of melting glacier surface on South Engilchek Glacier, Central Tian Shan, Kyrgyzstan.jpg",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 14965290,
+          "width": 5814,
+          "height": 3876,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Aerial_view_of_melting_glacier_surface_on_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Aerial_view_of_melting_glacier_surface_on_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Aerial_view_of_melting_glacier_surface_on_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Aerial_view_of_melting_glacier_surface_on_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Aerial_view_of_melting_glacier_surface_on_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Aerial_view_of_melting_glacier_surface_on_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Aerial_view_of_melting_glacier_surface_on_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Aerial_view_of_melting_glacier_surface_on_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Aerial_view_of_melting_glacier_surface_on_South_Engilchek_Glacier%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_melting_glacier_surface_on_South_Engilchek_Glacier,_Central_Tian_Shan,_Kyrgyzstan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=194889948",
+          "sha1": "ebeeb555401a300486a66fc4533f0fd580ce257d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-07-01 05:45:10",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Aerial view of melting glacier surface on South Engilchek Glacier, Central Tian Shan, Kyrgyzstan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Inylchek|Images with annotations|Self-published work|Files with coordinates missing SDC location of creation|Aerial photographs of Issyk-Kul Region|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC source of file|Images from Wiki Loves Earth missing SDC creator|Images from Wiki Loves Earth missing SDC participant in|Images from Wiki Loves Earth 2026|Images from Wiki Loves Earth 2026 in Kyrgyzstan|Images from Wiki Loves Earth 2026 Human Rights and Environment Special Nomination|Pik Nansen|Wiki Loves Earth 2026 in Kyrgyzstan long list",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.210088",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "79.853163",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Aerial view from a helicopter of the South Engilchek (Inylchek) Glacier and Peak Nansen, Central Tien Shan, Kyrgyzstan. Across the valley floor lies the glacier's debris-covered tongue, one of the largest in the Tien Shan. In summer, when Central Asia gets almost no rain, the region's rivers run mostly on glacial meltwater. Irrigation, hydropower and drinking water for millions of people in Kyrgyzstan and neighboring countries depend on this flow. Between 1961 and 2012, Tien Shan glaciers lost 27% of their mass and 18% of their area, and mountain winters are getting less snowy every year.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-08-01",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Maryliflower\" title=\"User:Maryliflower\">Maryliflower</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 194889961,
+      "ns": 6,
+      "title": "File:Cloud on Pik Trekhglavy from South Engilchek Base Camp, Central Tian Shan, Kyrgyzstan.jpg",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 15660363,
+          "width": 6000,
+          "height": 4000,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Cloud_on_Pik_Trekhglavy_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Cloud_on_Pik_Trekhglavy_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Cloud_on_Pik_Trekhglavy_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Cloud_on_Pik_Trekhglavy_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Cloud_on_Pik_Trekhglavy_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Cloud_on_Pik_Trekhglavy_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Cloud_on_Pik_Trekhglavy_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Cloud_on_Pik_Trekhglavy_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Cloud_on_Pik_Trekhglavy_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cloud_on_Pik_Trekhglavy_from_South_Engilchek_Base_Camp,_Central_Tian_Shan,_Kyrgyzstan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=194889961",
+          "sha1": "19856cbde1fe7064ecf4c2a9eafa9f6199e82364",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-06-30 16:50:36",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Cloud on Pik Trekhglavy from South Engilchek Base Camp, Central Tian Shan, Kyrgyzstan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Mountains of Kyrgyzstan|Inylchek|Self-published work|Unassessed QI candidates|Files with coordinates missing SDC location of creation|Uploaded via Campaign:wle-kg|Khan Tengri national park|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC participant in|Mountains of the Tian Shan|Images from Wiki Loves Earth 2026|Images from Wiki Loves Earth 2026 in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.142086",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "80.097143",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "View of Pik Trekhglavy in cloudy weather in the Central Tian Shan, Kyrgyzstan, as seen from South Engilchek Base Camp. The photograph shows a cloud descending onto the snow-covered summit and upper slopes of the mountain, which stands opposite Khan Tengri.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-08-02",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Maryliflower\" title=\"User:Maryliflower\">Maryliflower</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 168125190,
+      "ns": 6,
+      "title": "File:Glacier valley in Khan Tengri Nature Park, Tien Shan.jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 21900807,
+          "width": 6000,
+          "height": 4000,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Glacier_valley_in_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg/500px-Glacier_valley_in_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Glacier_valley_in_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg/960px-Glacier_valley_in_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Glacier_valley_in_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg/500px-Glacier_valley_in_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Glacier_valley_in_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg/960px-Glacier_valley_in_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Glacier_valley_in_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Glacier_valley_in_Khan_Tengri_Nature_Park,_Tien_Shan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=168125190",
+          "sha1": "942359ad76ee0707763a560ffb1aa703de8d2216",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2025-10-27 23:16:10",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Glacier valley in Khan Tengri Nature Park, Tien Shan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Mountains of Kyrgyzstan|Inylchek|Retouched pictures|Images with annotations|Self-published work|Mountains with snow|Clouds and blue sky|Kyrgyzstan photographs taken on 2021-08-01|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth 2025 in Kyrgyzstan|Images from Wiki Loves Earth 2025|Featured pictures from Wiki Loves Earth 2025 in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality|featured",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.157222",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "79.959973",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Glacier valley Komsomolets in Khan Tengri Nature Park, Tien Shan. Photo taken from a helicopter over the South Engilchek Glacier",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-08-01 10:07:33",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Maryliflower\" title=\"User:Maryliflower\">Maryliflower</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 168106019,
+      "ns": 6,
+      "title": "File:Jengish Chokusu (Victory Peak, Pik Pobeda), Southern Inylchek Glacier, Tien Shan — Golden Hour.jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 13732933,
+          "width": 5932,
+          "height": 3955,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Jengish_Chokusu_%28Victory_Peak%2C_Pik_Pobeda%29%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg/500px-Jengish_Chokusu_%28Victory_Peak%2C_Pik_Pobeda%29%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Jengish_Chokusu_%28Victory_Peak%2C_Pik_Pobeda%29%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg/960px-Jengish_Chokusu_%28Victory_Peak%2C_Pik_Pobeda%29%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Jengish_Chokusu_%28Victory_Peak%2C_Pik_Pobeda%29%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg/500px-Jengish_Chokusu_%28Victory_Peak%2C_Pik_Pobeda%29%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Jengish_Chokusu_%28Victory_Peak%2C_Pik_Pobeda%29%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg/960px-Jengish_Chokusu_%28Victory_Peak%2C_Pik_Pobeda%29%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Jengish_Chokusu_%28Victory_Peak%2C_Pik_Pobeda%29%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jengish_Chokusu_(Victory_Peak,_Pik_Pobeda),_Southern_Inylchek_Glacier,_Tien_Shan_%E2%80%94_Golden_Hour.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=168106019",
+          "sha1": "04f883cf34bbbc74794b11e151ff3b68026f9840",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2025-06-20 12:24:58",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Jengish Chokusu (Victory Peak, Pik Pobeda), Southern Inylchek Glacier, Tien Shan — Golden Hour",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Jengish Chokusu|Inylchek|Self-published work|Files with coordinates missing SDC location of creation|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth 2025 in Kyrgyzstan|Images from Wiki Loves Earth 2025",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.142112",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "80.097160",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Jengish Chokusu (Victory Peak, Pik Pobeda), Southern Inylchek Glacier, Tien Shan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-08-01 19:58:27",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Maryliflower\" title=\"User:Maryliflower\">Maryliflower</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 168106000,
+      "ns": 6,
+      "title": "File:Khan Tengri, Southern Inylchek Glacier, Tien Shan — Golden Hour.jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 9261334,
+          "width": 5383,
+          "height": 3589,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Khan_Tengri%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg/500px-Khan_Tengri%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Khan_Tengri%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg/960px-Khan_Tengri%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Khan_Tengri%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg/500px-Khan_Tengri%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Khan_Tengri%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg/960px-Khan_Tengri%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Khan_Tengri%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Khan_Tengri,_Southern_Inylchek_Glacier,_Tien_Shan_%E2%80%94_Golden_Hour.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=168106000",
+          "sha1": "6b9fcc736d40ed7d830d6436626fdaf520445816",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2025-06-20 12:24:36",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Khan Tengri, Southern Inylchek Glacier, Tien Shan — Golden Hour",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Khan Tengri|Self-published work|Files with coordinates missing SDC location of creation|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth 2025 in Kyrgyzstan|Images from Wiki Loves Earth 2025",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.142123",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "80.097142",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Khan Tengri, Southern Inylchek Glacier, Tien Shan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-08-01 19:44:06",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Maryliflower\" title=\"User:Maryliflower\">Maryliflower</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 194889955,
+      "ns": 6,
+      "title": "File:Khan Tengri Peak and Chapaev Peak at sunset from South Engilchek Base Camp, Tengri-Tag ridge, Central Tian Shan, Kyrgyzstan.jpg",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6369579,
+          "width": 5769,
+          "height": 3842,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Khan_Tengri_Peak_and_Chapaev_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Khan_Tengri_Peak_and_Chapaev_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Khan_Tengri_Peak_and_Chapaev_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Khan_Tengri_Peak_and_Chapaev_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Khan_Tengri_Peak_and_Chapaev_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Khan_Tengri_Peak_and_Chapaev_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Khan_Tengri_Peak_and_Chapaev_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Khan_Tengri_Peak_and_Chapaev_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Khan_Tengri_Peak_and_Chapaev_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Khan_Tengri_Peak_and_Chapaev_Peak_at_sunset_from_South_Engilchek_Base_Camp,_Tengri-Tag_ridge,_Central_Tian_Shan,_Kyrgyzstan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=194889955",
+          "sha1": "8da4752288d425c4384874ce3c2a2cdd5c7b39be",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-06-30 16:50:31",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Khan Tengri Peak and Chapaev Peak at sunset from South Engilchek Base Camp, Tengri-Tag ridge, Central Tian Shan, Kyrgyzstan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Khan Tengri|Chapayev Peak|Images with annotations|Self-published work|Files with coordinates missing SDC location of creation|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC source of file|Images from Wiki Loves Earth missing SDC creator|Images from Wiki Loves Earth missing SDC participant in|Images from Wiki Loves Earth 2026|Images from Wiki Loves Earth 2026 in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.142106",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "80.097153",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "View of Khan Tengri Peak (6995 m) and Chapaev Peak (6371 m) at sunset on the Tengri-Tag ridge in the Central Tian Shan, Kyrgyzstan, as seen from South Engilchek Base Camp.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-08-01",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Maryliflower\" title=\"User:Maryliflower\">Maryliflower</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 194889950,
+      "ns": 6,
+      "title": "File:Khan Tengri Peak at sunset from South Engilchek Base Camp, Tengri-Tag ridge, Central Tian Shan, Kyrgyzstan.jpg",
+      "index": 9,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 9140373,
+          "width": 5786,
+          "height": 3857,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Khan_Tengri_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Khan_Tengri_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Khan_Tengri_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Khan_Tengri_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Khan_Tengri_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Khan_Tengri_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Khan_Tengri_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Khan_Tengri_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Khan_Tengri_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Khan_Tengri_Peak_at_sunset_from_South_Engilchek_Base_Camp,_Tengri-Tag_ridge,_Central_Tian_Shan,_Kyrgyzstan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=194889950",
+          "sha1": "086ade62858ad9e2bfd81f953b0d97a9f1939af2",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-07-05 06:44:51",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Khan Tengri Peak at sunset from South Engilchek Base Camp, Tengri-Tag ridge, Central Tian Shan, Kyrgyzstan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Khan Tengri|Images with annotations|Self-published work|Files with coordinates missing SDC location of creation|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC source of file|Images from Wiki Loves Earth missing SDC creator|Images from Wiki Loves Earth missing SDC participant in|Images from Wiki Loves Earth 2026|Images from Wiki Loves Earth 2026 in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.142112",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "80.097160",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Khan Tengri Peak illuminated by sunset light on the Tengri-Tag ridge in the Central Tian Shan, Kyrgyzstan, as seen from South Engilchek Base Camp. The photograph shows the snow-covered summit glowing in golden hour light above dark high-altitude mountain slopes, with the Shatyor peaks visible in the background.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-08-01",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Maryliflower\" title=\"User:Maryliflower\">Maryliflower</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 194889951,
+      "ns": 6,
+      "title": "File:Maxim Gorky Peak from South Engilchek Base Camp, Tengri-Tag ridge, Central Tian Shan, Kyrgyzstan.jpg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 11755556,
+          "width": 6000,
+          "height": 4000,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Maxim_Gorky_Peak_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Maxim_Gorky_Peak_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Maxim_Gorky_Peak_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Maxim_Gorky_Peak_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Maxim_Gorky_Peak_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Maxim_Gorky_Peak_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Maxim_Gorky_Peak_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Maxim_Gorky_Peak_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Maxim_Gorky_Peak_from_South_Engilchek_Base_Camp%2C_Tengri-Tag_ridge%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Maxim_Gorky_Peak_from_South_Engilchek_Base_Camp,_Tengri-Tag_ridge,_Central_Tian_Shan,_Kyrgyzstan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=194889951",
+          "sha1": "9b8d616d8936389246fc0f9da036dce759ffdb5d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-06-30 16:50:26",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Maxim Gorky Peak from South Engilchek Base Camp, Tengri-Tag ridge, Central Tian Shan, Kyrgyzstan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Gorky Peak|Self-published work|Files with coordinates missing SDC location of creation|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC source of file|Images from Wiki Loves Earth missing SDC creator|Images from Wiki Loves Earth missing SDC participant in|Images from Wiki Loves Earth 2026|Images from Wiki Loves Earth 2026 in Kyrgyzstan|Wiki Loves Earth 2026 in Kyrgyzstan long list|Wiki Loves Earth 2026 in Kyrgyzstan short list",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.142093",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "80.097122",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "View of Maxim Gorky Peak, 6,050 m, on the Tengri-Tag ridge in the Central Tian Shan, Kyrgyzstan, as seen from South Engilchek Base Camp.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-08-02",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Maryliflower\" title=\"User:Maryliflower\">Maryliflower</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 168110403,
+      "ns": 6,
+      "title": "File:Melt cave in a glacier, Southern Inylchek, Khan Tengri Nature Park, Tien Shan.jpg",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 22164852,
+          "width": 7031,
+          "height": 3508,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Melt_cave_in_a_glacier%2C_Southern_Inylchek%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg/500px-Melt_cave_in_a_glacier%2C_Southern_Inylchek%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 239,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Melt_cave_in_a_glacier%2C_Southern_Inylchek%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg/960px-Melt_cave_in_a_glacier%2C_Southern_Inylchek%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Melt_cave_in_a_glacier%2C_Southern_Inylchek%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg/500px-Melt_cave_in_a_glacier%2C_Southern_Inylchek%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 239,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Melt_cave_in_a_glacier%2C_Southern_Inylchek%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg/960px-Melt_cave_in_a_glacier%2C_Southern_Inylchek%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Melt_cave_in_a_glacier%2C_Southern_Inylchek%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Melt_cave_in_a_glacier,_Southern_Inylchek,_Khan_Tengri_Nature_Park,_Tien_Shan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=168110403",
+          "sha1": "169a8a06b87ed0b1573e9eacf731ea8491d08042",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2025-06-20 13:34:46",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Melt cave in a glacier, Southern Inylchek, Khan Tengri Nature Park, Tien Shan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Caves in Kyrgyzstan|Self-published work|Files with coordinates missing SDC location of creation|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC depicts|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth 2025 in Kyrgyzstan|Images from Wiki Loves Earth 2025",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.141807",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "80.099298",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Melt cave in a glacier, Southern Inylchek, Khan Tengri Nature Park, Tien Shan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-08-01 15:32:27",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Maryliflower\" title=\"User:Maryliflower\">Maryliflower</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 194889959,
+      "ns": 6,
+      "title": "File:Pik Pobedy and Vazha-Pshavela Peak at sunset from South Engilchek Base Camp, Central Tian Shan, Kyrgyzstan.jpg",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 12291543,
+          "width": 5782,
+          "height": 3855,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Pik_Pobedy_and_Vazha-Pshavela_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Pik_Pobedy_and_Vazha-Pshavela_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Pik_Pobedy_and_Vazha-Pshavela_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Pik_Pobedy_and_Vazha-Pshavela_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Pik_Pobedy_and_Vazha-Pshavela_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Pik_Pobedy_and_Vazha-Pshavela_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Pik_Pobedy_and_Vazha-Pshavela_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Pik_Pobedy_and_Vazha-Pshavela_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Pik_Pobedy_and_Vazha-Pshavela_Peak_at_sunset_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Pik_Pobedy_and_Vazha-Pshavela_Peak_at_sunset_from_South_Engilchek_Base_Camp,_Central_Tian_Shan,_Kyrgyzstan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=194889959",
+          "sha1": "6fab04794855e66ed72aa999fea50f36d07605ff",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-06-30 16:50:35",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Pik Pobedy and Vazha-Pshavela Peak at sunset from South Engilchek Base Camp, Central Tian Shan, Kyrgyzstan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Jengish Chokusu|Inylchek|Images with annotations|Self-published work|Files with Assessments template missing SDC Commons quality assessment|Files with coordinates missing SDC location of creation|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC source of file|Images from Wiki Loves Earth missing SDC creator|Images from Wiki Loves Earth missing SDC participant in|Pik Vazha Pshavela|Images from Wiki Loves Earth 2026|Images from Wiki Loves Earth 2026 in Kyrgyzstan|Featured pictures from Wiki Loves Earth 2026 in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality|featured",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.142112",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "80.097160",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "View of Jengish Chokusu / Victory Peak / Pik Pobeda (7439 m) and Vazha-Pshavela Peak (6918 m) at sunset in the Central Tian Shan, Kyrgyzstan, as seen from South Engilchek Base Camp.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-08-01",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Maryliflower\" title=\"User:Maryliflower\">Maryliflower</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 194889960,
+      "ns": 6,
+      "title": "File:Pik Pobedy and Vazha-Pshavela Peak in clouds from South Engilchek Base Camp, Central Tian Shan, Kyrgyzstan.jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 15007904,
+          "width": 6000,
+          "height": 4000,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Pik_Pobedy_and_Vazha-Pshavela_Peak_in_clouds_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Pik_Pobedy_and_Vazha-Pshavela_Peak_in_clouds_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Pik_Pobedy_and_Vazha-Pshavela_Peak_in_clouds_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Pik_Pobedy_and_Vazha-Pshavela_Peak_in_clouds_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Pik_Pobedy_and_Vazha-Pshavela_Peak_in_clouds_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-Pik_Pobedy_and_Vazha-Pshavela_Peak_in_clouds_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Pik_Pobedy_and_Vazha-Pshavela_Peak_in_clouds_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-Pik_Pobedy_and_Vazha-Pshavela_Peak_in_clouds_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Pik_Pobedy_and_Vazha-Pshavela_Peak_in_clouds_from_South_Engilchek_Base_Camp%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Pik_Pobedy_and_Vazha-Pshavela_Peak_in_clouds_from_South_Engilchek_Base_Camp,_Central_Tian_Shan,_Kyrgyzstan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=194889960",
+          "sha1": "42271432058aa583c99f91cfe9938e1ede0080bc",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-06-30 16:50:36",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Pik Pobedy and Vazha-Pshavela Peak in clouds from South Engilchek Base Camp, Central Tian Shan, Kyrgyzstan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Jengish Chokusu|Inylchek|Images with annotations|Self-published work|Files with coordinates missing SDC location of creation|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC source of file|Images from Wiki Loves Earth missing SDC creator|Images from Wiki Loves Earth missing SDC participant in|Pik Vazha Pshavela|Images from Wiki Loves Earth 2026|Images from Wiki Loves Earth 2026 in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.142051",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "80.097077",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "View of Jengish Chokusu (Victory Peak, Pik Pobeda) and Vazha-Pshavela Peak in cloudy weather in the Central Tian Shan, Kyrgyzstan, as seen from South Engilchek Base Camp.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-08-02",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Maryliflower\" title=\"User:Maryliflower\">Maryliflower</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 168120544,
+      "ns": 6,
+      "title": "File:Rock cairn on the South Inylchek Glacier, with Jengish Chokusu (Victory Peak) in the background, Khan Tengri Nature Park, Tien Shan.jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 11389459,
+          "width": 5873,
+          "height": 3915,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Rock_cairn_on_the_South_Inylchek_Glacier%2C_with_Jengish_Chokusu_%28Victory_Peak%29_in_the_background%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg/500px-Rock_cairn_on_the_South_Inylchek_Glacier%2C_with_Jengish_Chokusu_%28Victory_Peak%29_in_the_background%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Rock_cairn_on_the_South_Inylchek_Glacier%2C_with_Jengish_Chokusu_%28Victory_Peak%29_in_the_background%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg/960px-Rock_cairn_on_the_South_Inylchek_Glacier%2C_with_Jengish_Chokusu_%28Victory_Peak%29_in_the_background%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Rock_cairn_on_the_South_Inylchek_Glacier%2C_with_Jengish_Chokusu_%28Victory_Peak%29_in_the_background%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg/500px-Rock_cairn_on_the_South_Inylchek_Glacier%2C_with_Jengish_Chokusu_%28Victory_Peak%29_in_the_background%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Rock_cairn_on_the_South_Inylchek_Glacier%2C_with_Jengish_Chokusu_%28Victory_Peak%29_in_the_background%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg/960px-Rock_cairn_on_the_South_Inylchek_Glacier%2C_with_Jengish_Chokusu_%28Victory_Peak%29_in_the_background%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Rock_cairn_on_the_South_Inylchek_Glacier%2C_with_Jengish_Chokusu_%28Victory_Peak%29_in_the_background%2C_Khan_Tengri_Nature_Park%2C_Tien_Shan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Rock_cairn_on_the_South_Inylchek_Glacier,_with_Jengish_Chokusu_(Victory_Peak)_in_the_background,_Khan_Tengri_Nature_Park,_Tien_Shan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=168120544",
+          "sha1": "1ad4802bb7ebf29f68feca1ebb4c4bf0e7d3478f",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2025-06-20 16:39:33",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Rock cairn on the South Inylchek Glacier, with Jengish Chokusu (Victory Peak) in the background, Khan Tengri Nature Park, Tien Shan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Jengish Chokusu|Inylchek|Images with annotations|Self-published work|Files with coordinates missing SDC location of creation|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth 2025 in Kyrgyzstan|Images from Wiki Loves Earth 2025|Pik Vazha Pshavela",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.142333",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "80.096778",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Rock cairn on the South Inylchek Glacier, with Jengish Chokusu (Victory Peak) in the background, Khan Tengri Nature Park, Tien Shan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-08-02 12:41:32",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Maryliflower\" title=\"User:Maryliflower\">Maryliflower</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 196570903,
+      "ns": 6,
+      "title": "File:Snow-covered peaks at sunset above South Engilchek Glacier, Khan Tengri National Park, Kyrgyzstan.jpg",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 9881888,
+          "width": 5929,
+          "height": 3953,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Snow-covered_peaks_at_sunset_above_South_Engilchek_Glacier%2C_Khan_Tengri_National_Park%2C_Kyrgyzstan.jpg/500px-Snow-covered_peaks_at_sunset_above_South_Engilchek_Glacier%2C_Khan_Tengri_National_Park%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Snow-covered_peaks_at_sunset_above_South_Engilchek_Glacier%2C_Khan_Tengri_National_Park%2C_Kyrgyzstan.jpg/960px-Snow-covered_peaks_at_sunset_above_South_Engilchek_Glacier%2C_Khan_Tengri_National_Park%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Snow-covered_peaks_at_sunset_above_South_Engilchek_Glacier%2C_Khan_Tengri_National_Park%2C_Kyrgyzstan.jpg/500px-Snow-covered_peaks_at_sunset_above_South_Engilchek_Glacier%2C_Khan_Tengri_National_Park%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Snow-covered_peaks_at_sunset_above_South_Engilchek_Glacier%2C_Khan_Tengri_National_Park%2C_Kyrgyzstan.jpg/960px-Snow-covered_peaks_at_sunset_above_South_Engilchek_Glacier%2C_Khan_Tengri_National_Park%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Snow-covered_peaks_at_sunset_above_South_Engilchek_Glacier%2C_Khan_Tengri_National_Park%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Snow-covered_peaks_at_sunset_above_South_Engilchek_Glacier,_Khan_Tengri_National_Park,_Kyrgyzstan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=196570903",
+          "sha1": "5cee633c61afa4c67699efa9ad650e0d5528aa6e",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-07-31 17:56:13",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Snow-covered peaks at sunset above South Engilchek Glacier, Khan Tengri National Park, Kyrgyzstan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Files with coordinates missing SDC location of creation|Uploaded via Campaign:wle-kg|Khan Tengri national park",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.142145",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "80.097152",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Snow-covered peaks above the South Engilchek Glacier at sunset, Khan Tengri National Park, Central Tian Shan, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-08-01 20:00:26",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Maryliflower\" title=\"User:Maryliflower\">Maryliflower</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 194889963,
+      "ns": 6,
+      "title": "File:View between Khan Tengri Peak and Pik Trekhglavy, Central Tian Shan, Kyrgyzstan.jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 9621743,
+          "width": 6000,
+          "height": 4000,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/View_between_Khan_Tengri_Peak_and_Pik_Trekhglavy%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-View_between_Khan_Tengri_Peak_and_Pik_Trekhglavy%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/View_between_Khan_Tengri_Peak_and_Pik_Trekhglavy%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-View_between_Khan_Tengri_Peak_and_Pik_Trekhglavy%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/View_between_Khan_Tengri_Peak_and_Pik_Trekhglavy%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/500px-View_between_Khan_Tengri_Peak_and_Pik_Trekhglavy%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/View_between_Khan_Tengri_Peak_and_Pik_Trekhglavy%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg/960px-View_between_Khan_Tengri_Peak_and_Pik_Trekhglavy%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/View_between_Khan_Tengri_Peak_and_Pik_Trekhglavy%2C_Central_Tian_Shan%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:View_between_Khan_Tengri_Peak_and_Pik_Trekhglavy,_Central_Tian_Shan,_Kyrgyzstan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=194889963",
+          "sha1": "6ba466e5a9ee61813abd8ec95c46dae72564c9ed",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-06-30 16:50:39",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "View between Khan Tengri Peak and Pik Trekhglavy, Central Tian Shan, Kyrgyzstan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Files with coordinates missing SDC location of creation|August 2021 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC participant in|Images from Wiki Loves Earth 2026|Images from Wiki Loves Earth 2026 in Kyrgyzstan|Wiki Loves Earth 2026 in Kyrgyzstan long list",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.142696",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "80.096044",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "View between Khan Tengri Peak and Pik Trekhglavy in the Central Tian Shan, Kyrgyzstan. The photograph shows snow-covered mountain slopes, glaciated terrain, and a narrow high-altitude gap between the two peaks.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-08-02",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Maryliflower\" title=\"User:Maryliflower\">Maryliflower</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

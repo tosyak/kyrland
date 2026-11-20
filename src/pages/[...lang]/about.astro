@@ -2,34 +2,24 @@
 import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
-import Picture from '../../components/Picture.astro';
 import ShyrdakRule from '../../components/ShyrdakRule.astro';
 import FoundedMark from '../../components/FoundedMark.astro';
 import GuideProfileCard from '../../components/GuideProfileCard.astro';
 import { t } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
 import { getCompany, getGuides } from '../../lib/content';
-import { ridgeNow } from '../../data/images';
 
 /**
  * About.
  *
- * The full timeline and the archive films live on /heritage, reachable from
- * the footer; this page no longer keeps a shorter copy of its own.
+ * The family's story and guide profiles.
  */
 export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
 
-const guides = await getGuides();
-/*
- * Off the team list shown here, on request — everything else about her stays
- * live: tours she co-leads, the felt programme, her first-hand destination
- * notes, `respondingGuide` on the contact page, and the 2003 archive footage
- * she appears in. `getGuide('anastasia')` still resolves everywhere else.
- */
-const team = guides.filter((guide) => guide.data.slug !== 'anastasia');
+const guides = await getGuides(locale);
 const company = await getCompany();
 
 const d = company?.data;
@@ -84,19 +74,9 @@ const hasCompanyDetails = Boolean(
       </div>
     </div>
 
-    <figure class="m-0">
-      <Picture
-        src={ridgeNow}
-        alt="A snow ridge in the Terskey Ala-Too under a clear sky, the kind of ground the company has worked since 1997."
-        widths={[320, 640]}
-        sizes="(min-width: 64rem) 20rem, 92vw"
-        class="horn border-rule w-full border object-cover"
-        pictureClass="block"
-      />
-      <figcaption class="border-rule mt-4 border-t pt-4">
-        <FoundedMark locale={locale} size="md" />
-      </figcaption>
-    </figure>
+    <aside class="border-rule border-t pt-4">
+      <FoundedMark locale={locale} size="md" />
+    </aside>
   </section>
 
   <ShyrdakRule variant="contour" class="my-12" />
@@ -107,7 +87,7 @@ const hasCompanyDetails = Boolean(
       {t(locale, 'about.teamHeading')}
     </h2>
     <ul role="list" class="space-y-6">
-      {team.map((guide) => (
+      {guides.map((guide) => (
         <GuideProfileCard locale={locale} guide={guide} />
       ))}
     </ul>

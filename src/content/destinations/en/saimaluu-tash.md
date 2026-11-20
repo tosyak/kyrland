@@ -74,7 +74,14 @@ sources:
     confirms: >-
       Images on more than 10 000 basalt boulders; access restricted to a short July–August window
     retrieved: 2026-09-15
-heroImage: ../../../assets/archive-felt.jpg
+  - label: UNESCO World Heritage Centre — Silk Roads Sites in Kyrgyzstan
+    url: https://whc.unesco.org/en/tentativelists/5518/
+    confirms: Safid Bulan cultural landscape and the Shah-Fazil mausoleum
+    retrieved: 2026-11-04
+  - label: Open.kg — Mausoleum of Shah-Fazil
+    url: https://open.kg/en/tourist/the-attractions-of-kyrgyzstan/print%3Apage%2C1%2C62-mavzoley-shah-fazil.html
+    confirms: Complex location in Safed-Bulan and heritage context
+    retrieved: 2026-11-04
 featured: false
 order: 25
 seo:
@@ -144,3 +151,5 @@ nobody sees it. Kyrgyzstan has petroglyphs at Cholpon-Ata that anyone can walk r
 Saimaluu-Tash is the other end of that scale, and the difficulty of reaching it is precisely why
 it is still intact. We run it as a five-day block out of Jalal-Abad or Naryn, in August only,
 and we say plainly in advance that weather can close it.
+
+Shah-Fazil is a separate heritage site in Jalal-Abad Region, not an extension of the petroglyph field. The mausoleum stands within the Safid Bulan cultural landscape, a cluster of historic and religious sites on the western side of the region. UNESCO lists the cultural landscape on its Tentative List, which is different from inscription as a World Heritage property. The two destinations share a regional context but need different routes and different time allowances; do not combine them as if one trail connects the sites.

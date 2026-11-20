@@ -1,8 +1,33 @@
 import type { UIStrings } from './types';
 
 const fr: UIStrings = {
+  'og.country': 'Kirghizistan',
+  'og.since': 'Depuis',
+  'site.established': 'Fondé en',
+  'lang.englishFallback': 'Traduction indisponible — ouvrir en anglais',
+  'lang.contextAdjusted':
+    'Certaines options ou la section choisie ne sont pas disponibles sur cette page. Veuillez vérifier votre sélection.',
+  'lang.englishContent':
+    'Le contenu ci-dessous est en anglais ; la traduction n’est pas encore disponible.',
+  'tour.catalogueEmpty':
+    'Aucun programme approuvé n’est encore publié dans cette langue. Contactez-nous pour discuter de votre voyage.',
+  'tour.cataloguePartial':
+    'Tous les programmes publiés ne sont pas encore disponibles dans cette langue. Consultez les circuits en anglais ou contactez-nous.',
+  'tour.englishCatalogue': 'Voir les circuits en anglais',
+  'lang.noScriptContext':
+    'Sans JavaScript, les liens de langue fonctionnent ; les filtres, le circuit et la section doivent être sélectionnés à nouveau.',
+  'home.planningPending':
+    'Nos articles pratiques sont en cours de révision. Contactez-nous pour parler de votre voyage.',
+  'article.draftNotice':
+    'Brouillon en cours de révision. Cet article n’est pas encore approuvé pour publication.',
+  'article.empty':
+    'Les articles sont en préparation. Aucun article n’est encore publié dans cette langue.',
+  'blog.readingUnderMinute': 'Moins d’une minute de lecture',
+  'blog.author': 'Auteur',
+  'article.recordedDate': 'Date du manuscrit',
+  'home.photoAlt':
+    'Une personne en randonnée sur le versant rocheux au-dessus du lac turquoise Ala-Kul, avec des montagnes enneigées au loin.',
   // Site
-  'site.name': 'Ala-Too Guides',
   'site.tagline': 'Sur les hauts cols depuis 1997',
   'site.description':
     'Une famille de guides dans le Tien Shan kirghize. Hauts cols, estives et ateliers de feutre, avec ceux qui y vivent. Depuis 1997.',
@@ -12,12 +37,8 @@ const fr: UIStrings = {
   'nav.tours': 'Voyages',
   'nav.destinations': 'Destinations',
   'nav.about': 'À propos',
-  'nav.heritage': 'Patrimoine',
-  'nav.practical': 'Infos pratiques',
   'nav.faq': 'Questions fréquentes',
-  'nav.reviews': 'Avis',
   'nav.contact': 'Contact',
-  'nav.blog': 'Journal',
   'nav.primary': 'Navigation principale',
   'nav.menu': 'Menu',
   'nav.close': 'Fermer',
@@ -49,14 +70,13 @@ const fr: UIStrings = {
     'Une famille de guides de Karakol. Petits groupes, chevaux de bât et des itinéraires connus en toute saison.',
   'home.featuredTours': 'Voyages à la une',
   'home.popularDestinations': 'Destinations populaires',
-  'home.fromTheJournal': 'Du journal',
 
   // Page: tours
   'tours.title': 'Tous les voyages',
   'tours.description':
     'Tous nos voyages guidés par thème — patrimoine, gastronomie, paysages et promenades urbaines.',
   'tours.heading': 'Voyages',
-  'tours.lead': 'Parcourez par thème, ou rendez-vous directement à une destination.',
+  'tours.lead': 'Trouvez votre voyage par catégorie et par saison.',
   'tours.categories': 'Catégories',
   'tours.duration': 'Durée',
   'tours.days': 'jours',
@@ -84,22 +104,7 @@ const fr: UIStrings = {
   'about.lead':
     'Le Kirghizstan est notre pays. Le voyage, c’est l’histoire de notre famille. Nous la partageons avec vous depuis 1997.',
 
-  // Page: heritage
-  'heritage.title': 'Patrimoine',
-  'heritage.description':
-    'L’histoire, l’architecture et les traditions artisanales des lieux que nous visitons.',
-  'heritage.heading': 'Patrimoine',
-  'heritage.lead':
-    'Feutre, teinture et découpe imbriquée — ce que les motifs consignent vraiment.',
-
   // Page: guides
-
-  // Page: practical
-  'practical.title': 'Infos pratiques',
-  'practical.description':
-    'Visas, transports, monnaie, météo et ce qu’il faut emporter avant de partir.',
-  'practical.heading': 'Infos pratiques',
-  'practical.lead': 'L’intendance, réglée avant votre arrivée.',
 
   // Page: FAQ
   'faq.title': 'Questions fréquentes',
@@ -107,12 +112,8 @@ const fr: UIStrings = {
   'faq.heading': 'Questions fréquentes',
   'faq.lead': 'Si votre question n’y figure pas, écrivez-nous.',
 
-  // Page: reviews
-  'reviews.title': 'Avis',
-  'reviews.description':
-    'Ce que disent les voyageurs qui ont parcouru ces itinéraires avec nous.',
+  // Tour reviews
   'reviews.heading': 'Avis',
-  'reviews.lead': 'Non retouchés, et parfois peu flatteurs.',
 
   // Page: contact
   'contact.title': 'Contact',
@@ -120,13 +121,7 @@ const fr: UIStrings = {
   'contact.heading': 'Contact',
   'contact.lead': 'Nous répondons sous un jour ouvré.',
 
-  // Page: blog
-  'blog.title': 'Journal',
-  'blog.description':
-    'Notes de terrain, comptes rendus d’itinéraires et listes de lecture de nos guides.',
-  'blog.heading': 'Journal',
-  'blog.lead': 'Notes de voyage, écrites entre deux départs.',
-  'blog.publishedOn': 'Publié le',
+  // Article cards
   'blog.readingTime': 'min de lecture',
 
   // Contact form
@@ -155,14 +150,9 @@ const fr: UIStrings = {
   'footer.explore': 'Explorer',
   'footer.company': 'Entreprise',
   'footer.support': 'Aide',
-  'footer.rights': 'Tous droits réservés.',
+  'footer.rights':
+    'Tous droits réservés. Les photographies sous licence distincte restent disponibles selon les licences indiquées.',
   'footer.builtWith': 'Conçu pour le voyage lent.',
-
-  // Theme toggle
-  'theme.label': 'Thème',
-  'theme.light': 'Clair',
-  'theme.dark': 'Sombre',
-  'theme.system': 'Système',
 
   // Units, figures and statistics
   'units.m': 'm',
@@ -251,7 +241,6 @@ const fr: UIStrings = {
   'archive.sectionLabel': 'Depuis les archives',
   'archive.sectionLead':
     'Nous filmons et photographions chaque saison depuis 1997. Le matériel ancien est en 4:3, doux et décalé en couleur — nous l’encadrons comme un document plutôt que de le recadrer.',
-  'heritage.sameSlope': 'La même pente, 26 ans plus tard',
 
   // Trust strip
   'trust.years': 'Ans de guidage',
@@ -266,12 +255,14 @@ const fr: UIStrings = {
   'tour.overview': 'Présentation',
   'tour.departures': 'Dates de départ',
   'tour.nextDepartures': 'Prochains départs',
-  'tour.noDepartures': 'Pas de dates fixes — ce programme est organisé sur demande.',
+  'tour.noDepartures':
+    'Contactez-nous pour vos dates souhaitées ; aucun départ confirmé n’est publié.',
   'tour.excluded': 'Non compris',
   'tour.equipment': 'À emporter',
   'tour.guides': 'Vos guides',
   'tour.related': 'Voyages similaires',
   'tour.priceTiers': 'Prix par personne selon la taille du groupe',
+  'tour.person': 'pers.',
   'tour.people': 'pers.',
   'tour.route': 'Itinéraire',
   'tour.startEnd': 'Départ / arrivée',
@@ -280,10 +271,7 @@ const fr: UIStrings = {
   'tour.driving': 'Conduite',
   'tour.hiking': 'À pied',
   'tour.meals': 'Repas',
-  'tour.draftNotice':
-    'Ce programme n’est pas encore en vente. Les tarifs sont en cours de confirmation.',
-  'tour.catalogueEmpty':
-    'Notre catalogue est en cours de mise à jour. Parcourez les catégories ci-dessous ou écrivez-nous.',
+  'tour.draftNotice': 'Ce programme est un brouillon et n’est pas encore proposé à la vente.',
   'status.open': 'Places disponibles',
   'status.limited': 'Dernières places',
   'status.full': 'Complet',
@@ -311,6 +299,14 @@ const fr: UIStrings = {
   'filter.noResults': 'Rien ne correspond à tous ces critères à la fois.',
   'filter.relaxHint': 'Essayez d’assouplir l’un de ces critères :',
   'filter.wouldShow': 'donnerait',
+  'filter.categories': 'Catégories',
+  'filter.seasons': 'Saisons',
+  'filter.winter': 'Hiver',
+  'filter.spring': 'Printemps',
+  'filter.summer': 'Été',
+  'filter.autumn': 'Automne',
+  'filter.toggleHint':
+    'Choisissez une ou plusieurs options. Sans sélection, tout reste visible.',
   'filter.legend': 'Affiner le catalogue',
   'duration.1-3': '1–3 jours',
   'duration.4-7': '4–7 jours',
@@ -345,6 +341,7 @@ const fr: UIStrings = {
   'dest.indexLead':
     'Tous les lieux où nous allons, en une seule liste. Sans catégories ni distinction.',
   'dest.filterRegion': 'Région',
+  'dest.loadMore': 'Afficher plus de destinations',
   'region.issyk-kul': 'Issyk-Koul',
   'region.naryn': 'Naryn',
   'region.chuy': 'Tchouï',
@@ -363,6 +360,7 @@ const fr: UIStrings = {
   'activity.horse-riding': 'Équitation',
   'activity.ski-touring': 'Ski de randonnée',
   'activity.cycling': 'Vélo',
+  'activity.motorcycle-riding': 'Voyage à moto',
   'activity.cultural-visit': 'Visite culturelle',
   'activity.craft-workshop': 'Atelier artisanal',
   'activity.wildlife-watching': 'Observation de la faune',
@@ -400,6 +398,8 @@ const fr: UIStrings = {
   'dest.onlyEnglishLink': 'Toutes les destinations (English)',
 
   // Photo gallery
+  'gallery.creditDetails': 'Source et modifications',
+  'gallery.source': 'Photographie originale',
   'gallery.heading': 'Photographies',
   'gallery.showRest': 'Afficher les {n} photographies restantes',
   'gallery.restNote': 'Différées pour que la page se charge vite sur un téléphone.',
@@ -415,16 +415,16 @@ const fr: UIStrings = {
   'gallery.fullSize': 'Taille réelle',
 
   // Homepage
-  'home.claim': 'Nous guidons en montagne depuis 1997',
+  'home.videoTitle': 'Vidéo de présentation de Kyrgyzland',
+  'home.claim': 'Nous vous guidons au Kirghizistan depuis 1997',
   'home.claimSub':
-    'Un guide de haute montagne IFMGA, notre propre maison d’hôtes sur la rive sud de l’Issyk-Koul, et vingt-neuf saisons sur les mêmes cols.',
+    '{brand} est une entreprise familiale qui organise des voyages au Kirghizistan depuis 1997.',
   'home.since': 'Nous guidons depuis',
   'home.seasons': 'saisons',
   'home.planTrip': 'Planifier un voyage',
   'home.archiveHeading': 'Nous l’avons filmé',
   'home.archiveLead':
     'Chaque saison depuis la première a été filmée — en VHS, puis en Hi8, puis en numérique. Les bandes sont en cours de catalogage et de restauration.',
-  'home.archiveLink': 'Les archives',
   'home.categoriesHeading': 'Ce que nous proposons',
   'home.categoriesLead':
     'Huit types de programmes. Trois d’entre eux sont la raison pour laquelle on vient chez nous plutôt qu’ailleurs.',
@@ -496,7 +496,7 @@ const fr: UIStrings = {
   'house.minutes': 'min',
   'house.openAllYear': 'Ouvert toute l’année',
 
-  // Heritage and the archive
+  // Archive components
   'archive.noVideo': 'Votre navigateur ne peut pas lire ce fichier.',
   'archive.download': 'Télécharger le MP4',
   'archive.captionsOn': 'Sous-titré. Rien ne se charge avant que vous ne lanciez la lecture.',
@@ -540,14 +540,8 @@ const fr: UIStrings = {
     'Nous commençons à transférer les archives bande par bande, depuis les originaux. Les masters sont conservés hors site ; les versions web en sont dérivées.',
 
   // Practical hub and FAQ
-  'practical.hubLead':
-    'Douze questions, traitées à fond. Chaque page répond dès la première phrase puis explique — c’est ainsi qu’on lit et qu’un moteur de recherche cite.',
-  'practical.updated': 'Vérifié le',
   'practical.writtenBy': 'Écrit par',
-  'practical.readFull': 'Lire la page complète',
   'practical.alsoAsked': 'Autres questions',
-  'practical.relevantTours': 'Concerne ces programmes',
-  'practical.beforeYouGo': 'À lire avant ce voyage',
   'compare.title': 'Choisir son voyage au Kirghizistan',
   'compare.description':
     'Comparaisons honnêtes : trek ou cheval, Song-Kul ou Kel-Suu, quand venir, et si le Kirghizistan convient à un premier voyage en Asie centrale.',
@@ -559,7 +553,6 @@ const fr: UIStrings = {
   'compare.notFor': 'Ne convient pas à',
   'compare.against': 'Quand nous dirions non',
   'compare.places': 'Les lieux concernés',
-  'compare.reading': 'À lire ensuite',
   'compare.englishOnly': 'Ces comparaisons sont rédigées d’abord en anglais.',
   'compare.disclosure':
     'Nous organisons des voyages dans toutes les catégories comparées ici : nous avons donc intérêt à ce que vous réserviez. C’est précisément pourquoi chaque page nomme les cas où nous refuserions la demande — une comparaison qui ne déconseille jamais son propre camp ne vaut pas la lecture.',
@@ -576,9 +569,10 @@ const fr: UIStrings = {
   'glossary.alsoWritten': 'Aussi écrit',
   'glossary.seeAlso': 'Voir',
   'glossary.consistency': 'Pourquoi cette page existe',
+  'glossary.consistencyBody':
+    'Nous utilisons une graphie cohérente pour chaque lieu et indiquons ici les variantes, afin de reconnaître les mêmes endroits sur différentes cartes et panneaux. Les autres graphies ne sont pas nécessairement incorrectes ; la cohérence facilite la préparation du voyage.',
   'glossary.englishOnly': 'Le glossaire est rédigé en anglais.',
   'nav.glossary': 'Glossaire',
-  'practical.englishOnly': 'Les pages complètes sont d’abord rédigées en anglais.',
   'faq.lead2':
     'Des réponses courtes, groupées selon le moment où vous en avez besoin. Chacune renvoie à la page détaillée.',
   'faq.booking': 'Réservation et paiement',
@@ -595,7 +589,25 @@ const fr: UIStrings = {
   'cat.accommodation': 'Où dormir',
   'cat.responsible-travel': 'Voyager responsable',
 
+  'price.onRequest': 'Prix sur demande',
+
   // Enquiry form and contact
+  'thanks.lead': 'Cette page seule ne confirme pas la remise d’un message.',
+  'enq.tourFallback':
+    'Les voyages non traduits dans cette langue sont présentés sous leur nom anglais.',
+  'enq.noScript':
+    'Sans JavaScript, sélectionnez votre voyage manuellement ci-dessous. Sélectionnez-le à nouveau après un changement de langue. La validation et l’envoi restent fonctionnels.',
+  'enq.retryNote':
+    'L’envoi ouvre la réponse du service de traitement. En cas d’erreur ou de coupure de connexion, revenez avec le bouton Retour du navigateur et réessayez. Si la prise en compte est incertaine, vérifiez la présence d’un accusé de réception avant un nouvel envoi.',
+  'enq.messageMinimum': 'Si vous ajoutez un message, utilisez au moins 10 caractères.',
+  'enq.emailReply':
+    'La réponse à cette demande sera envoyée à l’adresse e-mail que vous indiquez.',
+  'contact.unavailable':
+    'Les demandes en ligne et les coordonnées directes confirmées sont actuellement indisponibles. Aucun message ne peut être envoyé depuis cette page. Merci de revenir plus tard.',
+  'contact.directOnly':
+    'Les demandes en ligne sont indisponibles. Utilisez l’un des moyens de contact indiqués ci-dessous.',
+  'contact.formAvailable':
+    'Posez votre question sur un voyage dans le formulaire ci-dessous. Votre demande sera transmise au service de traitement du formulaire.',
   'enq.legend': 'Posez-nous une question sur un voyage',
   'enq.tour': 'Quel voyage',
   'enq.notSure': 'Pas encore décidé — aidez-moi à choisir',
@@ -628,23 +640,22 @@ const fr: UIStrings = {
     'C’est plus rapide qu’un formulaire pour la plupart des gens, et pour nous aussi.',
   'enq.prefill': 'Bonjour — je m’intéresse à',
   'enq.prefillGeneral': 'Bonjour — j’aimerais poser une question sur un voyage au Kirghizstan.',
-  'enq.notConfigured': 'Le formulaire n’est pas encore connecté. Écrivez-nous directement.',
+  'enq.notConfigured': 'Le formulaire de demande en ligne est indisponible.',
   'contact.office': 'Bureau',
   'contact.hours': 'Heures d’ouverture',
   'contact.localTime': 'Heure locale',
   'contact.guesthouse': 'La maison d’hôtes',
   'contact.legal': 'Informations légales',
   'contact.detailsPending':
-    'Nos informations légales, notre adresse et notre téléphone sont en cours d’ajout. En attendant, le formulaire ci-dessus nous parvient.',
-  'thanks.title': 'Merci — votre demande est partie',
-  'thanks.heading': 'Nous l’avons bien reçue',
+    'Les informations confirmées sur l’entreprise ne sont pas encore publiées ici.',
+  'thanks.title': 'Statut de la demande',
+  'thanks.heading': 'Après l’envoi de votre demande',
   'thanks.body':
-    'Vous recevrez aussi un e-mail confirmant votre envoi. S’il n’arrive pas sous dix minutes, vérifiez les indésirables — et s’il manque toujours, écrivez-nous directement : cela signifie que le formulaire ne nous est pas parvenu non plus.',
-  'thanks.whileYouWait': 'En attendant',
-  'error.tooManyTravellers': 'Indiquez un nombre entre 1 et 30.',
-  'error.tooFast': 'Envoi anormalement rapide. Vérifiez le formulaire et renvoyez-le.',
+    'Si le service de traitement vous a redirigé ici après avoir accepté votre demande, elle a été prise en compte pour traitement. La remise à l’entreprise et une réponse doivent encore être confirmées par le service ou l’équipe. En cas d’erreur ou d’absence de confirmation, revenez à la page Contact ; évitez de renvoyer la demande tant que sa prise en compte reste incertaine.',
+  'error.tooManyTravellers': 'Saisissez un nombre entier de 1 à 30.',
+  'error.tooFast': 'Vérifiez le formulaire, puis envoyez-le à nouveau.',
 
-  // Error pages and feeds
+  // Error pages
   'error.popular': 'Où vont la plupart des gens',
   'error.search': 'Rechercher sur ce site',
   'error.searchHint':
@@ -653,8 +664,6 @@ const fr: UIStrings = {
   'error.500.heading': 'Quelque chose a cassé de notre côté',
   'error.500.lead':
     'Ce n’est pas de votre faute et c’est sans doute temporaire. Réessayez dans une minute ; si cela persiste, écrivez-nous ce que vous faisiez — c’est vraiment utile.',
-  'feed.title': 'Journal',
-  'feed.description': 'Notes de terrain du Tian Shan, écrites par ceux qui y guident.',
 
   // Guesthouse description
   'house.description':

@@ -1,0 +1,15 @@
+[
+  {
+    "width": 1440,
+    "cardAxeViolations": 0,
+    "overflow": false
+  },
+  {
+    "width": 360,
+    "cardAxeViolations": 0,
+    "overflow": false
+  },
+  {
+    "heroWatermarkCorner": "square, unobscured"
+  }
+]

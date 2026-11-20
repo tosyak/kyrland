@@ -55,7 +55,6 @@ firstHand:
       тибетской буддийской надписью — ом мани падме хум — со времён, когда здесь были земли
       ойратов и джунгар. Двадцать минут пешком вверх по долине за санаторием, и никакого
       указателя нет.
-    guide: anastasia
 sources:
   - label: Wikivoyage — Tamga
     url: https://en.wikivoyage.org/wiki/Tamga
@@ -73,7 +72,6 @@ sources:
     confirms: >-
       Высота поверхности озера 1607 м, прямо над которой стоит село
     retrieved: 2026-09-15
-heroImage: ../../../assets/felt.jpg
 featured: true
 order: 5
 seo:

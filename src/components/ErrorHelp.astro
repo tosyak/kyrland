@@ -22,8 +22,6 @@ const { locale, class: className } = Astro.props;
 const popular: { href: string; key: Parameters<typeof t>[1] }[] = [
   { href: '/tours/', key: 'nav.tours' },
   { href: '/destinations/', key: 'nav.destinations' },
-  { href: '/practical/', key: 'nav.practical' },
-  { href: '/heritage/', key: 'nav.heritage' },
   { href: '/contact/', key: 'nav.contact' },
 ];
 ---
@@ -45,7 +43,7 @@ const popular: { href: string; key: Parameters<typeof t>[1] }[] = [
         autocomplete="off"
       />
       {/* Scopes the query to this site without needing an index of our own. */}
-      <input type="hidden" name="sites" value="ala-too-guides" />
+      <input type="hidden" name="sites" value={Astro.site!.hostname} />
       <Button variant="primary" type="submit">
         {t(locale, 'error.search')}
       </Button>

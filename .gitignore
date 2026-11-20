@@ -30,6 +30,9 @@ pnpm-debug.log*
 # see scripts/prepare-photos.mjs and docs/photo-guide.md.
 /photos/
 
+# Category artwork originals; optimized card masters live in src/assets/categories/.
+/categories/
+
 # Preservation masters. Web encodings go to public/media/films/ and posters to
 # src/assets/films/; see scripts/encode-films.mjs and docs/archive-guide.md.
 /films/

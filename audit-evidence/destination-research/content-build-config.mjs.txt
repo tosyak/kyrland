@@ -1,0 +1,3 @@
+// Content-only verification: no image encoding; never deploy this output.
+import original from 'file:///Users/tosyak/Desktop/land%20copy/astro.config.mjs';
+export default {...original, outDir:'/tmp/kyrgyzland-destination-content-check/', cacheDir:'/tmp/kyrgyzland-destination-content-cache/', image:{...original.image,service:{entrypoint:'astro/assets/services/noop'}}};

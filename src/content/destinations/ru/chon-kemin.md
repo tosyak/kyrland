@@ -74,7 +74,6 @@ sources:
       Расстояние от Бишкека около 135–150 км; сеть гостевых домов и конных маршрутов в сёлах
       долины
     retrieved: 2026-09-15
-heroImage: ../../../assets/jailoo.jpg
 featured: false
 order: 23
 seo:

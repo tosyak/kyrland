@@ -1,0 +1,358 @@
+{
+  "errors": [],
+  "reset": "31",
+  "backCatalogue": {
+    "url": "http://127.0.0.1:4323/tours/?category=trekking",
+    "category": "trekking",
+    "shown": "6",
+    "csp": []
+  },
+  "galleryOpen": true,
+  "galleryNext": "2",
+  "galleryFocus": true,
+  "galleryClose": {
+    "open": false,
+    "returned": false,
+    "csp": []
+  },
+  "headers": {
+    "connection": "keep-alive",
+    "content-security-policy": "default-src 'none'; script-src 'self' 'sha256-0iN0FTSbsyXc61KI+Bj2CxzNOrtv5pKuJvnRZaT2r1s=' 'sha256-2C2df6cPx/NJY5V8aZLwqf99D+PqAG5VorwXQSvulxc=' 'sha256-4f1FnQi3re7ncCXegR/pHa3o/HD4JWAY69yBGGvjB1w=' 'sha256-K5DUe/ddlDHzHVZd30B8dXMZ/RQx979SJqsEIRqkhpc=' 'sha256-LC6fg6SWPRJ1HoBWChdjGcBc1Lj8qK6GCKKBVZi9PF8=' 'sha256-XP8bBD0ni37p80DMGksfCv7EryD/xmS0wuNjC3v5YcU=' 'sha256-eF/ckLeHv5EUZWlx9iOq/1MSSDvqZyEF6q94PB4Ee2A=' 'sha256-g66WHgOb5NXbJwwPF9fiY7QnraP5JUQG/s2qbOq8HnM=' 'sha256-gcER9AxkW8jFLa/7V3O0J40vsivRu6guc26MYkxROxQ=' 'sha256-iSNP8PyRBMU43hOTOcHowoZoUWwYkRYdgqgZRfn9OZ8=' 'sha256-iX/o53Wi2IPYWuNLvkc+25f10z4DpnzWm48Cm8KcQkw=' 'sha256-lY7LxwF4VKqp9LLklPc/hHtZmWrTYLGaSafR9nErSQ8=' 'sha256-nm9bjdHJ5H+PTfDZftmEwvDFEZSHmZ6NA509zgLlUzk=' 'sha256-udtQwLowGFzz8Mz311eo50KzCCdeQTk0QVr3w6oz0uA=' 'sha256-wqdv3QTOh7Btpr2VHDhuz/SGb0YczthsWN4+IrADiYY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; form-action 'self' https:; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests",
+    "content-type": "text/html; charset=utf-8",
+    "cross-origin-opener-policy": "same-origin",
+    "cross-origin-resource-policy": "same-origin",
+    "date": "Mon, 21 Sep 2026 08:27:42 GMT",
+    "keep-alive": "timeout=5",
+    "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+    "transfer-encoding": "chunked",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY"
+  },
+  "menu": true,
+  "theme": "light",
+  "formUpgrade": true,
+  "zoomOverflow": {
+    "width": 390,
+    "scroll": 469,
+    "elements": [
+      {
+        "tag": "DIV",
+        "cls": "ms-auto flex items-center gap-2 lg:ms-0",
+        "text": "     en  — English    ru  — Русский    de  — Deutsch    fr  — Français                    "
+      },
+      {
+        "tag": "DIV",
+        "cls": "border-rule inline-flex items-center border",
+        "text": "              "
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "text-ink-faint hover:text-ink hover:bg-sunk data-[active]:text-ink data-[active]:bg-sunk data-[active]:border-b-accent inline-flex items-center justify-center border-b-2 border-b-transparent px-2 py-1 transition-colors",
+        "text": "    "
+      },
+      {
+        "tag": "rect",
+        "cls": {},
+        "text": ""
+      },
+      {
+        "tag": "path",
+        "cls": {},
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "border-rule text-ink hover:bg-sunk inline-flex items-center justify-center border p-1 transition-colors lg:hidden",
+        "text": "    "
+      },
+      {
+        "tag": "path",
+        "cls": {},
+        "text": ""
+      },
+      {
+        "tag": "path",
+        "cls": {},
+        "text": ""
+      },
+      {
+        "tag": "path",
+        "cls": {},
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": " Ask us about a trip Leave this field emptyPlease correct the fields below.Which tripNot s"
+      },
+      {
+        "tag": "FORM",
+        "cls": "grid gap-5",
+        "text": "Leave this field emptyPlease correct the fields below.Which tripNot sure yet — help me cho"
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "text": "Which tripNot sure yet — help me choose7000m Peaks: Lenin Peak, Khan Tengri and Pobeda Pea"
+      },
+      {
+        "tag": "LABEL",
+        "cls": "text-ink mb-1 block text-sm font-medium",
+        "text": "Which trip"
+      },
+      {
+        "tag": "SELECT",
+        "cls": "border-rule bg-surface text-ink w-full rounded-sm border px-3 py-2 text-base hover:border-rule-strong transition-colors aria-[invalid=true]:border-danger aria-[invalid=true]:border-2",
+        "text": "Not sure yet — help me choose7000m Peaks: Lenin Peak, Khan Tengri and Pobeda Peak Expediti"
+      }
+    ]
+  },
+  "axeContactlight": {
+    "theme": "light",
+    "violations": []
+  },
+  "axeContactdark": {
+    "theme": "dark",
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              ".opacity-80"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.49 (foreground color: #906b39, background color: #f4f7fb, font size: 7.8pt (10.4px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ]
+  },
+  "http": [
+    {
+      "path": "/",
+      "status": 200,
+      "location": null,
+      "headers": {
+        "cache-control": "public, max-age=0, must-revalidate",
+        "connection": "keep-alive",
+        "content-security-policy": "default-src 'none'; script-src 'self' 'sha256-0iN0FTSbsyXc61KI+Bj2CxzNOrtv5pKuJvnRZaT2r1s=' 'sha256-2C2df6cPx/NJY5V8aZLwqf99D+PqAG5VorwXQSvulxc=' 'sha256-4f1FnQi3re7ncCXegR/pHa3o/HD4JWAY69yBGGvjB1w=' 'sha256-K5DUe/ddlDHzHVZd30B8dXMZ/RQx979SJqsEIRqkhpc=' 'sha256-LC6fg6SWPRJ1HoBWChdjGcBc1Lj8qK6GCKKBVZi9PF8=' 'sha256-XP8bBD0ni37p80DMGksfCv7EryD/xmS0wuNjC3v5YcU=' 'sha256-eF/ckLeHv5EUZWlx9iOq/1MSSDvqZyEF6q94PB4Ee2A=' 'sha256-g66WHgOb5NXbJwwPF9fiY7QnraP5JUQG/s2qbOq8HnM=' 'sha256-gcER9AxkW8jFLa/7V3O0J40vsivRu6guc26MYkxROxQ=' 'sha256-iSNP8PyRBMU43hOTOcHowoZoUWwYkRYdgqgZRfn9OZ8=' 'sha256-iX/o53Wi2IPYWuNLvkc+25f10z4DpnzWm48Cm8KcQkw=' 'sha256-lY7LxwF4VKqp9LLklPc/hHtZmWrTYLGaSafR9nErSQ8=' 'sha256-nm9bjdHJ5H+PTfDZftmEwvDFEZSHmZ6NA509zgLlUzk=' 'sha256-udtQwLowGFzz8Mz311eo50KzCCdeQTk0QVr3w6oz0uA=' 'sha256-wqdv3QTOh7Btpr2VHDhuz/SGb0YczthsWN4+IrADiYY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; form-action 'self' https:; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests",
+        "content-type": "text/html; charset=utf-8",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "same-origin",
+        "date": "Mon, 21 Sep 2026 08:27:46 GMT",
+        "keep-alive": "timeout=5",
+        "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "transfer-encoding": "chunked",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY"
+      }
+    },
+    {
+      "path": "/tours",
+      "status": 200,
+      "location": null,
+      "headers": {
+        "connection": "keep-alive",
+        "content-security-policy": "default-src 'none'; script-src 'self' 'sha256-0iN0FTSbsyXc61KI+Bj2CxzNOrtv5pKuJvnRZaT2r1s=' 'sha256-2C2df6cPx/NJY5V8aZLwqf99D+PqAG5VorwXQSvulxc=' 'sha256-4f1FnQi3re7ncCXegR/pHa3o/HD4JWAY69yBGGvjB1w=' 'sha256-K5DUe/ddlDHzHVZd30B8dXMZ/RQx979SJqsEIRqkhpc=' 'sha256-LC6fg6SWPRJ1HoBWChdjGcBc1Lj8qK6GCKKBVZi9PF8=' 'sha256-XP8bBD0ni37p80DMGksfCv7EryD/xmS0wuNjC3v5YcU=' 'sha256-eF/ckLeHv5EUZWlx9iOq/1MSSDvqZyEF6q94PB4Ee2A=' 'sha256-g66WHgOb5NXbJwwPF9fiY7QnraP5JUQG/s2qbOq8HnM=' 'sha256-gcER9AxkW8jFLa/7V3O0J40vsivRu6guc26MYkxROxQ=' 'sha256-iSNP8PyRBMU43hOTOcHowoZoUWwYkRYdgqgZRfn9OZ8=' 'sha256-iX/o53Wi2IPYWuNLvkc+25f10z4DpnzWm48Cm8KcQkw=' 'sha256-lY7LxwF4VKqp9LLklPc/hHtZmWrTYLGaSafR9nErSQ8=' 'sha256-nm9bjdHJ5H+PTfDZftmEwvDFEZSHmZ6NA509zgLlUzk=' 'sha256-udtQwLowGFzz8Mz311eo50KzCCdeQTk0QVr3w6oz0uA=' 'sha256-wqdv3QTOh7Btpr2VHDhuz/SGb0YczthsWN4+IrADiYY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; form-action 'self' https:; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests",
+        "content-type": "text/html; charset=utf-8",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "same-origin",
+        "date": "Mon, 21 Sep 2026 08:27:46 GMT",
+        "keep-alive": "timeout=5",
+        "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "transfer-encoding": "chunked",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY"
+      }
+    },
+    {
+      "path": "/tours/",
+      "status": 200,
+      "location": null,
+      "headers": {
+        "connection": "keep-alive",
+        "content-security-policy": "default-src 'none'; script-src 'self' 'sha256-0iN0FTSbsyXc61KI+Bj2CxzNOrtv5pKuJvnRZaT2r1s=' 'sha256-2C2df6cPx/NJY5V8aZLwqf99D+PqAG5VorwXQSvulxc=' 'sha256-4f1FnQi3re7ncCXegR/pHa3o/HD4JWAY69yBGGvjB1w=' 'sha256-K5DUe/ddlDHzHVZd30B8dXMZ/RQx979SJqsEIRqkhpc=' 'sha256-LC6fg6SWPRJ1HoBWChdjGcBc1Lj8qK6GCKKBVZi9PF8=' 'sha256-XP8bBD0ni37p80DMGksfCv7EryD/xmS0wuNjC3v5YcU=' 'sha256-eF/ckLeHv5EUZWlx9iOq/1MSSDvqZyEF6q94PB4Ee2A=' 'sha256-g66WHgOb5NXbJwwPF9fiY7QnraP5JUQG/s2qbOq8HnM=' 'sha256-gcER9AxkW8jFLa/7V3O0J40vsivRu6guc26MYkxROxQ=' 'sha256-iSNP8PyRBMU43hOTOcHowoZoUWwYkRYdgqgZRfn9OZ8=' 'sha256-iX/o53Wi2IPYWuNLvkc+25f10z4DpnzWm48Cm8KcQkw=' 'sha256-lY7LxwF4VKqp9LLklPc/hHtZmWrTYLGaSafR9nErSQ8=' 'sha256-nm9bjdHJ5H+PTfDZftmEwvDFEZSHmZ6NA509zgLlUzk=' 'sha256-udtQwLowGFzz8Mz311eo50KzCCdeQTk0QVr3w6oz0uA=' 'sha256-wqdv3QTOh7Btpr2VHDhuz/SGb0YczthsWN4+IrADiYY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; form-action 'self' https:; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests",
+        "content-type": "text/html; charset=utf-8",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "same-origin",
+        "date": "Mon, 21 Sep 2026 08:27:46 GMT",
+        "keep-alive": "timeout=5",
+        "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "transfer-encoding": "chunked",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY"
+      }
+    },
+    {
+      "path": "/index.html",
+      "status": 200,
+      "location": null,
+      "headers": {
+        "cache-control": "public, max-age=0, must-revalidate",
+        "connection": "keep-alive",
+        "content-security-policy": "default-src 'none'; script-src 'self' 'sha256-0iN0FTSbsyXc61KI+Bj2CxzNOrtv5pKuJvnRZaT2r1s=' 'sha256-2C2df6cPx/NJY5V8aZLwqf99D+PqAG5VorwXQSvulxc=' 'sha256-4f1FnQi3re7ncCXegR/pHa3o/HD4JWAY69yBGGvjB1w=' 'sha256-K5DUe/ddlDHzHVZd30B8dXMZ/RQx979SJqsEIRqkhpc=' 'sha256-LC6fg6SWPRJ1HoBWChdjGcBc1Lj8qK6GCKKBVZi9PF8=' 'sha256-XP8bBD0ni37p80DMGksfCv7EryD/xmS0wuNjC3v5YcU=' 'sha256-eF/ckLeHv5EUZWlx9iOq/1MSSDvqZyEF6q94PB4Ee2A=' 'sha256-g66WHgOb5NXbJwwPF9fiY7QnraP5JUQG/s2qbOq8HnM=' 'sha256-gcER9AxkW8jFLa/7V3O0J40vsivRu6guc26MYkxROxQ=' 'sha256-iSNP8PyRBMU43hOTOcHowoZoUWwYkRYdgqgZRfn9OZ8=' 'sha256-iX/o53Wi2IPYWuNLvkc+25f10z4DpnzWm48Cm8KcQkw=' 'sha256-lY7LxwF4VKqp9LLklPc/hHtZmWrTYLGaSafR9nErSQ8=' 'sha256-nm9bjdHJ5H+PTfDZftmEwvDFEZSHmZ6NA509zgLlUzk=' 'sha256-udtQwLowGFzz8Mz311eo50KzCCdeQTk0QVr3w6oz0uA=' 'sha256-wqdv3QTOh7Btpr2VHDhuz/SGb0YczthsWN4+IrADiYY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; form-action 'self' https:; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests",
+        "content-type": "text/html; charset=utf-8",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "same-origin",
+        "date": "Mon, 21 Sep 2026 08:27:46 GMT",
+        "keep-alive": "timeout=5",
+        "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "transfer-encoding": "chunked",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY"
+      }
+    },
+    {
+      "path": "/does-not-exist-audit/",
+      "status": 404,
+      "location": null,
+      "headers": {
+        "connection": "keep-alive",
+        "content-security-policy": "default-src 'none'; script-src 'self' 'sha256-0iN0FTSbsyXc61KI+Bj2CxzNOrtv5pKuJvnRZaT2r1s=' 'sha256-2C2df6cPx/NJY5V8aZLwqf99D+PqAG5VorwXQSvulxc=' 'sha256-4f1FnQi3re7ncCXegR/pHa3o/HD4JWAY69yBGGvjB1w=' 'sha256-K5DUe/ddlDHzHVZd30B8dXMZ/RQx979SJqsEIRqkhpc=' 'sha256-LC6fg6SWPRJ1HoBWChdjGcBc1Lj8qK6GCKKBVZi9PF8=' 'sha256-XP8bBD0ni37p80DMGksfCv7EryD/xmS0wuNjC3v5YcU=' 'sha256-eF/ckLeHv5EUZWlx9iOq/1MSSDvqZyEF6q94PB4Ee2A=' 'sha256-g66WHgOb5NXbJwwPF9fiY7QnraP5JUQG/s2qbOq8HnM=' 'sha256-gcER9AxkW8jFLa/7V3O0J40vsivRu6guc26MYkxROxQ=' 'sha256-iSNP8PyRBMU43hOTOcHowoZoUWwYkRYdgqgZRfn9OZ8=' 'sha256-iX/o53Wi2IPYWuNLvkc+25f10z4DpnzWm48Cm8KcQkw=' 'sha256-lY7LxwF4VKqp9LLklPc/hHtZmWrTYLGaSafR9nErSQ8=' 'sha256-nm9bjdHJ5H+PTfDZftmEwvDFEZSHmZ6NA509zgLlUzk=' 'sha256-udtQwLowGFzz8Mz311eo50KzCCdeQTk0QVr3w6oz0uA=' 'sha256-wqdv3QTOh7Btpr2VHDhuz/SGb0YczthsWN4+IrADiYY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; form-action 'self' https:; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests",
+        "content-type": "text/html; charset=utf-8",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "same-origin",
+        "date": "Mon, 21 Sep 2026 08:27:46 GMT",
+        "keep-alive": "timeout=5",
+        "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "transfer-encoding": "chunked",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY"
+      }
+    },
+    {
+      "path": "/404.html",
+      "status": 200,
+      "location": null,
+      "headers": {
+        "cache-control": "public, max-age=0, must-revalidate",
+        "connection": "keep-alive",
+        "content-security-policy": "default-src 'none'; script-src 'self' 'sha256-0iN0FTSbsyXc61KI+Bj2CxzNOrtv5pKuJvnRZaT2r1s=' 'sha256-2C2df6cPx/NJY5V8aZLwqf99D+PqAG5VorwXQSvulxc=' 'sha256-4f1FnQi3re7ncCXegR/pHa3o/HD4JWAY69yBGGvjB1w=' 'sha256-K5DUe/ddlDHzHVZd30B8dXMZ/RQx979SJqsEIRqkhpc=' 'sha256-LC6fg6SWPRJ1HoBWChdjGcBc1Lj8qK6GCKKBVZi9PF8=' 'sha256-XP8bBD0ni37p80DMGksfCv7EryD/xmS0wuNjC3v5YcU=' 'sha256-eF/ckLeHv5EUZWlx9iOq/1MSSDvqZyEF6q94PB4Ee2A=' 'sha256-g66WHgOb5NXbJwwPF9fiY7QnraP5JUQG/s2qbOq8HnM=' 'sha256-gcER9AxkW8jFLa/7V3O0J40vsivRu6guc26MYkxROxQ=' 'sha256-iSNP8PyRBMU43hOTOcHowoZoUWwYkRYdgqgZRfn9OZ8=' 'sha256-iX/o53Wi2IPYWuNLvkc+25f10z4DpnzWm48Cm8KcQkw=' 'sha256-lY7LxwF4VKqp9LLklPc/hHtZmWrTYLGaSafR9nErSQ8=' 'sha256-nm9bjdHJ5H+PTfDZftmEwvDFEZSHmZ6NA509zgLlUzk=' 'sha256-udtQwLowGFzz8Mz311eo50KzCCdeQTk0QVr3w6oz0uA=' 'sha256-wqdv3QTOh7Btpr2VHDhuz/SGb0YczthsWN4+IrADiYY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; form-action 'self' https:; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests",
+        "content-type": "text/html; charset=utf-8",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "same-origin",
+        "date": "Mon, 21 Sep 2026 08:27:46 GMT",
+        "keep-alive": "timeout=5",
+        "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "transfer-encoding": "chunked",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY"
+      }
+    },
+    {
+      "path": "/guides/",
+      "status": 404,
+      "location": null,
+      "headers": {
+        "connection": "keep-alive",
+        "content-security-policy": "default-src 'none'; script-src 'self' 'sha256-0iN0FTSbsyXc61KI+Bj2CxzNOrtv5pKuJvnRZaT2r1s=' 'sha256-2C2df6cPx/NJY5V8aZLwqf99D+PqAG5VorwXQSvulxc=' 'sha256-4f1FnQi3re7ncCXegR/pHa3o/HD4JWAY69yBGGvjB1w=' 'sha256-K5DUe/ddlDHzHVZd30B8dXMZ/RQx979SJqsEIRqkhpc=' 'sha256-LC6fg6SWPRJ1HoBWChdjGcBc1Lj8qK6GCKKBVZi9PF8=' 'sha256-XP8bBD0ni37p80DMGksfCv7EryD/xmS0wuNjC3v5YcU=' 'sha256-eF/ckLeHv5EUZWlx9iOq/1MSSDvqZyEF6q94PB4Ee2A=' 'sha256-g66WHgOb5NXbJwwPF9fiY7QnraP5JUQG/s2qbOq8HnM=' 'sha256-gcER9AxkW8jFLa/7V3O0J40vsivRu6guc26MYkxROxQ=' 'sha256-iSNP8PyRBMU43hOTOcHowoZoUWwYkRYdgqgZRfn9OZ8=' 'sha256-iX/o53Wi2IPYWuNLvkc+25f10z4DpnzWm48Cm8KcQkw=' 'sha256-lY7LxwF4VKqp9LLklPc/hHtZmWrTYLGaSafR9nErSQ8=' 'sha256-nm9bjdHJ5H+PTfDZftmEwvDFEZSHmZ6NA509zgLlUzk=' 'sha256-udtQwLowGFzz8Mz311eo50KzCCdeQTk0QVr3w6oz0uA=' 'sha256-wqdv3QTOh7Btpr2VHDhuz/SGb0YczthsWN4+IrADiYY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; form-action 'self' https:; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests",
+        "content-type": "text/html; charset=utf-8",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "same-origin",
+        "date": "Mon, 21 Sep 2026 08:27:46 GMT",
+        "keep-alive": "timeout=5",
+        "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "transfer-encoding": "chunked",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY"
+      }
+    },
+    {
+      "path": "/en/news/congratulations-athletes-victory-and-new-title",
+      "status": 301,
+      "location": "/guides/",
+      "headers": {
+        "connection": "keep-alive",
+        "content-security-policy": "default-src 'none'; script-src 'self' 'sha256-0iN0FTSbsyXc61KI+Bj2CxzNOrtv5pKuJvnRZaT2r1s=' 'sha256-2C2df6cPx/NJY5V8aZLwqf99D+PqAG5VorwXQSvulxc=' 'sha256-4f1FnQi3re7ncCXegR/pHa3o/HD4JWAY69yBGGvjB1w=' 'sha256-K5DUe/ddlDHzHVZd30B8dXMZ/RQx979SJqsEIRqkhpc=' 'sha256-LC6fg6SWPRJ1HoBWChdjGcBc1Lj8qK6GCKKBVZi9PF8=' 'sha256-XP8bBD0ni37p80DMGksfCv7EryD/xmS0wuNjC3v5YcU=' 'sha256-eF/ckLeHv5EUZWlx9iOq/1MSSDvqZyEF6q94PB4Ee2A=' 'sha256-g66WHgOb5NXbJwwPF9fiY7QnraP5JUQG/s2qbOq8HnM=' 'sha256-gcER9AxkW8jFLa/7V3O0J40vsivRu6guc26MYkxROxQ=' 'sha256-iSNP8PyRBMU43hOTOcHowoZoUWwYkRYdgqgZRfn9OZ8=' 'sha256-iX/o53Wi2IPYWuNLvkc+25f10z4DpnzWm48Cm8KcQkw=' 'sha256-lY7LxwF4VKqp9LLklPc/hHtZmWrTYLGaSafR9nErSQ8=' 'sha256-nm9bjdHJ5H+PTfDZftmEwvDFEZSHmZ6NA509zgLlUzk=' 'sha256-udtQwLowGFzz8Mz311eo50KzCCdeQTk0QVr3w6oz0uA=' 'sha256-wqdv3QTOh7Btpr2VHDhuz/SGb0YczthsWN4+IrADiYY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; form-action 'self' https:; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "same-origin",
+        "date": "Mon, 21 Sep 2026 08:27:46 GMT",
+        "keep-alive": "timeout=5",
+        "location": "/guides/",
+        "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "transfer-encoding": "chunked",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY"
+      }
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "location": null,
+      "headers": {
+        "connection": "keep-alive",
+        "content-security-policy": "default-src 'none'; script-src 'self' 'sha256-0iN0FTSbsyXc61KI+Bj2CxzNOrtv5pKuJvnRZaT2r1s=' 'sha256-2C2df6cPx/NJY5V8aZLwqf99D+PqAG5VorwXQSvulxc=' 'sha256-4f1FnQi3re7ncCXegR/pHa3o/HD4JWAY69yBGGvjB1w=' 'sha256-K5DUe/ddlDHzHVZd30B8dXMZ/RQx979SJqsEIRqkhpc=' 'sha256-LC6fg6SWPRJ1HoBWChdjGcBc1Lj8qK6GCKKBVZi9PF8=' 'sha256-XP8bBD0ni37p80DMGksfCv7EryD/xmS0wuNjC3v5YcU=' 'sha256-eF/ckLeHv5EUZWlx9iOq/1MSSDvqZyEF6q94PB4Ee2A=' 'sha256-g66WHgOb5NXbJwwPF9fiY7QnraP5JUQG/s2qbOq8HnM=' 'sha256-gcER9AxkW8jFLa/7V3O0J40vsivRu6guc26MYkxROxQ=' 'sha256-iSNP8PyRBMU43hOTOcHowoZoUWwYkRYdgqgZRfn9OZ8=' 'sha256-iX/o53Wi2IPYWuNLvkc+25f10z4DpnzWm48Cm8KcQkw=' 'sha256-lY7LxwF4VKqp9LLklPc/hHtZmWrTYLGaSafR9nErSQ8=' 'sha256-nm9bjdHJ5H+PTfDZftmEwvDFEZSHmZ6NA509zgLlUzk=' 'sha256-udtQwLowGFzz8Mz311eo50KzCCdeQTk0QVr3w6oz0uA=' 'sha256-wqdv3QTOh7Btpr2VHDhuz/SGb0YczthsWN4+IrADiYY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; form-action 'self' https:; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests",
+        "content-type": "text/plain",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "same-origin",
+        "date": "Mon, 21 Sep 2026 08:27:46 GMT",
+        "keep-alive": "timeout=5",
+        "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "transfer-encoding": "chunked",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY"
+      }
+    },
+    {
+      "path": "/sitemap-index.xml",
+      "status": 200,
+      "location": null,
+      "headers": {
+        "connection": "keep-alive",
+        "content-security-policy": "default-src 'none'; script-src 'self' 'sha256-0iN0FTSbsyXc61KI+Bj2CxzNOrtv5pKuJvnRZaT2r1s=' 'sha256-2C2df6cPx/NJY5V8aZLwqf99D+PqAG5VorwXQSvulxc=' 'sha256-4f1FnQi3re7ncCXegR/pHa3o/HD4JWAY69yBGGvjB1w=' 'sha256-K5DUe/ddlDHzHVZd30B8dXMZ/RQx979SJqsEIRqkhpc=' 'sha256-LC6fg6SWPRJ1HoBWChdjGcBc1Lj8qK6GCKKBVZi9PF8=' 'sha256-XP8bBD0ni37p80DMGksfCv7EryD/xmS0wuNjC3v5YcU=' 'sha256-eF/ckLeHv5EUZWlx9iOq/1MSSDvqZyEF6q94PB4Ee2A=' 'sha256-g66WHgOb5NXbJwwPF9fiY7QnraP5JUQG/s2qbOq8HnM=' 'sha256-gcER9AxkW8jFLa/7V3O0J40vsivRu6guc26MYkxROxQ=' 'sha256-iSNP8PyRBMU43hOTOcHowoZoUWwYkRYdgqgZRfn9OZ8=' 'sha256-iX/o53Wi2IPYWuNLvkc+25f10z4DpnzWm48Cm8KcQkw=' 'sha256-lY7LxwF4VKqp9LLklPc/hHtZmWrTYLGaSafR9nErSQ8=' 'sha256-nm9bjdHJ5H+PTfDZftmEwvDFEZSHmZ6NA509zgLlUzk=' 'sha256-udtQwLowGFzz8Mz311eo50KzCCdeQTk0QVr3w6oz0uA=' 'sha256-wqdv3QTOh7Btpr2VHDhuz/SGb0YczthsWN4+IrADiYY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; form-action 'self' https:; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests",
+        "content-type": "application/xml",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "same-origin",
+        "date": "Mon, 21 Sep 2026 08:27:46 GMT",
+        "keep-alive": "timeout=5",
+        "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "transfer-encoding": "chunked",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY"
+      }
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 404,
+      "location": null,
+      "headers": {
+        "connection": "keep-alive",
+        "content-security-policy": "default-src 'none'; script-src 'self' 'sha256-0iN0FTSbsyXc61KI+Bj2CxzNOrtv5pKuJvnRZaT2r1s=' 'sha256-2C2df6cPx/NJY5V8aZLwqf99D+PqAG5VorwXQSvulxc=' 'sha256-4f1FnQi3re7ncCXegR/pHa3o/HD4JWAY69yBGGvjB1w=' 'sha256-K5DUe/ddlDHzHVZd30B8dXMZ/RQx979SJqsEIRqkhpc=' 'sha256-LC6fg6SWPRJ1HoBWChdjGcBc1Lj8qK6GCKKBVZi9PF8=' 'sha256-XP8bBD0ni37p80DMGksfCv7EryD/xmS0wuNjC3v5YcU=' 'sha256-eF/ckLeHv5EUZWlx9iOq/1MSSDvqZyEF6q94PB4Ee2A=' 'sha256-g66WHgOb5NXbJwwPF9fiY7QnraP5JUQG/s2qbOq8HnM=' 'sha256-gcER9AxkW8jFLa/7V3O0J40vsivRu6guc26MYkxROxQ=' 'sha256-iSNP8PyRBMU43hOTOcHowoZoUWwYkRYdgqgZRfn9OZ8=' 'sha256-iX/o53Wi2IPYWuNLvkc+25f10z4DpnzWm48Cm8KcQkw=' 'sha256-lY7LxwF4VKqp9LLklPc/hHtZmWrTYLGaSafR9nErSQ8=' 'sha256-nm9bjdHJ5H+PTfDZftmEwvDFEZSHmZ6NA509zgLlUzk=' 'sha256-udtQwLowGFzz8Mz311eo50KzCCdeQTk0QVr3w6oz0uA=' 'sha256-wqdv3QTOh7Btpr2VHDhuz/SGb0YczthsWN4+IrADiYY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; form-action 'self' https:; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests",
+        "content-type": "text/html; charset=utf-8",
+        "cross-origin-opener-policy": "same-origin",
+        "cross-origin-resource-policy": "same-origin",
+        "date": "Mon, 21 Sep 2026 08:27:46 GMT",
+        "keep-alive": "timeout=5",
+        "permissions-policy": "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+        "transfer-encoding": "chunked",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY"
+      }
+    }
+  ]
+}

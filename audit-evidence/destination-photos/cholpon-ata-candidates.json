@@ -1,0 +1,3562 @@
+{
+  "slug": "cholpon-ata",
+  "searches": [
+    {
+      "query": "Cholpon-Ata",
+      "resultCount": 18,
+      "error": null
+    },
+    {
+      "query": "\"Чолпон-Ата\" filetype:bitmap",
+      "resultCount": 15,
+      "error": null
+    }
+  ],
+  "pages": [
+    {
+      "pageid": 70252063,
+      "ns": 6,
+      "title": "File:Lake Issyk-Kul, Cholpon-Ata, Kyrgyzstan (6170033784).jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3293728,
+          "width": 2000,
+          "height": 1224,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Lake_Issyk-Kul%2C_Cholpon-Ata%2C_Kyrgyzstan_%286170033784%29.jpg/500px-Lake_Issyk-Kul%2C_Cholpon-Ata%2C_Kyrgyzstan_%286170033784%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 294,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Lake_Issyk-Kul%2C_Cholpon-Ata%2C_Kyrgyzstan_%286170033784%29.jpg/960px-Lake_Issyk-Kul%2C_Cholpon-Ata%2C_Kyrgyzstan_%286170033784%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Lake_Issyk-Kul%2C_Cholpon-Ata%2C_Kyrgyzstan_%286170033784%29.jpg/500px-Lake_Issyk-Kul%2C_Cholpon-Ata%2C_Kyrgyzstan_%286170033784%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 294,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Lake_Issyk-Kul%2C_Cholpon-Ata%2C_Kyrgyzstan_%286170033784%29.jpg/960px-Lake_Issyk-Kul%2C_Cholpon-Ata%2C_Kyrgyzstan_%286170033784%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Lake_Issyk-Kul%2C_Cholpon-Ata%2C_Kyrgyzstan_%286170033784%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lake_Issyk-Kul,_Cholpon-Ata,_Kyrgyzstan_(6170033784).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=70252063",
+          "sha1": "063be9e6ec28a2eb6c82391d1059e5d5c68cb85d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-06-26 02:38:56",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Lake Issyk-Kul, Cholpon-Ata, Kyrgyzstan (6170033784)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Issyk-Kul|Photographs by Thomas Depenbusch|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Kyrgyzstan photographs taken on 2011-09-19|Images uploaded by Hiàn|Cholpon-Ata",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.637261",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.062300",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<p>end of holiday season  -\n</p><p>It will be freezing soon until April\n</p>\nBanana boats, paraglider and beach bars will be collected now and the lake can rest from tourism until June 2012",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "19 September 2011, 11:33 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/depenbusch/6170033784/\">Lake Issyk-Kul, Cholpon-Ata, Kyrgyzstan</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/8324633@N03\">Thomas Depenbusch (Depi)</a> from Cologne, Germany",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143073393,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 02.jpg",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6311240,
+          "width": 4464,
+          "height": 2976,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Petroglyph_Museum_of_Cholpon-Ata_02.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Petroglyph_Museum_of_Cholpon-Ata_02.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Petroglyph_Museum_of_Cholpon-Ata_02.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Petroglyph_Museum_of_Cholpon-Ata_02.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Petroglyph_Museum_of_Cholpon-Ata_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_02.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143073393",
+          "sha1": "4c40a4333c2d697b33ab7b0e5199087f5405a83c",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-12-29 17:16:54",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 02",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Balbal|Self-published work|Images with extracted images|September 2023 Kyrgyzstan photographs|Files with coordinates missing SDC location of creation|Kurgan steles in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.658711",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.056639",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Balbals in Petroglyph Museum of Cholpon-Ata, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143073387,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 03.jpg",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5861605,
+          "width": 4684,
+          "height": 3080,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Petroglyph_Museum_of_Cholpon-Ata_03.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 316,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Petroglyph_Museum_of_Cholpon-Ata_03.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Petroglyph_Museum_of_Cholpon-Ata_03.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 316,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Petroglyph_Museum_of_Cholpon-Ata_03.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Petroglyph_Museum_of_Cholpon-Ata_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_03.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143073387",
+          "sha1": "fd524f68c241ba48812af4130a856dbb75e73580",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-12-29 17:16:52",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 03",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Self-published work|Files with coordinates missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.658711",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.056639",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Horse in Petroglyph Museum of Cholpon-Ata, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143073410,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 04.jpg",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6234073,
+          "width": 3288,
+          "height": 2192,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Petroglyph_Museum_of_Cholpon-Ata_04.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Petroglyph_Museum_of_Cholpon-Ata_04.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Petroglyph_Museum_of_Cholpon-Ata_04.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Petroglyph_Museum_of_Cholpon-Ata_04.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Petroglyph_Museum_of_Cholpon-Ata_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_04.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143073410",
+          "sha1": "0289aa5dbb7343778103ebdecbb9468237254d23",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-12-29 17:16:57",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 04",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Self-published work|Files with coordinates missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.658711",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.056639",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Horse in Petroglyph Museum of Cholpon-Ata, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143073407,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 05.jpg",
+      "index": 16,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6643429,
+          "width": 3479,
+          "height": 2319,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Petroglyph_Museum_of_Cholpon-Ata_05.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Petroglyph_Museum_of_Cholpon-Ata_05.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Petroglyph_Museum_of_Cholpon-Ata_05.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Petroglyph_Museum_of_Cholpon-Ata_05.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Petroglyph_Museum_of_Cholpon-Ata_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_05.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143073407",
+          "sha1": "3bc04f6e9d00e1720bd18acd1cc4605eacf2e333",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-12-29 17:16:56",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 05",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Self-published work|September 2023 Kyrgyzstan photographs|Files with coordinates missing SDC location of creation|Horses standing camped in",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.658711",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.056639",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Horse in Petroglyph Museum of Cholpon-Ata, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143074159,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 06.jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6921063,
+          "width": 4476,
+          "height": 2984,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Petroglyph_Museum_of_Cholpon-Ata_06.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Petroglyph_Museum_of_Cholpon-Ata_06.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Petroglyph_Museum_of_Cholpon-Ata_06.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Petroglyph_Museum_of_Cholpon-Ata_06.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Petroglyph_Museum_of_Cholpon-Ata_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_06.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143074159",
+          "sha1": "47aa28325c68c76f46cf02da8231a8252e5d22de",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-01-01 06:04:56",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 06",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Self-published work|September 2023 Kyrgyzstan photographs|Files with coordinates missing SDC location of creation|Petroglyphs of ibexes",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.658711",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.056639",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Petroglyph Museum of Cholpon-Ata, Kyrgyzstan. The petroglyph depicts an ibex hunt with a snow leopard.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143074165,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 07.jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 8961551,
+          "width": 4764,
+          "height": 3176,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Petroglyph_Museum_of_Cholpon-Ata_07.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Petroglyph_Museum_of_Cholpon-Ata_07.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Petroglyph_Museum_of_Cholpon-Ata_07.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Petroglyph_Museum_of_Cholpon-Ata_07.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Petroglyph_Museum_of_Cholpon-Ata_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_07.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143074165",
+          "sha1": "117e6e5f508e1d7693ec78b183ac9eafcd870071",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-01-15 04:48:18",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 07",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Self-published work|Files with coordinates missing SDC location of creation|Petroglyphs of ibexes",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.658711",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.056639",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Petroglyph Museum of Cholpon-Ata, Kyrgyzstan. The petroglyph depicts an ibex hunt with a snow leopard.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143074163,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 08.jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6493749,
+          "width": 4939,
+          "height": 3293,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Petroglyph_Museum_of_Cholpon-Ata_08.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Petroglyph_Museum_of_Cholpon-Ata_08.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Petroglyph_Museum_of_Cholpon-Ata_08.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Petroglyph_Museum_of_Cholpon-Ata_08.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Petroglyph_Museum_of_Cholpon-Ata_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_08.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143074163",
+          "sha1": "b9bac9fd966838ccb82130c909ba7666e0723ef7",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-12-29 17:20:52",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 08",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Self-published work|Files with coordinates missing SDC location of creation|Petroglyphs of ibexes",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.658711",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.056639",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Petroglyph Museum of Cholpon-Ata, Kyrgyzstan. The petroglyph depicts an ibex.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143074180,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 09.jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6199048,
+          "width": 4842,
+          "height": 3228,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Petroglyph_Museum_of_Cholpon-Ata_09.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Petroglyph_Museum_of_Cholpon-Ata_09.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Petroglyph_Museum_of_Cholpon-Ata_09.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Petroglyph_Museum_of_Cholpon-Ata_09.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Petroglyph_Museum_of_Cholpon-Ata_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_09.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143074180",
+          "sha1": "f9e558550a430fe662ad4da788d92127f7cdc762",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-12-29 17:20:55",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 09",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Self-published work|Files with coordinates missing SDC location of creation|Petroglyphs of deers",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.658711",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.056639",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Petroglyph Museum of Cholpon-Ata, Kyrgyzstan. Petroglyphs depicts deers.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143074183,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 10.jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5495377,
+          "width": 4732,
+          "height": 3155,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Petroglyph_Museum_of_Cholpon-Ata_10.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Petroglyph_Museum_of_Cholpon-Ata_10.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Petroglyph_Museum_of_Cholpon-Ata_10.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Petroglyph_Museum_of_Cholpon-Ata_10.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Petroglyph_Museum_of_Cholpon-Ata_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_10.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143074183",
+          "sha1": "06779318cddd23bf89ef94d2b5b92a10207e822a",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-12-29 17:20:56",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 10",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Self-published work|Files with coordinates missing SDC location of creation|Petroglyphs of ibexes",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.658711",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.056639",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Petroglyph Museum of Cholpon-Ata, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143074184,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 11.jpg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6020874,
+          "width": 4813,
+          "height": 3141,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Petroglyph_Museum_of_Cholpon-Ata_11.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 313,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Petroglyph_Museum_of_Cholpon-Ata_11.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Petroglyph_Museum_of_Cholpon-Ata_11.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 313,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Petroglyph_Museum_of_Cholpon-Ata_11.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Petroglyph_Museum_of_Cholpon-Ata_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_11.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143074184",
+          "sha1": "dc2b82b2ae98051eb31bc69015c858964a9786fe",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-12-29 17:20:56",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 11",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Self-published work|Images with extracted images|Files with coordinates missing SDC location of creation|Petroglyphs of ibexes",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.658711",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.056639",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Petroglyph Museum of Cholpon-Ata, Kyrgyzstan.The petroglyph depicts an ibex.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143074186,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 12.jpg",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5368058,
+          "width": 4488,
+          "height": 2992,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Petroglyph_Museum_of_Cholpon-Ata_12.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Petroglyph_Museum_of_Cholpon-Ata_12.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Petroglyph_Museum_of_Cholpon-Ata_12.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Petroglyph_Museum_of_Cholpon-Ata_12.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Petroglyph_Museum_of_Cholpon-Ata_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_12.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143074186",
+          "sha1": "2401720e0bad9ef5c2d946165e1073ebd13111f9",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-12-29 17:20:58",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 12",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Self-published work|Files with coordinates missing SDC location of creation|Petroglyphs of ibexes",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.658711",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.056639",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Petroglyph Museum of Cholpon-Ata, Kyrgyzstan. The petroglyph depicts an ibex.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143074188,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 13.jpg",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 8487513,
+          "width": 4860,
+          "height": 3240,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Petroglyph_Museum_of_Cholpon-Ata_13.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Petroglyph_Museum_of_Cholpon-Ata_13.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Petroglyph_Museum_of_Cholpon-Ata_13.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Petroglyph_Museum_of_Cholpon-Ata_13.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Petroglyph_Museum_of_Cholpon-Ata_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_13.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143074188",
+          "sha1": "ee845f7a7d10b4aec88393f8b72a0bbcfd867592",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-01-07 10:36:58",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 13",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Self-published work|Images with extracted images|Files with coordinates missing SDC location of creation|Petroglyphs of ibexes",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.658711",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.056639",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Petroplyphs of ibexes in Petroglyph Museum of Cholpon-Ata, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143074190,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 14.jpg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7711726,
+          "width": 4660,
+          "height": 3107,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Petroglyph_Museum_of_Cholpon-Ata_14.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Petroglyph_Museum_of_Cholpon-Ata_14.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Petroglyph_Museum_of_Cholpon-Ata_14.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Petroglyph_Museum_of_Cholpon-Ata_14.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Petroglyph_Museum_of_Cholpon-Ata_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_14.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143074190",
+          "sha1": "a47b40f0ec6ad2a09814e6ff841fe1e59e3a19cd",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-01-06 15:25:36",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 14",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Self-published work|Files with coordinates missing SDC location of creation|Petroglyphs of ibexes",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.658711",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.056639",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Petroglyph of an ibex in the Petroglyph Museum of Cholpon-Ata, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143074845,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 16.jpg",
+      "index": 9,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7640164,
+          "width": 4670,
+          "height": 3113,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Petroglyph_Museum_of_Cholpon-Ata_16.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Petroglyph_Museum_of_Cholpon-Ata_16.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Petroglyph_Museum_of_Cholpon-Ata_16.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Petroglyph_Museum_of_Cholpon-Ata_16.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Petroglyph_Museum_of_Cholpon-Ata_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_16.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143074845",
+          "sha1": "ab9969a0e1440679c5135c06d077195d2e352f8a",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-12-29 17:26:20",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 16",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Balbal|Self-published work|September 2023 Kyrgyzstan photographs|Kurgan steles in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Balbal in Petroglyph Museum of Cholpon-Ata, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143074843,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 17.jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7677306,
+          "width": 3108,
+          "height": 2080,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Petroglyph_Museum_of_Cholpon-Ata_17.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 321,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Petroglyph_Museum_of_Cholpon-Ata_17.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Petroglyph_Museum_of_Cholpon-Ata_17.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 321,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Petroglyph_Museum_of_Cholpon-Ata_17.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Petroglyph_Museum_of_Cholpon-Ata_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_17.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143074843",
+          "sha1": "2e2d7d17790d35d9936da29654896df75a13fd94",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-01-02 04:33:51",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 17",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Balbal|Self-published work|Kurgan steles in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Balbal in Petroglyph Museum of Cholpon-Ata, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143074844,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 18.jpg",
+      "index": 17,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5101640,
+          "width": 2708,
+          "height": 3791,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Petroglyph_Museum_of_Cholpon-Ata_18.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 672,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Petroglyph_Museum_of_Cholpon-Ata_18.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Petroglyph_Museum_of_Cholpon-Ata_18.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 672,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Petroglyph_Museum_of_Cholpon-Ata_18.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Petroglyph_Museum_of_Cholpon-Ata_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_18.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143074844",
+          "sha1": "56006b0d74b639057ee8755c53b5d14122196fd0",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-12-29 17:26:20",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 18",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Balbal|Self-published work|Kurgan steles in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Balbal in Petroglyph Museum of Cholpon-Ata, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143074854,
+      "ns": 6,
+      "title": "File:Petroglyph Museum of Cholpon-Ata 19.jpg",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5533793,
+          "width": 2806,
+          "height": 3929,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Petroglyph_Museum_of_Cholpon-Ata_19.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 672,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Petroglyph_Museum_of_Cholpon-Ata_19.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Petroglyph_Museum_of_Cholpon-Ata_19.jpg/500px-Petroglyph_Museum_of_Cholpon-Ata_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 672,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Petroglyph_Museum_of_Cholpon-Ata_19.jpg/960px-Petroglyph_Museum_of_Cholpon-Ata_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Petroglyph_Museum_of_Cholpon-Ata_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyph_Museum_of_Cholpon-Ata_19.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143074854",
+          "sha1": "b5154a268ae57b0f3d21b594134dc86721622fc0",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-12-29 17:26:23",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyph Museum of Cholpon-Ata 19",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|CC-Zero|Balbal|Self-published work|Kurgan steles in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Balbal in Petroglyph Museum of Cholpon-Ata, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-24",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 36688749,
+      "ns": 6,
+      "title": "File:10 Cholpon Ata petroglifi (13).JPG",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2681149,
+          "width": 4000,
+          "height": 3000,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/10_Cholpon_Ata_petroglifi_%2813%29.JPG/500px-10_Cholpon_Ata_petroglifi_%2813%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/10_Cholpon_Ata_petroglifi_%2813%29.JPG/960px-10_Cholpon_Ata_petroglifi_%2813%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/10_Cholpon_Ata_petroglifi_%2813%29.JPG/500px-10_Cholpon_Ata_petroglifi_%2813%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/10_Cholpon_Ata_petroglifi_%2813%29.JPG/960px-10_Cholpon_Ata_petroglifi_%2813%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/10_Cholpon_Ata_petroglifi_%2813%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:10_Cholpon_Ata_petroglifi_(13).JPG",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=36688749",
+          "sha1": "bae596a0c911a019c87c872f5d7e015c5faa2b1f",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2014-11-09 08:28:19",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "10 Cholpon Ata petroglifi (13)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|GFDL|Taken with Nikon Coolpix S9100|User-created GFDL images|License migration not eligible|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Petroglifi pri Cholpon Ati",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "8 November 2012 (original upload date)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//sl.wikipedia.org\" href=\"https://sl.wikipedia.org\">sl.wikipedia</a></span> to Commons.</bdi>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/sl:User:Ljuba_brank\" class=\"extiw\" title=\"w:sl:User:Ljuba brank\">Ljuba brank</a> at <a href=\"https://en.wikipedia.org/wiki/sl:\" class=\"extiw\" title=\"w:sl:\">Slovenian Wikipedia</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "GFDL",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "GNU Free Documentation License",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://www.gnu.org/copyleft/fdl.html",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 90179096,
+      "ns": 6,
+      "title": "File:Coat of arms of Cholpon-Ata.png",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 326457,
+          "width": 482,
+          "height": 482,
+          "thumburl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Coat_of_arms_of_Cholpon-Ata.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "thumbwidth": 480,
+          "thumbheight": 480,
+          "thumbattribs": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Coat_of_arms_of_Cholpon-Ata.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 480
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Coat_of_arms_of_Cholpon-Ata.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Cholpon-Ata.png",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=90179096",
+          "sha1": "759919ec5a19c2320ac5ea2971983334ed95452a",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2025-06-22 11:04:53",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Coat of arms of Cholpon-Ata",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Coats of arms of Kyrgyzstan|Self-published work|Uploaded with Mobile/Android|Cholpon-Ata|PD-KG-exempt (coats of arms)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Coat of arms of Cholpon-Ata",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2020-05-14",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "Мэрия г. Чолпон-Ата",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Мэрия г. Чолпон-Ата",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td>This image is <i>not eligible for copyright protection</i> according to the Law of the <a href=\"https://en.wikipedia.org/wiki/Kyrgyzstan\" class=\"extiw\" title=\"w:Kyrgyzstan\">Kyrgyz Republic</a> (6 of January 18, 1998 \"on Copyright and Neighbouring Rights\") (<a href=\"//commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Kyrgyzstan\" title=\"Commons:Copyright rules by territory/Kyrgyzstan\">details</a>).\n<hr>\n<p><b>Article 6.</b> Works Protected by Copyright (subject matter of copyright)\n</p>\n<dl><dd>Ideas, methods, processes, systems, means, concepts, principles, discoveries and facts may not be protected by copyright.</dd></dl>\n<p><b>Article 8.</b> Works and the Results of Activity Similar to them that Are not Objects of Copyright\n</p><p>The following shall not be objects of copyright:\n</p>\n<ul><li>Official documents (laws, resolutions, decisions and etc.) as well as official translations thereof;</li>\n<li>State emblems and official signs (flags, armorial bearings, orders, monetary signs and etc.);</li>\n<li>Works of folklore;</li>\n<li>Information on the news of the day or information on the current events that are of the common press-information character;</li>\n<li>The results obtained with the help of technical means for the production of a certain type without creative activity of a man directly targeted for creation of an individual work.<sup id=\"cite_ref-amendment120_1-0\" class=\"reference\"><a href=\"#cite_note-amendment120-1\"><span class=\"cite-bracket\">[</span>1<span class=\"cite-bracket\">]</span></a></sup></li></ul>\n<hr>\n<p>Full text of the Law: <a rel=\"nofollow\" class=\"external text\" href=\"http://www.medialaw.ru/publications/books/book46/06.html\">in Russian</a>, <a rel=\"nofollow\" class=\"external text\" href=\"https://cbd.minjust.gov.kg/17/edition/1240396/kg\">in Kyrgyz</a>, <a rel=\"nofollow\" class=\"external text\" href=\"http://www.cipr.org/legal_reference/countries/kyrgyzstan/Kyrgyz_Copyright_ENG.pdf\">in English</a>.\n</p>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Emblem_of_Kyrgyzstan.svg/120px-Emblem_of_Kyrgyzstan.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Emblem_of_Kyrgyzstan.svg/250px-Emblem_of_Kyrgyzstan.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"2008\" data-file-height=\"2008\"></span><figcaption></figcaption></figure>\n</td></tr>\n<tr>\n<td colspan=\"3\">\n<hr>\n<p><b>Comment</b> – According to interstate and international compacts the <i><a href=\"https://en.wikipedia.org/wiki/Kyrgyzstan\" class=\"extiw\" title=\"w:Kyrgyzstan\">Kyrgyz Republic</a></i> is the legal successor of the <i><a href=\"https://en.wikipedia.org/wiki/Kirghiz_Soviet_Socialist_Republic\" class=\"extiw\" title=\"w:Kirghiz Soviet Socialist Republic\">Kirghiz Soviet Socialist Republic</a></i>, therefore this license tag is also applicable to official symbols and formal documents of the Kirhgiz SSR.\n</p><p><b>Warning</b> – This license tag cannot be applied to proposed official symbols and drafts of the formal documents, which can be copyrighted.\n</p>\n<hr>\n<div class=\"reflist\" style=\"list-style-type: decimal;\">\n<ol class=\"references\">\n<li id=\"cite_note-amendment120-1\"><span class=\"mw-cite-backlink\"><a href=\"#cite_ref-amendment120_1-0\">↑</a></span> <span class=\"reference-text\">As amended by the Law No. 120 from November 6, 1999</span>\n</li>\n</ol></div>\n<hr>\n<p><span style=\"font-size:small;line-height:1.4\" class=\"plainlinks noprint\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/de\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/de\"><bdi class=\"language lang-de\" lang=\"de\">Deutsch</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/en\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/en\"><bdi class=\"language lang-en\" lang=\"en\">English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/ky\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/ky\"><bdi class=\"language lang-ky\" lang=\"ky\">кыргызча</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/mk\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/mk\"><bdi class=\"language lang-mk\" lang=\"mk\">македонски</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/ru\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/ru\"><bdi class=\"language lang-ru\" lang=\"ru\">русский</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/zh\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/zh\"><bdi class=\"language lang-zh\" lang=\"zh\">中文</bdi></a> <b>∙</b> <small class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/w/index.php?title=Template:PD-KG-exempt/lang&amp;action=edit\" href=\"https://commons.wikimedia.org/w/index.php?title=Template:PD-KG-exempt/lang&amp;action=edit\">+/−</a></small></span>\n</p>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 90179295,
+      "ns": 6,
+      "title": "File:Flag of Cholpon-Ata.png",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 47785,
+          "width": 324,
+          "height": 216,
+          "thumburl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Flag_of_Cholpon-Ata.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "thumbattribs": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Flag_of_Cholpon-Ata.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Flag_of_Cholpon-Ata.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Flag_of_Cholpon-Ata.png",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=90179295",
+          "sha1": "9b966a5b3e0257117ab9567ec44e0f454a8c7a9c",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2020-05-14 11:36:07",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Flag of Cholpon-Ata",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Blue and white flags|Flags with blue fields|Flags with wave patterns|Uploaded with Mobile/Android|PNG flags of Kyrgyzstan|Cholpon-Ata|PD-KG-exempt (coats of arms)|Flags with one white nine-pointed star (centered)|SVG flags of cities of Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Flag of Cholpon-Ata",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2020-05-14",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://ru.sputnik.kg/20240511/cholpon-ata-remont-vodozabor-1085028884.html#pv=g%3D1085031289%2Fp%3D1085029102\">https://ru.sputnik.kg/20240511/cholpon-ata-remont-vodozabor-1085028884.html#pv=g%3D1085031289%2Fp%3D1085029102</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Мэрия Чолпон-Ата",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td>This image is <i>not eligible for copyright protection</i> according to the Law of the <a href=\"https://en.wikipedia.org/wiki/Kyrgyzstan\" class=\"extiw\" title=\"w:Kyrgyzstan\">Kyrgyz Republic</a> (6 of January 18, 1998 \"on Copyright and Neighbouring Rights\") (<a href=\"//commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Kyrgyzstan\" title=\"Commons:Copyright rules by territory/Kyrgyzstan\">details</a>).\n<hr>\n<p><b>Article 6.</b> Works Protected by Copyright (subject matter of copyright)\n</p>\n<dl><dd>Ideas, methods, processes, systems, means, concepts, principles, discoveries and facts may not be protected by copyright.</dd></dl>\n<p><b>Article 8.</b> Works and the Results of Activity Similar to them that Are not Objects of Copyright\n</p><p>The following shall not be objects of copyright:\n</p>\n<ul><li>Official documents (laws, resolutions, decisions and etc.) as well as official translations thereof;</li>\n<li>State emblems and official signs (flags, armorial bearings, orders, monetary signs and etc.);</li>\n<li>Works of folklore;</li>\n<li>Information on the news of the day or information on the current events that are of the common press-information character;</li>\n<li>The results obtained with the help of technical means for the production of a certain type without creative activity of a man directly targeted for creation of an individual work.<sup id=\"cite_ref-amendment120_1-0\" class=\"reference\"><a href=\"#cite_note-amendment120-1\"><span class=\"cite-bracket\">[</span>1<span class=\"cite-bracket\">]</span></a></sup></li></ul>\n<hr>\n<p>Full text of the Law: <a rel=\"nofollow\" class=\"external text\" href=\"http://www.medialaw.ru/publications/books/book46/06.html\">in Russian</a>, <a rel=\"nofollow\" class=\"external text\" href=\"https://cbd.minjust.gov.kg/17/edition/1240396/kg\">in Kyrgyz</a>, <a rel=\"nofollow\" class=\"external text\" href=\"http://www.cipr.org/legal_reference/countries/kyrgyzstan/Kyrgyz_Copyright_ENG.pdf\">in English</a>.\n</p>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Emblem_of_Kyrgyzstan.svg/120px-Emblem_of_Kyrgyzstan.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Emblem_of_Kyrgyzstan.svg/250px-Emblem_of_Kyrgyzstan.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"2008\" data-file-height=\"2008\"></span><figcaption></figcaption></figure>\n</td></tr>\n<tr>\n<td colspan=\"3\">\n<hr>\n<p><b>Comment</b> – According to interstate and international compacts the <i><a href=\"https://en.wikipedia.org/wiki/Kyrgyzstan\" class=\"extiw\" title=\"w:Kyrgyzstan\">Kyrgyz Republic</a></i> is the legal successor of the <i><a href=\"https://en.wikipedia.org/wiki/Kirghiz_Soviet_Socialist_Republic\" class=\"extiw\" title=\"w:Kirghiz Soviet Socialist Republic\">Kirghiz Soviet Socialist Republic</a></i>, therefore this license tag is also applicable to official symbols and formal documents of the Kirhgiz SSR.\n</p><p><b>Warning</b> – This license tag cannot be applied to proposed official symbols and drafts of the formal documents, which can be copyrighted.\n</p>\n<hr>\n<div class=\"reflist\" style=\"list-style-type: decimal;\">\n<ol class=\"references\">\n<li id=\"cite_note-amendment120-1\"><span class=\"mw-cite-backlink\"><a href=\"#cite_ref-amendment120_1-0\">↑</a></span> <span class=\"reference-text\">As amended by the Law No. 120 from November 6, 1999</span>\n</li>\n</ol></div>\n<hr>\n<p><span style=\"font-size:small;line-height:1.4\" class=\"plainlinks noprint\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/de\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/de\"><bdi class=\"language lang-de\" lang=\"de\">Deutsch</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/en\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/en\"><bdi class=\"language lang-en\" lang=\"en\">English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/ky\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/ky\"><bdi class=\"language lang-ky\" lang=\"ky\">кыргызча</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/mk\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/mk\"><bdi class=\"language lang-mk\" lang=\"mk\">македонски</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/ru\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/ru\"><bdi class=\"language lang-ru\" lang=\"ru\">русский</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/zh\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/zh\"><bdi class=\"language lang-zh\" lang=\"zh\">中文</bdi></a> <b>∙</b> <small class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/w/index.php?title=Template:PD-KG-exempt/lang&amp;action=edit\" href=\"https://commons.wikimedia.org/w/index.php?title=Template:PD-KG-exempt/lang&amp;action=edit\">+/−</a></small></span>\n</p>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 44303201,
+      "ns": 6,
+      "title": "File:Hu Zhenhua. Cholpon-Ata, Kyrgyzstan. 2002.jpg",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 717642,
+          "width": 1077,
+          "height": 2252,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Hu_Zhenhua._Cholpon-Ata%2C_Kyrgyzstan._2002.jpg/500px-Hu_Zhenhua._Cholpon-Ata%2C_Kyrgyzstan._2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 1004,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Hu_Zhenhua._Cholpon-Ata%2C_Kyrgyzstan._2002.jpg/960px-Hu_Zhenhua._Cholpon-Ata%2C_Kyrgyzstan._2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Hu_Zhenhua._Cholpon-Ata%2C_Kyrgyzstan._2002.jpg/500px-Hu_Zhenhua._Cholpon-Ata%2C_Kyrgyzstan._2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 1004,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Hu_Zhenhua._Cholpon-Ata%2C_Kyrgyzstan._2002.jpg/960px-Hu_Zhenhua._Cholpon-Ata%2C_Kyrgyzstan._2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Hu_Zhenhua._Cholpon-Ata%2C_Kyrgyzstan._2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Hu_Zhenhua._Cholpon-Ata,_Kyrgyzstan._2002.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=44303201",
+          "sha1": "c3dbf3e6c6ee9ec52023225c374ee8dffd189864",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2015-10-18 01:53:50",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Hu Zhenhua. Cholpon-Ata, Kyrgyzstan. 2002",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "China in the 2000s|CC-Zero|Men of Kyrgyzstan|Dungan people|Self-published work|Scanned with Canon CanoScan LiDE 700F",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Professor Muhammed Hu Zhenhua, a prominent Chinese Turkologist, Kyrgyzologist, and an expert on study of the Chinese Muslims (Hu or Dungan), during his visit to Cholpon-Ata town, Issyk-Kul region, Kyrgyzstan. Photo by T. Chorotegin. August 2002.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011-08-01 08:32:26",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Tynchtyk_Chorotegin\" title=\"User:Tynchtyk Chorotegin\">Tynchtyk Chorotegin</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 6361358,
+      "ns": 6,
+      "title": "File:Issyk-Kul Monument Aug 2006.JPG",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1971455,
+          "width": 2592,
+          "height": 1944,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Issyk-Kul_Monument_Aug_2006.JPG/500px-Issyk-Kul_Monument_Aug_2006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Issyk-Kul_Monument_Aug_2006.JPG/960px-Issyk-Kul_Monument_Aug_2006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Issyk-Kul_Monument_Aug_2006.JPG/500px-Issyk-Kul_Monument_Aug_2006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Issyk-Kul_Monument_Aug_2006.JPG/960px-Issyk-Kul_Monument_Aug_2006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Issyk-Kul_Monument_Aug_2006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Issyk-Kul_Monument_Aug_2006.JPG",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=6361358",
+          "sha1": "62595a9bfa80d5d6e8c3fa4756379528ae3811bd",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2009-03-29 05:43:46",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Issyk-Kul Monument Aug 2006",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Issyk-Kul|Taken with Canon PowerShot A620|Monuments and memorials in Kyrgyzstan|Self-published work|PD-self",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Monument near Cholpon-Ata city",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2006-08",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Nikolay Yushnikov",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 424497,
+      "ns": 6,
+      "title": "File:KyrgyzPetroglyphs.jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 178885,
+          "width": 648,
+          "height": 432,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/KyrgyzPetroglyphs.jpg/500px-KyrgyzPetroglyphs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/8/85/KyrgyzPetroglyphs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/KyrgyzPetroglyphs.jpg/500px-KyrgyzPetroglyphs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/8/85/KyrgyzPetroglyphs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/KyrgyzPetroglyphs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:KyrgyzPetroglyphs.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=424497",
+          "sha1": "974a5e4d21139a2723d9b287492f795c68e2dbe9",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2005-11-16 00:04:25",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "KyrgyzPetroglyphs",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|Files with no machine-readable source|Self-published work|PD-self|Assumed own work|Ibex in prehistoric art",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<p>A scan from a 35mm photograph which I took at Cholpon Ata in Kyrgyzstan in July 2002. This scan is in the public domain. \n</p>\nThis scan is in the Public Domain (however, I retain ownership and copyright of the original transparency and any higher-resolution scans derived from it). <a href=\"//commons.wikimedia.org/wiki/User:SiGarb\" title=\"User:SiGarb\">SiGarb</a> 00:04, 16 November 2005 (UTC)",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "16 November 2005 (original upload date)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:SiGarb\" title=\"User:SiGarb\">SiGarb</a> assumed (based on copyright claims).",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 21967005,
+      "ns": 6,
+      "title": "File:Petroglyphs cholpon ata.jpg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 8572444,
+          "width": 3888,
+          "height": 2592,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Petroglyphs_cholpon_ata.jpg/500px-Petroglyphs_cholpon_ata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Petroglyphs_cholpon_ata.jpg/960px-Petroglyphs_cholpon_ata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Petroglyphs_cholpon_ata.jpg/500px-Petroglyphs_cholpon_ata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Petroglyphs_cholpon_ata.jpg/960px-Petroglyphs_cholpon_ata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Petroglyphs_cholpon_ata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Petroglyphs_cholpon_ata.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=21967005",
+          "sha1": "58e698555fb5e78e8d7197031899253522df4d72",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2012-10-08 12:54:18",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Petroglyphs cholpon ata",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Open air Museum Issyk Kull at Cholpon Ata|Taken with Canon EOS 1000D|Self-published work|Files with coordinates missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.650000",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.050000",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<a href=\"https://en.wikipedia.org/wiki/Petroglyph\" class=\"extiw\" title=\"en:Petroglyph\">Petroglyph</a> site in <a href=\"https://en.wikipedia.org/wiki/Cholpon-Ata\" class=\"extiw\" title=\"en:Cholpon-Ata\">Cholpon-Ata</a>, lake <a href=\"https://en.wikipedia.org/wiki/Issyk_Kul\" class=\"extiw\" title=\"en:Issyk Kul\">Issyk Kul</a> in the background",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2012-06-25 13:37:22",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:HylgeriaK\" title=\"User:HylgeriaK\">HylgeriaK</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 66144741,
+      "ns": 6,
+      "title": "File:Rux Ordo from the SE.jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2388225,
+          "width": 3456,
+          "height": 2304,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Rux_Ordo_from_the_SE.jpg/500px-Rux_Ordo_from_the_SE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Rux_Ordo_from_the_SE.jpg/960px-Rux_Ordo_from_the_SE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Rux_Ordo_from_the_SE.jpg/500px-Rux_Ordo_from_the_SE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Rux_Ordo_from_the_SE.jpg/960px-Rux_Ordo_from_the_SE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Rux_Ordo_from_the_SE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Rux_Ordo_from_the_SE.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=66144741",
+          "sha1": "253e646441644099487dab9c3a262279859b9284",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-02-05 05:46:32",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Rux Ordo from the SE",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Rukh Ordo|Self-published work|Files with coordinates missing SDC location of creation|Religious buildings in Cholpon Ata|Kungoy Ala-Too",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.644345",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.099210",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "A view of Rukh Ordo in Cholpon-Ata, Kyrgyzstan, from the southeast.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2017-07-06 08:15:27",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Firespeaker\" title=\"User:Firespeaker\">Firespeaker</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 31675991,
+      "ns": 6,
+      "title": "File:Ашлянфу из кафе Самбука в гор Чолпон -Ата.jpg",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 51415,
+          "width": 640,
+          "height": 432,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/%D0%90%D1%88%D0%BB%D1%8F%D0%BD%D1%84%D1%83_%D0%B8%D0%B7_%D0%BA%D0%B0%D1%84%D0%B5_%D0%A1%D0%B0%D0%BC%D0%B1%D1%83%D0%BA%D0%B0_%D0%B2_%D0%B3%D0%BE%D1%80_%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD_-%D0%90%D1%82%D0%B0.jpg/500px-%D0%90%D1%88%D0%BB%D1%8F%D0%BD%D1%84%D1%83_%D0%B8%D0%B7_%D0%BA%D0%B0%D1%84%D0%B5_%D0%A1%D0%B0%D0%BC%D0%B1%D1%83%D0%BA%D0%B0_%D0%B2_%D0%B3%D0%BE%D1%80_%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD_-%D0%90%D1%82%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 324,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/2/29/%D0%90%D1%88%D0%BB%D1%8F%D0%BD%D1%84%D1%83_%D0%B8%D0%B7_%D0%BA%D0%B0%D1%84%D0%B5_%D0%A1%D0%B0%D0%BC%D0%B1%D1%83%D0%BA%D0%B0_%D0%B2_%D0%B3%D0%BE%D1%80_%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD_-%D0%90%D1%82%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/%D0%90%D1%88%D0%BB%D1%8F%D0%BD%D1%84%D1%83_%D0%B8%D0%B7_%D0%BA%D0%B0%D1%84%D0%B5_%D0%A1%D0%B0%D0%BC%D0%B1%D1%83%D0%BA%D0%B0_%D0%B2_%D0%B3%D0%BE%D1%80_%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD_-%D0%90%D1%82%D0%B0.jpg/500px-%D0%90%D1%88%D0%BB%D1%8F%D0%BD%D1%84%D1%83_%D0%B8%D0%B7_%D0%BA%D0%B0%D1%84%D0%B5_%D0%A1%D0%B0%D0%BC%D0%B1%D1%83%D0%BA%D0%B0_%D0%B2_%D0%B3%D0%BE%D1%80_%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD_-%D0%90%D1%82%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 324,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/2/29/%D0%90%D1%88%D0%BB%D1%8F%D0%BD%D1%84%D1%83_%D0%B8%D0%B7_%D0%BA%D0%B0%D1%84%D0%B5_%D0%A1%D0%B0%D0%BC%D0%B1%D1%83%D0%BA%D0%B0_%D0%B2_%D0%B3%D0%BE%D1%80_%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD_-%D0%90%D1%82%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/%D0%90%D1%88%D0%BB%D1%8F%D0%BD%D1%84%D1%83_%D0%B8%D0%B7_%D0%BA%D0%B0%D1%84%D0%B5_%D0%A1%D0%B0%D0%BC%D0%B1%D1%83%D0%BA%D0%B0_%D0%B2_%D0%B3%D0%BE%D1%80_%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD_-%D0%90%D1%82%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%88%D0%BB%D1%8F%D0%BD%D1%84%D1%83_%D0%B8%D0%B7_%D0%BA%D0%B0%D1%84%D0%B5_%D0%A1%D0%B0%D0%BC%D0%B1%D1%83%D0%BA%D0%B0_%D0%B2_%D0%B3%D0%BE%D1%80_%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD_-%D0%90%D1%82%D0%B0.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=31675991",
+          "sha1": "a5b6a1b2e5feb6ff97012488363730978fe71028",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2014-03-18 11:02:32",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ашлянфу из кафе Самбука в гор Чолпон -Ата",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Ash-liang-fu|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ашлянфу из кафе Самбука в гор Чолпон -Ата",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2014-03-18 15:02:09",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D0%9D%D0%B0%D1%82%D0%B0%D0%BB%D1%8C%D1%8F_%D0%9D%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%AF&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Наталья Новороссийская Я (page does not exist)\">Наталья Новороссийская Я</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 168906864,
+      "ns": 6,
+      "title": "File:Кыргызстан. Ысык-Көл. Чолпон-Ата шаары (2019-08-07 09-52-05).jpg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6058429,
+          "width": 4000,
+          "height": 3000,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD._%D0%AB%D1%81%D1%8B%D0%BA-%D0%9A%D3%A9%D0%BB._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D1%88%D0%B0%D0%B0%D1%80%D1%8B_%282019-08-07_09-52-05%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD._%D0%AB%D1%81%D1%8B%D0%BA-%D0%9A%D3%A9%D0%BB._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D1%88%D0%B0%D0%B0%D1%80%D1%8B_%282019-08-07_09-52-05%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD._%D0%AB%D1%81%D1%8B%D0%BA-%D0%9A%D3%A9%D0%BB._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D1%88%D0%B0%D0%B0%D1%80%D1%8B_%282019-08-07_09-52-05%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD._%D0%AB%D1%81%D1%8B%D0%BA-%D0%9A%D3%A9%D0%BB._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D1%88%D0%B0%D0%B0%D1%80%D1%8B_%282019-08-07_09-52-05%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD._%D0%AB%D1%81%D1%8B%D0%BA-%D0%9A%D3%A9%D0%BB._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D1%88%D0%B0%D0%B0%D1%80%D1%8B_%282019-08-07_09-52-05%29.jpg/500px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD._%D0%AB%D1%81%D1%8B%D0%BA-%D0%9A%D3%A9%D0%BB._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D1%88%D0%B0%D0%B0%D1%80%D1%8B_%282019-08-07_09-52-05%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD._%D0%AB%D1%81%D1%8B%D0%BA-%D0%9A%D3%A9%D0%BB._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D1%88%D0%B0%D0%B0%D1%80%D1%8B_%282019-08-07_09-52-05%29.jpg/960px-%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD._%D0%AB%D1%81%D1%8B%D0%BA-%D0%9A%D3%A9%D0%BB._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D1%88%D0%B0%D0%B0%D1%80%D1%8B_%282019-08-07_09-52-05%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD._%D0%AB%D1%81%D1%8B%D0%BA-%D0%9A%D3%A9%D0%BB._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D1%88%D0%B0%D0%B0%D1%80%D1%8B_%282019-08-07_09-52-05%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D1%82%D0%B0%D0%BD._%D0%AB%D1%81%D1%8B%D0%BA-%D0%9A%D3%A9%D0%BB._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D1%88%D0%B0%D0%B0%D1%80%D1%8B_(2019-08-07_09-52-05).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=168906864",
+          "sha1": "9171267907434a29ad789aec0327fde0503c575a",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2025-06-30 10:58:03",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Кыргызстан. Ысык-Көл. Чолпон-Ата шаары (2019-08-07 09-52-05)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Xiaomi Redmi 6 Pro|CC-Zero|Issyk-Kul Region|Self-published work|Files with coordinates missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.639183",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.063414",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Кыргызстан. Ысык-Көл. Чолпон-Ата шаары",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2019-08-07 09:52:05",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Artelow\" title=\"User:Artelow\">Artelow</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 194181041,
+      "ns": 6,
+      "title": "File:Мұрат Әуез. Бюст. Чолпон-Ата қаласы.jpg",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3344570,
+          "width": 3000,
+          "height": 4000,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/%D0%9C%D2%B1%D1%80%D0%B0%D1%82_%D3%98%D1%83%D0%B5%D0%B7._%D0%91%D1%8E%D1%81%D1%82._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D2%9B%D0%B0%D0%BB%D0%B0%D1%81%D1%8B.jpg/500px-%D0%9C%D2%B1%D1%80%D0%B0%D1%82_%D3%98%D1%83%D0%B5%D0%B7._%D0%91%D1%8E%D1%81%D1%82._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D2%9B%D0%B0%D0%BB%D0%B0%D1%81%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 640,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/%D0%9C%D2%B1%D1%80%D0%B0%D1%82_%D3%98%D1%83%D0%B5%D0%B7._%D0%91%D1%8E%D1%81%D1%82._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D2%9B%D0%B0%D0%BB%D0%B0%D1%81%D1%8B.jpg/960px-%D0%9C%D2%B1%D1%80%D0%B0%D1%82_%D3%98%D1%83%D0%B5%D0%B7._%D0%91%D1%8E%D1%81%D1%82._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D2%9B%D0%B0%D0%BB%D0%B0%D1%81%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/%D0%9C%D2%B1%D1%80%D0%B0%D1%82_%D3%98%D1%83%D0%B5%D0%B7._%D0%91%D1%8E%D1%81%D1%82._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D2%9B%D0%B0%D0%BB%D0%B0%D1%81%D1%8B.jpg/500px-%D0%9C%D2%B1%D1%80%D0%B0%D1%82_%D3%98%D1%83%D0%B5%D0%B7._%D0%91%D1%8E%D1%81%D1%82._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D2%9B%D0%B0%D0%BB%D0%B0%D1%81%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 640,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/%D0%9C%D2%B1%D1%80%D0%B0%D1%82_%D3%98%D1%83%D0%B5%D0%B7._%D0%91%D1%8E%D1%81%D1%82._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D2%9B%D0%B0%D0%BB%D0%B0%D1%81%D1%8B.jpg/960px-%D0%9C%D2%B1%D1%80%D0%B0%D1%82_%D3%98%D1%83%D0%B5%D0%B7._%D0%91%D1%8E%D1%81%D1%82._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D2%9B%D0%B0%D0%BB%D0%B0%D1%81%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/%D0%9C%D2%B1%D1%80%D0%B0%D1%82_%D3%98%D1%83%D0%B5%D0%B7._%D0%91%D1%8E%D1%81%D1%82._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D2%9B%D0%B0%D0%BB%D0%B0%D1%81%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D2%B1%D1%80%D0%B0%D1%82_%D3%98%D1%83%D0%B5%D0%B7._%D0%91%D1%8E%D1%81%D1%82._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D2%9B%D0%B0%D0%BB%D0%B0%D1%81%D1%8B.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=194181041",
+          "sha1": "d7af2ceb66538fb7ddf722dfa013788f2b91ff75",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-06-20 06:39:21",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Мұрат Әуез. Бюст. Чолпон-Ата қаласы",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Monuments and memorials in Kyrgyzstan|Self-published work|Busts in Kyrgyzstan|Uploaded with Mobile/Android|Files with coordinates missing SDC location of creation|Cholpon-Ata|Kyrgyzstan photographs taken on 2026-06-20",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.648239",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.100297",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Чолпон-Атадағы Мұрат Әуез бюсті. 2026 жылы 20 маусымда ашылды.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "Taken on 20 June 2026",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Bekbal\" title=\"User:Bekbal\">Bekbal</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 194604220,
+      "ns": 6,
+      "title": "File:Мұхтар Әуезов. Бюст. Авторы — Тамила Маматова. Чолпон-Ата, Әуезов мұражайы.jpg",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 4983439,
+          "width": 3000,
+          "height": 4000,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/%D0%9C%D2%B1%D1%85%D1%82%D0%B0%D1%80_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2._%D0%91%D1%8E%D1%81%D1%82._%D0%90%D0%B2%D1%82%D0%BE%D1%80%D1%8B_%E2%80%94_%D0%A2%D0%B0%D0%BC%D0%B8%D0%BB%D0%B0_%D0%9C%D0%B0%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0%2C_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2_%D0%BC%D2%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B9%D1%8B.jpg/500px-%D0%9C%D2%B1%D1%85%D1%82%D0%B0%D1%80_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2._%D0%91%D1%8E%D1%81%D1%82._%D0%90%D0%B2%D1%82%D0%BE%D1%80%D1%8B_%E2%80%94_%D0%A2%D0%B0%D0%BC%D0%B8%D0%BB%D0%B0_%D0%9C%D0%B0%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0%2C_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2_%D0%BC%D2%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B9%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 640,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/%D0%9C%D2%B1%D1%85%D1%82%D0%B0%D1%80_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2._%D0%91%D1%8E%D1%81%D1%82._%D0%90%D0%B2%D1%82%D0%BE%D1%80%D1%8B_%E2%80%94_%D0%A2%D0%B0%D0%BC%D0%B8%D0%BB%D0%B0_%D0%9C%D0%B0%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0%2C_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2_%D0%BC%D2%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B9%D1%8B.jpg/960px-%D0%9C%D2%B1%D1%85%D1%82%D0%B0%D1%80_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2._%D0%91%D1%8E%D1%81%D1%82._%D0%90%D0%B2%D1%82%D0%BE%D1%80%D1%8B_%E2%80%94_%D0%A2%D0%B0%D0%BC%D0%B8%D0%BB%D0%B0_%D0%9C%D0%B0%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0%2C_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2_%D0%BC%D2%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B9%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/%D0%9C%D2%B1%D1%85%D1%82%D0%B0%D1%80_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2._%D0%91%D1%8E%D1%81%D1%82._%D0%90%D0%B2%D1%82%D0%BE%D1%80%D1%8B_%E2%80%94_%D0%A2%D0%B0%D0%BC%D0%B8%D0%BB%D0%B0_%D0%9C%D0%B0%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0%2C_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2_%D0%BC%D2%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B9%D1%8B.jpg/500px-%D0%9C%D2%B1%D1%85%D1%82%D0%B0%D1%80_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2._%D0%91%D1%8E%D1%81%D1%82._%D0%90%D0%B2%D1%82%D0%BE%D1%80%D1%8B_%E2%80%94_%D0%A2%D0%B0%D0%BC%D0%B8%D0%BB%D0%B0_%D0%9C%D0%B0%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0%2C_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2_%D0%BC%D2%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B9%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 640,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/%D0%9C%D2%B1%D1%85%D1%82%D0%B0%D1%80_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2._%D0%91%D1%8E%D1%81%D1%82._%D0%90%D0%B2%D1%82%D0%BE%D1%80%D1%8B_%E2%80%94_%D0%A2%D0%B0%D0%BC%D0%B8%D0%BB%D0%B0_%D0%9C%D0%B0%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0%2C_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2_%D0%BC%D2%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B9%D1%8B.jpg/960px-%D0%9C%D2%B1%D1%85%D1%82%D0%B0%D1%80_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2._%D0%91%D1%8E%D1%81%D1%82._%D0%90%D0%B2%D1%82%D0%BE%D1%80%D1%8B_%E2%80%94_%D0%A2%D0%B0%D0%BC%D0%B8%D0%BB%D0%B0_%D0%9C%D0%B0%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0%2C_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2_%D0%BC%D2%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B9%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/%D0%9C%D2%B1%D1%85%D1%82%D0%B0%D1%80_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2._%D0%91%D1%8E%D1%81%D1%82._%D0%90%D0%B2%D1%82%D0%BE%D1%80%D1%8B_%E2%80%94_%D0%A2%D0%B0%D0%BC%D0%B8%D0%BB%D0%B0_%D0%9C%D0%B0%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0%2C_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2_%D0%BC%D2%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B9%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D2%B1%D1%85%D1%82%D0%B0%D1%80_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2._%D0%91%D1%8E%D1%81%D1%82._%D0%90%D0%B2%D1%82%D0%BE%D1%80%D1%8B_%E2%80%94_%D0%A2%D0%B0%D0%BC%D0%B8%D0%BB%D0%B0_%D0%9C%D0%B0%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0._%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0,_%D3%98%D1%83%D0%B5%D0%B7%D0%BE%D0%B2_%D0%BC%D2%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B9%D1%8B.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=194604220",
+          "sha1": "6dfd9195171060a0e6a906b567e12c1a99928de2",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-06-26 18:49:46",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Мұхтар Әуезов. Бюст. Авторы — Тамила Маматова. Чолпон-Ата, Әуезов мұражайы",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Mukhtar Auezov|Self-published work|Busts in Kyrgyzstan|Uploaded with Mobile/Android|Files with coordinates missing SDC location of creation|Cholpon-Ata|Photographs taken on 2026-06-19",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.648314",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.100328",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Чолпон-Атадағы Мұхтар Әуезов бюсты. Жасаған — Тамила Маматова.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "19 June 2026 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Bekbal\" title=\"User:Bekbal\">Bekbal</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 167133274,
+      "ns": 6,
+      "title": "File:Чолпон-Ата аэропорту.jpg",
+      "index": 9,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1371993,
+          "width": 2048,
+          "height": 1536,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg/500px-%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg/960px-%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg/500px-%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg/960px-%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%BE%D0%BB%D0%BF%D0%BE%D0%BD-%D0%90%D1%82%D0%B0_%D0%B0%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82%D1%83.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=167133274",
+          "sha1": "137f9f2ba0a5024c940dacd9bfc818d3dc026b2f",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2025-06-08 17:39:08",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Чолпон-Ата аэропорту",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "CC-Zero|All media needing categories as of 2025|Media needing categories as of 8 June 2025",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Cholpon-Ata Airport",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2021-09-05",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "pikabu.ru",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Ringo21",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

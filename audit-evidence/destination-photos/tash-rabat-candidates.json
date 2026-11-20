@@ -1,0 +1,2350 @@
+{
+  "slug": "tash-rabat",
+  "searches": [
+    {
+      "query": "Tash-Rabat",
+      "resultCount": 18,
+      "error": null
+    },
+    {
+      "query": "\"Таш-Рабат\" filetype:bitmap",
+      "resultCount": 15,
+      "error": null
+    }
+  ],
+  "pages": [
+    {
+      "pageid": 195656671,
+      "ns": 6,
+      "title": "File:A guide to the humble- ... 1675 (IA bim early-english-books-1641-1700 a-guide-to-the-humble- elborow-thomas 1675).pdf",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 108881477,
+          "width": 689,
+          "height": 1122,
+          "pagecount": 297,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/A_guide_to_the_humble-_..._1675_%28IA_bim_early-english-books-1641-1700_a-guide-to-the-humble-_elborow-thomas_1675%29.pdf/page1-500px-A_guide_to_the_humble-_..._1675_%28IA_bim_early-english-books-1641-1700_a-guide-to-the-humble-_elborow-thomas_1675%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 782,
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/A_guide_to_the_humble-_..._1675_%28IA_bim_early-english-books-1641-1700_a-guide-to-the-humble-_elborow-thomas_1675%29.pdf/page1-500px-A_guide_to_the_humble-_..._1675_%28IA_bim_early-english-books-1641-1700_a-guide-to-the-humble-_elborow-thomas_1675%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 782
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/A_guide_to_the_humble-_..._1675_%28IA_bim_early-english-books-1641-1700_a-guide-to-the-humble-_elborow-thomas_1675%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:A_guide_to_the_humble-_..._1675_(IA_bim_early-english-books-1641-1700_a-guide-to-the-humble-_elborow-thomas_1675).pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=195656671",
+          "sha1": "280447ad42cdb17af5cf17fd7d2ddcefa9fdf74e",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-07-14 06:53:15",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nA guide to the humble: ...  1675</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Scans from the Internet Archive/unverified|PD-old-100-1996|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|IA uploads needing categories|PD-old missing SDC copyright status|Early English Books, 1675",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\nElborow, Thomas.</div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\n<p>A guide to the humble: ... 1675..<br>Digitized from <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/sim_raw_scan_IA40310607-14/page/n12\">IA40310607-14</a>.<br>Next issue: <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/bim_early-english-books-1641-1700_an-elegy-on-the-death-of_1683\">bim_early-english-books-1641-1700_an-elegy-on-the-death-of_1683</a>.\n</p>\n<br>Subjects: Books; microfilm</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<dl><dd><a href=\"//archive.org/details/bim_early-english-books-1641-1700_a-guide-to-the-humble-_elborow-thomas_1675\" class=\"extiw\" title=\"iarchive:bim early-english-books-1641-1700 a-guide-to-the-humble- elborow-thomas 1675\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier</bdi>: bim_early-english-books-1641-1700_a-guide-to-the-humble-_elborow-thomas_1675</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/bim_early-english-books-1641-1700_a-guide-to-the-humble-_elborow-thomas_1675/bim_early-english-books-1641-1700_a-guide-to-the-humble-_elborow-thomas_1675.pdf\">https://archive.org/download/bim_early-english-books-1641-1700_a-guide-to-the-humble-_elborow-thomas_1675/bim_early-english-books-1641-1700_a-guide-to-the-humble-_elborow-thomas_1675.pdf</a></dd></dl>\n<ul><li>IA contributor: Internet Archive</li></ul>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 54059549,
+      "ns": 6,
+      "title": "File:Caravanserai- Tash Rabat - panoramio.jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 589222,
+          "width": 1600,
+          "height": 1200,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Caravanserai-_Tash_Rabat_-_panoramio.jpg/500px-Caravanserai-_Tash_Rabat_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Caravanserai-_Tash_Rabat_-_panoramio.jpg/960px-Caravanserai-_Tash_Rabat_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Caravanserai-_Tash_Rabat_-_panoramio.jpg/500px-Caravanserai-_Tash_Rabat_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Caravanserai-_Tash_Rabat_-_panoramio.jpg/960px-Caravanserai-_Tash_Rabat_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Caravanserai-_Tash_Rabat_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Caravanserai-_Tash_Rabat_-_panoramio.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=54059549",
+          "sha1": "8527fcd483d0acd0c1fc80672ea86173c48d9c48",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2016-12-14 01:41:46",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Caravanserai- Tash Rabat - panoramio",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Tash Rabat|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Kyrgyzstan photographs taken on 2010-05-20",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "40.824462",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "75.288963",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Caravanserai- Tash Rabat",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "Taken on 20 May 2010",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://web.archive.org/web/20161015010025/http://www.panoramio.com/photo/36954967\">https://web.archive.org/web/20161015010025/http://www.panoramio.com/photo/36954967</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161015010028/http://www.panoramio.com/user/56171?with_photo_id=36954967\">Raki_Man</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/3.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/3.0/deed.en\">Attribution 3.0 Unported</a> license.</div><div class=\"rlicense-attr\" style=\"font-weight: bold;\">Attribution: <div style=\"display:inline;font-size:larger;\" class=\"licensetpl_attr\">Raki_Man</div></div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/3.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 3.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 3.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>\n<style data-mw-deduplicate=\"TemplateStyles:r901585720\">.mw-parser-output .panoramioreview{width:100%;margin:0.5em 0;background-color:var(--background-color-warning-subtle,#fffff0);padding:5px;border:1px solid var(--border-color-warning,#aa8);color:inherit}.mw-parser-output .panoramioreview-failed{background-color:var(--background-color-error-subtle,#fcc);color:inherit}.mw-parser-output .panoramioreview-passed{background-color:var(--background-color-success-subtle,#efe);color:inherit}</style>\n<table class=\"panoramioreview panoramioreview-passed\" lang=\"en\" dir=\"ltr\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img alt=\"\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/60px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"48\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/120px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"160\" data-file-height=\"153\"></span></span>\n</td>\n<td>This image, which was originally posted to <b><span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Panoramio\" class=\"extiw\" title=\"en:Panoramio\">Panoramio</a></span></b>, was automatically reviewed on 14 December 2016 by <b><a href=\"//commons.wikimedia.org/wiki/User:Panoramio_upload_bot\" title=\"User:Panoramio upload bot\">Panoramio upload bot</a></b>, who confirmed that it was available on Panoramio under the above license on that date.\n</td>\n<td><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Star_and_ring.svg\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Star_and_ring.svg/60px-Star_and_ring.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Star_and_ring.svg/120px-Star_and_ring.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"75\" data-file-height=\"75\"></a></span>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "Raki_Man",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 25868446,
+      "ns": 6,
+      "title": "File:Caravanserai Tash Rabat on Silk Road in Kyrgyzstan.jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1921609,
+          "width": 2000,
+          "height": 3008,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Caravanserai_Tash_Rabat_on_Silk_Road_in_Kyrgyzstan.jpg/500px-Caravanserai_Tash_Rabat_on_Silk_Road_in_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 722,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Caravanserai_Tash_Rabat_on_Silk_Road_in_Kyrgyzstan.jpg/960px-Caravanserai_Tash_Rabat_on_Silk_Road_in_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Caravanserai_Tash_Rabat_on_Silk_Road_in_Kyrgyzstan.jpg/500px-Caravanserai_Tash_Rabat_on_Silk_Road_in_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 722,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Caravanserai_Tash_Rabat_on_Silk_Road_in_Kyrgyzstan.jpg/960px-Caravanserai_Tash_Rabat_on_Silk_Road_in_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Caravanserai_Tash_Rabat_on_Silk_Road_in_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Caravanserai_Tash_Rabat_on_Silk_Road_in_Kyrgyzstan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=25868446",
+          "sha1": "ee96b9bdd41e3c0ede3451477acc0968f7f333cf",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2013-05-02 18:24:44",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Caravanserai Tash Rabat on Silk Road in Kyrgyzstan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Nikon D70s|History of Kyrgyzstan|Tash Rabat|Flickr images reviewed by FlickreviewR|Flickr images missing SDC creator|Flickr images missing SDC source of file|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ruins of the caravanserai Tash Rabat, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2006-08-02 02:50:10",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/kpi/237884083/in/set-72157594273831016\">https://www.flickr.com/photos/kpi/237884083/in/set-72157594273831016</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Peter Schepens <a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/kpi/\">https://www.flickr.com/photos/kpi/</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 102113473,
+      "ns": 6,
+      "title": "File:Cumhuriyet 1931 kanunuevvel 25.pdf",
+      "index": 17,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 21323725,
+          "width": 2464,
+          "height": 3550,
+          "pagecount": 8,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Cumhuriyet_1931_kanunuevvel_25.pdf/page1-500px-Cumhuriyet_1931_kanunuevvel_25.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 692,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Cumhuriyet_1931_kanunuevvel_25.pdf/page1-960px-Cumhuriyet_1931_kanunuevvel_25.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Cumhuriyet_1931_kanunuevvel_25.pdf/page1-500px-Cumhuriyet_1931_kanunuevvel_25.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 692,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Cumhuriyet_1931_kanunuevvel_25.pdf/page1-960px-Cumhuriyet_1931_kanunuevvel_25.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Cumhuriyet_1931_kanunuevvel_25.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cumhuriyet_1931_kanunuevvel_25.pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=102113473",
+          "sha1": "2a5206bd9ae46c234b90d7126b1cef8e7ecdf98b",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-22 06:49:35",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Cumhuriyet 1931 kanunuevvel 25",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD Tr|Cumhuriyet 1931",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "25 Aralık 1931 - Cumhuriyet Gazetesi",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1931-12-25",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "İstanbul Üniversitesi Kütüphane ve Dokümantasyon Daire Başkanlığı",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Cumhuriyet Gazetesi",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 14522064,
+      "ns": 6,
+      "title": "File:England & Russia in Central Asia, Vol-2.djvu",
+      "index": 18,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5168446,
+          "width": 1690,
+          "height": 2700,
+          "pagecount": 444,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/England_%26_Russia_in_Central_Asia%2C_Vol-2.djvu/page1-500px-England_%26_Russia_in_Central_Asia%2C_Vol-2.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 767,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/England_%26_Russia_in_Central_Asia%2C_Vol-2.djvu/page1-960px-England_%26_Russia_in_Central_Asia%2C_Vol-2.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/England_%26_Russia_in_Central_Asia%2C_Vol-2.djvu/page1-500px-England_%26_Russia_in_Central_Asia%2C_Vol-2.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 767,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/England_%26_Russia_in_Central_Asia%2C_Vol-2.djvu/page1-960px-England_%26_Russia_in_Central_Asia%2C_Vol-2.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/England_%26_Russia_in_Central_Asia%2C_Vol-2.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:England_%26_Russia_in_Central_Asia,_Vol-2.djvu",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=14522064",
+          "sha1": "cde418c03c83f01d772ef02fae8682aeb7fee3f1",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2011-03-08 13:05:18",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nEngland &amp; Russia in Central Asia</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "History of Central Asia|1879 books|PD-old-70-expired|DjVu files in English|CC-PD-Mark|Books without Wikidata item|PD-old missing SDC copyright status",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\ncreator:<a href=\"https://en.wikisource.org/wiki/author:Demetrius_Charles_Boulger\" class=\"extiw\" title=\"s:author:Demetrius Charles Boulger\">Demetrius Charles Boulger</a></div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "England &amp; Russia in Central Asia (book)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/cu31924071203883\">AI</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td>\n<p>This work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"en:public domain\">public domain</a></b> in its country of origin and other countries and areas where the <a href=\"https://en.wikipedia.org/wiki/List_of_countries%27_copyright_lengths\" class=\"extiw\" title=\"w:List of countries' copyright lengths\">copyright term</a> is the author's <b>life plus 70 years or fewer</b>.\n</p>\n<hr>\n<p>This work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"en:public domain\">public domain</a></b> in the <a href=\"https://en.wikipedia.org/wiki/United_States\" class=\"extiw\" title=\"en:United States\">United States</a> because it was <a href=\"//commons.wikimedia.org/wiki/Commons:Publication\" title=\"Commons:Publication\">published</a> (or registered with the <a href=\"https://en.wikipedia.org/wiki/United_States_Copyright_Office\" class=\"extiw\" title=\"en:United States Copyright Office\">U.S. Copyright Office</a>) before January 1, 1931.\n</p>\n</td></tr>\n<tr>\n<td colspan=\"2\" style=\"text-align:center;font-size:x-small;line-height:140%;\"><a href=\"https://creativecommons.org/publicdomain/mark/1.0/deed.en\" class=\"extiw\" title=\"ccorg:publicdomain/mark/1.0/deed.en\">This file has been identified as being free of known restrictions under copyright law, including all related and neighboring rights.</a>\n</td></tr></tbody></table><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/publicdomain/mark/1.0/</span><span class=\"licensetpl_short\" style=\"display:none;\">PDM</span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Public Domain Mark 1.0</span><span class=\"licensetpl_link_req\" style=\"display:none;\">false</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">false</span>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 54059521,
+      "ns": 6,
+      "title": "File:Entry to Tash-Rabat - panoramio.jpg",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 873736,
+          "width": 1600,
+          "height": 1200,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Entry_to_Tash-Rabat_-_panoramio.jpg/500px-Entry_to_Tash-Rabat_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Entry_to_Tash-Rabat_-_panoramio.jpg/960px-Entry_to_Tash-Rabat_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Entry_to_Tash-Rabat_-_panoramio.jpg/500px-Entry_to_Tash-Rabat_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Entry_to_Tash-Rabat_-_panoramio.jpg/960px-Entry_to_Tash-Rabat_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Entry_to_Tash-Rabat_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Entry_to_Tash-Rabat_-_panoramio.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=54059521",
+          "sha1": "0d1080586f015b9f7a937cc63a348d5cbdb304e1",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2016-12-14 01:41:06",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Entry to Tash-Rabat - panoramio",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Transport in Kyrgyzstan|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Kyrgyzstan photographs taken on 2010-05-20",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "40.853033",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "75.278492",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Entry to Tash-Rabat",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "Taken on 20 May 2010",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://web.archive.org/web/20161015232717/http://www.panoramio.com/photo/36954938\">https://web.archive.org/web/20161015232717/http://www.panoramio.com/photo/36954938</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161015232719/http://www.panoramio.com/user/56171?with_photo_id=36954938\">Raki_Man</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/3.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/3.0/deed.en\">Attribution 3.0 Unported</a> license.</div><div class=\"rlicense-attr\" style=\"font-weight: bold;\">Attribution: <div style=\"display:inline;font-size:larger;\" class=\"licensetpl_attr\">Raki_Man</div></div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/3.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 3.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 3.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>\n<style data-mw-deduplicate=\"TemplateStyles:r901585720\">.mw-parser-output .panoramioreview{width:100%;margin:0.5em 0;background-color:var(--background-color-warning-subtle,#fffff0);padding:5px;border:1px solid var(--border-color-warning,#aa8);color:inherit}.mw-parser-output .panoramioreview-failed{background-color:var(--background-color-error-subtle,#fcc);color:inherit}.mw-parser-output .panoramioreview-passed{background-color:var(--background-color-success-subtle,#efe);color:inherit}</style>\n<table class=\"panoramioreview panoramioreview-passed\" lang=\"en\" dir=\"ltr\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img alt=\"\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/60px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/120px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"160\" data-file-height=\"153\"></span></span>\n</td>\n<td>This image, which was originally posted to <b><span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Panoramio\" class=\"extiw\" title=\"en:Panoramio\">Panoramio</a></span></b>, was automatically reviewed on 14 December 2016 by <b><a href=\"//commons.wikimedia.org/wiki/User:Panoramio_upload_bot\" title=\"User:Panoramio upload bot\">Panoramio upload bot</a></b>, who confirmed that it was available on Panoramio under the above license on that date.\n</td>\n<td><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Star_and_ring.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Star_and_ring.svg/60px-Star_and_ring.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Star_and_ring.svg/120px-Star_and_ring.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"75\" data-file-height=\"75\"></a></span>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "Raki_Man",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 23326384,
+      "ns": 6,
+      "title": "File:Kyrgyz girl Tash Rabat.jpg",
+      "index": 9,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 413028,
+          "width": 1600,
+          "height": 1200,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Kyrgyz_girl_Tash_Rabat.jpg/500px-Kyrgyz_girl_Tash_Rabat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Kyrgyz_girl_Tash_Rabat.jpg/960px-Kyrgyz_girl_Tash_Rabat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Kyrgyz_girl_Tash_Rabat.jpg/500px-Kyrgyz_girl_Tash_Rabat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Kyrgyz_girl_Tash_Rabat.jpg/960px-Kyrgyz_girl_Tash_Rabat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Kyrgyz_girl_Tash_Rabat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kyrgyz_girl_Tash_Rabat.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=23326384",
+          "sha1": "638eeb3634376ad9fe49e7906a4f4bed88e8a4ef",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2012-12-25 12:29:26",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kyrgyz girl Tash Rabat",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Olympus E-510|Tash Rabat|Turkic peoples|Kyrgyz people|Center parted hair|Flickr images reviewed by FlickreviewR|Children of Kyrgyzstan|Girls' eyes|Flickr images missing SDC creator|Flickr images missing SDC source of file|Girls looking at viewer|Girls' faces|Front views of girls|Girls in the foreground|Girls with closed mouths|Girls' heads|Files from Gustavo Jeronimo Flickr stream|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Kyrgyz girl near Tash Rabat, Naryn Province, Kyrgyzstan.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2008-08-19 15:10:21",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/gusjer/4385061237/sizes/l/in/set-72157609387895177/\">https://www.flickr.com/photos/gusjer/4385061237/sizes/l/in/set-72157609387895177/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/people/gusjer/\">https://www.flickr.com/people/gusjer/</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 100576406,
+      "ns": 6,
+      "title": "File:Kyrgyz rural family at Tash Rabat Caravanserai, TianShan Mountains.jpg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 181016,
+          "width": 640,
+          "height": 480,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Kyrgyz_rural_family_at_Tash_Rabat_Caravanserai%2C_TianShan_Mountains.jpg/500px-Kyrgyz_rural_family_at_Tash_Rabat_Caravanserai%2C_TianShan_Mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kyrgyz_rural_family_at_Tash_Rabat_Caravanserai%2C_TianShan_Mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Kyrgyz_rural_family_at_Tash_Rabat_Caravanserai%2C_TianShan_Mountains.jpg/500px-Kyrgyz_rural_family_at_Tash_Rabat_Caravanserai%2C_TianShan_Mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kyrgyz_rural_family_at_Tash_Rabat_Caravanserai%2C_TianShan_Mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kyrgyz_rural_family_at_Tash_Rabat_Caravanserai%2C_TianShan_Mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kyrgyz_rural_family_at_Tash_Rabat_Caravanserai,_TianShan_Mountains.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=100576406",
+          "sha1": "7894d53f1c975776e75e18da9a5c10c93af748ca",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-02-28 21:20:04",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kyrgyz rural family at Tash Rabat Caravanserai, TianShan Mountains",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "People of Kyrgyzstan|Tash Rabat|Self-published work|Images from Wiki Loves Folklore 2021|Files with coordinates missing SDC location of creation|Women wearing headscarves in Kyrgyzstan|Images from Wiki Loves Folklore 2021 in Kyrgyzstan|Images from Wiki Loves Folklore 2021 to check|Uploaded via Campaign:wlf 2021",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "40.822600",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "75.289000",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<table cellspacing=\"0\" style=\"width:600px; text-align:start; color:#000; background:#ddd; border:1px solid #bbb; margin:1px;\" lang=\"en\" dir=\"ltr\" class=\"layouttemplate\">\n<tbody><tr>\n<td style=\"width:22px; height:22px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Wiki-Loves-Love-logo.svg\" class=\"mw-file-description\" title=\"Logo Wiki Loves Folklore\"><img alt=\"Logo Wiki Loves Folklore\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Wiki-Loves-Love-logo.svg/40px-Wiki-Loves-Love-logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"22\" height=\"22\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Wiki-Loves-Love-logo.svg/60px-Wiki-Loves-Love-logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"1024\" data-file-height=\"1024\"></a></span>\n</td>\n<td style=\"padding:1pt; line-height:1.1em;\">This photo has been taken in the country: <b>Kyrgyzstan</b>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2002-08-08",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:George6996&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:George6996 (page does not exist)\">George6996</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 132124345,
+      "ns": 6,
+      "title": "File:Landscape near Tash Rabat Kyrgyzstan.jpg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5683053,
+          "width": 4608,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Landscape_near_Tash_Rabat_Kyrgyzstan.jpg/500px-Landscape_near_Tash_Rabat_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Landscape_near_Tash_Rabat_Kyrgyzstan.jpg/960px-Landscape_near_Tash_Rabat_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Landscape_near_Tash_Rabat_Kyrgyzstan.jpg/500px-Landscape_near_Tash_Rabat_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Landscape_near_Tash_Rabat_Kyrgyzstan.jpg/960px-Landscape_near_Tash_Rabat_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Landscape_near_Tash_Rabat_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Landscape_near_Tash_Rabat_Kyrgyzstan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=132124345",
+          "sha1": "d90675596d12bebef2eb0116c8a93f03badd625a",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-05-20 00:39:03",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Landscape near Tash Rabat Kyrgyzstan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Tash Rabat|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "40.823241",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "75.288802",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Landscape south of Tash Rabat in Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2016-09-08 11:14:21",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/dewalick/29679569492/\">https://www.flickr.com/photos/dewalick/29679569492/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Laurent de Walick",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 145379833,
+      "ns": 6,
+      "title": "File:Reverse 20 som 2024.jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 161345,
+          "width": 800,
+          "height": 383,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Reverse_20_som_2024.jpg/500px-Reverse_20_som_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 230,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Reverse_20_som_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Reverse_20_som_2024.jpg/500px-Reverse_20_som_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 230,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Reverse_20_som_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Reverse_20_som_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Reverse_20_som_2024.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=145379833",
+          "sha1": "7db42cfcfebea22a185b2596933011b46504b95b",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-02-15 15:16:13",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Reverse 20 som 2024",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Tash Rabat|PD-KG-exempt|Banknotes of Kyrgyzstan, 5th series",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Банкноты банка Киргизии V серии - 20 сом (реверс)",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-02-08 13:43:22",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.nbkr.kg/\">https://www.nbkr.kg/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Кыргыз Республикасынын Улуттук банкы",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 31291453,
+      "ns": 6,
+      "title": "File:Stamps of Kyrgyzstan, 2011-29.jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 478377,
+          "width": 952,
+          "height": 668,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Stamps_of_Kyrgyzstan%2C_2011-29.jpg/500px-Stamps_of_Kyrgyzstan%2C_2011-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 337,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Stamps_of_Kyrgyzstan%2C_2011-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Stamps_of_Kyrgyzstan%2C_2011-29.jpg/500px-Stamps_of_Kyrgyzstan%2C_2011-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 337,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Stamps_of_Kyrgyzstan%2C_2011-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Stamps_of_Kyrgyzstan%2C_2011-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Stamps_of_Kyrgyzstan,_2011-29.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=31291453",
+          "sha1": "6e0c99c61950c6b9205f41baf1c3e04bcad3cfa0",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2014-02-22 16:21:21",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Stamps of Kyrgyzstan, 2011-29",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Tash Rabat|Kyrgyzstan on stamps|2011 stamps of Kyrgyzstan|PD-KG-exempt (stamps)|Commonwealth of Independent States on stamps|42 som stamps",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Stamps of Kyrgyzstan, 2011",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2011",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.wnsstamps.ch/en/stamps?search%5Bauthority_id%5D=184&amp;search%5Byear%5D=2011&amp;search%5Bmonth%5D=&amp;search%5Btheme_id%5D=&amp;search%5Bfreetext%5D=&amp;search%5Border_by%5D=asc\">wnsstamps.ch</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Post of Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 54059507,
+      "ns": 6,
+      "title": "File:Tash-Rabat Yurt Camp - panoramio.jpg",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 540805,
+          "width": 1600,
+          "height": 1200,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Tash-Rabat_Yurt_Camp_-_panoramio.jpg/500px-Tash-Rabat_Yurt_Camp_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Tash-Rabat_Yurt_Camp_-_panoramio.jpg/960px-Tash-Rabat_Yurt_Camp_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Tash-Rabat_Yurt_Camp_-_panoramio.jpg/500px-Tash-Rabat_Yurt_Camp_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Tash-Rabat_Yurt_Camp_-_panoramio.jpg/960px-Tash-Rabat_Yurt_Camp_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Tash-Rabat_Yurt_Camp_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tash-Rabat_Yurt_Camp_-_panoramio.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=54059507",
+          "sha1": "244cb60382764700a2065fc0f4223f36e06c07a1",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2016-12-14 01:40:46",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Tash-Rabat Yurt Camp - panoramio",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Tash Rabat|Panoramio files uploaded by Panoramio upload bot|Panoramio images reviewed by trusted users|Photos from Panoramio|Files with coordinates missing SDC location of creation|Kyrgyzstan photographs taken on 2010-05-20",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "40.825891",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "75.295830",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Tash-Rabat Yurt Camp",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "Taken on 20 May 2010",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://web.archive.org/web/20161119200842/http://www.panoramio.com/photo/36954948\">https://web.archive.org/web/20161119200842/http://www.panoramio.com/photo/36954948</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161015132044/http://www.panoramio.com/user/56171?with_photo_id=36954948\">Raki_Man</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/3.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/3.0/deed.en\">Attribution 3.0 Unported</a> license.</div><div class=\"rlicense-attr\" style=\"font-weight: bold;\">Attribution: <div style=\"display:inline;font-size:larger;\" class=\"licensetpl_attr\">Raki_Man</div></div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/3.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 3.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 3.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>\n<style data-mw-deduplicate=\"TemplateStyles:r901585720\">.mw-parser-output .panoramioreview{width:100%;margin:0.5em 0;background-color:var(--background-color-warning-subtle,#fffff0);padding:5px;border:1px solid var(--border-color-warning,#aa8);color:inherit}.mw-parser-output .panoramioreview-failed{background-color:var(--background-color-error-subtle,#fcc);color:inherit}.mw-parser-output .panoramioreview-passed{background-color:var(--background-color-success-subtle,#efe);color:inherit}</style>\n<table class=\"panoramioreview panoramioreview-passed\" lang=\"en\" dir=\"ltr\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img alt=\"\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/60px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"48\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/120px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"160\" data-file-height=\"153\"></span></span>\n</td>\n<td>This image, which was originally posted to <b><span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Panoramio\" class=\"extiw\" title=\"en:Panoramio\">Panoramio</a></span></b>, was automatically reviewed on 14 December 2016 by <b><a href=\"//commons.wikimedia.org/wiki/User:Panoramio_upload_bot\" title=\"User:Panoramio upload bot\">Panoramio upload bot</a></b>, who confirmed that it was available on Panoramio under the above license on that date.\n</td>\n<td><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Star_and_ring.svg\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Star_and_ring.svg/60px-Star_and_ring.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Star_and_ring.svg/120px-Star_and_ring.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"75\" data-file-height=\"75\"></a></span>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "Raki_Man",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 27795731,
+      "ns": 6,
+      "title": "File:Tash Rabat.JPG",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1998058,
+          "width": 3568,
+          "height": 2376,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Tash_Rabat.JPG/500px-Tash_Rabat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Tash_Rabat.JPG/960px-Tash_Rabat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Tash_Rabat.JPG/500px-Tash_Rabat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Tash_Rabat.JPG/960px-Tash_Rabat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Tash_Rabat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tash_Rabat.JPG",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=27795731",
+          "sha1": "ce351a3474cd438528bf948ea2f0b757eefc9c7d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2013-09-08 16:13:00",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Tash Rabat",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Panasonic Lumix DMC-LX2|Tash Rabat",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Tash Rabat (Außenansicht)",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2009-06-30",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"https://de.wikipedia.org/wiki/Benutzer:WikiTofu\" class=\"extiw\" title=\"de:Benutzer:WikiTofu\">WikiTofu</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0 de",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0 de",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0-de",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 28372706,
+      "ns": 6,
+      "title": "File:Tash Rabat September 2012.jpg",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3767392,
+          "width": 3072,
+          "height": 2304,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Tash_Rabat_September_2012.jpg/500px-Tash_Rabat_September_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Tash_Rabat_September_2012.jpg/960px-Tash_Rabat_September_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Tash_Rabat_September_2012.jpg/500px-Tash_Rabat_September_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Tash_Rabat_September_2012.jpg/960px-Tash_Rabat_September_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Tash_Rabat_September_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tash_Rabat_September_2012.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=28372706",
+          "sha1": "429aaf9c1bc38a5bd9c2b84055f5f345ec742263",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2013-09-18 13:35:23",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Tash Rabat September 2012",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Panasonic Lumix DMC-TZ3|Tash Rabat|Self-published work|Files with coordinates missing SDC location of creation|Kyrgyz Khanate",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "40.884598",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "75.280426",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Tash Rabat in september 2012",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2012-09-20 08:25:02",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Schnuffito&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Schnuffito (page does not exist)\">Martin Jung</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 30361033,
+      "ns": 6,
+      "title": "File:Tash Rabat banner.jpg",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 242082,
+          "width": 2100,
+          "height": 300,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Tash_Rabat_banner.jpg/500px-Tash_Rabat_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 69,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Tash_Rabat_banner.jpg/960px-Tash_Rabat_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Tash_Rabat_banner.jpg/500px-Tash_Rabat_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 69,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Tash_Rabat_banner.jpg/960px-Tash_Rabat_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Tash_Rabat_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tash_Rabat_banner.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=30361033",
+          "sha1": "a130ef65ba52e834c359caa4d02cdb651e09d869",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2013-12-27 21:08:04",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Tash Rabat banner",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Panasonic Lumix DMC-LX2|Self-published work|Derivative versions|Wikivoyage banners of Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Tash Rabat (Außenansicht)",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2013-12-27 22:07",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "This file was derived from:  <a href=\"//commons.wikimedia.org/wiki/File:Tash_Rabat.JPG\" title=\"File:Tash Rabat.JPG\">Tash Rabat.JPG</a>: <span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Tash_Rabat.JPG\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Tash_Rabat.JPG/60px-Tash_Rabat.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"33\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Tash_Rabat.JPG/120px-Tash_Rabat.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"3568\" data-file-height=\"2376\"></a></span><br>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Tash_Rabat.JPG\" title=\"File:Tash Rabat.JPG\">Tash_Rabat.JPG</a>: <a href=\"https://de.wikipedia.org/wiki/Benutzer:WikiTofu\" class=\"extiw\" title=\"de:Benutzer:WikiTofu\">WikiTofu</a></li>\n<li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Inkey\" title=\"User:Inkey\">Inkey</a></li></ul>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0 de",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0 de",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0-de",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 6216702,
+      "ns": 6,
+      "title": "File:Tash Rabat in mountains.jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 445201,
+          "width": 2048,
+          "height": 1536,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Tash_Rabat_in_mountains.jpg/500px-Tash_Rabat_in_mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Tash_Rabat_in_mountains.jpg/960px-Tash_Rabat_in_mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Tash_Rabat_in_mountains.jpg/500px-Tash_Rabat_in_mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Tash_Rabat_in_mountains.jpg/960px-Tash_Rabat_in_mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Tash_Rabat_in_mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tash_Rabat_in_mountains.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=6216702",
+          "sha1": "bb55bbf134cbe2b3780fafabb9fd36b9224bc8c6",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2009-03-12 22:59:33",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Tash Rabat in mountains",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Taken with Canon PowerShot A620|Tash Rabat|License migration redundant|Self-published work|Files with coordinates missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "40.823150",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "75.288766",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Tash Rabat situated in the mountains",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2008-03-22",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Firespeaker\" title=\"User:Firespeaker\">Firespeaker</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 94766024,
+      "ns": 6,
+      "title": "File:Through Asia (IA afg5133.0002.001.umich.edu).pdf",
+      "index": 16,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 67157275,
+          "width": 1189,
+          "height": 1339,
+          "pagecount": 642,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Through_Asia_%28IA_afg5133.0002.001.umich.edu%29.pdf/page1-500px-Through_Asia_%28IA_afg5133.0002.001.umich.edu%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 541,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Through_Asia_%28IA_afg5133.0002.001.umich.edu%29.pdf/page1-960px-Through_Asia_%28IA_afg5133.0002.001.umich.edu%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Through_Asia_%28IA_afg5133.0002.001.umich.edu%29.pdf/page1-500px-Through_Asia_%28IA_afg5133.0002.001.umich.edu%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 541,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Through_Asia_%28IA_afg5133.0002.001.umich.edu%29.pdf/page1-960px-Through_Asia_%28IA_afg5133.0002.001.umich.edu%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Through_Asia_%28IA_afg5133.0002.001.umich.edu%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Through_Asia_(IA_afg5133.0002.001.umich.edu).pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=94766024",
+          "sha1": "3e129eceafbe686734a60eddf7ac299684f70886",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2020-10-05 09:49:03",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nThrough Asia</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Books from New York (state)|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|University of Michigan Books|Books from the United States PDF files",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\nHedin, Sven Anders, 1865-1952</div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\n<dl><dd>Translated from the Swedish by J.T. Bealby</dd>\n<dd>Paged continuously</dd>\n<dd>Includes index</dd>\n<dd>Mode of access: Internet</dd></dl>\n<br>Subjects:</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<dl><dd><a href=\"//archive.org/details/afg5133.0002.001.umich.edu\" class=\"extiw\" title=\"iarchive:afg5133.0002.001.umich.edu\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier</bdi>: afg5133.0002.001.umich.edu</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/afg5133.0002.001.umich.edu/afg5133.0002.001.umich.edu.pdf\">https://archive.org/download/afg5133.0002.001.umich.edu/afg5133.0002.001.umich.edu.pdf</a></dd></dl>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 92492812,
+      "ns": 6,
+      "title": "File:Through Asia (IA throughasia2hedi).pdf",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 25543494,
+          "width": 952,
+          "height": 1435,
+          "pagecount": 650,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Through_Asia_%28IA_throughasia2hedi%29.pdf/page1-500px-Through_Asia_%28IA_throughasia2hedi%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 724,
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Through_Asia_%28IA_throughasia2hedi%29.pdf/page1-500px-Through_Asia_%28IA_throughasia2hedi%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 724
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Through_Asia_%28IA_throughasia2hedi%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Through_Asia_(IA_throughasia2hedi).pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=92492812",
+          "sha1": "bd30fe5ec9223efbf60d20ebccec2d551a6d2089",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2020-07-22 16:04:02",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nThrough Asia</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Books with Wikidata item|Scans from the Internet Archive/unverified|PD US expired|Files from the Biodiversity Heritage Library|Scans from the Internet Archive|Books published in London|Books uploaded by Fæ|Books from the Biodiversity Heritage Library|Books with Wikidata item missing accession number|Artworks digital representation of unclassified work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\nHedin, Sven (Sven Anders), 1865-1952. (NL-LeOCL)068656149</div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\nSubjects: Description and travel</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<dl><dd><a href=\"//archive.org/details/throughasia2hedi\" class=\"extiw\" title=\"iarchive:throughasia2hedi\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier</bdi>: throughasia2hedi</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/throughasia2hedi/throughasia2hedi.pdf\">https://archive.org/download/throughasia2hedi/throughasia2hedi.pdf</a></dd></dl>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 15967336,
+      "ns": 6,
+      "title": "File:KG Ag Tashrabat a.jpg",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 118421,
+          "width": 419,
+          "height": 421,
+          "thumburl": "https://upload.wikimedia.org/wikipedia/commons/4/48/KG_Ag_Tashrabat_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "thumbwidth": 480,
+          "thumbheight": 482,
+          "thumbattribs": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/KG_Ag_Tashrabat_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 482
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/KG_Ag_Tashrabat_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:KG_Ag_Tashrabat_a.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=15967336",
+          "sha1": "dbf7f3f62bb104634aae0f8177ad9007eefcf470",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2011-08-01 14:47:03",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "KG Ag Tashrabat a",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Commemorative coins of Kyrgyzstan|PD-KG-exempt (coins)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Памятная монета Кыргызстана \"Таш-Рабат\" из серии «Кыргызстан на Великом шёлковом пути» - 10 сом 2007 - Серебро 925",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2007",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.ehobbex.com/\">http://www.ehobbex.com/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "National Bank of the Kyrgyz Republic",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td>This image is <i>not eligible for copyright protection</i> according to the Law of the <a href=\"https://en.wikipedia.org/wiki/Kyrgyzstan\" class=\"extiw\" title=\"w:Kyrgyzstan\">Kyrgyz Republic</a> (6 of January 18, 1998 \"on Copyright and Neighbouring Rights\") (<a href=\"//commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Kyrgyzstan\" title=\"Commons:Copyright rules by territory/Kyrgyzstan\">details</a>).\n<hr>\n<p><b>Article 6.</b> Works Protected by Copyright (subject matter of copyright)\n</p>\n<dl><dd>Ideas, methods, processes, systems, means, concepts, principles, discoveries and facts may not be protected by copyright.</dd></dl>\n<p><b>Article 8.</b> Works and the Results of Activity Similar to them that Are not Objects of Copyright\n</p><p>The following shall not be objects of copyright:\n</p>\n<ul><li>Official documents (laws, resolutions, decisions and etc.) as well as official translations thereof;</li>\n<li>State emblems and official signs (flags, armorial bearings, orders, monetary signs and etc.);</li>\n<li>Works of folklore;</li>\n<li>Information on the news of the day or information on the current events that are of the common press-information character;</li>\n<li>The results obtained with the help of technical means for the production of a certain type without creative activity of a man directly targeted for creation of an individual work.<sup id=\"cite_ref-amendment120_1-0\" class=\"reference\"><a href=\"#cite_note-amendment120-1\"><span class=\"cite-bracket\">[</span>1<span class=\"cite-bracket\">]</span></a></sup></li></ul>\n<hr>\n<p>Full text of the Law: <a rel=\"nofollow\" class=\"external text\" href=\"http://www.medialaw.ru/publications/books/book46/06.html\">in Russian</a>, <a rel=\"nofollow\" class=\"external text\" href=\"https://cbd.minjust.gov.kg/17/edition/1240396/kg\">in Kyrgyz</a>, <a rel=\"nofollow\" class=\"external text\" href=\"http://www.cipr.org/legal_reference/countries/kyrgyzstan/Kyrgyz_Copyright_ENG.pdf\">in English</a>.\n</p>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Emblem_of_Kyrgyzstan.svg/120px-Emblem_of_Kyrgyzstan.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Emblem_of_Kyrgyzstan.svg/250px-Emblem_of_Kyrgyzstan.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"2008\" data-file-height=\"2008\"></span><figcaption></figcaption></figure>\n</td></tr>\n<tr>\n<td colspan=\"3\">\n<hr>\n<p><b>Comment</b> – According to interstate and international compacts the <i><a href=\"https://en.wikipedia.org/wiki/Kyrgyzstan\" class=\"extiw\" title=\"w:Kyrgyzstan\">Kyrgyz Republic</a></i> is the legal successor of the <i><a href=\"https://en.wikipedia.org/wiki/Kirghiz_Soviet_Socialist_Republic\" class=\"extiw\" title=\"w:Kirghiz Soviet Socialist Republic\">Kirghiz Soviet Socialist Republic</a></i>, therefore this license tag is also applicable to official symbols and formal documents of the Kirhgiz SSR.\n</p><p><b>Warning</b> – This license tag cannot be applied to proposed official symbols and drafts of the formal documents, which can be copyrighted.\n</p>\n<hr>\n<div class=\"reflist\" style=\"list-style-type: decimal;\">\n<ol class=\"references\">\n<li id=\"cite_note-amendment120-1\"><span class=\"mw-cite-backlink\"><a href=\"#cite_ref-amendment120_1-0\">↑</a></span> <span class=\"reference-text\">As amended by the Law No. 120 from November 6, 1999</span>\n</li>\n</ol></div>\n<hr>\n<p><span style=\"font-size:small;line-height:1.4\" class=\"plainlinks noprint\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/de\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/de\"><bdi class=\"language lang-de\" lang=\"de\">Deutsch</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/en\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/en\"><bdi class=\"language lang-en\" lang=\"en\">English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/ky\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/ky\"><bdi class=\"language lang-ky\" lang=\"ky\">кыргызча</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/mk\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/mk\"><bdi class=\"language lang-mk\" lang=\"mk\">македонски</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/ru\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/ru\"><bdi class=\"language lang-ru\" lang=\"ru\">русский</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/zh\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/zh\"><bdi class=\"language lang-zh\" lang=\"zh\">中文</bdi></a> <b>∙</b> <small class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/w/index.php?title=Template:PD-KG-exempt/lang&amp;action=edit\" href=\"https://commons.wikimedia.org/w/index.php?title=Template:PD-KG-exempt/lang&amp;action=edit\">+/−</a></small></span>\n</p>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 15967473,
+      "ns": 6,
+      "title": "File:KG Ag Tashrabat b.jpg",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 148331,
+          "width": 420,
+          "height": 421,
+          "thumburl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/KG_Ag_Tashrabat_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "thumbwidth": 480,
+          "thumbheight": 481,
+          "thumbattribs": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/KG_Ag_Tashrabat_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 481
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/KG_Ag_Tashrabat_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:KG_Ag_Tashrabat_b.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=15967473",
+          "sha1": "17c40f956897fdfe763351c9fe4dfa326f11d250",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2011-08-01 15:05:34",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "KG Ag Tashrabat b",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Commemorative coins of Kyrgyzstan|PD-KG-exempt (coins)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Памятная монета Кыргызстана \"Таш-Рабат\" из серии «Кыргызстан на Великом шёлковом пути» - 10 сом 2007 - Серебро 925",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2007",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.ehobbex.com/\">http://www.ehobbex.com/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "National Bank of the Kyrgyz Republic",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td>This image is <i>not eligible for copyright protection</i> according to the Law of the <a href=\"https://en.wikipedia.org/wiki/Kyrgyzstan\" class=\"extiw\" title=\"w:Kyrgyzstan\">Kyrgyz Republic</a> (6 of January 18, 1998 \"on Copyright and Neighbouring Rights\") (<a href=\"//commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Kyrgyzstan\" title=\"Commons:Copyright rules by territory/Kyrgyzstan\">details</a>).\n<hr>\n<p><b>Article 6.</b> Works Protected by Copyright (subject matter of copyright)\n</p>\n<dl><dd>Ideas, methods, processes, systems, means, concepts, principles, discoveries and facts may not be protected by copyright.</dd></dl>\n<p><b>Article 8.</b> Works and the Results of Activity Similar to them that Are not Objects of Copyright\n</p><p>The following shall not be objects of copyright:\n</p>\n<ul><li>Official documents (laws, resolutions, decisions and etc.) as well as official translations thereof;</li>\n<li>State emblems and official signs (flags, armorial bearings, orders, monetary signs and etc.);</li>\n<li>Works of folklore;</li>\n<li>Information on the news of the day or information on the current events that are of the common press-information character;</li>\n<li>The results obtained with the help of technical means for the production of a certain type without creative activity of a man directly targeted for creation of an individual work.<sup id=\"cite_ref-amendment120_1-0\" class=\"reference\"><a href=\"#cite_note-amendment120-1\"><span class=\"cite-bracket\">[</span>1<span class=\"cite-bracket\">]</span></a></sup></li></ul>\n<hr>\n<p>Full text of the Law: <a rel=\"nofollow\" class=\"external text\" href=\"http://www.medialaw.ru/publications/books/book46/06.html\">in Russian</a>, <a rel=\"nofollow\" class=\"external text\" href=\"https://cbd.minjust.gov.kg/17/edition/1240396/kg\">in Kyrgyz</a>, <a rel=\"nofollow\" class=\"external text\" href=\"http://www.cipr.org/legal_reference/countries/kyrgyzstan/Kyrgyz_Copyright_ENG.pdf\">in English</a>.\n</p>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Emblem_of_Kyrgyzstan.svg/120px-Emblem_of_Kyrgyzstan.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Emblem_of_Kyrgyzstan.svg/250px-Emblem_of_Kyrgyzstan.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"2008\" data-file-height=\"2008\"></span><figcaption></figcaption></figure>\n</td></tr>\n<tr>\n<td colspan=\"3\">\n<hr>\n<p><b>Comment</b> – According to interstate and international compacts the <i><a href=\"https://en.wikipedia.org/wiki/Kyrgyzstan\" class=\"extiw\" title=\"w:Kyrgyzstan\">Kyrgyz Republic</a></i> is the legal successor of the <i><a href=\"https://en.wikipedia.org/wiki/Kirghiz_Soviet_Socialist_Republic\" class=\"extiw\" title=\"w:Kirghiz Soviet Socialist Republic\">Kirghiz Soviet Socialist Republic</a></i>, therefore this license tag is also applicable to official symbols and formal documents of the Kirhgiz SSR.\n</p><p><b>Warning</b> – This license tag cannot be applied to proposed official symbols and drafts of the formal documents, which can be copyrighted.\n</p>\n<hr>\n<div class=\"reflist\" style=\"list-style-type: decimal;\">\n<ol class=\"references\">\n<li id=\"cite_note-amendment120-1\"><span class=\"mw-cite-backlink\"><a href=\"#cite_ref-amendment120_1-0\">↑</a></span> <span class=\"reference-text\">As amended by the Law No. 120 from November 6, 1999</span>\n</li>\n</ol></div>\n<hr>\n<p><span style=\"font-size:small;line-height:1.4\" class=\"plainlinks noprint\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/de\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/de\"><bdi class=\"language lang-de\" lang=\"de\">Deutsch</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/en\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/en\"><bdi class=\"language lang-en\" lang=\"en\">English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/ky\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/ky\"><bdi class=\"language lang-ky\" lang=\"ky\">кыргызча</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/mk\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/mk\"><bdi class=\"language lang-mk\" lang=\"mk\">македонски</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/ru\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/ru\"><bdi class=\"language lang-ru\" lang=\"ru\">русский</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-KG-exempt/zh\" href=\"https://commons.wikimedia.org/wiki/Template:PD-KG-exempt/zh\"><bdi class=\"language lang-zh\" lang=\"zh\">中文</bdi></a> <b>∙</b> <small class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/w/index.php?title=Template:PD-KG-exempt/lang&amp;action=edit\" href=\"https://commons.wikimedia.org/w/index.php?title=Template:PD-KG-exempt/lang&amp;action=edit\">+/−</a></small></span>\n</p>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149565296,
+      "ns": 6,
+      "title": "File:Таш-Рабат Ат-башы.jpg",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1961229,
+          "width": 2268,
+          "height": 4032,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%A2%D0%B0%D1%88-%D0%A0%D0%B0%D0%B1%D0%B0%D1%82_%D0%90%D1%82-%D0%B1%D0%B0%D1%88%D1%8B.jpg/500px-%D0%A2%D0%B0%D1%88-%D0%A0%D0%B0%D0%B1%D0%B0%D1%82_%D0%90%D1%82-%D0%B1%D0%B0%D1%88%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 853,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%A2%D0%B0%D1%88-%D0%A0%D0%B0%D0%B1%D0%B0%D1%82_%D0%90%D1%82-%D0%B1%D0%B0%D1%88%D1%8B.jpg/960px-%D0%A2%D0%B0%D1%88-%D0%A0%D0%B0%D0%B1%D0%B0%D1%82_%D0%90%D1%82-%D0%B1%D0%B0%D1%88%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%A2%D0%B0%D1%88-%D0%A0%D0%B0%D0%B1%D0%B0%D1%82_%D0%90%D1%82-%D0%B1%D0%B0%D1%88%D1%8B.jpg/500px-%D0%A2%D0%B0%D1%88-%D0%A0%D0%B0%D0%B1%D0%B0%D1%82_%D0%90%D1%82-%D0%B1%D0%B0%D1%88%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 853,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%A2%D0%B0%D1%88-%D0%A0%D0%B0%D0%B1%D0%B0%D1%82_%D0%90%D1%82-%D0%B1%D0%B0%D1%88%D1%8B.jpg/960px-%D0%A2%D0%B0%D1%88-%D0%A0%D0%B0%D0%B1%D0%B0%D1%82_%D0%90%D1%82-%D0%B1%D0%B0%D1%88%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A2%D0%B0%D1%88-%D0%A0%D0%B0%D0%B1%D0%B0%D1%82_%D0%90%D1%82-%D0%B1%D0%B0%D1%88%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B0%D1%88-%D0%A0%D0%B0%D0%B1%D0%B0%D1%82_%D0%90%D1%82-%D0%B1%D0%B0%D1%88%D1%8B.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149565296",
+          "sha1": "c2186ddb67c194a451713c313c2cba4e004cbb13",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 17:38:09",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Таш-Рабат Ат-башы",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Files with coordinates missing SDC location of creation|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC depicts|Images from Wiki Loves Earth missing SDC location of creation|At-Bashi canyon",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "40.822944",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "75.289214",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Каньон Ат-Баши: Нарынская область, Ат-Башинский район",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-05-25 14:00:21",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Arzybek_Mallabaev&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Arzybek Mallabaev (page does not exist)\">Arzybek Mallabaev</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -94,12 +94,12 @@ moreQuestions:
     answer: >-
       Ten to fourteen days. That is enough for the Issyk-Kul shore, one high trek or ride, and the
       Song-Kul plateau, with the driving those need. Seven days is one region and no more.
-author: anastasia
+authorName: Anastasia Yahno
 publishDate: 2026-02-18
 updatedDate: 2026-02-18
 lastChecked: 2026-02-18
 relatedDestinations: [issyk-kul, song-kul, karakol, osh]
-relatedCategories: [classic, trekking, jeep-tours]
+relatedCategories: [roadtrip, trekking, jeep-tours]
 relatedPractical: [visas-and-entry, getting-there, when-to-visit, money-and-costs]
 order: 30
 seo:
@@ -122,7 +122,7 @@ What Kyrgyzstan does not have is the Registan, the Kalyan minaret or the walled 
 
 **Entry.** Visa-free for 60 days for most Western, Japanese and Korean passports, with no registration requirement inside that window. Arrival at Manas is straightforward.
 
-**Cost.** Kyrgyzstan is among the least expensive countries in the region for food, transport and accommodation. See [money and costs](/practical/money-and-costs/) for what that means in practice.
+**Cost.** Kyrgyzstan is among the least expensive countries in the region for food, transport and accommodation.
 
 **Independent travel.** Marshrutkas run between every town, CBT offices in most trekking towns arrange horses and homestays directly with families, and the Ala-Kul trek can be walked without a guide by anyone competent in the hills.
 
@@ -132,11 +132,11 @@ What Kyrgyzstan does not have is the Registan, the Kalyan minaret or the walled 
 
 **Distance and road quality.** Bishkek to Karakol is six to seven hours. Bishkek to Osh is ten to twelve, or an hour by air. The Ak-Say track towards Kel-Suu is not a road. A seven-day itinerary here is one region; anyone selling you a national circuit in a week is selling you a week in a vehicle.
 
-**The season.** The high country is open from roughly mid-June to mid-September and closed the rest of the year. There is a real winter season for [ski touring](/tours/ski-touring/) from January to March, and the Issyk-Kul shore works in May and October, but October to May for a non-skier is a thin trip. See [when to visit](/practical/when-to-visit/).
+**The season.** The high country is open from roughly mid-June to mid-September and closed the rest of the year. There is a real winter season for [ski touring](/tours/ski-touring/) from January to March, and the Issyk-Kul shore works in May and October, but October to May for a non-skier is a thin trip.
 
-**Altitude.** Most of what visitors come for is between 3 000 and 3 600 m, and a fair number of people feel it. Read [altitude and acclimatisation](/practical/altitude-and-acclimatisation/) before committing to a high itinerary.
+**Altitude.** Most of what visitors come for is between 3 000 and 3 600 m, and a fair number of people feel it.
 
-**Rescue.** Helicopter evacuation exists but it is not fast and it is not cheap. Insurance covering mountain rescue to the altitude of your itinerary is not optional — [safety, insurance and rescue](/practical/safety-insurance-rescue/) covers what to look for.
+**Rescue.** Helicopter evacuation exists but it is not fast and it is not cheap. Insurance covering mountain rescue to the altitude of your itinerary is not optional.
 
 ## Kyrgyzstan against its neighbours
 

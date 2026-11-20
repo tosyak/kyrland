@@ -3,23 +3,20 @@ import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../components/PageHeader.astro';
 import TourCatalog from '../../../components/TourCatalog.astro';
+import CategoryCard from '../../../components/CategoryCard.astro';
 import ShyrdakRule from '../../../components/ShyrdakRule.astro';
 import { t } from '../../../i18n';
 import { localePaths, localizePath } from '../../../i18n/routing';
-import { getAllTours, getCategories } from '../../../lib/content';
+import { translationKey } from '../../../lib/publication.mjs';
+import { getTours, getCategories } from '../../../lib/content';
 
 /**
  * The catalogue.
  *
  * Built for all four locales, because the header links here from every one of
- * them; German and French have no tour content yet and render the category
- * grid plus an explanatory line.
+ * them; empty languages explain availability and offer working alternatives.
  *
- * `getAllTours` rather than `getTours`: every tour currently carries
- * provisional pricing and so is a draft, and a catalogue that lists nothing is
- * not a catalogue. Each card marks its price as being confirmed, and the
- * schema still refuses to let a provisional tour be published as final. See
- * docs/content-todo.md.
+ * Public programmes use the shared editorial policy; pricing is independent.
  */
 export function getStaticPaths() {
   return localePaths();
@@ -30,8 +27,12 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 const { locale } = Astro.props;
 /* de and fr carry no tour content yet, so their catalogue renders an honest
    empty state — a page with nothing in it to index, hence `noindex` below. */
-const tours = await getAllTours(locale);
+const tours = await getTours(locale);
 const categories = await getCategories(locale);
+const localKeys = new Set(tours.map((tour) => translationKey(tour.data)));
+const englishTours = await getTours('en');
+const incomplete =
+  locale !== 'en' && englishTours.some((tour) => !localKeys.has(translationKey(tour.data)));
 ---
 
 <BaseLayout
@@ -43,27 +44,37 @@ const categories = await getCategories(locale);
   <PageHeader
     locale={locale}
     heading={t(locale, 'tours.heading')}
-    lead={t(locale, 'tours.lead')}
+    lead={tours.length > 0 ? t(locale, 'tours.lead') : undefined}
     breadcrumb={[
       { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
       { label: t(locale, 'nav.tours') },
     ]}
   />
 
-  <section aria-labelledby="programmes">
-    <h2 id="programmes" class="sr-only">
-      {t(locale, 'category.programmes')}
-    </h2>
-    {tours.length > 0 ? (
+  {(incomplete || tours.length === 0) && (
+    <aside class="border-rule bg-sunk text-ink-muted mb-6 border p-4 text-sm">
+      <p>{t(locale, incomplete ? 'tour.cataloguePartial' : 'tour.catalogueEmpty')}</p>
+      {locale !== 'en' && (
+        <a href="/tours/" hreflang="en" class="mr-4">
+          {t(locale, 'tour.englishCatalogue')}
+        </a>
+      )}
+      <a href={localizePath('/contact/', locale)}>{t(locale, 'action.enquire')}</a>
+    </aside>
+  )}
+  <noscript>
+    <p class="text-ink-muted mb-4 text-sm">{t(locale, 'lang.noScriptContext')}</p>
+  </noscript>
+  {tours.length > 0 && (
+    <section aria-labelledby="programmes">
+      <h2 id="programmes" class="sr-only">
+        {t(locale, 'category.programmes')}
+      </h2>
       <div data-catalog>
         <TourCatalog locale={locale} tours={tours} categories={categories} />
       </div>
-    ) : (
-      <p class="border-rule bg-sunk text-ink-muted measure border p-6 text-sm">
-        {t(locale, 'tour.catalogueEmpty')}
-      </p>
-    )}
-  </section>
+    </section>
+  )}
 
   <ShyrdakRule variant="contour" class="my-12" />
 
@@ -75,16 +86,13 @@ const categories = await getCategories(locale);
       </h2>
       <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {categories.map((category) => (
-          <li class="group border-rule bg-surface horn hover:border-rule-strong hover:shadow-raised focus-within:border-rule-strong relative border p-5 transition-[box-shadow,border-color]">
-            <h3 class="text-lg">
-              <a
-                href={localizePath(`/tours/${category.data.slug}/`, locale)}
-                class="hover:text-accent-text no-underline transition-colors after:absolute after:inset-0 after:content-['']"
-              >
-                {category.data.name}
-              </a>
-            </h3>
-            <p class="text-ink-muted mt-2 text-sm leading-relaxed">{category.data.intro}</p>
+          <li class="contents">
+            <CategoryCard
+              category={category}
+              locale={locale}
+              headingClass="text-lg"
+              sizes="(min-width: 72rem) 22.333rem, (min-width: 64rem) calc((100vw - 5rem) / 3), (min-width: 40rem) calc((100vw - 3.5rem) / 2), calc(100vw - 2rem)"
+            />
           </li>
         ))}
       </ul>

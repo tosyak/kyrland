@@ -1,0 +1,196 @@
+---
+import Picture from './Picture.astro';
+import Icon from './Icon.astro';
+import type { GalleryImage } from '../lib/content';
+import { t, localeTags, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+  images: GalleryImage[];
+  name: string;
+  href: string;
+}
+
+const { locale, images, name, href } = Astro.props;
+const nf = new Intl.NumberFormat(localeTags[locale]);
+---
+
+<div
+  data-card-gallery
+  role="group"
+  aria-label={`${t(locale, 'gallery.heading')} — ${name}`}
+  class="relative z-10"
+>
+  <div class="relative" data-card-media>
+    {images.map((image, index) => (
+      <div data-card-photo hidden={index !== 0}>
+        <a
+          href={href}
+          aria-label={name}
+          class="bg-sunk block aspect-[4/3] overflow-hidden"
+          data-card-photo-link
+        >
+          <Picture
+            src={image.src}
+            alt={image.alt}
+            widths={[360, 560, 760]}
+            sizes="(min-width: 64rem) 22rem, (min-width: 40rem) 45vw, 92vw"
+            class="h-full w-full object-contain"
+            pictureClass="block h-full"
+          />
+        </a>
+      </div>
+    ))}
+
+    {images.length > 1 && (
+      <div data-card-controls hidden class="pointer-events-none absolute inset-0">
+        <button
+          type="button"
+          data-card-prev
+          aria-label={`${t(locale, 'gallery.previous')} — ${name}`}
+          class="pointer-events-auto absolute top-1/2 left-1 flex size-11 -translate-y-1/2 items-center justify-center rounded-full text-white/60 hover:text-white/90 focus-visible:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+        >
+          <Icon name="chevron-down" size={28} class="rotate-90" />
+        </button>
+        <button
+          type="button"
+          data-card-next
+          aria-label={`${t(locale, 'gallery.next')} — ${name}`}
+          class="pointer-events-auto absolute top-1/2 right-1 flex size-11 -translate-y-1/2 items-center justify-center rounded-full text-white/60 hover:text-white/90 focus-visible:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+        >
+          <Icon name="chevron-down" size={28} class="-rotate-90" />
+        </button>
+      </div>
+    )}
+  </div>
+  {images.length > 1 && (
+    <div class="flex h-6 items-center justify-center">
+      <div data-card-indicators hidden class="flex items-center gap-1.5" aria-hidden="true">
+        {Array.from({ length: Math.min(images.length, 5) }, (_, index) => (
+          <span data-card-dot data-active={index === 0 ? '' : undefined}></span>
+        ))}
+      </div>
+      <p class="sr-only" aria-live="polite" aria-atomic="true">
+        <span data-card-counter>{nf.format(1)}</span> {t(locale, 'gallery.counter')}{' '}
+        {nf.format(images.length)}
+      </p>
+    </div>
+  )}
+</div>
+
+<style>
+  [hidden] {
+    display: none;
+  }
+  [data-card-controls] :global(svg) {
+    filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.65));
+  }
+  [data-card-dot] {
+    display: block;
+    width: 0.375rem;
+    height: 0.375rem;
+    border-radius: 999px;
+    background: var(--color-rule);
+  }
+  [data-card-dot][data-active] {
+    width: 1.125rem;
+    background: var(--color-ink);
+  }
+  [data-card-photo-link] {
+    touch-action: pan-y pinch-zoom;
+  }
+</style>
+
+<script>
+  for (const gallery of document.querySelectorAll<HTMLElement>('[data-card-gallery]')) {
+    const photos = [...gallery.querySelectorAll<HTMLElement>('[data-card-photo]')];
+    const controls = gallery.querySelector<HTMLElement>('[data-card-controls]');
+    const counter = gallery.querySelector<HTMLElement>('[data-card-counter]');
+    const indicators = gallery.querySelector<HTMLElement>('[data-card-indicators]');
+    const dots = [...gallery.querySelectorAll<HTMLElement>('[data-card-dot]')];
+    if (photos.length < 2 || !controls || !counter) continue;
+
+    let current = 0;
+    let suppressClickUntil = 0;
+    const nf = new Intl.NumberFormat(document.documentElement.lang);
+    const show = (index: number) => {
+      current = (index + photos.length) % photos.length;
+      const restoreFocus =
+        document.activeElement?.matches('[data-card-photo-link]') &&
+        gallery.contains(document.activeElement);
+      photos.forEach((photo, i) => {
+        photo.hidden = i !== current;
+      });
+      // Fetch only the selected image immediately; untouched slides remain lazy.
+      const image = photos[current]?.querySelector('img');
+      if (image) image.loading = 'eager';
+      counter.textContent = nf.format(current + 1);
+      // Move a five-frame window through longer galleries, including both ends.
+      const start = Math.max(0, Math.min(current - 2, photos.length - dots.length));
+      dots.forEach((dot, index) => {
+        dot.toggleAttribute('data-active', start + index === current);
+      });
+      if (restoreFocus) photos[current]?.querySelector('a')?.focus({ preventScroll: true });
+    };
+    controls.hidden = false;
+    if (indicators) indicators.hidden = false;
+    gallery
+      .querySelector('[data-card-prev]')
+      ?.addEventListener('click', () => show(current - 1));
+    gallery
+      .querySelector('[data-card-next]')
+      ?.addEventListener('click', () => show(current + 1));
+    gallery.addEventListener('keydown', (event) => {
+      if (
+        event.altKey ||
+        event.ctrlKey ||
+        event.metaKey ||
+        !(event.target instanceof Element) ||
+        !event.target.closest('[data-card-controls], [data-card-photo-link]')
+      )
+        return;
+      if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+        event.preventDefault();
+        show(current + (event.key === 'ArrowRight' ? 1 : -1));
+      }
+    });
+    for (const link of gallery.querySelectorAll<HTMLAnchorElement>('[data-card-photo-link]')) {
+      let start: { x: number; y: number } | undefined;
+      link.addEventListener('pointerdown', (event) => {
+        start =
+          event.pointerType === 'touch' && event.isPrimary
+            ? { x: event.clientX, y: event.clientY }
+            : undefined;
+      });
+      link.addEventListener('pointercancel', () => {
+        start = undefined;
+      });
+      link.addEventListener('pointerup', (event) => {
+        if (!start) return;
+        const dx = event.clientX - start.x;
+        const dy = event.clientY - start.y;
+        start = undefined;
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+          suppressClickUntil = Date.now() + 400;
+          show(current + (dx < 0 ? 1 : -1));
+        }
+      });
+    }
+    // Capture also catches a synthesized click on the card's stretched title link.
+    gallery.closest('article')?.addEventListener(
+      'click',
+      (event) => {
+        if (
+          Date.now() < suppressClickUntil &&
+          event.detail > 0 &&
+          event.target instanceof Element &&
+          event.target.closest('a')
+        ) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+      },
+      true,
+    );
+  }
+</script>

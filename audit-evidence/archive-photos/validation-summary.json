@@ -1,0 +1,13 @@
+{
+  "selectedPhotos": 349,
+  "destinations": 54,
+  "pendingPhotos": 75,
+  "typecheck": "passed",
+  "lint": "passed",
+  "format": "passed",
+  "generatedGalleryPages": 216,
+  "expectedGalleryPages": 216,
+  "browserChecks": "8 combinations passed; 360/1440px, EN/RU, JS on/off",
+  "fullBuild": "Not completed: stopped during first-time derivative encoding. Partial dist is not deployable.",
+  "existingMultipleH1Errors": 90
+}

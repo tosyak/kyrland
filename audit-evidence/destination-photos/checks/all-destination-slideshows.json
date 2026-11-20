@@ -1,0 +1,1128 @@
+{
+  "checkedAt": "2026-09-28T10:58:22.479Z",
+  "pages": 140,
+  "photos": 143,
+  "consoleErrors": [],
+  "results": [
+    {
+      "route": "/destinations/ala-archa/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/ala-kul/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/alay-valley/",
+      "photos": 3,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/altyn-arashan/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/arabel/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/arslanbob/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/barskoon/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/bishkek/",
+      "photos": 3,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/bokonbayevo/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/boz-salkyn/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/burana/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/chatyr-kul/",
+      "photos": 4,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/cholpon-ata/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/chon-kemin/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/inylchek/",
+      "photos": 4,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/issyk-kul/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/jeti-oguz/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/jyrgalan/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/karakol/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/karkara/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/kazarman/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/kel-suu/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/kok-moinok/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/kol-ukok/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/kyrchyn/",
+      "photos": 1,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/kyzyl-oi/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/osh/",
+      "photos": 4,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/saimaluu-tash/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/sary-chelek/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/sary-jaz/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/skazka/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/song-kul/",
+      "photos": 8,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/suusamyr/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/tamga/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/destinations/tash-rabat/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/ala-archa/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/ala-kul/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/alay-valley/",
+      "photos": 3,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/altyn-arashan/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/arabel/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/arslanbob/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/barskoon/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/bishkek/",
+      "photos": 3,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/bokonbayevo/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/boz-salkyn/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/burana/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/chatyr-kul/",
+      "photos": 4,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/cholpon-ata/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/chon-kemin/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/inylchek/",
+      "photos": 4,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/issyk-kul/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/jeti-oguz/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/jyrgalan/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/karakol/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/karkara/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/kazarman/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/kel-suu/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/kok-moinok/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/kol-ukok/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/kyrchyn/",
+      "photos": 1,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/kyzyl-oi/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/osh/",
+      "photos": 4,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/saimaluu-tash/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/sary-chelek/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/sary-jaz/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/skazka/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/song-kul/",
+      "photos": 8,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/suusamyr/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/tamga/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/ru/destinations/tash-rabat/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/ala-archa/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/ala-kul/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/alay-valley/",
+      "photos": 3,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/altyn-arashan/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/arabel/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/arslanbob/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/barskoon/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/bishkek/",
+      "photos": 3,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/bokonbayevo/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/boz-salkyn/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/burana/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/chatyr-kul/",
+      "photos": 4,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/cholpon-ata/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/chon-kemin/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/inylchek/",
+      "photos": 4,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/issyk-kul/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/jeti-oguz/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/jyrgalan/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/karakol/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/karkara/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/kazarman/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/kel-suu/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/kok-moinok/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/kol-ukok/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/kyrchyn/",
+      "photos": 1,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/kyzyl-oi/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/osh/",
+      "photos": 4,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/saimaluu-tash/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/sary-chelek/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/sary-jaz/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/skazka/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/song-kul/",
+      "photos": 8,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/suusamyr/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/tamga/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/de/destinations/tash-rabat/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/ala-archa/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/ala-kul/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/alay-valley/",
+      "photos": 3,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/altyn-arashan/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/arabel/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/arslanbob/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/barskoon/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/bishkek/",
+      "photos": 3,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/bokonbayevo/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/boz-salkyn/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/burana/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/chatyr-kul/",
+      "photos": 4,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/cholpon-ata/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/chon-kemin/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/inylchek/",
+      "photos": 4,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/issyk-kul/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/jeti-oguz/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/jyrgalan/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/karakol/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/karkara/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/kazarman/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/kel-suu/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/kok-moinok/",
+      "photos": 0,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/kol-ukok/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/kyrchyn/",
+      "photos": 1,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/kyzyl-oi/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/osh/",
+      "photos": 4,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/saimaluu-tash/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/sary-chelek/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/sary-jaz/",
+      "photos": 2,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/skazka/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/song-kul/",
+      "photos": 8,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/suusamyr/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/tamga/",
+      "photos": 5,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    },
+    {
+      "route": "/fr/destinations/tash-rabat/",
+      "photos": 6,
+      "loaded": true,
+      "localized": true,
+      "credits": true,
+      "overflow": false
+    }
+  ]
+}

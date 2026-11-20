@@ -55,8 +55,8 @@ adding one file; it becomes available in all four locales for free.
 **Do not** set `i18n.fallback` while routes live under `[...lang]`. Astro builds
 fallbacks from the file tree and will inject a locale-prefixed copy of every
 route, producing `/ru/ru/tours/`, `/fr/de/tours/` and so on. See the long comment
-in `astro.config.mjs`. The fallback is also redundant: `locales.flatMap(...)`
-guarantees every locale exists for every route.
+in `astro.config.mjs`. Only fixed interface pages use every locale. Content detail paths are generated
+from actual records; missing translations offer labelled English links.
 
 ### Links
 
@@ -64,7 +64,7 @@ Never hard-code a locale prefix. Build hrefs with `localizePath`:
 
 ```ts
 localizePath('/tours/', locale); // /tours/  or  /ru/tours/
-localizePath(`/blog/${post.slug}/`, locale);
+localizePath(`/destinations/${destination.slug}/`, locale);
 ```
 
 URLs are directory-shaped with a trailing slash (`trailingSlash: 'always'`).
@@ -109,15 +109,19 @@ Eight collections: `tours`, `categories`, `destinations`, `films`, `guides`,
 `articles`, `practical`, `reviews`.
 
 The tour catalogue was migrated from kyrgyzland.com — 26 tours in English and
-Russian, all `draft: true` pending pricing. `docs/content-todo.md` lists every
+Russian. On 24 September 2026 the user approved all 35 current programmes (70 EN/RU
+records), including new product lines: all now have `draft: false`. See
+`docs/tour-programme-approval.md`; prices and departure availability retain separate
+verification. `docs/content-todo.md` lists every
 empty field and why; `docs/redirects.csv` maps every old URL to its new one. The
-seven categories (`classic`, `trekking`, `horse-riding`, `cycling`,
+seven categories (`roadtrip`, `trekking`, `horse-riding`, `cycling`,
 `ski-touring`, `mountaineering`, `day-trips`) are the live site's own taxonomy,
 not an invented one.
 
-**Drafts.** A tour without pricing must be `draft: true` — the schema fails the
-build otherwise — and `getTours()` filters drafts out of every listing while
-leaving them reachable at their own URL. Pass `includeDrafts` only in editorial
+**Drafts.** Editorial permission is explicit `draft: false`, independent of
+pricing. `getTours()` filters drafts out of every listing while leaving them
+reachable at their own noindex preview URL. Article and practical records also
+default to drafts until explicitly approved. Pass `includeDrafts` only in editorial
 views. Migrated numeric fields are populated only where the source states an
 unambiguous figure; ranges stay verbatim in each day's `notes`.
 
@@ -127,7 +131,8 @@ unambiguous figure; ranges stay verbatim in each day's `notes`.
 own language; `src/content/<collection>/<slug>.md` for `films`, `guides` and
 `reviews`, which are deliberately locale-agnostic.
 
-**Translations share a slug and sit side by side in the locale folders.** Ids are
+**Translations normally share a slug and sit in locale folders.** An optional
+shared `translationKey` supports different localized URL slugs. Ids are
 generated from frontmatter rather than the file path, so two files claiming the
 same locale and slug collide into a duplicate-id build error instead of one
 silently shadowing the other.
@@ -151,26 +156,27 @@ Query helpers: `getToursByCategory`, `getToursByDestination`, `getToursByMonth`,
 ### hreflang comes from the content
 
 `getTranslations(collection, slug)` resolves an entry across locales by its
-shared slug, and `getAvailableLocales()` narrows that to a list. Pass it into
+shared `translationKey ?? slug`, and `getAvailableLocales()` narrows that to a list. Pass it into
 `BaseLayout`:
 
 ```astro
 <BaseLayout locale={locale} availableLocales={available} ...>
 ```
 
-That flows to `Head` (hreflang cluster and `og:locale:alternate`) and to
-`LanguageSwitcher`, which renders an untranslated locale struck through and
-non-clickable rather than linking to a 404. **Omit the prop on pages generated
-from `localePaths()`** — those exist in all four locales by construction, and the
-default is all four.
+`BaseLayout` resolves actual content routes through `getPageTranslations()`.
+`Head` and `LanguageSwitcher` consume the same route map, including translated
+slugs. Missing translations offer an explicit `→EN` fallback; they are not
+hreflang alternatives for the unavailable language. Approved pages link only to
+approved translations. `LanguageContext` preserves allowed query fields and
+existing/mapped anchors; contact validation and native POST remain separate.
 
 ### The tour detail template
 
 `src/pages/[...lang]/tours/[category]/[slug].astro` is the largest template in
 the project. Three things about it are load-bearing:
 
-- **Paths come from `getAllTours`, drafts included.** An unpriced tour still
-  needs a URL so it can be checked before sale; it is _listings_ that exclude
+- **Paths come from `getAllTours`, drafts included.** A draft still
+  needs a preview URL for editorial review; it is _listings_ that exclude
   drafts, not the page itself. The page sets `noindex` while a tour is draft.
 - **The page must work with JavaScript off.** The itinerary ships as
   `<details open>` and a script only ever _closes_ days, and only below 1024px.
@@ -191,7 +197,7 @@ unless every day states it, because a partial total is a wrong total.
 
 ### The catalogue and the category pages
 
-`/tours` renders **every** tour statically and filters client-side in one
+`/tours` renders **approved** tours statically and filters client-side in one
 island (`TourCatalog.astro`). Five axes — category, destination, month,
 duration band, difficulty — plus a price sort, mirrored into the query string
 with `history.replaceState` so a filtered view is shareable and restorable.
@@ -251,8 +257,8 @@ canonical URL, OpenGraph (with `og:locale:alternate`) and Twitter tags.
 `@astrojs/sitemap` is configured with the same locale map and emits matching
 `xhtml:link` alternates for all 108 URLs. `/404` is filtered out.
 
-Set `SITE_URL` in the environment for real deployments; it defaults to
-`https://example.com`.
+Configure the approved production `SITE_URL`; production fails without it.
+See `docs/build-environment.md` for local/preview origin rules.
 
 ## Images
 
@@ -295,16 +301,14 @@ different ways:
   files; the 290 kB source is never fetched to draw sixteen pixels.
 - **The mark is a CSS mask, not an image.** It keeps its transparency because
   `SiteMark.astro` paints the alpha channel with `currentColor`. The file
-  supplies the shape and the theme supplies the colour, so one asset renders ink
-  on canvas in the light theme and canvas on ink in the dark, with nothing in
-  the component aware of which is live. An `<img>` would need either a second
-  dark-mode file or a `filter` rule mirrored across all three theme states.
+  supplies the shape and `currentColor` paints it with the site's ink colour on
+  the light canvas. An `<img>` would need a separate pre-coloured asset.
 
 `SiteMark.astro` is the only place that rule lives. The header renders it as a
 link home and the footer as a plain block — `href` is what decides, because the
 footer states the name rather than linking to the page it is already on. The
-copyright line beside it keeps `site.name` as **text**: that line names the
-legal entity, and a mark is not a legal name.
+copyright line beside it keeps the company record’s `tradingName` as **text**.
+This is the public brand; the optional `legalName` is a separate, confirmed fact.
 
 The mask rule sits inside `@supports (mask-image: …)`, and the site name stays
 in the markup as a clipped `<span>`. That span is the element's accessible name,
@@ -313,11 +317,20 @@ mask support gets the wordmark it always had rather than an empty header and an
 empty footer. It is deliberately not the `.sr-only` utility: that would clip
 unconditionally and make the no-mask path blank.
 
-**The mark and `site.name` disagree.** The artwork reads _Kyrgyzland_; the
-accessible name, the schema.org entity, `llms.txt` and every `<title>` read
-_Ala-Too Guides_. That is a WCAG 2.5.3 (Label in Name) failure and a branding
-one, and it is not fixable in `Header.astro` — whichever name is right has to
-be made right in `src/i18n/*.ts` and the company record together.
+**The confirmed public brand is Kyrgyzland.** `company.tradingName`, read through
+`getCompanyName()`, supplies accessible logo text, titles, footer and public exports.
+The company filename/slug remains `ala-too-guides` for compatibility. Structured
+publishers/providers share the root `#organisation` identity. `company.founders`
+is an explicit list of approved guide slugs; no year-based inference is allowed.
+The list is currently empty pending confirmation of conflicting history records.
+Production origin still requires explicit approved `SITE_URL` configuration.
+
+Commercial output uses `src/lib/commercial.mjs`: only `priceProvisional: false`
+with a finite price exposes amounts; only `departuresVerified: true` exposes
+upcoming dates and availability. UTC calendar days determine the cutoff.
+These approvals are independent of `draft`; editorial permission is explicit
+`draft: false`, and no fixed price or tiers are required.
+See `docs/commercial-data.md` for the approval and rebuild rules.
 
 ### Photographs and the gallery
 
@@ -473,20 +486,22 @@ There is no online payment, so the enquiry is the conversion and it gets the
 care a checkout would. `docs/enquiry-setup.md` is the operational procedure.
 
 **The form works without JavaScript.** It is a real `action`/`method="post"`
-with native `required` attributes; the script only upgrades it, and the first
-thing it does is add `novalidate` to take validation over. With scripting off
-the browser's own validation still runs — the no-JS path is the one that has to
-work, and it is tested that way first.
+with native constraints. The script adds accessible inline errors without
+`novalidate`, prevents repeated user submission and resets the button on
+`pageshow`, including BFCache. Native validation and POST work without scripting;
+query-based tour selection then has an explicit manual fallback.
 
-**One step, eight fields.** Every extra field costs completions, so anything
+**One step.** Every extra field costs completions, so anything
 that could be asked in the reply is not asked here. `?tour=` pre-selects the
 programme when the form is opened from a tour page.
 
 **Spam is a honeypot plus a timing check, never a CAPTCHA.** `company_website`
 is off-screen — deliberately _not_ `.sr-only`, which exists to expose things to
 screen readers — `aria-hidden` and `tabindex="-1"`. `started_at` stamps the
-render time and a submission under three seconds is refused. Both are re-checked
-by the endpoint. **An empty `started_at` is a no-JS visitor, not a bot.**
+render time and a submission under three seconds gets a client retry hint.
+Neither field proves human/bot status. Server validation and abuse controls must
+be configured and verified externally. **An empty `started_at` is a no-JS visitor,
+not a bot.**
 
 **Everything about the company is optional and renders only when real.** With
 nothing set, the TravelAgency/LocalBusiness JSON-LD is not emitted, the
@@ -500,11 +515,12 @@ locator in the site's survey idiom — inline SVG, no request at all. An embedde
 map is hundreds of kilobytes of third-party JavaScript on the page whose whole
 job is to convert.
 
-**Count `enquiry_completed`, not `enquiry_submitted`** — a native post navigates
-away before an on-submit handler can be trusted to have reported. And count
-`enquiry_chat_opened`: a messaging thread converts better than a form here, and
-an operator measuring only form posts will conclude the contact page is failing
-when it is working.
+**Browser events do not prove delivery.** `enquiry_submitted` records a native
+POST attempt; `enquiry_confirmation_viewed` records a static page view, replacing
+`enquiry_completed`. Handler acceptance and company receipt require external
+verification. `enquiry_chat_opened` likewise records only opening a chat link.
+The form offers email replies only; messenger choices need a verified handler
+contract that also collects their identifiers. See `docs/enquiry-setup.md`.
 
 ### The build audit
 
@@ -638,25 +654,22 @@ has its own vocabulary (see below).
 Tailwind 4 is configured entirely in `src/styles/global.css`. There is
 deliberately **no `tailwind.config.js`** — do not add one.
 
-The file has three layers, in order:
+The file has two layers, in order:
 
-1. **Primitives** — raw ramps in `:root` (`--wool-*`, `--dusk-*`, `--madder-*`,
+1. **Primitives** — raw ramps in `:root` (`--wool-*`, `--madder-*`,
    `--indigo-*`, `--ochre-*`, `--pine-*`, `--glacier-*`). Unprefixed, so they
    generate no utilities. **Components must never reference these directly.**
 2. **Semantic tokens** — in `@theme`, so Tailwind generates `bg-canvas`,
    `text-ink-muted`, `border-rule`, `shadow-raised` and so on. Components use
    only these.
-3. **Theme packs** — `[data-theme='dark']` and `[data-theme='light']` remap the
-   semantic layer. Both are element-scoped, not `:root`-scoped, so a subtree can
-   force a theme (that is how the styleguide shows both at once).
 
-Five saturated values plus two neutral ramps. Both neutrals carry a hue bias —
-`wool` warm at h≈80, `dusk` cold at h≈258 — nothing is a pure grey. **Ochre is
-the only accent and is spent on exactly three things: price, primary action, and
-elevation figures.** Do not reach for it elsewhere.
+Five saturated values plus one warm neutral ramp. `wool` carries a hue bias at
+h≈80, so nothing is a pure grey. **Ochre is the only accent and is spent on
+exactly three things: price, primary action, and elevation figures.** Do not
+reach for it elsewhere.
 
-All 34 foreground/background pairings are verified against WCAG AA in both
-themes. If you change a colour token, re-check the pair.
+All 34 foreground/background pairings are verified against WCAG AA in the light
+palette. If you change a colour token, re-check the pair.
 
 ### Spacing: a namespace trap
 
@@ -697,7 +710,7 @@ Scale is modular, ratio 1.25; the three display steps are fluid via `clamp()`.
 ### Components
 
 `src/components/`. Every one is responsive to 360px, keyboard-operable, has a
-visible focus ring, correct ARIA, and is readable in both themes.
+visible focus ring, correct ARIA, and is readable in the light palette.
 
 **Nothing may rely on colour alone.** `Badge` pairs every tone with an icon and a
 word; `DifficultyMeter` encodes level as bar count, staircase height and text;
@@ -795,9 +808,8 @@ also the check that requirement was really about: content that never reached the
 HTML. Pages containing a `<form>` are exempt — their substance is the form.
 
 Where the warning is true, the page gets `noindex` rather than filler: the
-reviews page while there are no reviews, the tour catalogue in locales with no
-tours, the guesthouse page in locales where it is a signpost to the English one,
-and the demo blog until it is rewired onto the `articles` collection.
+tour catalogue in locales with no tours, and the guesthouse page in locales
+where it is a signpost to the English one.
 
 Two warnings survive a default build, both on `/de/contact/` and `/ru/contact/`,
 and both disappear when `PUBLIC_ENQUIRY_ENDPOINT` is set — without it the form
@@ -923,18 +935,12 @@ transitions are ever adopted, add them back deliberately.
 
 ## Accessibility
 
-WCAG 2.2 AA. `axe-core` runs over every page template in all four locales, in
-**three theme states** — default, forced light, forced dark — for 71 page/locale
-combinations. Currently zero violations in all three.
+WCAG 2.2 AA. `axe-core` runs over every page template in all four locales in
+the fixed light colour scheme. Historical results are not a current compliance claim. Stage-five results and
+manual/browser limitations are recorded in `audit-evidence/remediation-stage5/README.md`.
 
-Two things about running it:
+One thing about running it:
 
-- **Set the theme before the document paints**, via
-  `Page.addScriptToEvaluateOnNewDocument`, not by toggling `data-theme`
-  afterwards. Toggling starts the colour transitions the design system declares
-  on buttons and cards, axe samples a foreground and a background from different
-  points in the fade, and it reported a contrast failure on all of them that
-  did not exist.
 - **Check the build actually succeeded before believing a green run.** Astro
   clears `dist/` at the start of a build, so a failed build leaves an empty
   directory and every crawl-based tool then reports a perfect score against
@@ -1042,8 +1048,8 @@ failure modes — wrong target, missing target, a two-hop chain, a shadowing rul
 
 Every island in this site is an inline `<script>`; there is no external
 JavaScript at all. A plain `script-src 'self'` is therefore not "strict", it is
-**broken** — it silently kills the theme toggle, the mobile nav, the catalogue
-filter, the gallery lightbox and the form validation while the page still
+**broken** — it silently kills the mobile nav, the catalogue filter, the
+gallery lightbox and the form validation while the page still
 renders.
 
 So the integration hashes every inline script in the build and emits those
@@ -1059,8 +1065,9 @@ stylesheet is inlined deliberately for performance.
 ### CI blocks a merge on
 
 Typecheck, lint, format, build (which runs the SEO crawler and the hreflang
-test), the redirect test, axe over every template × locale × theme, Lighthouse
-against the budgets, and the technical half of the launch checklist.
+test), the redirect test, axe over every template and locale in the fixed light
+colour scheme, Lighthouse against the budgets, and the technical half of the
+launch checklist.
 
 The **business** half of that checklist — no prices, no company registration, no
 analytics account — is reported but never gates. Those will be false for weeks,
@@ -1070,3 +1077,20 @@ the two.
 Two Lighthouse audits are skipped in CI (`is-on-https`, `redirects-http`)
 because CI serves plain HTTP from localhost and neither can pass there. They are
 asserted against the live origin after cutover instead.
+
+## Stage-five content presentation
+
+Journal listings, article pages and RSS have been removed in all four locales.
+The articles collection remains internal; changing its publication state does
+not create public pages. Demo `posts` are only styleguide examples.
+
+The homepage Planning section and Practical information pages have been removed
+in all locales. Practical source records remain for approved FAQ answers; they
+do not generate standalone pages, related reading links or text exports. Source
+validation retains the practical reference identities in `src/lib/editorial.mjs`.
+See `docs/publication-and-languages.md`.
+
+Known scaffold images are excluded through `usablePhoto()` in affected category,
+tour, guide, accommodation and destination-card presentations. This does not
+certify any new photo's provenance. Keep responsive Picture dimensions and
+documented rights; outstanding requests are in `docs/photography-requirements.md`.

@@ -1,4 +1,5 @@
 ---
+import { usablePhoto } from '../../../../lib/photography';
 import type { InferGetStaticPropsType } from 'astro';
 import { render } from 'astro:content';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
@@ -9,10 +10,10 @@ import Accordion from '../../../../components/Accordion.astro';
 import AccordionItem from '../../../../components/AccordionItem.astro';
 import ShyrdakRule from '../../../../components/ShyrdakRule.astro';
 import Icon from '../../../../components/Icon.astro';
-import { t, localeTags } from '../../../../i18n';
+import { locales, t, localeTags } from '../../../../i18n';
 import { langParam, localizePath } from '../../../../i18n/routing';
 import {
-  getAllTours,
+  getTours,
   getAvailableLocales,
   getCategories,
   getDestinations,
@@ -30,7 +31,7 @@ import { placeLabel } from '../../../../data/places';
  */
 export async function getStaticPaths() {
   const entries = await Promise.all(
-    (['en', 'ru'] as const).map(async (locale) => {
+    locales.map(async (locale) => {
       const categories = await getCategories(locale);
       return Promise.all(
         categories.map(async (category) => ({
@@ -52,10 +53,8 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 const { locale, category, available } = Astro.props;
 const tag = localeTags[locale];
 
-/* Drafts included for the same reason as the catalogue: every tour is
-   provisionally priced, and a category page with no programmes on it would
-   misrepresent what we run. */
-const tours = (await getAllTours(locale)).filter(
+/* Shared editorial permission applies to every public listing. */
+const tours = (await getTours(locale)).filter(
   (tour) => tour.data.category === category.data.slug,
 );
 const { Content } = await render(category);
@@ -87,7 +86,7 @@ const visited = [...counts.entries()]
   availableLocales={available}
   title={category.data.seo.title}
   description={category.data.seo.description}
-  ogImage={category.data.heroImage}
+  ogImage={usablePhoto(category.data.heroImage)}
 >
   <PageHeader
     locale={locale}
@@ -101,14 +100,16 @@ const visited = [...counts.entries()]
     ]}
   />
 
-  <Picture
-    src={category.data.heroImage}
-    alt={category.data.intro}
-    widths={[640, 960, 1280]}
-    sizes="(min-width: 64rem) 64rem, 100vw"
-    class="horn border-rule aspect-[16/9] w-full border object-cover"
-    pictureClass="block"
-  />
+  {usablePhoto(category.data.heroImage) && (
+    <Picture
+      src={category.data.heroImage}
+      alt={category.data.intro}
+      widths={[640, 960, 1280]}
+      sizes="(min-width: 64rem) 64rem, 100vw"
+      class="horn border-rule aspect-[16/9] w-full border object-cover"
+      pictureClass="block"
+    />
+  )}
 
   <div class="text-ink-muted measure mt-8 space-y-4 leading-relaxed [&>h2]:text-ink [&>h2]:text-xl [&>h2]:mt-8">
     <Content />
@@ -122,7 +123,8 @@ const visited = [...counts.entries()]
     </h2>
     {tours.length === 0 ? (
       <p class="border-rule bg-sunk text-ink-muted measure border p-6 text-sm">
-        {t(locale, 'tour.catalogueEmpty')}
+        {t(locale, 'tour.catalogueEmpty')}{' '}
+        <a href={localizePath('/contact/', locale)}>{t(locale, 'action.enquire')}</a>
       </p>
     ) : (
       <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -130,11 +132,11 @@ const visited = [...counts.entries()]
           <li class="contents">
             <TourCard
               locale={locale}
+              categorySlug={tour.data.category}
               href={localizePath(`/tours/${tour.data.category}/${tour.data.slug}/`, locale)}
               title={tour.data.title}
               summary={tour.data.summary}
               category={category.data.name}
-              difficulty={tour.data.difficulty}
               days={tour.data.durationDays}
               maxAltitudeM={tour.data.maxElevationM}
               priceFrom={tour.data.priceFrom}

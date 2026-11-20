@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-09-27",
+  "destinationSlug": "skazka",
+  "sourceUrl": "https://unsplash.com/photos/a-mountain-with-a-few-trees-and-bushes-on-the-side-of-it-IkTIUZ2Ei4c",
+  "downloadUrl": "https://unsplash.com/photos/IkTIUZ2Ei4c/download?force=true",
+  "fileMetadata": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "creator": {
+      "@type": "Person",
+      "name": "Oliver Klamt"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Oliver Klamt"
+    },
+    "creditText": "Oliver Klamt",
+    "copyrightNotice": "Oliver Klamt",
+    "license": "https://unsplash.com/license",
+    "acquireLicensePage": "https://unsplash.com/photos/a-mountain-with-a-few-trees-and-bushes-on-the-side-of-it-IkTIUZ2Ei4c",
+    "contentLocation": {
+      "@type": "Place",
+      "name": "Fairytale canyon \"Skazka\", Tosor, Kirgisistan"
+    },
+    "contentUrl": "https://images.unsplash.com/photo-1691219571875-edbc9ae22c50?auto=format&fit=crop&q=60&crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NTQ5fA&ixlib=rb-4.1.0",
+    "thumbnail": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1691219571875-edbc9ae22c50?auto=format&fit=crop&q=60&crop=entropy&cs=tinysrgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NTQ5fA&ixlib=rb-4.1.0&w=200"
+    },
+    "datePublished": "2023-08-05T07:13:42.000Z",
+    "description": "a mountain with a few trees and bushes on the side of it",
+    "name": "a mountain with a few trees and bushes on the side of it",
+    "width": "3000px",
+    "height": "2001px",
+    "isAccessibleForFree": true,
+    "isFamilyFriendly": true,
+    "caption": "a mountain with a few trees and bushes on the side of it",
+    "representativeOfPage": true
+  },
+  "originalPath": "photos/verified/skazka/unsplash-IkTIUZ2Ei4c.jpg",
+  "locationEvidence": "a mountain with a few trees and bushes on the side of it"
+}

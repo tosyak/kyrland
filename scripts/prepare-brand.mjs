@@ -5,7 +5,7 @@
  * white line art on transparency, generous empty margins, a third of a
  * megabyte each. Neither is servable as-is — a 1254px favicon is downloaded in
  * full to draw sixteen pixels, and white-on-transparent disappears against a
- * light browser tab and against `--color-canvas` in the light theme.
+ * light browser tab and against `--color-canvas`.
  *
  * So two derivations, each solving one of those:
  *
@@ -17,8 +17,7 @@
  * 2. The header mark is trimmed and resized, and keeps its transparency,
  *    because it is consumed as a CSS mask rather than as an image — the alpha
  *    channel is the shape and `currentColor` supplies the colour, so one file
- *    renders ink-on-canvas in the light theme and canvas-on-ink in the dark.
- *    Nothing here needs to know which theme is active.
+ *    renders in the site's single light palette.
  *
  * Run after replacing anything in `brand/`:  pnpm brand:prepare
  */
@@ -30,7 +29,7 @@ import sharp from 'sharp';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const src = (f) => join(root, 'brand', f);
 
-/** `--wool-950`: oklch(0.19 0.01 70), the ink of the light theme. */
+/** `--wool-950`: oklch(0.19 0.01 70), the ink colour on the light canvas. */
 const PLATE = { r: 23, g: 19, b: 15, alpha: 1 };
 
 /** Trim an image to its opaque artwork, ignoring near-transparent noise. */

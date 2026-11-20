@@ -1,0 +1,7 @@
+{
+  "nativePost": {
+    "url": "https://audit.invalid/enquiry",
+    "body": "_redirect=https%3A%2F%2Faudit.invalid%2Fru%2Fcontact%2Fthank-you%2F&locale=ru&source_page=%2Fru%2Fcontact%2F&company_website=&started_at=&tour=&when=&travellers=2&name=Audit+Test&email=audit%40example.invalid&country=&channel=email&message="
+  },
+  "nativeResult": "http://127.0.0.1:4322/ru/contact/thank-you/"
+}

@@ -29,7 +29,6 @@ import ArchiveFrame from '../components/ArchiveFrame.astro';
 import ThenAndNow from '../components/ThenAndNow.astro';
 import TimelineEntry from '../components/TimelineEntry.astro';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
-import ThemeToggle from '../components/ThemeToggle.astro';
 import ShyrdakRule from '../components/ShyrdakRule.astro';
 import Icon from '../components/Icon.astro';
 import Picture from '../components/Picture.astro';
@@ -176,7 +175,7 @@ const contents = [
 <BaseLayout
   locale={locale}
   title="Styleguide"
-  description="Design tokens and component states for the Ala-Too Guides design system."
+  description="Design tokens and component states for the Kyrgyzland design system."
   noindex
   availableLocales={['en']}
 >
@@ -213,36 +212,18 @@ const contents = [
         ))}
       </ul>
     </div>
-
-    <div class="border-rule bg-surface mt-6 flex flex-wrap items-center gap-6 border p-6">
-      <p class="text-sm">
-        <strong class="font-semibold">Both themes are live on this page.</strong>
-        <span class="text-ink-muted">
-          Use the toggle to switch globally, or read the paired light/dark panels below.
-        </span>
-      </p>
-      <ThemeToggle locale={locale} class="ms-auto" />
-    </div>
   </header>
 
   <!-- ================================================================ -->
   <Section
     id="colour"
     title="01 · Colour"
-    note="Five saturated values within a permitted six, plus two neutral ramps. Shyrdak felt uses two or three dyes on undyed wool, so the restraint is the point. Ochre is the single accent and is spent only on price, primary action and elevation figures. Both neutral ramps carry a hue bias — wool runs warm at h≈80, dusk runs cold at h≈258 — so nothing in the system is a pure grey."
+    note="Five saturated values within a permitted six, plus a warm neutral ramp. Shyrdak felt uses two or three dyes on undyed wool, so the restraint is the point. Ochre is the single accent and is spent only on price, primary action and elevation figures. The wool palette has a warm hue bias, so nothing in the system is a pure grey."
   >
-    <Specimen label="Neutral — wool (warm, light theme surfaces)" bare>
+    <Specimen label="Neutral — wool (warm surfaces)" bare>
       <ul role="list" class="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
         {neutrals.map((step) => (
           <Swatch token={`--wool-${step}`} />
-        ))}
-      </ul>
-    </Specimen>
-
-    <Specimen label="Neutral — dusk (cold, dark theme surfaces)" bare>
-      <ul role="list" class="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
-        {neutrals.map((step) => (
-          <Swatch token={`--dusk-${step}`} />
         ))}
       </ul>
     </Specimen>
@@ -257,28 +238,22 @@ const contents = [
       </Specimen>
     ))}
 
-    <h3 class="text-xl mt-12 mb-4">Semantic tokens, both themes</h3>
+    <h3 class="text-xl mt-12 mb-4">Semantic tokens</h3>
     <p class="text-ink-muted measure mb-6 text-sm">
-      Components reference only these. Each panel below forces a theme, so the same token list
-      is resolved twice — this is the check that nothing is legible in one theme only. All 34
-      foreground/background pairings were verified against WCAG AA before the components were
-      built.
+      Components reference only these. All 34 foreground/background pairings in the light
+      palette were verified against WCAG AA before the components were built.
     </p>
 
-    <div class="grid gap-6 lg:grid-cols-2">
-      {(['light', 'dark'] as const).map((theme) => (
-        <div data-theme={theme} class="bg-canvas text-ink border-rule-strong border p-6">
-          <p class="caps text-ink-faint mb-4">{theme} theme</p>
-          {semanticGroups.map((group) => (
-            <div class="mb-6">
-              <p class="text-ink text-sm font-semibold">{group.title}</p>
-              <ul role="list" class="mt-2 grid gap-2 sm:grid-cols-2">
-                {group.tokens.map((token) => (
-                  <Swatch token={token} />
-                ))}
-              </ul>
-            </div>
-          ))}
+    <div class="bg-canvas text-ink border-rule-strong border p-6">
+      <p class="caps text-ink-faint mb-4">Light palette</p>
+      {semanticGroups.map((group) => (
+        <div class="mb-6">
+          <p class="text-ink text-sm font-semibold">{group.title}</p>
+          <ul role="list" class="mt-2 grid gap-2 sm:grid-cols-2">
+            {group.tokens.map((token) => (
+              <Swatch token={token} />
+            ))}
+          </ul>
         </div>
       ))}
     </div>
@@ -477,6 +452,12 @@ const contents = [
             variant=&quot;horn&quot; tone=&quot;accent&quot;
           </p>
           <ShyrdakRule variant="horn" tone="accent" />
+        </div>
+        <div>
+          <p class="caps text-ink-faint mb-2">
+            variant=&quot;shyrdak&quot; tone=&quot;primary&quot; — footer border
+          </p>
+          <ShyrdakRule variant="shyrdak" tone="primary" />
         </div>
         <div>
           <p class="caps text-ink-faint mb-2">variant=&quot;contour&quot;</p>
@@ -770,7 +751,6 @@ const contents = [
             days={tour.days}
             maxAltitudeM={tour.maxAltitudeM}
             priceFrom={tour.priceFrom}
-            difficulty={tour.difficulty}
             image={tourImages[tour.slug]}
           />
         </li>
@@ -794,7 +774,7 @@ const contents = [
             excerpt="The border tells you the workshop, the horns tell you the family."
             date="2026-06-18"
             readingMinutes={8}
-            topic="Heritage"
+            topic="Field notes"
             image={postImages['reading-a-shyrdak']}
           />
         </li>
@@ -822,29 +802,19 @@ const contents = [
       </ul>
     </Specimen>
 
-    <Specimen label="Both themes" bare>
-      {/* text-ink as well as bg-canvas: restating the colour is what makes a
-          [data-theme] element a self-contained scope. Without it the card title
-          kept the outer page theme and rendered white on white in the light
-          panel — see the note beside the theme packs in global.css. */}
-      <div class="grid gap-6 lg:grid-cols-2">
-        {(['light', 'dark'] as const).map((theme) => (
-          <div data-theme={theme} class="bg-canvas text-ink border-rule-strong border p-6">
-            <p class="caps text-ink-faint mb-4">{theme}</p>
-            <TourCard
-              locale={locale}
-              href="#cards"
-              title={tour.title[locale]}
-              summary={tour.summary[locale]}
-              category={tourCategories[0]!.name[locale]}
-              days={tour.days}
-              maxAltitudeM={tour.maxAltitudeM}
-              priceFrom={tour.priceFrom}
-              difficulty={tour.difficulty}
-              image={tourImages[tour.slug]}
-            />
-          </div>
-        ))}
+    <Specimen label="TourCard" bare>
+      <div class="bg-canvas text-ink border-rule-strong max-w-sm border p-6">
+        <TourCard
+          locale={locale}
+          href="#cards"
+          title={tour.title[locale]}
+          summary={tour.summary[locale]}
+          category={tourCategories[0]!.name[locale]}
+          days={tour.days}
+          maxAltitudeM={tour.maxAltitudeM}
+          priceFrom={tour.priceFrom}
+          image={tourImages[tour.slug]}
+        />
       </div>
     </Specimen>
 
@@ -878,9 +848,9 @@ const contents = [
   <Section
     id="route"
     title="10 · Route components"
-    note="FilterBar is live on this page — change a control and the cards below it filter and re-sort. It runs against data- attributes on the cards, so the markup stays static and degrades to 'all tours shown' without JavaScript."
+    note="FilterBar exposes two groups of toggle buttons. Choose several options within a group; categories and seasons combine. All buttons use the primary button’s ochre fill and hard offset shadow. Selected options add a checkmark and inset border. With JavaScript off, all tours remain visible."
   >
-    <Specimen label="FilterBar" bare>
+    <Specimen label="FilterBar — category and season toggles" bare>
       <FilterBar
         locale={locale}
         categories={tourCategories.map((category) => ({
@@ -889,39 +859,38 @@ const contents = [
         }))}
         targetId="sg-tour-results"
         resultCount={tours.length}
-        class="mb-6"
-      />
-      <ul role="list" id="sg-tour-results" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {tours.map((each) => (
-          <li
-            class="contents"
-            data-tour
-            data-tour-category={each.category}
-            data-tour-difficulty={each.difficulty}
-            data-tour-months={each.months.join(',')}
-            data-tour-price={each.priceFrom}
-            data-tour-days={each.days}
-            data-tour-altitude={each.maxAltitudeM}
-          >
-            <TourCard
-              locale={locale}
-              href="#route"
-              title={each.title[locale]}
-              summary={each.summary[locale]}
-              category={
-                tourCategories.find((category) => category.slug === each.category)?.name[
-                  locale
-                ] ?? each.category
-              }
-              days={each.days}
-              maxAltitudeM={each.maxAltitudeM}
-              priceFrom={each.priceFrom}
-              difficulty={each.difficulty}
-              image={tourImages[each.slug]}
-            />
-          </li>
-        ))}
-      </ul>
+      >
+        <ul
+          role="list"
+          id="sg-tour-results"
+          class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+        >
+          {tours.map((each) => (
+            <li
+              class="contents"
+              data-tour
+              data-category={each.category}
+              data-months={each.months.join(' ')}
+            >
+              <TourCard
+                locale={locale}
+                href="#route"
+                title={each.title[locale]}
+                summary={each.summary[locale]}
+                category={
+                  tourCategories.find((category) => category.slug === each.category)?.name[
+                    locale
+                  ] ?? each.category
+                }
+                days={each.days}
+                maxAltitudeM={each.maxAltitudeM}
+                priceFrom={each.priceFrom}
+                image={tourImages[each.slug]}
+              />
+            </li>
+          ))}
+        </ul>
+      </FilterBar>
     </Specimen>
 
     <Specimen
@@ -1175,20 +1144,13 @@ const contents = [
   <Section
     id="chrome"
     title="13 · Chrome"
-    note="Header and Footer are rendered by this page itself — scroll to the top and bottom to see them. The two segmented controls below are extracted here so their states are visible in isolation."
+    note="Header and Footer are rendered by this page itself — scroll to the top and bottom to see them. The language switcher is extracted below so its states are visible in isolation."
   >
     <Specimen
       label="LanguageSwitcher"
       note="Four locales shown inline rather than behind a dropdown; at four options a disclosure costs a click and buys nothing. Each option carries lang and hreflang, so a screen reader pronounces each language name in that language instead of reading it as mangled English. The current locale is marked with aria-current AND a filled surface AND a rule beneath."
     >
       <LanguageSwitcher locale={locale} availableLocales={['en']} />
-    </Specimen>
-
-    <Specimen
-      label="ThemeToggle"
-      note="Three states: light, dark, or follow the system. Real buttons in a labelled group, so every option is a tab stop and aria-pressed reports the state. The choice persists in localStorage and is applied before first paint by an inline script, so a dark-theme visitor never sees a flash of the light palette."
-    >
-      <ThemeToggle locale={locale} />
     </Specimen>
 
     <Specimen label="Header survey strip" bare>
@@ -1199,7 +1161,7 @@ const contents = [
             ·
           </span>
           <span>
-            <span class="opacity-60">Altitude</span> 748&nbsp;m
+            <span>Altitude</span> 748&nbsp;m
           </span>
           <span aria-hidden="true" class="opacity-40">
             ·
@@ -1229,11 +1191,11 @@ const contents = [
         ],
         [
           'Visible focus everywhere',
-          'A 2px focus ring in --color-focus with a 2px offset, set once in the base layer on :focus-visible. The token changes per theme — indigo on light, glacier on dark — so it clears 3:1 against both canvases.',
+          'A 2px focus ring in --color-focus with a 2px offset, set once in the base layer on :focus-visible. Indigo is tuned to clear 3:1 against the site’s light canvas.',
         ],
         [
           'Native elements first',
-          'Accordion is details/summary. FilterBar is native selects. Buttons are buttons and links are anchors. The only hand-rolled widget behaviour in the system is the mobile drawer, which implements aria-expanded, aria-controls and Escape-to-close.',
+          'Accordion is details/summary. FilterBar uses native buttons with aria-pressed inside labelled fieldsets. Buttons are buttons and links are anchors. The only hand-rolled widget behaviour in the system is the mobile drawer, which implements aria-expanded, aria-controls and Escape-to-close.',
         ],
         [
           'Charts have a text equivalent',

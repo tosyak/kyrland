@@ -1,0 +1,2576 @@
+{
+  "date": "2026-09-21T08:21:08.089Z",
+  "browser": "Chrome/153.0.8010.50",
+  "checks": [
+    {
+      "path": "/",
+      "width": 360,
+      "status": 200,
+      "title": "Guided treks in the Kyrgyz Tien Shan · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "We are guiding since 1997"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [
+        "http://127.0.0.1:4321/_astro/ridge-now.C9EwXn_R_ZnmFJn.avif",
+        "http://127.0.0.1:4321/_astro/ridge-now.C9EwXn_R_ZnmFJn.avif",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_2o2h7X.avif",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/"
+    },
+    {
+      "path": "/tours/",
+      "width": 360,
+      "status": 200,
+      "title": "All tours · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Tours"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [
+        "",
+        "http://127.0.0.1:4321/_astro/pass.Bp14HmPr_ZvWim3.avif",
+        "http://127.0.0.1:4321/_astro/pass.Bp14HmPr_ZvWim3.avif",
+        "http://127.0.0.1:4321/_astro/felt.BtZeUyd6_MKoUV.avif",
+        "http://127.0.0.1:4321/_astro/felt.BtZeUyd6_MKoUV.avif",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/pass.Bp14HmPr_ZvWim3.avif",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/felt.BtZeUyd6_MKoUV.avif",
+        "http://127.0.0.1:4321/_astro/pass.Bp14HmPr_ZvWim3.avif",
+        "http://127.0.0.1:4321/_astro/felt.BtZeUyd6_MKoUV.avif",
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/pass.Bp14HmPr_ZvWim3.avif",
+        "http://127.0.0.1:4321/_astro/pass.Bp14HmPr_ZvWim3.avif",
+        "http://127.0.0.1:4321/_astro/pass.Bp14HmPr_ZvWim3.avif",
+        "http://127.0.0.1:4321/_astro/pass.Bp14HmPr_ZvWim3.avif",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/pass.Bp14HmPr_ZvWim3.avif"
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/tours/"
+    },
+    {
+      "path": "/tours/trekking/",
+      "width": 360,
+      "status": 200,
+      "title": "Kyrgyzstan trekking tours — guided treks since 1997",
+      "lang": "en",
+      "h1": [
+        "Trekking"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/tours/trekking/"
+    },
+    {
+      "path": "/tours/trekking/aksuu-traverse/",
+      "width": 360,
+      "status": 200,
+      "title": "Aksuu Traverse · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Aksuu Traverse"
+      ],
+      "scrollWidth": 360,
+      "overflow": [
+        {
+          "tag": "TABLE",
+          "cls": "",
+          "text": " Elevation data   Day Distance Altitude      1. Karakol city – Jergalan village (60 km by car), star"
+        },
+        {
+          "tag": "CAPTION",
+          "cls": "",
+          "text": "Elevation data"
+        },
+        {
+          "tag": "THEAD",
+          "cls": "",
+          "text": "  Day Distance Altitude  "
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "text": " Day Distance Altitude "
+        },
+        {
+          "tag": "TH",
+          "cls": "",
+          "text": "Day"
+        },
+        {
+          "tag": "TH",
+          "cls": "",
+          "text": "Distance"
+        },
+        {
+          "tag": "TH",
+          "cls": "",
+          "text": "Altitude"
+        },
+        {
+          "tag": "TBODY",
+          "cls": "",
+          "text": "   1. Karakol city – Jergalan village (60 km by car), start trekking   1 km   3,000–3,000 m     4. B"
+        }
+      ],
+      "images": [
+        "",
+        ""
+      ],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/tours/trekking/aksuu-traverse/"
+    },
+    {
+      "path": "/tours/day-trips/felt-workshop/",
+      "width": 360,
+      "status": 200,
+      "title": "Felt Workshop · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Felt Workshop"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [
+        "",
+        ""
+      ],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/tours/day-trips/felt-workshop/"
+    },
+    {
+      "path": "/destinations/",
+      "width": 360,
+      "status": 200,
+      "title": "Destinations · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Destinations"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/destinations/"
+    },
+    {
+      "path": "/destinations/kel-suu/",
+      "width": 360,
+      "status": 200,
+      "title": "Kel-Suu — the border-zone lake at 3 514 m · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Kel-Suu"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/destinations/kel-suu/"
+    },
+    {
+      "path": "/practical/",
+      "width": 360,
+      "status": 200,
+      "title": "Practical information · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Practical information"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/practical/"
+    },
+    {
+      "path": "/practical/altitude-and-acclimatisation/",
+      "width": 360,
+      "status": 200,
+      "title": "Altitude and acclimatisation in Kyrgyzstan · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "How high do your trips go, and how do I acclimatise?"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/practical/altitude-and-acclimatisation/"
+    },
+    {
+      "path": "/faq/",
+      "width": 360,
+      "status": 200,
+      "title": "Frequently asked questions · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Frequently asked questions"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/faq/"
+    },
+    {
+      "path": "/compare/",
+      "width": 360,
+      "status": 200,
+      "title": "Choosing your trip in Kyrgyzstan · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Working out what to book"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/compare/"
+    },
+    {
+      "path": "/compare/song-kul-or-kel-suu/",
+      "width": 360,
+      "status": 200,
+      "title": "Song-Kul or Kel-Suu — which to visit · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Song-Kul or Kel-Suu — which high lake should I visit in Kyrgyzstan?"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/compare/song-kul-or-kel-suu/"
+    },
+    {
+      "path": "/glossary/",
+      "width": 360,
+      "status": 200,
+      "title": "Glossary of Kyrgyz travel terms · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Glossary"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/glossary/"
+    },
+    {
+      "path": "/about/",
+      "width": 360,
+      "status": 200,
+      "title": "About us · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "About us"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/about/"
+    },
+    {
+      "path": "/guesthouse/",
+      "width": 360,
+      "status": 200,
+      "title": "The house at Tamga — our own guesthouse on Issyk-Kul",
+      "lang": "en",
+      "h1": [
+        "The house at Tamga"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/guesthouse/"
+    },
+    {
+      "path": "/heritage/",
+      "width": 360,
+      "status": 200,
+      "title": "Heritage · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Heritage"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/heritage/"
+    },
+    {
+      "path": "/heritage/ala-kul-1998/",
+      "width": 360,
+      "status": 200,
+      "title": "Ala-Kul 1998 — archive film · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Ala-Kul, second season"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [
+        "http://127.0.0.1:4321/_astro/archive-pass.lUZ2RjEt_ZA4CYM.avif",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/heritage/ala-kul-1998/"
+    },
+    {
+      "path": "/contact/",
+      "width": 360,
+      "status": 200,
+      "title": "Contact · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Contact"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/contact/"
+    },
+    {
+      "path": "/contact/thank-you/",
+      "width": 360,
+      "status": 200,
+      "title": "Thank you — your enquiry is on its way · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "That reached us"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/contact/thank-you/"
+    },
+    {
+      "path": "/reviews/",
+      "width": 360,
+      "status": 200,
+      "title": "Reviews · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Reviews"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/reviews/"
+    },
+    {
+      "path": "/blog/",
+      "width": 360,
+      "status": 200,
+      "title": "Journal · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Journal"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/blog/"
+    },
+    {
+      "path": "/blog/acclimatising-properly/",
+      "width": 360,
+      "status": 200,
+      "title": "Acclimatising properly · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Acclimatising properly"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/blog/acclimatising-properly/"
+    },
+    {
+      "path": "/404.html",
+      "width": 360,
+      "status": 200,
+      "title": "Page not found · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "We cannot find that page"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/404/"
+    },
+    {
+      "path": "/500.html",
+      "width": 360,
+      "status": 200,
+      "title": "Something broke at our end · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Something broke at our end"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/500/"
+    },
+    {
+      "path": "/styleguide/",
+      "width": 360,
+      "status": 200,
+      "title": "Styleguide · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Design system"
+      ],
+      "scrollWidth": 360,
+      "overflow": [
+        {
+          "tag": "TABLE",
+          "cls": "",
+          "text": " Elevation data   Day Distance Altitude      1. Karakol → Sirota   12 km   1,745–2,540 m     2. Siro"
+        },
+        {
+          "tag": "CAPTION",
+          "cls": "",
+          "text": "Elevation data"
+        },
+        {
+          "tag": "THEAD",
+          "cls": "",
+          "text": "  Day Distance Altitude  "
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "text": " Day Distance Altitude "
+        },
+        {
+          "tag": "TH",
+          "cls": "",
+          "text": "Altitude"
+        },
+        {
+          "tag": "TBODY",
+          "cls": "",
+          "text": "   1. Karakol → Sirota   12 km   1,745–2,540 m     2. Sirota → Ala-Kul lake   9 km   2,540–3,560 m  "
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "text": "  1. Karakol → Sirota   12 km   1,745–2,540 m   "
+        },
+        {
+          "tag": "TD",
+          "cls": "",
+          "text": " 1,745–2,540 m  "
+        }
+      ],
+      "images": [
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/pass.Bp14HmPr_ZvWim3.avif",
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/felt.BtZeUyd6_MKoUV.avif",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/archive-pass.lUZ2RjEt_2u0WYF.avif",
+        "",
+        "http://127.0.0.1:4321/_astro/archive-pass.lUZ2RjEt_2u0WYF.avif",
+        ""
+      ],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/styleguide/"
+    },
+    {
+      "path": "/ru/",
+      "width": 360,
+      "status": 200,
+      "title": "Походы с гидом по кыргызскому Тянь-Шаню · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "Мы водим в горы с 1997 года"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [
+        "http://127.0.0.1:4321/_astro/ridge-now.C9EwXn_R_ZnmFJn.avif",
+        "http://127.0.0.1:4321/_astro/ridge-now.C9EwXn_R_ZnmFJn.avif",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_2o2h7X.avif",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/ru/"
+    },
+    {
+      "path": "/ru/tours/",
+      "width": 360,
+      "status": 200,
+      "title": "Все туры · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "Туры"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "",
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif"
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/ru/tours/"
+    },
+    {
+      "path": "/ru/about/",
+      "width": 360,
+      "status": 200,
+      "title": "О нас · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "О нас"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/ru/about/"
+    },
+    {
+      "path": "/ru/practical/altitude-and-acclimatisation/",
+      "width": 360,
+      "status": 200,
+      "title": "Altitude and acclimatisation in Kyrgyzstan · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "How high do your trips go, and how do I acclimatise?"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/ru/practical/altitude-and-acclimatisation/"
+    },
+    {
+      "path": "/de/tours/",
+      "width": 360,
+      "status": 200,
+      "title": "Alle Reisen · Ala-Too Guides",
+      "lang": "de",
+      "h1": [
+        "Reisen"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/de/tours/"
+    },
+    {
+      "path": "/fr/contact/",
+      "width": 360,
+      "status": 200,
+      "title": "Contact · Ala-Too Guides",
+      "lang": "fr",
+      "h1": [
+        "Contact"
+      ],
+      "scrollWidth": 360,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/fr/contact/"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "status": 304,
+      "title": "Guided treks in the Kyrgyz Tien Shan · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "We are guiding since 1997"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/"
+    },
+    {
+      "path": "/tours/",
+      "width": 390,
+      "status": 304,
+      "title": "All tours · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Tours"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/tours/"
+    },
+    {
+      "path": "/tours/trekking/",
+      "width": 390,
+      "status": 304,
+      "title": "Kyrgyzstan trekking tours — guided treks since 1997",
+      "lang": "en",
+      "h1": [
+        "Trekking"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/tours/trekking/"
+    },
+    {
+      "path": "/tours/trekking/aksuu-traverse/",
+      "width": 390,
+      "status": 304,
+      "title": "Aksuu Traverse · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Aksuu Traverse"
+      ],
+      "scrollWidth": 390,
+      "overflow": [
+        {
+          "tag": "TABLE",
+          "cls": "",
+          "text": " Elevation data   Day Distance Altitude      1. Karakol city – Jergalan village (60 km by car), star"
+        },
+        {
+          "tag": "CAPTION",
+          "cls": "",
+          "text": "Elevation data"
+        },
+        {
+          "tag": "THEAD",
+          "cls": "",
+          "text": "  Day Distance Altitude  "
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "text": " Day Distance Altitude "
+        },
+        {
+          "tag": "TH",
+          "cls": "",
+          "text": "Day"
+        },
+        {
+          "tag": "TH",
+          "cls": "",
+          "text": "Distance"
+        },
+        {
+          "tag": "TH",
+          "cls": "",
+          "text": "Altitude"
+        },
+        {
+          "tag": "TBODY",
+          "cls": "",
+          "text": "   1. Karakol city – Jergalan village (60 km by car), start trekking   1 km   3,000–3,000 m     4. B"
+        }
+      ],
+      "images": [
+        "",
+        ""
+      ],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/tours/trekking/aksuu-traverse/"
+    },
+    {
+      "path": "/tours/day-trips/felt-workshop/",
+      "width": 390,
+      "status": 304,
+      "title": "Felt Workshop · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Felt Workshop"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [
+        ""
+      ],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/tours/day-trips/felt-workshop/"
+    },
+    {
+      "path": "/destinations/",
+      "width": 390,
+      "status": 304,
+      "title": "Destinations · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Destinations"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/destinations/"
+    },
+    {
+      "path": "/destinations/kel-suu/",
+      "width": 390,
+      "status": 304,
+      "title": "Kel-Suu — the border-zone lake at 3 514 m · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Kel-Suu"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/destinations/kel-suu/"
+    },
+    {
+      "path": "/practical/",
+      "width": 390,
+      "status": 304,
+      "title": "Practical information · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Practical information"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/practical/"
+    },
+    {
+      "path": "/practical/altitude-and-acclimatisation/",
+      "width": 390,
+      "status": 304,
+      "title": "Altitude and acclimatisation in Kyrgyzstan · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "How high do your trips go, and how do I acclimatise?"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/practical/altitude-and-acclimatisation/"
+    },
+    {
+      "path": "/faq/",
+      "width": 390,
+      "status": 304,
+      "title": "Frequently asked questions · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Frequently asked questions"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/faq/"
+    },
+    {
+      "path": "/compare/",
+      "width": 390,
+      "status": 304,
+      "title": "Choosing your trip in Kyrgyzstan · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Working out what to book"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/compare/"
+    },
+    {
+      "path": "/compare/song-kul-or-kel-suu/",
+      "width": 390,
+      "status": 304,
+      "title": "Song-Kul or Kel-Suu — which to visit · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Song-Kul or Kel-Suu — which high lake should I visit in Kyrgyzstan?"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/compare/song-kul-or-kel-suu/"
+    },
+    {
+      "path": "/glossary/",
+      "width": 390,
+      "status": 304,
+      "title": "Glossary of Kyrgyz travel terms · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Glossary"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/glossary/"
+    },
+    {
+      "path": "/about/",
+      "width": 390,
+      "status": 304,
+      "title": "About us · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "About us"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/about/"
+    },
+    {
+      "path": "/guesthouse/",
+      "width": 390,
+      "status": 304,
+      "title": "The house at Tamga — our own guesthouse on Issyk-Kul",
+      "lang": "en",
+      "h1": [
+        "The house at Tamga"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/guesthouse/"
+    },
+    {
+      "path": "/heritage/",
+      "width": 390,
+      "status": 304,
+      "title": "Heritage · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Heritage"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/heritage/"
+    },
+    {
+      "path": "/heritage/ala-kul-1998/",
+      "width": 390,
+      "status": 304,
+      "title": "Ala-Kul 1998 — archive film · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Ala-Kul, second season"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [
+        "http://127.0.0.1:4321/_astro/archive-pass.lUZ2RjEt_ZA4CYM.avif",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/heritage/ala-kul-1998/"
+    },
+    {
+      "path": "/contact/",
+      "width": 390,
+      "status": 304,
+      "title": "Contact · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Contact"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/contact/"
+    },
+    {
+      "path": "/contact/thank-you/",
+      "width": 390,
+      "status": 304,
+      "title": "Thank you — your enquiry is on its way · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "That reached us"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/contact/thank-you/"
+    },
+    {
+      "path": "/reviews/",
+      "width": 390,
+      "status": 304,
+      "title": "Reviews · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Reviews"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/reviews/"
+    },
+    {
+      "path": "/blog/",
+      "width": 390,
+      "status": 304,
+      "title": "Journal · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Journal"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/blog/"
+    },
+    {
+      "path": "/blog/acclimatising-properly/",
+      "width": 390,
+      "status": 304,
+      "title": "Acclimatising properly · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Acclimatising properly"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/blog/acclimatising-properly/"
+    },
+    {
+      "path": "/404.html",
+      "width": 390,
+      "status": 304,
+      "title": "Page not found · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "We cannot find that page"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/404/"
+    },
+    {
+      "path": "/500.html",
+      "width": 390,
+      "status": 304,
+      "title": "Something broke at our end · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Something broke at our end"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/500/"
+    },
+    {
+      "path": "/styleguide/",
+      "width": 390,
+      "status": 304,
+      "title": "Styleguide · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Design system"
+      ],
+      "scrollWidth": 390,
+      "overflow": [
+        {
+          "tag": "TABLE",
+          "cls": "",
+          "text": " Elevation data   Day Distance Altitude      1. Karakol → Sirota   12 km   1,745–2,540 m     2. Siro"
+        },
+        {
+          "tag": "CAPTION",
+          "cls": "",
+          "text": "Elevation data"
+        },
+        {
+          "tag": "THEAD",
+          "cls": "",
+          "text": "  Day Distance Altitude  "
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "text": " Day Distance Altitude "
+        },
+        {
+          "tag": "TH",
+          "cls": "",
+          "text": "Altitude"
+        },
+        {
+          "tag": "TBODY",
+          "cls": "",
+          "text": "   1. Karakol → Sirota   12 km   1,745–2,540 m     2. Sirota → Ala-Kul lake   9 km   2,540–3,560 m  "
+        },
+        {
+          "tag": "TR",
+          "cls": "",
+          "text": "  1. Karakol → Sirota   12 km   1,745–2,540 m   "
+        },
+        {
+          "tag": "TD",
+          "cls": "",
+          "text": " 1,745–2,540 m  "
+        }
+      ],
+      "images": [
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/pass.Bp14HmPr_ZvWim3.avif",
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/felt.BtZeUyd6_MKoUV.avif",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/archive-pass.lUZ2RjEt_2u0WYF.avif",
+        "",
+        "http://127.0.0.1:4321/_astro/archive-pass.lUZ2RjEt_2u0WYF.avif",
+        ""
+      ],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/styleguide/"
+    },
+    {
+      "path": "/ru/",
+      "width": 390,
+      "status": 304,
+      "title": "Походы с гидом по кыргызскому Тянь-Шаню · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "Мы водим в горы с 1997 года"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [
+        "http://127.0.0.1:4321/_astro/ridge-now.C9EwXn_R_ZnmFJn.avif",
+        "http://127.0.0.1:4321/_astro/ridge-now.C9EwXn_R_ZnmFJn.avif",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_2o2h7X.avif",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/ru/"
+    },
+    {
+      "path": "/ru/tours/",
+      "width": 390,
+      "status": 304,
+      "title": "Все туры · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "Туры"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "",
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif"
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/ru/tours/"
+    },
+    {
+      "path": "/ru/about/",
+      "width": 390,
+      "status": 304,
+      "title": "О нас · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "О нас"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/ru/about/"
+    },
+    {
+      "path": "/ru/practical/altitude-and-acclimatisation/",
+      "width": 390,
+      "status": 304,
+      "title": "Altitude and acclimatisation in Kyrgyzstan · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "How high do your trips go, and how do I acclimatise?"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/ru/practical/altitude-and-acclimatisation/"
+    },
+    {
+      "path": "/de/tours/",
+      "width": 390,
+      "status": 304,
+      "title": "Alle Reisen · Ala-Too Guides",
+      "lang": "de",
+      "h1": [
+        "Reisen"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/de/tours/"
+    },
+    {
+      "path": "/fr/contact/",
+      "width": 390,
+      "status": 304,
+      "title": "Contact · Ala-Too Guides",
+      "lang": "fr",
+      "h1": [
+        "Contact"
+      ],
+      "scrollWidth": 390,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/fr/contact/"
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "status": 304,
+      "title": "Guided treks in the Kyrgyz Tien Shan · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "We are guiding since 1997"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/"
+    },
+    {
+      "path": "/tours/",
+      "width": 768,
+      "status": 304,
+      "title": "All tours · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Tours"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/tours/"
+    },
+    {
+      "path": "/tours/trekking/",
+      "width": 768,
+      "status": 304,
+      "title": "Kyrgyzstan trekking tours — guided treks since 1997",
+      "lang": "en",
+      "h1": [
+        "Trekking"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/tours/trekking/"
+    },
+    {
+      "path": "/tours/trekking/aksuu-traverse/",
+      "width": 768,
+      "status": 304,
+      "title": "Aksuu Traverse · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Aksuu Traverse"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [
+        "",
+        ""
+      ],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/tours/trekking/aksuu-traverse/"
+    },
+    {
+      "path": "/tours/day-trips/felt-workshop/",
+      "width": 768,
+      "status": 304,
+      "title": "Felt Workshop · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Felt Workshop"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/tours/day-trips/felt-workshop/"
+    },
+    {
+      "path": "/destinations/",
+      "width": 768,
+      "status": 304,
+      "title": "Destinations · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Destinations"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/lake.vTFmzWQ8_2dCrAd.avif",
+        "",
+        "http://127.0.0.1:4321/_astro/lake.vTFmzWQ8_2dCrAd.avif",
+        "http://127.0.0.1:4321/_astro/lake.vTFmzWQ8_2dCrAd.avif",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/lake.vTFmzWQ8_2dCrAd.avif",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/lake.vTFmzWQ8_2dCrAd.avif"
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/destinations/"
+    },
+    {
+      "path": "/destinations/kel-suu/",
+      "width": 768,
+      "status": 304,
+      "title": "Kel-Suu — the border-zone lake at 3 514 m · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Kel-Suu"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/destinations/kel-suu/"
+    },
+    {
+      "path": "/practical/",
+      "width": 768,
+      "status": 304,
+      "title": "Practical information · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Practical information"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/practical/"
+    },
+    {
+      "path": "/practical/altitude-and-acclimatisation/",
+      "width": 768,
+      "status": 304,
+      "title": "Altitude and acclimatisation in Kyrgyzstan · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "How high do your trips go, and how do I acclimatise?"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/practical/altitude-and-acclimatisation/"
+    },
+    {
+      "path": "/faq/",
+      "width": 768,
+      "status": 304,
+      "title": "Frequently asked questions · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Frequently asked questions"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/faq/"
+    },
+    {
+      "path": "/compare/",
+      "width": 768,
+      "status": 304,
+      "title": "Choosing your trip in Kyrgyzstan · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Working out what to book"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/compare/"
+    },
+    {
+      "path": "/compare/song-kul-or-kel-suu/",
+      "width": 768,
+      "status": 304,
+      "title": "Song-Kul or Kel-Suu — which to visit · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Song-Kul or Kel-Suu — which high lake should I visit in Kyrgyzstan?"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/compare/song-kul-or-kel-suu/"
+    },
+    {
+      "path": "/glossary/",
+      "width": 768,
+      "status": 304,
+      "title": "Glossary of Kyrgyz travel terms · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Glossary"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/glossary/"
+    },
+    {
+      "path": "/about/",
+      "width": 768,
+      "status": 304,
+      "title": "About us · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "About us"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/about/"
+    },
+    {
+      "path": "/guesthouse/",
+      "width": 768,
+      "status": 304,
+      "title": "The house at Tamga — our own guesthouse on Issyk-Kul",
+      "lang": "en",
+      "h1": [
+        "The house at Tamga"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/guesthouse/"
+    },
+    {
+      "path": "/heritage/",
+      "width": 768,
+      "status": 304,
+      "title": "Heritage · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Heritage"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/heritage/"
+    },
+    {
+      "path": "/heritage/ala-kul-1998/",
+      "width": 768,
+      "status": 304,
+      "title": "Ala-Kul 1998 — archive film · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Ala-Kul, second season"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/heritage/ala-kul-1998/"
+    },
+    {
+      "path": "/contact/",
+      "width": 768,
+      "status": 304,
+      "title": "Contact · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Contact"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/contact/"
+    },
+    {
+      "path": "/contact/thank-you/",
+      "width": 768,
+      "status": 304,
+      "title": "Thank you — your enquiry is on its way · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "That reached us"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/contact/thank-you/"
+    },
+    {
+      "path": "/reviews/",
+      "width": 768,
+      "status": 304,
+      "title": "Reviews · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Reviews"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/reviews/"
+    },
+    {
+      "path": "/blog/",
+      "width": 768,
+      "status": 304,
+      "title": "Journal · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Journal"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/blog/"
+    },
+    {
+      "path": "/blog/acclimatising-properly/",
+      "width": 768,
+      "status": 304,
+      "title": "Acclimatising properly · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Acclimatising properly"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/blog/acclimatising-properly/"
+    },
+    {
+      "path": "/404.html",
+      "width": 768,
+      "status": 304,
+      "title": "Page not found · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "We cannot find that page"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/404/"
+    },
+    {
+      "path": "/500.html",
+      "width": 768,
+      "status": 304,
+      "title": "Something broke at our end · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Something broke at our end"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/500/"
+    },
+    {
+      "path": "/styleguide/",
+      "width": 768,
+      "status": 304,
+      "title": "Styleguide · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Design system"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/pass.Bp14HmPr_ZvWim3.avif",
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/felt.BtZeUyd6_MKoUV.avif",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/archive-pass.lUZ2RjEt_2u0WYF.avif",
+        "",
+        "http://127.0.0.1:4321/_astro/archive-pass.lUZ2RjEt_2u0WYF.avif",
+        ""
+      ],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/styleguide/"
+    },
+    {
+      "path": "/ru/",
+      "width": 768,
+      "status": 304,
+      "title": "Походы с гидом по кыргызскому Тянь-Шаню · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "Мы водим в горы с 1997 года"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_2o2h7X.avif",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/ru/"
+    },
+    {
+      "path": "/ru/tours/",
+      "width": 768,
+      "status": 304,
+      "title": "Все туры · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "Туры"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "",
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif"
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/ru/tours/"
+    },
+    {
+      "path": "/ru/about/",
+      "width": 768,
+      "status": 304,
+      "title": "О нас · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "О нас"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/ru/about/"
+    },
+    {
+      "path": "/ru/practical/altitude-and-acclimatisation/",
+      "width": 768,
+      "status": 304,
+      "title": "Altitude and acclimatisation in Kyrgyzstan · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "How high do your trips go, and how do I acclimatise?"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/ru/practical/altitude-and-acclimatisation/"
+    },
+    {
+      "path": "/de/tours/",
+      "width": 768,
+      "status": 304,
+      "title": "Alle Reisen · Ala-Too Guides",
+      "lang": "de",
+      "h1": [
+        "Reisen"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/de/tours/"
+    },
+    {
+      "path": "/fr/contact/",
+      "width": 768,
+      "status": 304,
+      "title": "Contact · Ala-Too Guides",
+      "lang": "fr",
+      "h1": [
+        "Contact"
+      ],
+      "scrollWidth": 768,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/fr/contact/"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "status": 304,
+      "title": "Guided treks in the Kyrgyz Tien Shan · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "We are guiding since 1997"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/"
+    },
+    {
+      "path": "/tours/",
+      "width": 1440,
+      "status": 304,
+      "title": "All tours · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Tours"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/tours/"
+    },
+    {
+      "path": "/tours/trekking/",
+      "width": 1440,
+      "status": 304,
+      "title": "Kyrgyzstan trekking tours — guided treks since 1997",
+      "lang": "en",
+      "h1": [
+        "Trekking"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/tours/trekking/"
+    },
+    {
+      "path": "/tours/trekking/aksuu-traverse/",
+      "width": 1440,
+      "status": 304,
+      "title": "Aksuu Traverse · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Aksuu Traverse"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [
+        "",
+        ""
+      ],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/tours/trekking/aksuu-traverse/"
+    },
+    {
+      "path": "/tours/day-trips/felt-workshop/",
+      "width": 1440,
+      "status": 304,
+      "title": "Felt Workshop · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Felt Workshop"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/tours/day-trips/felt-workshop/"
+    },
+    {
+      "path": "/destinations/",
+      "width": 1440,
+      "status": 304,
+      "title": "Destinations · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Destinations"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/destinations/"
+    },
+    {
+      "path": "/destinations/kel-suu/",
+      "width": 1440,
+      "status": 304,
+      "title": "Kel-Suu — the border-zone lake at 3 514 m · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Kel-Suu"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/destinations/kel-suu/"
+    },
+    {
+      "path": "/practical/",
+      "width": 1440,
+      "status": 304,
+      "title": "Practical information · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Practical information"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/practical/"
+    },
+    {
+      "path": "/practical/altitude-and-acclimatisation/",
+      "width": 1440,
+      "status": 304,
+      "title": "Altitude and acclimatisation in Kyrgyzstan · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "How high do your trips go, and how do I acclimatise?"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/practical/altitude-and-acclimatisation/"
+    },
+    {
+      "path": "/faq/",
+      "width": 1440,
+      "status": 304,
+      "title": "Frequently asked questions · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Frequently asked questions"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/faq/"
+    },
+    {
+      "path": "/compare/",
+      "width": 1440,
+      "status": 304,
+      "title": "Choosing your trip in Kyrgyzstan · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Working out what to book"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/compare/"
+    },
+    {
+      "path": "/compare/song-kul-or-kel-suu/",
+      "width": 1440,
+      "status": 304,
+      "title": "Song-Kul or Kel-Suu — which to visit · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Song-Kul or Kel-Suu — which high lake should I visit in Kyrgyzstan?"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/compare/song-kul-or-kel-suu/"
+    },
+    {
+      "path": "/glossary/",
+      "width": 1440,
+      "status": 304,
+      "title": "Glossary of Kyrgyz travel terms · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Glossary"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/glossary/"
+    },
+    {
+      "path": "/about/",
+      "width": 1440,
+      "status": 304,
+      "title": "About us · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "About us"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [
+        "http://127.0.0.1:4321/_astro/portrait-1.DBvZONWf_ZNJ2IK.avif",
+        "http://127.0.0.1:4321/_astro/portrait-1.DBvZONWf_ZNJ2IK.avif"
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/about/"
+    },
+    {
+      "path": "/guesthouse/",
+      "width": 1440,
+      "status": 304,
+      "title": "The house at Tamga — our own guesthouse on Issyk-Kul",
+      "lang": "en",
+      "h1": [
+        "The house at Tamga"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/guesthouse/"
+    },
+    {
+      "path": "/heritage/",
+      "width": 1440,
+      "status": 304,
+      "title": "Heritage · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Heritage"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/heritage/"
+    },
+    {
+      "path": "/heritage/ala-kul-1998/",
+      "width": 1440,
+      "status": 304,
+      "title": "Ala-Kul 1998 — archive film · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Ala-Kul, second season"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/heritage/ala-kul-1998/"
+    },
+    {
+      "path": "/contact/",
+      "width": 1440,
+      "status": 304,
+      "title": "Contact · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Contact"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/contact/"
+    },
+    {
+      "path": "/contact/thank-you/",
+      "width": 1440,
+      "status": 304,
+      "title": "Thank you — your enquiry is on its way · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "That reached us"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/contact/thank-you/"
+    },
+    {
+      "path": "/reviews/",
+      "width": 1440,
+      "status": 304,
+      "title": "Reviews · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Reviews"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/reviews/"
+    },
+    {
+      "path": "/blog/",
+      "width": 1440,
+      "status": 304,
+      "title": "Journal · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Journal"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/blog/"
+    },
+    {
+      "path": "/blog/acclimatising-properly/",
+      "width": 1440,
+      "status": 304,
+      "title": "Acclimatising properly · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Acclimatising properly"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/blog/acclimatising-properly/"
+    },
+    {
+      "path": "/404.html",
+      "width": 1440,
+      "status": 304,
+      "title": "Page not found · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "We cannot find that page"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/404/"
+    },
+    {
+      "path": "/500.html",
+      "width": 1440,
+      "status": 304,
+      "title": "Something broke at our end · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Something broke at our end"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/500/"
+    },
+    {
+      "path": "/styleguide/",
+      "width": 1440,
+      "status": 304,
+      "title": "Styleguide · Ala-Too Guides",
+      "lang": "en",
+      "h1": [
+        "Design system"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/pass.Bp14HmPr_ZvWim3.avif",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/felt.BtZeUyd6_MKoUV.avif",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "http://127.0.0.1:4321/_astro/archive-pass.lUZ2RjEt_2u0WYF.avif",
+        "",
+        "http://127.0.0.1:4321/_astro/archive-pass.lUZ2RjEt_2u0WYF.avif"
+      ],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/styleguide/"
+    },
+    {
+      "path": "/ru/",
+      "width": 1440,
+      "status": 304,
+      "title": "Походы с гидом по кыргызскому Тянь-Шаню · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "Мы водим в горы с 1997 года"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/ru/"
+    },
+    {
+      "path": "/ru/tours/",
+      "width": 1440,
+      "status": 304,
+      "title": "Все туры · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "Туры"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif",
+        "http://127.0.0.1:4321/_astro/jailoo.B8Rikfk9_Zb4bU7.avif"
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/ru/tours/"
+    },
+    {
+      "path": "/ru/about/",
+      "width": 1440,
+      "status": 304,
+      "title": "О нас · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "О нас"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/ru/about/"
+    },
+    {
+      "path": "/ru/practical/altitude-and-acclimatisation/",
+      "width": 1440,
+      "status": 304,
+      "title": "Altitude and acclimatisation in Kyrgyzstan · Ala-Too Guides",
+      "lang": "ru",
+      "h1": [
+        "How high do your trips go, and how do I acclimatise?"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [
+        ""
+      ],
+      "forms": 0,
+      "canonical": "https://example.com/ru/practical/altitude-and-acclimatisation/"
+    },
+    {
+      "path": "/de/tours/",
+      "width": 1440,
+      "status": 304,
+      "title": "Alle Reisen · Ala-Too Guides",
+      "lang": "de",
+      "h1": [
+        "Reisen"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "robots": "noindex, nofollow",
+      "canonical": "https://example.com/de/tours/"
+    },
+    {
+      "path": "/fr/contact/",
+      "width": 1440,
+      "status": 304,
+      "title": "Contact · Ala-Too Guides",
+      "lang": "fr",
+      "h1": [
+        "Contact"
+      ],
+      "scrollWidth": 1440,
+      "overflow": [],
+      "images": [],
+      "forms": 0,
+      "canonical": "https://example.com/fr/contact/"
+    }
+  ],
+  "errors": [],
+  "menuOpen": true,
+  "menuEscape": {
+    "hidden": true,
+    "focus": ""
+  },
+  "filters": {
+    "shown": "6",
+    "category": "trekking",
+    "month": "7",
+    "ru": "/ru/tours/"
+  },
+  "empty": "Home\n/\nTours\nTours\n\nBrowse by theme, or jump straight to a destination.\n\nProgrammes\nCATEGORY\nAny\nClassic tours\nTrekking\nMountaineering\nSki touring and backcountry\nJeep tours\nCycling\nHorse riding\nDay trips and add-ons\nDESTINATION\nAny\nBishkek\nAla-Archa\nChon-Kemin\nIssyk-Kul\nCholpon-Ata\nKarakol\nAltyn-Arashan\nAla-Kul\nJyrgalan\nJeti-Oguz\nTamga\nBarskoon\nArabel plateau\nTosor pass\nSkazka canyon\nSong-Kul\nKochkor\nNaryn\nTash-Rabat\nKel-Suu\nSuusamyr\nKazarman\nSaimaluu-Tash\nJalal-Abad\nArslanbob\nOsh\nSary-Chelek\nKuilu range\nTurkestan range\nUzgen\nMONTH OF TRAVEL\nAny\nJanuary\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember\nDURATION\nAny\n1–3 days\n4–7 days\n8–14 days\n15+ days\nDIFFICULTY\nAny\n2 · Moderate\n3 · Demanding\n5 · Severe\nSORT BY\nRecommended\nPrice, lowest\nPrice, highest\nDuration, shortest\n\nShowing 0 of 31 · 2 filters active\n\nClear all\n\nNothing matches all of those at once.\n\nTry relaxing one of these:\n\nCategory: Ski touring and backcountry — 23\nMonth of travel: July — 4\nCategories\nClassic tours\n\nMulti-day driving programmes across northern or southern Kyrgyzstan, built around the lakes, gorges and summer pastures, with short walks rather than long trekking days.\n\nTrekking\n\nMulti-day walking routes with pack-horse support, from a three-day crossing to Song-Kul to thirteen days under the granite walls of the Turkestan range.\n\nMountaineering\n\nAscents from a first non-technical summit in Ala-Archa to an eighteen-day expedition in the Kuilu range of the Central Tien Shan.\n\nSki touring and backcountry\n\nWinter and spring touring on dry continental snow in the Kungey and Terskey Ala-Too, Ala-Archa, Suusamyr and Arslanbob, with avalanche-aware guiding.\n\nJeep tours\n\nMulti-day 4x4 routes over the passes and border-zone tracks that only open to high-clearance vehicles, driven by our own family rather than a subcontractor.\n\nCycling\n\nLong-distance road and gravel riding across the Tien Shan with a support vehicle carrying luggage, so the distances stay rideable day after day.\n\nHorse riding\n\nRiding the stock routes between summer pastures on Kyrgyz horses, from a six-day ride up to Song-Kul to an eight-day introduction for people who have never ridden.\n\nDay trips and add-ons\n\nSingle days and short sessions that attach to any longer programme: a day in Ala-Archa, a rock session, a felt workshop, an eagle hunting demonstration.",
+  "reset": "0",
+  "noJsCatalogue": {
+    "cards": 31,
+    "filters": "none"
+  },
+  "noJsTour": {
+    "openDetails": 8,
+    "body": 10812
+  },
+  "reducedMotion": {
+    "scroll": "auto",
+    "animated": 0
+  },
+  "reflow320": {
+    "width": 320,
+    "scrollWidth": 320
+  }
+}

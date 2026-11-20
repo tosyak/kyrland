@@ -72,7 +72,6 @@ sources:
     confirms: >-
       Community guesthouses in Kazarman and horse hire for the Saimaluu-Tash approach
     retrieved: 2026-09-15
-heroImage: ../../../assets/archive-pass.jpg
 featured: false
 order: 24
 seo:

@@ -1,0 +1,44 @@
+[
+  {
+    "route": "/ru/destinations/",
+    "width": 1440,
+    "overflow": false,
+    "loaded": true
+  },
+  {
+    "route": "/ru/destinations/",
+    "width": 360,
+    "overflow": false,
+    "loaded": true
+  },
+  {
+    "route": "/fr/destinations/osh/",
+    "width": 390,
+    "overflow": false,
+    "loaded": true
+  },
+  {
+    "route": "/de/destinations/kol-ukok/",
+    "width": 390,
+    "overflow": false,
+    "loaded": true
+  },
+  {
+    "route": "/destinations/song-kul/",
+    "width": 1440,
+    "overflow": false,
+    "loaded": true
+  },
+  {
+    "route": "/ru/destinations/arabel/",
+    "width": 360,
+    "overflow": false,
+    "loaded": true
+  },
+  {
+    "route": "/ru/",
+    "width": 1440,
+    "overflow": false,
+    "loaded": true
+  }
+]

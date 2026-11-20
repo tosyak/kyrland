@@ -1,22 +1,12 @@
 /**
- * axe-core over every page template, in every locale, in three theme states.
+ * axe-core over every page template and locale in the site's fixed light
+ * colour scheme.
  *
  * Needs a server already running and a Chrome listening on the debugging port:
  *
  *   node scripts/check-a11y.mjs http://127.0.0.1:4321
  *
- * Two things about this are load-bearing and were both learned by getting a
- * wrong answer first.
- *
- * **The theme is set before the document paints**, through
- * `Page.addScriptToEvaluateOnNewDocument`, not by toggling `data-theme` on a
- * rendered page. The design system declares colour transitions on buttons and
- * cards; toggling starts them, and axe then samples a foreground and a
- * background from different points in the fade. That invented a serious
- * contrast failure on all 79 pages. The tell was that only the theme which
- * actually *changed* produced failures.
- *
- * **It refuses to pass on an empty build.** Astro clears `dist/` when a build
+ * It refuses to pass on an empty build. Astro clears `dist/` when a build
  * starts, so a failed build leaves nothing behind and a crawl then reports a
  * perfect score against zero pages. A green run on a build that did not happen
  * is worse than no run at all.
@@ -36,28 +26,22 @@ const ALL = ['en', 'ru', 'de', 'fr'];
 const TEMPLATES = [
   ['home', '/', ALL],
   ['tours index', '/tours/', ALL],
-  ['tour category', '/tours/trekking/', ['en', 'ru']],
-  ['tour detail', '/tours/trekking/aksuu-traverse/', ['en', 'ru']],
+  ['tour category', '/tours/trekking/', ALL],
+  ['tour detail', '/tours/trekking/aksuu-traverse/', ALL],
   ['destinations index', '/destinations/', ALL],
-  ['destination detail', '/destinations/kel-suu/', ['en']],
-  ['practical hub', '/practical/', ALL],
-  ['practical detail', '/practical/altitude-and-acclimatisation/', ALL],
+  ['destination detail', '/destinations/kel-suu/', ALL],
   ['faq', '/faq/', ALL],
   ['compare index', '/compare/', ALL],
   ['compare detail', '/compare/song-kul-or-kel-suu/', ALL],
   ['glossary', '/glossary/', ALL],
   ['about', '/about/', ALL],
   ['guesthouse', '/guesthouse/', ALL],
-  ['heritage index', '/heritage/', ALL],
-  ['heritage detail', '/heritage/ala-kul-1998/', ALL],
   ['contact', '/contact/', ALL],
-  ['reviews', '/reviews/', ALL],
-  ['blog index', '/blog/', ALL],
   ['404', '/404.html', ['en']],
   ['styleguide', '/styleguide/', ['en']],
 ];
 const prefix = (l, p) => (l === 'en' ? p : `/${l}${p}`);
-const THEMES = [undefined, 'light', 'dark'];
+const COLOR_SCHEMES = ['light'];
 
 async function connect() {
   const list = await (await fetch(`http://127.0.0.1:${PORT}/json`)).json();
@@ -92,7 +76,7 @@ async function connect() {
 const findings = new Map();
 let pagesChecked = 0;
 
-for (const theme of THEMES) {
+for (const colorScheme of COLOR_SCHEMES) {
   const { ws, call } = await connect();
   await call('Page.enable');
   await call('Runtime.enable');
@@ -102,14 +86,9 @@ for (const theme of THEMES) {
     deviceScaleFactor: 2,
     mobile: true,
   });
-  if (theme) {
-    await call('Emulation.setEmulatedMedia', {
-      features: [{ name: 'prefers-color-scheme', value: theme }],
-    });
-    await call('Page.addScriptToEvaluateOnNewDocument', {
-      source: `document.documentElement.dataset.theme = ${JSON.stringify(theme)};`,
-    });
-  }
+  await call('Emulation.setEmulatedMedia', {
+    features: [{ name: 'prefers-color-scheme', value: colorScheme }],
+  });
 
   for (const [, path, locales] of TEMPLATES) {
     for (const locale of locales) {
@@ -126,17 +105,17 @@ for (const theme of THEMES) {
             nodes: v.nodes.slice(0, 3).map(n => ({ target: n.target.join(' ') })) }))))`,
       });
       if (!result?.value) {
-        console.error(`check-a11y: no result for ${route} (theme ${theme ?? 'default'})`);
+        console.error(`check-a11y: no result for ${route} (colour scheme ${colorScheme})`);
         process.exitCode = 1;
         continue;
       }
       pagesChecked++;
       for (const v of JSON.parse(result.value)) {
-        const key = `${v.id}|${theme ?? 'default'}`;
+        const key = `${v.id}|${colorScheme}`;
         if (!findings.has(key)) {
           findings.set(key, {
             id: v.id,
-            theme: theme ?? 'default',
+            colorScheme,
             impact: v.impact,
             help: v.help,
             pages: new Set(),
@@ -153,7 +132,7 @@ for (const theme of THEMES) {
 }
 
 /* A run that checked nothing is a failure, not a pass. */
-const expected = THEMES.length * TEMPLATES.reduce((n, [, , l]) => n + l.length, 0);
+const expected = COLOR_SCHEMES.length * TEMPLATES.reduce((n, [, , l]) => n + l.length, 0);
 if (pagesChecked < expected) {
   console.error(
     `check-a11y: checked ${pagesChecked} of ${expected} page loads — is the build complete?`,
@@ -163,7 +142,7 @@ if (pagesChecked < expected) {
 
 const out = [...findings.values()].map((f) => ({
   id: f.id,
-  theme: f.theme,
+  colorScheme: f.colorScheme,
   impact: f.impact,
   help: f.help,
   pages: [...f.pages],
@@ -173,12 +152,14 @@ const out = [...findings.values()].map((f) => ({
 if (asJson) {
   console.log(JSON.stringify({ pagesChecked, violations: out }, null, 1));
 } else {
-  console.log(`\naxe: ${pagesChecked} page loads across ${THEMES.length} theme states`);
+  console.log(`\naxe: ${pagesChecked} page loads in the fixed light colour scheme`);
   if (out.length === 0) console.log('  clean — no violations');
   else {
     console.log(`\nFAIL — ${out.length} distinct violation(s)`);
     for (const f of out) {
-      console.log(`  ${f.id} [${f.impact}] theme=${f.theme} on ${f.pages.length} page(s)`);
+      console.log(
+        `  ${f.id} [${f.impact}] colour-scheme=${f.colorScheme} on ${f.pages.length} page(s)`,
+      );
       console.log(`    ${f.help}`);
       for (const n of f.nodes) console.log(`    - ${n}`);
       console.log(`    e.g. ${f.pages.slice(0, 3).join(', ')}`);

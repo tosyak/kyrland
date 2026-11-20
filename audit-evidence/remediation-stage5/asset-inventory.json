@@ -1,0 +1,852 @@
+[
+  {
+    "collection": "categories",
+    "file": "src/content/categories/en/classic.md",
+    "slug": "classic",
+    "locale": "en",
+    "title": "Classic tours",
+    "imageReference": "../../../assets/jailoo.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "categories",
+    "file": "src/content/categories/en/cycling.md",
+    "slug": "cycling",
+    "locale": "en",
+    "title": "Cycling",
+    "imageReference": "../../../assets/ridge-now.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "categories",
+    "file": "src/content/categories/en/day-trips.md",
+    "slug": "day-trips",
+    "locale": "en",
+    "title": "Day trips and add-ons",
+    "imageReference": "../../../assets/felt.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "categories",
+    "file": "src/content/categories/en/horse-riding.md",
+    "slug": "horse-riding",
+    "locale": "en",
+    "title": "Horse riding",
+    "imageReference": "../../../assets/jailoo.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "categories",
+    "file": "src/content/categories/en/jeep-tours.md",
+    "slug": "jeep-tours",
+    "locale": "en",
+    "title": "Jeep tours",
+    "imageReference": "../../../assets/ridge-now.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "categories",
+    "file": "src/content/categories/en/mountaineering.md",
+    "slug": "mountaineering",
+    "locale": "en",
+    "title": "Mountaineering",
+    "imageReference": "../../../assets/pass.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "categories",
+    "file": "src/content/categories/en/ski-touring.md",
+    "slug": "ski-touring",
+    "locale": "en",
+    "title": "Ski touring and backcountry",
+    "imageReference": "../../../assets/ridge-now.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "categories",
+    "file": "src/content/categories/en/trekking.md",
+    "slug": "trekking",
+    "locale": "en",
+    "title": "Trekking",
+    "imageReference": "../../../assets/pass.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "categories",
+    "file": "src/content/categories/ru/classic.md",
+    "slug": "classic",
+    "locale": "ru",
+    "title": "Экскурсионные туры",
+    "imageReference": "../../../assets/jailoo.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "categories",
+    "file": "src/content/categories/ru/cycling.md",
+    "slug": "cycling",
+    "locale": "ru",
+    "title": "Велосипедные туры",
+    "imageReference": "../../../assets/ridge-now.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "categories",
+    "file": "src/content/categories/ru/day-trips.md",
+    "slug": "day-trips",
+    "locale": "ru",
+    "title": "Туры выходного дня и дополнения",
+    "imageReference": "../../../assets/felt.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "categories",
+    "file": "src/content/categories/ru/horse-riding.md",
+    "slug": "horse-riding",
+    "locale": "ru",
+    "title": "Конные туры",
+    "imageReference": "../../../assets/jailoo.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "categories",
+    "file": "src/content/categories/ru/jeep-tours.md",
+    "slug": "jeep-tours",
+    "locale": "ru",
+    "title": "Джип-туры",
+    "imageReference": "../../../assets/ridge-now.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "categories",
+    "file": "src/content/categories/ru/mountaineering.md",
+    "slug": "mountaineering",
+    "locale": "ru",
+    "title": "Восхождения",
+    "imageReference": "../../../assets/pass.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "categories",
+    "file": "src/content/categories/ru/ski-touring.md",
+    "slug": "ski-touring",
+    "locale": "ru",
+    "title": "Лыжные туры и бэккантри",
+    "imageReference": "../../../assets/ridge-now.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "categories",
+    "file": "src/content/categories/ru/trekking.md",
+    "slug": "trekking",
+    "locale": "ru",
+    "title": "Треккинг",
+    "imageReference": "../../../assets/pass.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "homepage category card and category landing page"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/7000m-peaks-expeditions.md",
+    "slug": "7000m-peaks-expeditions",
+    "locale": "en",
+    "title": "'7000m Peaks: Lenin Peak, Khan Tengri and Pobeda Peak Expeditions'",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/acquaintance-kyrgyz-horse.md",
+    "slug": "acquaintance-kyrgyz-horse",
+    "locale": "en",
+    "title": "Getting to Know the Kyrgyz Horse",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/aksuu-traverse.md",
+    "slug": "aksuu-traverse",
+    "locale": "en",
+    "title": "Aksuu Traverse",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/ala-archa-national-park.md",
+    "slug": "ala-archa-national-park",
+    "locale": "en",
+    "title": "Ala-Archa National Park",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/ala-kul-lake-trekking-and-ascent.md",
+    "slug": "ala-kul-lake-trekking-and-ascent",
+    "locale": "en",
+    "title": "Ala-Kul Lake Trek and Ascent",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/altyn-kungey-trail.md",
+    "slug": "altyn-kungey-trail",
+    "locale": "en",
+    "title": "Altyn-Kungey Trail",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/arabel-syrt-valley-ascent-it-tish.md",
+    "slug": "arabel-syrt-valley-ascent-it-tish",
+    "locale": "en",
+    "title": "Ascents in the Arabel Valley and It-Tish",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/asian-patagonia.md",
+    "slug": "asian-patagonia",
+    "locale": "en",
+    "title": "Asian Patagonia",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/bishkek-to-osh-southern-crossing-4x4.md",
+    "slug": "bishkek-to-osh-southern-crossing-4x4",
+    "locale": "en",
+    "title": "Bishkek to Osh - the Southern Crossing by 4x4",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/classic-program.md",
+    "slug": "classic-program",
+    "locale": "en",
+    "title": "Classic Programme",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/djany-korgon-trekking-and-ascent.md",
+    "slug": "djany-korgon-trekking-and-ascent",
+    "locale": "en",
+    "title": "Djany-Korgon Trek and Ascent",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/eagle-hunting-show.md",
+    "slug": "eagle-hunting-show",
+    "locale": "en",
+    "title": "Eagle Hunting Show",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/felt-workshop.md",
+    "slug": "felt-workshop",
+    "locale": "en",
+    "title": "Felt Workshop",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/five-hundred-tien-shan-miles.md",
+    "slug": "five-hundred-tien-shan-miles",
+    "locale": "en",
+    "title": "Five Hundred Tien Shan Miles",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/horse-riding-son-kul-lake.md",
+    "slug": "horse-riding-son-kul-lake",
+    "locale": "en",
+    "title": "Horse Riding to Son-Kul Lake",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/issyk-kul-area-ski-tour-stay-yurt-camp.md",
+    "slug": "issyk-kul-area-ski-tour-stay-yurt-camp",
+    "locale": "en",
+    "title": "Issyk-Kul Ski Touring with Yurt Camps",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/issyk-kul-area-ski-tour.md",
+    "slug": "issyk-kul-area-ski-tour",
+    "locale": "en",
+    "title": "Ski Touring in the Issyk-Kul Region",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/issyk-kul-high-passes-4x4.md",
+    "slug": "issyk-kul-high-passes-4x4",
+    "locale": "en",
+    "title": "Issyk-Kul High Passes by 4x4",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/kel-suu-and-naryn-4x4.md",
+    "slug": "kel-suu-and-naryn-4x4",
+    "locale": "en",
+    "title": "Kel-Suu and Naryn by 4x4",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/kuilu-range-mountaineering.md",
+    "slug": "kuilu-range-mountaineering",
+    "locale": "en",
+    "title": "Mountaineering in the Kuilu Range",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/kyrgyzstan-country-tien-shan.md",
+    "slug": "kyrgyzstan-country-tien-shan",
+    "locale": "en",
+    "title": "Kyrgyzstan — Land of the Tien Shan",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/mountaineering-ala-archa-national-park.md",
+    "slug": "mountaineering-ala-archa-national-park",
+    "locale": "en",
+    "title": "Mountaineering in Ala-Archa National Park",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/one-day-ascent-zelenkovoy-peak.md",
+    "slug": "one-day-ascent-zelenkovoy-peak",
+    "locale": "en",
+    "title": "One-Day Ascent of Zelenkovoy Peak",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/oriental-flavor-kyrgyzstan.md",
+    "slug": "oriental-flavor-kyrgyzstan",
+    "locale": "en",
+    "title": "Oriental Flavour of Kyrgyzstan",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/rock-climbing-training.md",
+    "slug": "rock-climbing-training",
+    "locale": "en",
+    "title": "Rock Climbing Training",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/ski-tour-ala-archa-and-arabel.md",
+    "slug": "ski-tour-ala-archa-and-arabel",
+    "locale": "en",
+    "title": "Ski Touring in Ala-Archa and the Arabel Valley",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/ski-tour-suusamyr-and-arslanbob.md",
+    "slug": "ski-tour-suusamyr-and-arslanbob",
+    "locale": "en",
+    "title": "Ski Touring in Suusamyr and Arslanbob",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/snowy-mountains-and-golden-sands-issyk-kul-lake.md",
+    "slug": "snowy-mountains-and-golden-sands-issyk-kul-lake",
+    "locale": "en",
+    "title": "Snowy Mountains and Golden Sands of Issyk-Kul",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/trek-sary-chelek-lake.md",
+    "slug": "trek-sary-chelek-lake",
+    "locale": "en",
+    "title": "Trek to Sary-Chelek Lake",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/trek-son-kul-lake.md",
+    "slug": "trek-son-kul-lake",
+    "locale": "en",
+    "title": "Trek to Son-Kul Lake",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/en/winter-4x4-issyk-kul-and-chon-kemin.md",
+    "slug": "winter-4x4-issyk-kul-and-chon-kemin",
+    "locale": "en",
+    "title": "Winter 4x4 - Chon-Kemin, Issyk-Kul and Altyn-Arashan",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/7000m-peaks-expeditions.md",
+    "slug": "7000m-peaks-expeditions",
+    "locale": "ru",
+    "title": "'Семитысячники: восхождения на пик Ленина, Хан-Тенгри и пик Победы'",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/acquaintance-kyrgyz-horse.md",
+    "slug": "acquaintance-kyrgyz-horse",
+    "locale": "ru",
+    "title": "Знакомство с киргизской лошадью",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/aksuu-traverse.md",
+    "slug": "aksuu-traverse",
+    "locale": "ru",
+    "title": "Траверс Аксуу",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/ala-archa-national-park.md",
+    "slug": "ala-archa-national-park",
+    "locale": "ru",
+    "title": "Природный парк Ала-Арча",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/ala-kul-lake-trekking-and-ascent.md",
+    "slug": "ala-kul-lake-trekking-and-ascent",
+    "locale": "ru",
+    "title": "'Озеро Ала-Куль: трек и восхождение'",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/altyn-kungey-trail.md",
+    "slug": "altyn-kungey-trail",
+    "locale": "ru",
+    "title": "Алтын-Кюнгей",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/arabel-syrt-valley-ascent-it-tish.md",
+    "slug": "arabel-syrt-valley-ascent-it-tish",
+    "locale": "ru",
+    "title": "Восхождения в долине Арабель и на Ит-Тиш",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/asian-patagonia.md",
+    "slug": "asian-patagonia",
+    "locale": "ru",
+    "title": "Азиатская Патагония",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/bishkek-to-osh-southern-crossing-4x4.md",
+    "slug": "bishkek-to-osh-southern-crossing-4x4",
+    "locale": "ru",
+    "title": "'Бишкек - Ош: южный траверс на внедорожниках'",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/classic-program.md",
+    "slug": "classic-program",
+    "locale": "ru",
+    "title": "Классический тур",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/djany-korgon-trekking-and-ascent.md",
+    "slug": "djany-korgon-trekking-and-ascent",
+    "locale": "ru",
+    "title": "'Джаны-Коргон: трек и восхождение'",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/eagle-hunting-show.md",
+    "slug": "eagle-hunting-show",
+    "locale": "ru",
+    "title": "Шоу соколиной охоты",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/felt-workshop.md",
+    "slug": "felt-workshop",
+    "locale": "ru",
+    "title": "Мастер-класс по валянию",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/five-hundred-tien-shan-miles.md",
+    "slug": "five-hundred-tien-shan-miles",
+    "locale": "ru",
+    "title": "Пять сотен миль по Тянь-Шаню",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/horse-riding-son-kul-lake.md",
+    "slug": "horse-riding-son-kul-lake",
+    "locale": "ru",
+    "title": "Конный трек к озеру Сон-Куль",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/issyk-kul-area-ski-tour-stay-yurt-camp.md",
+    "slug": "issyk-kul-area-ski-tour-stay-yurt-camp",
+    "locale": "ru",
+    "title": "Скитур в районе Иссык-Куля с юрточными лагерями",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/issyk-kul-area-ski-tour.md",
+    "slug": "issyk-kul-area-ski-tour",
+    "locale": "ru",
+    "title": "Скитур в Иссык-Кульской области",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/issyk-kul-high-passes-4x4.md",
+    "slug": "issyk-kul-high-passes-4x4",
+    "locale": "ru",
+    "title": "Высокие перевалы Иссык-Куля на внедорожниках",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/kel-suu-and-naryn-4x4.md",
+    "slug": "kel-suu-and-naryn-4x4",
+    "locale": "ru",
+    "title": "Кел-Суу и Нарын на внедорожниках",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/kuilu-range-mountaineering.md",
+    "slug": "kuilu-range-mountaineering",
+    "locale": "ru",
+    "title": "Восхождения в районе хребта Куйлю",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/kyrgyzstan-country-tien-shan.md",
+    "slug": "kyrgyzstan-country-tien-shan",
+    "locale": "ru",
+    "title": "Кыргызстан — страна Тянь-Шаня",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/mountaineering-ala-archa-national-park.md",
+    "slug": "mountaineering-ala-archa-national-park",
+    "locale": "ru",
+    "title": "Восхождения в природном парке Ала-Арча",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/one-day-ascent-zelenkovoy-peak.md",
+    "slug": "one-day-ascent-zelenkovoy-peak",
+    "locale": "ru",
+    "title": "Однодневное восхождение на пик Зеленковой",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/oriental-flavor-kyrgyzstan.md",
+    "slug": "oriental-flavor-kyrgyzstan",
+    "locale": "ru",
+    "title": "Восточный колорит Кыргызстана",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/rock-climbing-training.md",
+    "slug": "rock-climbing-training",
+    "locale": "ru",
+    "title": "Скальные занятия",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/ski-tour-ala-archa-and-arabel.md",
+    "slug": "ski-tour-ala-archa-and-arabel",
+    "locale": "ru",
+    "title": "Скитур в Ала-Арче и долине Арабель",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/ski-tour-suusamyr-and-arslanbob.md",
+    "slug": "ski-tour-suusamyr-and-arslanbob",
+    "locale": "ru",
+    "title": "Скитур в Суусамырской долине и Арсланбобе",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/snowy-mountains-and-golden-sands-issyk-kul-lake.md",
+    "slug": "snowy-mountains-and-golden-sands-issyk-kul-lake",
+    "locale": "ru",
+    "title": "Снежные горы и золотые пески Иссык-Куля",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/trek-sary-chelek-lake.md",
+    "slug": "trek-sary-chelek-lake",
+    "locale": "ru",
+    "title": "Трек к озеру Сары-Челек",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/trek-son-kul-lake.md",
+    "slug": "trek-son-kul-lake",
+    "locale": "ru",
+    "title": "Трек к озеру Сон-Куль",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "tours",
+    "file": "src/content/tours/ru/winter-4x4-issyk-kul-and-chon-kemin.md",
+    "slug": "winter-4x4-issyk-kul-and-chon-kemin",
+    "locale": "ru",
+    "title": "'Зимний джип-тур: Чон-Кемин, Иссык-Куль и Алтын-Арашан'",
+    "imageReference": null,
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "approved featured/catalogue card and route hero"
+  },
+  {
+    "collection": "guides",
+    "file": "src/content/guides/alexander.md",
+    "slug": "alexander",
+    "locale": null,
+    "title": "Alexander Danichkin",
+    "imageReference": "../../assets/portrait-3.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "About profile and shared guide identity blocks"
+  },
+  {
+    "collection": "guides",
+    "file": "src/content/guides/anastasia.md",
+    "slug": "anastasia",
+    "locale": null,
+    "title": "Anastasia Yahno",
+    "imageReference": "../../assets/portrait-4.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "About profile and shared guide identity blocks"
+  },
+  {
+    "collection": "guides",
+    "file": "src/content/guides/lyubov.md",
+    "slug": "lyubov",
+    "locale": null,
+    "title": "Lyubov Danichkina",
+    "imageReference": "../../assets/portrait-2.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "About profile and shared guide identity blocks"
+  },
+  {
+    "collection": "guides",
+    "file": "src/content/guides/mikhail.md",
+    "slug": "mikhail",
+    "locale": null,
+    "title": "Mikhail Danichkin",
+    "imageReference": "../../assets/portrait-1.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "About profile and shared guide identity blocks"
+  },
+  {
+    "collection": "guides",
+    "file": "src/content/guides/olga.md",
+    "slug": "olga",
+    "locale": null,
+    "title": "Olga Danichkina",
+    "imageReference": "../../assets/portrait-olga.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "About profile and shared guide identity blocks"
+  },
+  {
+    "collection": "guides",
+    "file": "src/content/guides/vitali.md",
+    "slug": "vitali",
+    "locale": null,
+    "title": "Vitali Danichkin",
+    "imageReference": "../../assets/portrait-vitali.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "About profile and shared guide identity blocks"
+  },
+  {
+    "collection": "guesthouse",
+    "file": "src/content/guesthouse/en/tamga-house.md",
+    "slug": "tamga-house",
+    "locale": "en",
+    "title": "The house at Tamga",
+    "imageReference": "../../../assets/felt.jpg",
+    "status": "no approved replacement supplied; known scaffold omitted in affected presentation",
+    "placement": "guesthouse hero and room/gallery photographs"
+  }
+]

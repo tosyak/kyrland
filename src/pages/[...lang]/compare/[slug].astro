@@ -16,7 +16,6 @@ import {
   contentHref,
   getCompare,
   getDestinations,
-  getPractical,
   getGuide,
   getToursByDestination,
 } from '../../../lib/content';
@@ -36,13 +35,16 @@ import { guidePortraits } from '../../../data/images';
  * anyone reading it.
  */
 export async function getStaticPaths() {
-  const entries = await getCompare('en');
-  return locales.flatMap((locale) =>
-    entries.map((entry) => ({
-      params: { lang: langParam(locale), slug: entry.data.slug },
-      props: { locale, entry },
-    })),
-  );
+  return (
+    await Promise.all(
+      locales.map(async (locale) =>
+        (await getCompare(locale)).map((entry) => ({
+          params: { lang: langParam(locale), slug: entry.data.slug },
+          props: { locale, entry },
+        })),
+      ),
+    )
+  ).flat();
 }
 
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
@@ -59,7 +61,8 @@ const bestTime = (months: number[]) =>
     : `${monthName(months[0]!)} – ${monthName(months[months.length - 1]!)}`;
 const { Content } = await render(entry);
 
-const author = await getGuide(d.author);
+const author = d.author ? await getGuide(d.author, locale) : undefined;
+const authorName = author?.data.name ?? d.authorName;
 
 /* Related reading, resolved rather than hand-linked, so a renamed page cannot
    leave a dead cross-link behind. */
@@ -77,12 +80,6 @@ const tourCounts = await Promise.all(
     async (place) => (await getToursByDestination(place.data.slug, locale)).length,
   ),
 );
-
-const allPractical = await getPractical(locale);
-const practicalPool = allPractical.length > 0 ? allPractical : await getPractical('en');
-const practical = d.relatedPractical
-  .map((slug) => practicalPool.find((item) => item.data.slug === slug))
-  .filter((item): item is NonNullable<typeof item> => item !== undefined);
 
 /* Option links point wherever the editor pointed them — a category page, a
    destination, a hub — so they are resolved through contentHref rather than
@@ -115,7 +112,7 @@ const faq = [
 >
   <JsonLd
     data={[
-      article(entry, { site, url: here, author }),
+      article(entry, { site, url: here, author, authorName }),
       faqPage(faq),
       breadcrumbList(crumbs, site),
     ]}
@@ -138,15 +135,19 @@ const faq = [
     <p class="text-ink measure mt-5 text-lg leading-relaxed">{d.verdict}</p>
 
     <p class="text-ink-faint border-rule mt-6 flex flex-wrap items-baseline gap-x-5 gap-y-1 border-y py-3 font-mono text-xs">
-      {author && (
+      {authorName && (
         <span>
           {t(locale, 'practical.writtenBy')}{' '}
-          <a
-            href={`${localizePath('/about/', locale)}#${author.data.slug}`}
-            class="text-ink font-semibold"
-          >
-            {author.data.name}
-          </a>
+          {author ? (
+            <a
+              href={`${localizePath('/about/', locale)}#${author.data.slug}`}
+              class="text-ink font-semibold"
+            >
+              {authorName}
+            </a>
+          ) : (
+            <span class="text-ink font-semibold">{authorName}</span>
+          )}
         </span>
       )}
       <span>
@@ -276,27 +277,6 @@ const faq = [
         </ul>
       </section>
     </>
-  )}
-
-  {practical.length > 0 && (
-    <section aria-labelledby="reading" class="border-rule mt-12 border-t pt-6">
-      <h2 id="reading" class="caps text-ink-muted">
-        {t(locale, 'compare.reading')}
-      </h2>
-      <ul role="list" class="mt-4 space-y-2">
-        {practical.map((item) => (
-          <li>
-            <a
-              href={localizePath(`/practical/${item.data.slug}/`, locale)}
-              class="text-ink hover:text-accent-text inline-flex items-center gap-1"
-            >
-              {item.data.question}
-              <Icon name="arrow-right" size={13} />
-            </a>
-          </li>
-        ))}
-      </ul>
-    </section>
   )}
 
   <p class="border-rule mt-12 border-t pt-6">

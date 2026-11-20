@@ -74,7 +74,6 @@ sources:
     confirms: >-
       Высоты катания от около 2200 до 3400 м; сезон с декабря по март
     retrieved: 2026-09-15
-heroImage: ../../../assets/ridge-now.jpg
 featured: false
 order: 18
 seo:

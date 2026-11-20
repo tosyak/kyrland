@@ -1,0 +1,50 @@
+---
+import type { GalleryImage } from '../lib/content';
+import { t, type Locale } from '../i18n';
+import { langOf } from '../lib/lang';
+
+interface Props {
+  image: GalleryImage;
+  locale: Locale;
+  expanded?: boolean;
+}
+const { image, locale, expanded = false } = Astro.props;
+---
+
+<div class="text-ink-muted mt-2 space-y-1 text-xs leading-relaxed break-words" data-credit>
+  <p>
+    {t(locale, 'gallery.credit')}:{' '}
+    <span lang={langOf(image.credit, locale)}>{image.credit}</span>
+    {' · '}
+    {image.licenceUrl ? (
+      <a href={image.licenceUrl} rel="license noopener">
+        {image.licence}
+      </a>
+    ) : (
+      <span>{image.licence}</span>
+    )}
+  </p>
+  {(image.sourceUrl || image.changes || image.rightsNotice) && (
+    <details data-credit-details open={expanded}>
+      <summary class="hover:text-accent-text cursor-pointer py-1 underline underline-offset-2">
+        {t(locale, 'gallery.creditDetails')}
+      </summary>
+      <div class="space-y-1 pt-1">
+        {image.sourceUrl && (
+          <p>
+            <a href={image.sourceUrl} rel="noopener">
+              {t(locale, 'gallery.source')}
+              {image.title && (
+                <>
+                  : <span lang={langOf(image.title, locale)}>{image.title}</span>
+                </>
+              )}
+            </a>
+          </p>
+        )}
+        {image.changes && <p>{image.changes}</p>}
+        {image.rightsNotice && <p>{image.rightsNotice}</p>}
+      </div>
+    </details>
+  )}
+</div>

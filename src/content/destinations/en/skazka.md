@@ -71,7 +71,6 @@ sources:
     confirms: >-
       Walking range roughly 1 622 m to 1 765 m, about 143 m of ascent, two to three hours
     retrieved: 2026-09-15
-heroImage: ../../../assets/felt.jpg
 featured: false
 order: 13
 seo:

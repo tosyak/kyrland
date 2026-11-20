@@ -134,7 +134,7 @@ Both run from roughly mid-June to mid-September, set by the passes rather than b
 
 Riding costs somewhat more per day because every rider needs an animal and every animal needs a horseman. The gap is small.
 
-For families, riding is generally the better answer. A child of ten can ride a full day with a horseman leading; a child of ten on a 1 100 m ascent at 3 500 m is a different proposition. See [travelling with children](/practical/travelling-with-children/).
+For families, riding is generally the better answer. A child of ten can ride a full day with a horseman leading; a child of ten on a 1 100 m ascent at 3 500 m is a different proposition.
 
 ## What we tell people who ask us directly
 

@@ -75,7 +75,6 @@ sources:
       Access by rough mountain track requiring a high-clearance 4WD, or roughly four hours on
       foot from Ak-Suu
     retrieved: 2026-09-15
-heroImage: ../../../assets/pass.jpg
 featured: false
 order: 7
 seo:

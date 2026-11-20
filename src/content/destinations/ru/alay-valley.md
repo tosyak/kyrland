@@ -75,7 +75,6 @@ sources:
       Сары-Могол и Сары-Таш как опорные точки долины; юрточные лагеря Тюлпар-Куля под пиком
       Ленина
     retrieved: 2026-09-15
-heroImage: ../../../assets/ridge-now.jpg
 featured: true
 order: 11
 seo:

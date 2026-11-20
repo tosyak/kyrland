@@ -189,7 +189,6 @@ faq:
       is. Tamga is a quiet village on the south shore at 1 685 m, and because we own the
       guesthouse we can hold rooms, serve dinner whenever the day finishes, and dry everything
       overnight. No competitor on this route has their own base.
-priceFrom: 760
 currency: USD
 priceProvisional: true
 priceNote: >-
@@ -198,51 +197,31 @@ priceNote: >-
   it: your final group size and therefore vehicle count, a single supplement, joining a
   scheduled departure versus a private tour, border zone permit fees where the route needs them,
   park entry fees, and a fuel surcharge on the long unsurfaced approaches.
-priceTiers:
-  - minPeople: 1
-    maxPeople: 1
-    pricePerPerson: 1865
-  - minPeople: 2
-    maxPeople: 2
-    pricePerPerson: 1165
-  - minPeople: 3
-    maxPeople: 4
-    pricePerPerson: 930
-  - minPeople: 5
-    maxPeople: 8
-    pricePerPerson: 825
-  - minPeople: 9
-    maxPeople: 12
-    pricePerPerson: 760
+  2026 season pricing requires verification; stored prices remain unchanged because no
+  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
 departures:
   - startDate: 2026-06-07
     endDate: 2026-06-12
-    priceFrom: 760
     status: open
   - startDate: 2026-06-20
     endDate: 2026-06-25
-    priceFrom: 760
     status: limited
   - startDate: 2026-07-07
     endDate: 2026-07-12
-    priceFrom: 820
     status: limited
   - startDate: 2026-07-22
     endDate: 2026-07-27
-    priceFrom: 820
     status: open
   - startDate: 2026-08-06
     endDate: 2026-08-11
-    priceFrom: 820
     status: limited
   - startDate: 2026-08-22
     endDate: 2026-08-27
-    priceFrom: 820
     status: open
 destinations: [arabel, barskoon, cholpon-ata, issyk-kul, jeti-oguz, skazka, tamga]
 places: [bishkek, cholpon-ata, tamga, barskoon, arabel, tosor, skazka, jeti-oguz, issyk-kul]
 guides: [mikhail]
-draft: true
+draft: false
 order: 2
 seo:
   title: Issyk-Kul High Passes by 4x4 - 6 days

@@ -1,4 +1,5 @@
 ---
+import { commercial } from '../lib/commercial.mjs';
 import StatPair from './StatPair.astro';
 import DifficultyMeter from './DifficultyMeter.astro';
 import SeasonBar from './SeasonBar.astro';
@@ -23,6 +24,7 @@ export interface Props {
 
 const { tour, locale, class: className } = Astro.props;
 const d = tour.data;
+const { price } = commercial(d);
 const nf = new Intl.NumberFormat(localeTags[locale]);
 
 const duration = d.durationDays ? `${nf.format(d.durationDays)}` : undefined;
@@ -40,7 +42,7 @@ const startEnd =
   aria-label={t(locale, 'tour.keyFacts')}
   class:list={['border-rule bg-sunk border-y', className]}
 >
-  <dl class="grid grid-cols-2 gap-x-6 gap-y-4 px-4 py-4 sm:grid-cols-3 lg:grid-cols-4">
+  <dl class="mx-auto grid max-w-6xl grid-cols-2 gap-x-6 gap-y-4 px-4 py-4 sm:grid-cols-3 lg:grid-cols-4">
     {duration && (
       <StatPair
         label={t(locale, 'stat.duration')}
@@ -51,12 +53,12 @@ const startEnd =
       />
     )}
 
-    {d.priceFrom !== undefined && (
+    {price !== undefined ? (
       <div class="flex flex-col gap-1">
         <dt class="caps text-ink-faint">{t(locale, 'price.from')}</dt>
         <dd class="m-0">
           <Price
-            amount={d.priceFrom}
+            amount={price}
             locale={locale}
             currency={d.currency}
             from={false}
@@ -64,6 +66,11 @@ const startEnd =
             size="sm"
           />
         </dd>
+      </div>
+    ) : (
+      <div class="flex flex-col gap-1">
+        <dt class="caps text-ink-faint">{t(locale, 'price.from')}</dt>
+        <dd class="text-ink-muted m-0 text-sm">{t(locale, 'price.onRequest')}</dd>
       </div>
     )}
 

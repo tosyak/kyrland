@@ -9,8 +9,32 @@
  * catalogue content lives in src/data/.
  */
 const en = {
+  'og.country': 'Kyrgyzstan',
+  'og.since': 'Since',
+  'site.established': 'Established',
+  'lang.englishFallback': 'Translation unavailable — open English',
+  'lang.contextAdjusted':
+    'Some selected options or the section are unavailable on this page. Please review your selection.',
+  'lang.englishContent': 'The content below is in English; a translation is not yet available.',
+  'tour.catalogueEmpty':
+    'No approved programmes are currently published in this language. Contact us to discuss a trip.',
+  'tour.cataloguePartial':
+    'This language does not yet include every published programme. You can browse the available English tours or contact us.',
+  'tour.englishCatalogue': 'Browse tours in English',
+  'lang.noScriptContext':
+    'Without JavaScript, language links work, but filters, selected trips and sections must be selected again.',
+  'home.planningPending':
+    'Planning articles are being reviewed. Contact us to discuss your trip.',
+  'article.draftNotice':
+    'Draft for editorial review. This article is not yet approved for publication.',
+  'article.empty':
+    'Articles are being prepared. No articles are currently published in this language.',
+  'blog.readingUnderMinute': 'Less than 1 min read',
+  'blog.author': 'Written by',
+  'article.recordedDate': 'Manuscript date',
+  'home.photoAlt':
+    'A hiker on the rocky slope above the turquoise water of Ala-Kul, with snowy mountains beyond.',
   // Site
-  'site.name': 'Ala-Too Guides',
   'site.tagline': 'On the high passes since 1997',
   'site.description':
     'A family guiding outfit in the Kyrgyz Tien Shan. High passes, summer pasture and felt workshops, led by the people who live there. Since 1997.',
@@ -20,12 +44,8 @@ const en = {
   'nav.tours': 'Tours',
   'nav.destinations': 'Destinations',
   'nav.about': 'About',
-  'nav.heritage': 'Heritage',
-  'nav.practical': 'Practical info',
   'nav.faq': 'FAQ',
-  'nav.reviews': 'Reviews',
   'nav.contact': 'Contact',
-  'nav.blog': 'Journal',
   'nav.primary': 'Primary navigation',
   'nav.menu': 'Menu',
   'nav.close': 'Close',
@@ -57,14 +77,13 @@ const en = {
     'A family of guides from Karakol. Small groups, pack horses, and routes we know in every season.',
   'home.featuredTours': 'Featured tours',
   'home.popularDestinations': 'Popular destinations',
-  'home.fromTheJournal': 'From the journal',
 
   // Page: tours
   'tours.title': 'All tours',
   'tours.description':
     'Browse every guided tour by theme — heritage, food, landscape and city walks.',
   'tours.heading': 'Tours',
-  'tours.lead': 'Browse by theme, or jump straight to a destination.',
+  'tours.lead': 'Find your trip by category and season.',
   'tours.categories': 'Categories',
   'tours.duration': 'Duration',
   'tours.days': 'days',
@@ -91,20 +110,6 @@ const en = {
   'about.lead':
     'Kyrgyzstan is our home. Travel is our family’s story. We’ve been sharing it with you since 1997.',
 
-  // Page: heritage
-  'heritage.title': 'Heritage',
-  'heritage.description':
-    'The history, architecture and craft traditions behind the places we visit.',
-  'heritage.heading': 'Heritage',
-  'heritage.lead': 'Felt, dye and the interlocking cut — what the patterns actually record.',
-
-  // Page: practical
-  'practical.title': 'Practical information',
-  'practical.description':
-    'Visas, transport, currency, weather and what to pack before you travel.',
-  'practical.heading': 'Practical information',
-  'practical.lead': 'The admin, handled before you arrive.',
-
   // Page: FAQ
   'faq.title': 'Frequently asked questions',
   'faq.description':
@@ -112,11 +117,8 @@ const en = {
   'faq.heading': 'Frequently asked questions',
   'faq.lead': 'If your question is not here, write to us.',
 
-  // Page: reviews
-  'reviews.title': 'Reviews',
-  'reviews.description': 'What travellers say after walking these routes with us.',
+  // Tour reviews
   'reviews.heading': 'Reviews',
-  'reviews.lead': 'Unedited, and occasionally unflattering.',
 
   // Page: contact
   'contact.title': 'Contact',
@@ -125,12 +127,7 @@ const en = {
   'contact.heading': 'Contact',
   'contact.lead': 'We answer within one working day.',
 
-  // Page: blog
-  'blog.title': 'Journal',
-  'blog.description': 'Field notes, route reports and reading lists from our guides.',
-  'blog.heading': 'Journal',
-  'blog.lead': 'Notes from the road, written between tours.',
-  'blog.publishedOn': 'Published on',
+  // Article cards
   'blog.readingTime': 'min read',
 
   // Contact form
@@ -159,14 +156,9 @@ const en = {
   'footer.explore': 'Explore',
   'footer.company': 'Company',
   'footer.support': 'Support',
-  'footer.rights': 'All rights reserved.',
+  'footer.rights':
+    'All rights reserved. Separately licensed photographs remain available under their stated licences.',
   'footer.builtWith': 'Built for slow travel.',
-
-  // Theme toggle
-  'theme.label': 'Theme',
-  'theme.light': 'Light',
-  'theme.dark': 'Dark',
-  'theme.system': 'System',
 
   // Units, figures and statistics
   'units.m': 'm',
@@ -255,7 +247,6 @@ const en = {
   'archive.sectionLabel': 'From the archive',
   'archive.sectionLead':
     'We have filmed and photographed every season since 1997. The early material is 4:3, soft and colour-shifted — we frame it as the record it is rather than cropping it to match.',
-  'heritage.sameSlope': 'The same slope, 26 years apart',
 
   // Trust strip
   'trust.years': 'Years guiding',
@@ -270,12 +261,14 @@ const en = {
   'tour.overview': 'Overview',
   'tour.departures': 'Departure dates',
   'tour.nextDepartures': 'Next departures',
-  'tour.noDepartures': 'No scheduled dates — this programme is arranged on request.',
+  'tour.noDepartures':
+    'Discuss your preferred dates with us; no confirmed departures are published.',
   'tour.excluded': 'Not included',
   'tour.equipment': 'What to bring',
   'tour.guides': 'Your guides',
   'tour.related': 'Related tours',
   'tour.priceTiers': 'Price per person by group size',
+  'tour.person': 'person',
   'tour.people': 'people',
   'tour.route': 'Route',
   'tour.startEnd': 'Start / end',
@@ -284,9 +277,7 @@ const en = {
   'tour.driving': 'Driving',
   'tour.hiking': 'On foot',
   'tour.meals': 'Meals',
-  'tour.draftNotice': 'This programme is not yet on sale. Pricing is being confirmed.',
-  'tour.catalogueEmpty':
-    'Our catalogue is being updated. Browse by category below, or write to us and we will send the current programmes.',
+  'tour.draftNotice': 'This programme is a draft and is not yet on sale.',
   'status.open': 'Places available',
   'status.limited': 'Few places left',
   'status.full': 'Sold out',
@@ -314,6 +305,13 @@ const en = {
   'filter.noResults': 'Nothing matches all of those at once.',
   'filter.relaxHint': 'Try relaxing one of these:',
   'filter.wouldShow': 'would show',
+  'filter.categories': 'Categories',
+  'filter.seasons': 'Seasons',
+  'filter.winter': 'Winter',
+  'filter.spring': 'Spring',
+  'filter.summer': 'Summer',
+  'filter.autumn': 'Autumn',
+  'filter.toggleHint': 'Choose one or more. Leave a group unselected to see all.',
   'filter.legend': 'Narrow the catalogue',
   'duration.1-3': '1–3 days',
   'duration.4-7': '4–7 days',
@@ -348,6 +346,7 @@ const en = {
   'dest.indexLead':
     'Every place we run tours to, in one list. No categories, no popular-versus-hidden split — just the country, alphabetically.',
   'dest.filterRegion': 'Region',
+  'dest.loadMore': 'Show more destinations',
   'region.issyk-kul': 'Issyk-Kul',
   'region.naryn': 'Naryn',
   'region.chuy': 'Chuy',
@@ -366,6 +365,7 @@ const en = {
   'activity.horse-riding': 'Horse riding',
   'activity.ski-touring': 'Ski touring',
   'activity.cycling': 'Cycling',
+  'activity.motorcycle-riding': 'Motorcycle riding',
   'activity.cultural-visit': 'Cultural visit',
   'activity.craft-workshop': 'Craft workshop',
   'activity.wildlife-watching': 'Wildlife watching',
@@ -403,6 +403,8 @@ const en = {
   'dest.onlyEnglishLink': 'All destinations',
 
   // Photo gallery
+  'gallery.creditDetails': 'Source and editing details',
+  'gallery.source': 'Original photograph',
   'gallery.heading': 'Photographs',
   'gallery.showRest': 'Show the remaining {n} photographs',
   'gallery.restNote': 'Held back so the page loads fast on a phone.',
@@ -418,16 +420,16 @@ const en = {
   'gallery.fullSize': 'Full size',
 
   // Homepage
-  'home.claim': 'We are guiding since 1997',
+  'home.videoTitle': 'Kyrgyzland promotional video',
+  'home.claim': 'Guiding around Kyrgyzstan since 1997',
   'home.claimSub':
-    'An IFMGA mountain guide, our own guesthouse on the Issyk-Kul south shore, and twenty-nine seasons of walking the same passes.',
+    '{brand} is a family-run company organizing travel in Kyrgyzstan since 1997.',
   'home.since': 'Guiding since',
   'home.seasons': 'seasons',
   'home.planTrip': 'Plan a trip',
   'home.archiveHeading': 'We filmed it',
   'home.archiveLead':
     'Every season since the first has been filmed — on VHS, then Hi8, then digitally. The tapes are being catalogued and restored.',
-  'home.archiveLink': 'The archive',
   'home.categoriesHeading': 'What we run',
   'home.categoriesLead':
     'Eight kinds of programme. Three of them are the reason people come to us rather than to somebody else.',
@@ -499,7 +501,7 @@ const en = {
   'house.minutes': 'min',
   'house.openAllYear': 'Open all year',
 
-  // Heritage and the archive
+  // Archive components
   'archive.noVideo': 'Your browser cannot play this file.',
   'archive.download': 'Download the MP4',
   'archive.captionsOn': 'Captioned. Nothing loads until you press play.',
@@ -543,14 +545,8 @@ const en = {
     'We begin transferring the archive one tape at a time, from the originals. Masters are kept off-site; the web versions are derived from them.',
 
   // Practical hub and FAQ
-  'practical.hubLead':
-    'Twelve questions, answered properly. Each page answers in its first sentence and then explains, because that is how you want to read it and how a search result quotes it.',
-  'practical.updated': 'Last checked',
   'practical.writtenBy': 'Written by',
-  'practical.readFull': 'Read the full page',
   'practical.alsoAsked': 'Also asked',
-  'practical.relevantTours': 'Relevant to these programmes',
-  'practical.beforeYouGo': 'Worth reading before this trip',
   'compare.title': 'Choosing your trip in Kyrgyzstan',
   'compare.description':
     'Honest comparisons: trekking or horse riding, Song-Kul or Kel-Suu, when to come, and whether Kyrgyzstan suits a first Central Asia trip.',
@@ -562,7 +558,6 @@ const en = {
   'compare.notFor': 'Not for',
   'compare.against': 'When we would say no',
   'compare.places': 'The places involved',
-  'compare.reading': 'Worth reading next',
   'compare.englishOnly': 'These comparisons are written in English first.',
   'compare.disclosure':
     'We run trips in all of the categories compared here, so we have an interest in you booking something. That is precisely why each page names the cases where we would turn the enquiry down — a comparison that never recommends against itself is not worth reading.',
@@ -579,9 +574,10 @@ const en = {
   'glossary.alsoWritten': 'Also written',
   'glossary.seeAlso': 'See',
   'glossary.consistency': 'Why this page exists',
+  'glossary.consistencyBody':
+    'We use one spelling for each place and list the alternatives here, so you can recognise the same places on different maps and signs. Other spellings are not necessarily wrong; consistency makes it easier to plan your journey.',
   'glossary.englishOnly': 'The glossary is written in English.',
   'nav.glossary': 'Glossary',
-  'practical.englishOnly': 'The full pages are written in English first.',
   'faq.lead2':
     'Short answers, grouped by when you need them. Each one links to the page that covers it properly.',
   'faq.booking': 'Booking and payment',
@@ -598,7 +594,24 @@ const en = {
   'cat.accommodation': 'Where you sleep',
   'cat.responsible-travel': 'Responsible travel',
 
+  'price.onRequest': 'Price on request',
+
   // Enquiry form and contact
+  'thanks.lead': 'This page alone does not confirm that a message was delivered.',
+  'enq.tourFallback':
+    'Trips without a translation in this language are listed by their English names.',
+  'enq.noScript':
+    'Without JavaScript, select your trip below manually. After changing language, select it again. The form still validates and submits normally.',
+  'enq.retryNote':
+    'Submitting opens the form handler’s response. If an error appears or the connection fails, use your browser’s Back button to return and retry. If acceptance is unclear, check for an acknowledgement before sending again.',
+  'enq.messageMinimum': 'If you include a message, please use at least 10 characters.',
+  'enq.emailReply': 'Replies to this form use the email address you enter.',
+  'contact.unavailable':
+    'Online enquiries and confirmed direct contact details are currently unavailable. No message can be sent from this page. Please check back later.',
+  'contact.directOnly':
+    'Online enquiries are unavailable. Please use one of the contact methods listed below.',
+  'contact.formAvailable':
+    'Use the form below to ask about a trip. Your enquiry is submitted to our form handler.',
   'enq.legend': 'Ask us about a trip',
   'enq.tour': 'Which trip',
   'enq.notSure': 'Not sure yet — help me choose',
@@ -630,24 +643,21 @@ const en = {
   'enq.orMessageNote': 'Most people find this faster than a form, and so do we.',
   'enq.prefill': 'Hello — I am interested in',
   'enq.prefillGeneral': 'Hello — I would like to ask about a trip in Kyrgyzstan.',
-  'enq.notConfigured': 'The enquiry form is not connected yet. Please write to us directly.',
+  'enq.notConfigured': 'The online enquiry form is not available.',
   'contact.office': 'Office',
   'contact.hours': 'Office hours',
   'contact.localTime': 'Local time now',
   'contact.guesthouse': 'The guesthouse',
   'contact.legal': 'Company details',
-  'contact.detailsPending':
-    'Our registered details, office address and phone number are being added to this page. In the meantime the form above reaches us.',
-  'thanks.title': 'Thank you — your enquiry is on its way',
-  'thanks.heading': 'That reached us',
+  'contact.detailsPending': 'Confirmed company details have not yet been published here.',
+  'thanks.title': 'Enquiry status',
+  'thanks.heading': 'After submitting your enquiry',
   'thanks.body':
-    'You will also have an email confirming what you sent. If it is not there in ten minutes, check the spam folder — and if it is still missing, write to us directly, because that means the form did not reach us either.',
-  'thanks.whileYouWait': 'While you wait',
-  'error.tooManyTravellers': 'Please enter a number between 1 and 30.',
-  'error.tooFast':
-    'That was submitted unusually quickly. Please check the form and send it again.',
+    'If the form handler redirected you here after accepting your enquiry, it has accepted the request for processing. Delivery to the company and a reply still need confirmation from the handler or the team. If you saw an error or no acknowledgement, return to Contact to check available options; avoid resending while acceptance is uncertain.',
+  'error.tooManyTravellers': 'Enter a whole number from 1 to 30.',
+  'error.tooFast': 'Please review the form, then send it again.',
 
-  // Error pages and feeds
+  // Error pages
   'error.popular': 'Where most people go',
   'error.search': 'Search this site',
   'error.searchHint':
@@ -656,8 +666,6 @@ const en = {
   'error.500.heading': 'Something broke at our end',
   'error.500.lead':
     'Not your fault, and probably temporary. Try again in a minute; if it keeps happening, write to us and tell us what you were doing — that is genuinely useful.',
-  'feed.title': 'Journal',
-  'feed.description': 'Field notes from the Tien Shan, written by the people guiding there.',
 
   // Guesthouse description
   'house.description':

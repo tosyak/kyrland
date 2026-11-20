@@ -1,4 +1,8 @@
+import { isPublished } from './publication.mjs';
+import { commercial } from './commercial.mjs';
+import { approvedFounders, organisationId } from './company-identity.mjs';
 import type {
+  ArticleEntry,
   CategoryEntry,
   CompanyEntry,
   CompareEntry,
@@ -53,12 +57,14 @@ export function touristDestination(
   const d = destination.data;
   const id = new URL(options.url, options.site).href;
 
-  const geo = {
-    '@type': 'GeoCoordinates',
-    latitude: d.coordinates.lat,
-    longitude: d.coordinates.lng,
-    elevation: `${d.elevationM} m`,
-  };
+  const geo = d.coordinates
+    ? {
+        '@type': 'GeoCoordinates',
+        latitude: d.coordinates.lat,
+        longitude: d.coordinates.lng,
+        ...(d.elevationM !== undefined ? { elevation: `${d.elevationM} m` } : {}),
+      }
+    : undefined;
 
   return [
     {
@@ -71,10 +77,10 @@ export function touristDestination(
       description: d.intro,
       url: id,
       inLanguage: options.localeTag,
-      geo,
+      ...(geo ? { geo } : {}),
       address: {
         '@type': 'PostalAddress',
-        addressRegion: d.region,
+        addressRegion: [d.region, ...d.additionalRegions].join(', '),
         addressCountry: 'KG',
       },
       ...(d.activities.length > 0 ? { touristType: d.activities } : {}),
@@ -97,8 +103,8 @@ export function touristDestination(
       name: d.name,
       ...(d.altNames.length > 0 ? { alternateName: d.altNames } : {}),
       url: id,
-      geo,
-      ...(d.elevationM ? { elevation: `${d.elevationM} m` } : {}),
+      ...(geo ? { geo } : {}),
+      ...(d.elevationM !== undefined ? { elevation: `${d.elevationM} m` } : {}),
     },
   ];
 }
@@ -118,12 +124,18 @@ export function destinationItemList(
         '@type': 'Place',
         name: destination.data.name,
         url: new URL(options.href(destination.data.slug), options.site).href,
-        geo: {
-          '@type': 'GeoCoordinates',
-          latitude: destination.data.coordinates.lat,
-          longitude: destination.data.coordinates.lng,
-          elevation: `${destination.data.elevationM} m`,
-        },
+        ...(destination.data.coordinates
+          ? {
+              geo: {
+                '@type': 'GeoCoordinates',
+                latitude: destination.data.coordinates.lat,
+                longitude: destination.data.coordinates.lng,
+                ...(destination.data.elevationM !== undefined
+                  ? { elevation: `${destination.data.elevationM} m` }
+                  : {}),
+              },
+            }
+          : {}),
       },
     })),
   };
@@ -146,7 +158,7 @@ export function imageObject(
     pageUrl: string;
     width: number;
     height: number;
-    place: { name: string; lat: number; lng: number; elevationM: number };
+    place: { name: string; lat?: number; lng?: number; elevationM?: number };
   },
 ) {
   const { site, contentUrl, pageUrl, width, height, place } = options;
@@ -164,7 +176,7 @@ export function imageObject(
     description: image.alt,
     representativeOfPage: false,
     isPartOf: new URL(pageUrl, site).href,
-    creator: { '@type': 'Person', name: image.photographer ?? image.credit },
+    creator: image.photographer ? { '@type': 'Person', name: image.photographer } : undefined,
     creditText: image.credit,
     copyrightNotice: image.credit,
     license: image.licenceUrl,
@@ -172,12 +184,18 @@ export function imageObject(
     contentLocation: {
       '@type': 'Place',
       name: image.location ?? place.name,
-      geo: {
-        '@type': 'GeoCoordinates',
-        latitude: place.lat,
-        longitude: place.lng,
-        elevation: `${image.elevationM ?? place.elevationM} m`,
-      },
+      ...(place.lat !== undefined && place.lng !== undefined
+        ? {
+            geo: {
+              '@type': 'GeoCoordinates',
+              latitude: place.lat,
+              longitude: place.lng,
+              ...(image.elevationM !== undefined || place.elevationM !== undefined
+                ? { elevation: `${image.elevationM ?? place.elevationM} m` }
+                : {}),
+            },
+          }
+        : {}),
     },
   };
 }
@@ -268,7 +286,7 @@ export function videoObject(
       : {}),
     publisher: {
       '@type': 'Organization',
-      name: 'Ala-Too Guides',
+      '@id': organisationId(site),
       url: new URL('/', site).href,
     },
   };
@@ -290,13 +308,18 @@ export function videoObject(
  * without the page around it.
  */
 export function article(
-  entry: PracticalEntry | CompareEntry,
-  options: { site: URL | string; url: string; author: GuideEntry | undefined },
+  entry: PracticalEntry | CompareEntry | ArticleEntry,
+  options: {
+    site: URL | string;
+    url: string;
+    author: GuideEntry | undefined;
+    authorName?: string;
+  },
 ) {
-  const { site, url, author } = options;
+  const { site, url, author, authorName } = options;
   const d = entry.data;
   const absolute = new URL(url, site).href;
-  const standalone = 'answer' in d ? d.answer : d.verdict;
+  const standalone = 'answer' in d ? d.answer : 'verdict' in d ? d.verdict : d.excerpt;
 
   return {
     '@type': 'Article',
@@ -314,11 +337,18 @@ export function article(
     /* No `url` on the Person: there is no longer a page of the author's own
        to point at, and a Person entity doesn't need one to be valid. */
     author: author
-      ? { '@type': 'Person', name: author.data.name, jobTitle: author.data.role }
-      : { '@type': 'Organization', name: 'Ala-Too Guides' },
+      ? {
+          '@type': 'Person',
+          '@id': new URL(`/about/#${author.data.slug}`, site).href,
+          name: author.data.name,
+          jobTitle: author.data.role,
+        }
+      : authorName
+        ? { '@type': 'Person', name: authorName }
+        : { '@type': 'Organization', '@id': organisationId(site) },
     publisher: {
       '@type': 'Organization',
-      name: 'Ala-Too Guides',
+      '@id': organisationId(site),
       url: new URL('/', site).href,
     },
     ...(d.seo.keywords.length > 0 ? { keywords: d.seo.keywords.join(', ') } : {}),
@@ -361,19 +391,19 @@ export function travelAgency(
   options: {
     site: URL | string;
     url: string;
-    /** Guides who founded the company — those active from the founding year. */
-    founders?: GuideEntry[];
+    /** Available Person records; company.founders alone determines the relationship. */
+    guides?: GuideEntry[];
   },
 ) {
   const d = company?.data;
   if (!d) return undefined;
 
   /*
-   * The founding year and the founders are facts we have regardless of whether
-   * the office paperwork has been filled in, so the organisation is worth
-   * emitting on those alone. Everything else is added only when it is real.
+   * Optional relationships are published only when explicitly supplied in the
+   * company record. An early participation date is not evidence of founding.
    */
-  const { site, url, founders = [] } = options;
+  const { site, url, guides = [] } = options;
+  const founders = approvedFounders(d.founders, guides);
   const sameAs = d.sameAs;
 
   /* Nothing to say at all — no name, no founders, no details — is the one case
@@ -395,8 +425,8 @@ export function travelAgency(
 
   return {
     '@type': ['TravelAgency', 'LocalBusiness'],
-    '@id': `${new URL('/', site).href}#organisation`,
-    name: d.tradingName ?? d.legalName ?? 'Ala-Too Guides',
+    '@id': organisationId(site),
+    name: d.tradingName,
     ...(d.legalName && d.legalName !== d.tradingName ? { legalName: d.legalName } : {}),
     url: new URL('/', site).href,
     ...(d.email ? { email: d.email } : {}),
@@ -435,7 +465,11 @@ export function travelAgency(
     foundingDate: String(FOUNDED),
     ...(founders.length > 0
       ? {
-          founder: founders.map((guide) => ({ '@type': 'Person', name: guide.data.name })),
+          founder: founders.map((guide) => ({
+            '@type': 'Person',
+            '@id': new URL(`/about/#${guide.data.slug}`, site).href,
+            name: guide.data.name,
+          })),
         }
       : {}),
     knowsLanguage: d.replyLanguages,
@@ -537,7 +571,7 @@ export function touristTrip(
                 geo: {
                   '@type': 'GeoCoordinates',
                   elevation: `${day.elevationM} m`,
-                  ...(index === 0 && known
+                  ...(index === 0 && known?.data.coordinates
                     ? {
                         latitude: known.data.coordinates.lat,
                         longitude: known.data.coordinates.lng,
@@ -551,19 +585,12 @@ export function touristTrip(
     ];
   });
 
-  /* On sale means: published, not draft, not provisional, and priced. */
-  const onSale =
-    !d.draft && !d.priceProvisional && d.priceFrom !== undefined && d.priceTiers.length > 0;
-
-  /* Valid until the end of the season we are currently selling. */
-  const lastDeparture = [...d.departures].sort(
-    (a, b) => b.startDate.getTime() - a.startDate.getTime(),
-  )[0];
-  const validThrough = lastDeparture
-    ? lastDeparture.endDate.toISOString().slice(0, 10)
-    : `${new Date().getUTCFullYear()}-12-31`;
-
-  const anyOpen = d.departures.some((departure) => departure.status === 'open');
+  const { price, departures } = commercial(d);
+  // Verification and publication are independent; draft pages still cannot make Offers.
+  const onSale = isPublished(d) && price !== undefined;
+  const anyOpen = departures.some(
+    (departure) => departure.status === 'open' || departure.status === 'limited',
+  );
 
   return {
     '@type': 'TouristTrip',
@@ -593,9 +620,13 @@ export function touristTrip(
       ? {
           provider: {
             '@type': 'Organization',
-            name: 'Ala-Too Guides',
+            '@id': organisationId(site),
             url: new URL('/', site).href,
-            employee: guides.map((guide) => ({ '@type': 'Person', name: guide.data.name })),
+            employee: guides.map((guide) => ({
+              '@type': 'Person',
+              '@id': new URL(`/about/#${guide.data.slug}`, site).href,
+              name: guide.data.name,
+            })),
           },
         }
       : {}),
@@ -603,12 +634,15 @@ export function touristTrip(
       ? {
           offers: {
             '@type': 'Offer',
-            price: d.priceFrom,
+            price,
             priceCurrency: d.currency,
-            availability: anyOpen
-              ? 'https://schema.org/InStock'
-              : 'https://schema.org/PreOrder',
-            validThrough,
+            ...(departures.length > 0
+              ? {
+                  availability: anyOpen
+                    ? 'https://schema.org/InStock'
+                    : 'https://schema.org/SoldOut',
+                }
+              : {}),
             url: absolute,
             ...(d.groupSizeMax !== undefined
               ? { eligibleQuantity: { '@type': 'QuantitativeValue', maxValue: d.groupSizeMax } }

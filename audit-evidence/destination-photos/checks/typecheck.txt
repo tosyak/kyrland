@@ -1,0 +1,16 @@
+$ astro check
+10:35:47 [content] Syncing content
+10:35:47 [WARN] [glob-loader] No files found matching "**/*.md" in directory "src/content/reviews"
+10:35:52 [content] Synced content
+10:35:52 [types] Generated 8.88s
+10:35:52 [check] Getting diagnostics for Astro files in /Users/tosyak/Desktop/land copy...
+[96msrc/pages/og/[...slug].png.ts[0m:[93m9[0m:[93m15[0m - [93mwarning[0m[90m ts(80005): [0m'require' call may be converted to an import.
+
+[7m9[0m const sharp = require('sharp');
+[7m [0m [93m              ~~~~~~~~~~~~~~~~[0m
+
+Result (114 files): 
+- 0 errors
+- 0 warnings
+- 1 hint
+

@@ -1,4 +1,6 @@
 ---
+import { isPublished } from '../lib/publication.mjs';
+import { commercial } from '../lib/commercial.mjs';
 import Price from './Price.astro';
 import Button from './Button.astro';
 import ChatButtons from './ChatButtons.astro';
@@ -30,6 +32,7 @@ const { tour, locale, class: className } = Astro.props;
    thread converts better than a form and should not be buried. */
 const company = await getCompany();
 const d = tour.data;
+const { price, tiers, departures } = commercial(d);
 const money = new Intl.NumberFormat(localeTags[locale], {
   style: 'currency',
   currency: d.currency,
@@ -45,10 +48,10 @@ const money = new Intl.NumberFormat(localeTags[locale], {
     {t(locale, 'action.enquire')}
   </h2>
 
-  {d.priceFrom !== undefined ? (
-    <Price amount={d.priceFrom} locale={locale} currency={d.currency} size="lg" perPerson />
+  {price !== undefined ? (
+    <Price amount={price} locale={locale} currency={d.currency} size="lg" perPerson />
   ) : (
-    <p class="text-ink-muted text-sm">{t(locale, 'tour.draftNotice')}</p>
+    <p class="text-ink-muted text-sm">{t(locale, 'price.onRequest')}</p>
   )}
 
   {d.draft && (
@@ -57,12 +60,12 @@ const money = new Intl.NumberFormat(localeTags[locale], {
     </Badge>
   )}
 
-  {d.priceTiers.length > 0 && (
+  {tiers.length > 0 && (
     <div class="mt-4">
       <p class="caps text-ink-faint mb-2">{t(locale, 'tour.priceTiers')}</p>
       <table class="w-full border-collapse text-sm">
         <tbody>
-          {d.priceTiers.map((tier) => (
+          {tiers.map((tier) => (
             <tr class="border-rule border-b last:border-b-0">
               <th scope="row" class="py-1 pr-3 text-left font-normal">
                 <span class="font-mono tabular-nums">
@@ -70,7 +73,9 @@ const money = new Intl.NumberFormat(localeTags[locale], {
                     ? tier.minPeople
                     : `${tier.minPeople}–${tier.maxPeople}`}
                 </span>{' '}
-                <span class="text-ink-faint">{t(locale, 'tour.people')}</span>
+                <span class="text-ink-faint">
+                  {t(locale, tier.minPeople === 1 ? 'tour.person' : 'tour.people')}
+                </span>
               </th>
               <td class="py-1 text-right font-mono tabular-nums font-semibold">
                 {money.format(tier.pricePerPerson)}
@@ -82,30 +87,36 @@ const money = new Intl.NumberFormat(localeTags[locale], {
     </div>
   )}
 
-  {d.departures.length > 0 && (
+  {departures.length > 0 && (
     <div class="border-rule mt-4 border-t pt-4">
       <p class="caps text-ink-faint mb-2">{t(locale, 'tour.nextDepartures')}</p>
       <DepartureTable tour={tour} locale={locale} limit={3} compact />
     </div>
   )}
 
-  <Button
-    variant="primary"
-    href={`${localizePath('/contact/', locale)}?tour=${tour.data.slug}`}
-    iconEnd="arrow-right"
-    block
-    class="mt-4"
-  >
-    {t(locale, 'action.enquire')}
-  </Button>
+  {isPublished(d) && (
+    <Button
+      variant="primary"
+      href={`${localizePath('/contact/', locale)}?tour=${tour.data.slug}`}
+      iconEnd="arrow-right"
+      block
+      class="mt-4"
+    >
+      {t(locale, 'action.enquire')}
+    </Button>
+  )}
 
-  <ChatButtons
-    locale={locale}
-    company={company}
-    subject={tour.data.title}
-    size="sm"
-    class="border-rule mt-5 border-t pt-5"
-  />
+  {isPublished(d) && (
+    <ChatButtons
+      locale={locale}
+      company={company}
+      subject={tour.data.title}
+      size="sm"
+      class="border-rule mt-5 border-t pt-5"
+    />
+  )}
 
-  {d.priceNote && <p class="text-ink-faint mt-3 text-xs leading-relaxed">{d.priceNote}</p>}
+  {price !== undefined && d.priceNote && (
+    <p class="text-ink-faint mt-3 text-xs leading-relaxed">{d.priceNote}</p>
+  )}
 </aside>

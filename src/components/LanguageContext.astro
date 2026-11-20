@@ -1,0 +1,120 @@
+---
+import { t, type Locale } from '../i18n';
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+---
+
+<p
+  hidden
+  data-language-context-notice
+  role="status"
+  class="border-rule bg-sunk text-ink-muted mb-6 border p-4 text-sm"
+>
+  {t(locale, 'lang.contextAdjusted')}
+</p>
+<script>
+  import { contextUrl, CONTEXT_FIELDS } from '../lib/navigation-context.mjs';
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('a[data-language-base]')];
+  const cache = new Map<string, Promise<Document>>();
+  const model = (doc: Document) => {
+    const values: Record<string, Record<string, string>> = {};
+    for (const field of CONTEXT_FIELDS) {
+      const toggles = doc.querySelectorAll<HTMLButtonElement>(`button[data-filter="${field}"]`);
+      if (toggles.length)
+        values[field] = Object.fromEntries(
+          [...toggles].map((button) => [
+            button.value,
+            button.dataset.contextKey ?? button.value,
+          ]),
+        );
+    }
+    const context = doc.querySelector<HTMLElement>('[data-contact-context]');
+    if (context) values.tour = JSON.parse(context.dataset.tourMap ?? '{}');
+    return {
+      values,
+      anchors: [...doc.querySelectorAll('[id]')].map((el) => el.id),
+      anchorKeys: Object.fromEntries(
+        [...doc.querySelectorAll<HTMLElement>('[id][data-context-anchor]')].map((el) => [
+          el.id,
+          el.dataset.contextAnchor!,
+        ]),
+      ),
+    };
+  };
+  const sourceModel = model(document);
+  const selected = document.querySelector<HTMLSelectElement>('#enq-tour');
+  const wanted = new URLSearchParams(location.search).get('tour');
+  if (wanted && sourceModel.values.tour?.[wanted] && selected) selected.value = wanted;
+  const notice = document.querySelector<HTMLElement>('[data-language-context-notice]');
+  if (notice && new URLSearchParams(location.search).get('context') === 'adjusted')
+    notice.hidden = false;
+  const targetDocument = (path: string) => {
+    if (path === location.pathname) return Promise.resolve(document);
+    if (!cache.has(path))
+      cache.set(
+        path,
+        fetch(path)
+          .then((response) => {
+            if (!response.ok) throw new Error('Language target unavailable');
+            return response.text();
+          })
+          .then((html) => new DOMParser().parseFromString(html, 'text/html')),
+      );
+    return cache.get(path)!;
+  };
+  let revision = 0;
+  async function update() {
+    const version = ++revision;
+    const source = new URL(location.href);
+    if (selected) {
+      source.searchParams.delete('tour');
+      if (selected.value) source.searchParams.set('tour', selected.value);
+    }
+    await Promise.all(
+      links.map(async (link) => {
+        const base = link.dataset.languageBase!;
+        try {
+          const needsContext =
+            source.hash || CONTEXT_FIELDS.some((key) => source.searchParams.has(key));
+          const target = needsContext
+            ? model(await targetDocument(base))
+            : { values: {}, anchors: [] };
+          if (version === revision)
+            link.href = contextUrl(source.href, base, sourceModel, target);
+        } catch {
+          // Plain navigation remains usable if prefetch fails; explicitly report lost context.
+          if (version === revision) link.href = `${base}?context=adjusted`;
+        }
+      }),
+    );
+  }
+  for (const link of links)
+    link.addEventListener('click', async (event) => {
+      if (
+        event.button !== 0 ||
+        event.metaKey ||
+        event.ctrlKey ||
+        event.shiftKey ||
+        event.altKey
+      )
+        return;
+      event.preventDefault();
+      await update();
+      location.assign(link.href);
+    });
+  document.addEventListener('change', () => {
+    void update();
+  });
+  window.addEventListener('hashchange', () => {
+    void update();
+  });
+  window.addEventListener('pageshow', () => {
+    void update();
+  });
+  document.addEventListener('language-context-change', () => {
+    void update();
+  });
+  void update();
+</script>

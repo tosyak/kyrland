@@ -66,7 +66,6 @@ sources:
     confirms: >-
       Окружающие вершины Терскей Ала-Тоо выше 5000 м
     retrieved: 2026-09-15
-heroImage: ../../../assets/pass.jpg
 featured: true
 order: 2
 seo:

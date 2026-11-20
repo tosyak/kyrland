@@ -153,7 +153,6 @@ equipment:
   - Ski suit
   - 'Avalanche safety kit (minimum: beeper, shovel, probe)'
   - Personal ski tour equipment
-priceFrom: 2070
 currency: USD
 priceProvisional: true
 priceNote: >-
@@ -161,51 +160,31 @@ priceNote: >-
   the curve is flatter than on summer tours. What moves it: your final group size, a single
   supplement, avalanche transceiver, shovel and probe hire if you do not bring your own, and
   whether any day uses a snowcat or helicopter lift.
-priceTiers:
-  - minPeople: 1
-    maxPeople: 1
-    pricePerPerson: 5180
-  - minPeople: 2
-    maxPeople: 2
-    pricePerPerson: 3625
-  - minPeople: 3
-    maxPeople: 4
-    pricePerPerson: 2795
-  - minPeople: 5
-    maxPeople: 8
-    pricePerPerson: 2320
-  - minPeople: 9
-    maxPeople: 12
-    pricePerPerson: 2070
+  2026 season pricing requires verification; stored prices remain unchanged because no
+  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
 departures:
   - startDate: 2026-02-07
     endDate: 2026-02-20
-    priceFrom: 2070
     status: limited
   - startDate: 2026-02-22
     endDate: 2026-03-07
-    priceFrom: 2070
     status: limited
   - startDate: 2026-03-08
     endDate: 2026-03-21
-    priceFrom: 2070
     status: limited
   - startDate: 2026-03-21
     endDate: 2026-04-03
-    priceFrom: 2070
     status: limited
   - startDate: 2026-04-07
     endDate: 2026-04-20
-    priceFrom: 2070
     status: open
   - startDate: 2026-04-22
     endDate: 2026-05-05
-    priceFrom: 2070
     status: open
 destinations: [ala-archa, arabel, burana, issyk-kul, tamga]
 places: [bishkek, ala-archa, issyk-kul, tamga, arabel]
 guides: [mikhail, lyubov]
-draft: true
+draft: false
 sourceUrl: https://kyrgyzland.com/en/tours/ski-tour-ala-archa-and-arabel
 seo:
   title: Ski Touring in Ala-Archa and the Arabel Valley

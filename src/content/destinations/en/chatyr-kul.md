@@ -92,7 +92,14 @@ sources:
     confirms: >-
       Naryn-region border permit covers Chatyr-Kul and the Torugart checkpoint
     retrieved: 2026-09-15
-heroImage: ../../../assets/lake.jpg
+  - label: Arpa Valley — Wikipedia
+    url: https://en.wikipedia.org/wiki/Arpa_Valley
+    confirms: Location in Naryn Region and drainage by the Arpa River
+    retrieved: 2026-11-04
+  - label: Tamga — Arpa Valley
+    url: https://tamga.kg/en/arpa
+    confirms: Regional overview and landscape context
+    retrieved: 2026-11-04
 featured: false
 order: 20
 seo:
@@ -125,7 +132,7 @@ importance, and it functions as a high-altitude breeding and staging ground on t
 flyway. Bar-headed geese — the species that crosses the Himalaya at altitude — breed here. Ruddy
 shelduck, various waders and gulls use the shallows through the summer. The surrounding syrt
 holds argali sheep and, sparsely, snow leopard. It is also an unusually pure example of an
-inner-Tien-Shan closed basin: the water is brackish and fishless except for a single species of
+inner-Tien Shan closed basin: the water is brackish and fishless except for a single species of
 stone loach.
 
 ## The permit, and the pass
@@ -169,3 +176,5 @@ We treat Chatyr-Kul as part of a Naryn loop rather than a destination: Tash-Raba
 the lake and the pass in the morning with binoculars, and back down the same day. Anyone selling
 it as a stop on a Silk Road itinerary is usually selling you a view from a moving car, which is
 a perfectly honest thing to want, provided that is what you are told you are buying.
+
+Arpa Valley is another remote highland landscape in Naryn Region, distinct from the Chatyr-Kul basin. The broad valley is drained by the Arpa River and sits west of the At-Bashy highlands; it is a working pastoral area rather than a developed visitor site. There is no single trailhead or route that represents the whole valley. Anyone travelling there should arrange transport and local permission for the exact route, and avoid treating the border-zone roads described on this page as a shortcut into Arpa.

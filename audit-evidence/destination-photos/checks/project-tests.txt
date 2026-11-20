@@ -1,0 +1,310 @@
+TAP version 13
+# Subtest: production requires SITE_URL and never infers it from hosting defaults
+ok 1 - production requires SITE_URL and never infers it from hosting defaults
+  ---
+  duration_ms: 43.690284
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: 
+ok 2 - reject invalid/placeholder production origin: 
+  ---
+  duration_ms: 0.41395
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: $DEPLOY_PRIME_URL
+ok 3 - reject invalid/placeholder production origin: $DEPLOY_PRIME_URL
+  ---
+  duration_ms: 0.194706
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: /relative
+ok 4 - reject invalid/placeholder production origin: /relative
+  ---
+  duration_ms: 0.148073
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: https:example.com
+ok 5 - reject invalid/placeholder production origin: https:example.com
+  ---
+  duration_ms: 0.167524
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: http://public.netlify.app
+ok 6 - reject invalid/placeholder production origin: http://public.netlify.app
+  ---
+  duration_ms: 72.721522
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: https://example.com
+ok 7 - reject invalid/placeholder production origin: https://example.com
+  ---
+  duration_ms: 8.224716
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: https://sub.example.org
+ok 8 - reject invalid/placeholder production origin: https://sub.example.org
+  ---
+  duration_ms: 0.197342
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: https://ci.invalid
+ok 9 - reject invalid/placeholder production origin: https://ci.invalid
+  ---
+  duration_ms: 0.568162
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: https://app.test
+ok 10 - reject invalid/placeholder production origin: https://app.test
+  ---
+  duration_ms: 0.736291
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: https://localhost
+ok 11 - reject invalid/placeholder production origin: https://localhost
+  ---
+  duration_ms: 0.89299
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: https://localhost.
+ok 12 - reject invalid/placeholder production origin: https://localhost.
+  ---
+  duration_ms: 4.805462
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: https://127.0.0.1
+ok 13 - reject invalid/placeholder production origin: https://127.0.0.1
+  ---
+  duration_ms: 0.366664
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: https://[::1]
+ok 14 - reject invalid/placeholder production origin: https://[::1]
+  ---
+  duration_ms: 0.138845
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: https://your-domain.com
+ok 15 - reject invalid/placeholder production origin: https://your-domain.com
+  ---
+  duration_ms: 0.495693
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: https://production--kyrgyzland-build-test.netlify.app/page
+ok 16 - reject invalid/placeholder production origin: https://production--kyrgyzland-build-test.netlify.app/page
+  ---
+  duration_ms: 0.265853
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: https://production--kyrgyzland-build-test.netlify.app?x=1
+ok 17 - reject invalid/placeholder production origin: https://production--kyrgyzland-build-test.netlify.app?x=1
+  ---
+  duration_ms: 0.281151
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: https://production--kyrgyzland-build-test.netlify.app\#x
+ok 18 - reject invalid/placeholder production origin: https://production--kyrgyzland-build-test.netlify.app\#x
+  ---
+  duration_ms: 0.258825
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: https://[credentials]@public.netlify.app
+ok 19 - reject invalid/placeholder production origin: https://[credentials]@public.netlify.app
+  ---
+  duration_ms: 0.12543
+  type: 'test'
+  ...
+# Subtest: reject invalid/placeholder production origin: https://production--kyrgyzland-build-test.netlify.app\\path
+ok 20 - reject invalid/placeholder production origin: https://production--kyrgyzland-build-test.netlify.app\\path
+  ---
+  duration_ms: 3.563706
+  type: 'test'
+  ...
+# Subtest: deploy-preview selects the deployment origin and ignores inherited production SITE_URL
+ok 21 - deploy-preview selects the deployment origin and ignores inherited production SITE_URL
+  ---
+  duration_ms: 0.385599
+  type: 'test'
+  ...
+# Subtest: branch-deploy selects the deployment origin and ignores inherited production SITE_URL
+ok 22 - branch-deploy selects the deployment origin and ignores inherited production SITE_URL
+  ---
+  duration_ms: 0.157388
+  type: 'test'
+  ...
+# Subtest: local and CI builds do not mistake NODE_ENV for Netlify CONTEXT
+ok 23 - local and CI builds do not mistake NODE_ENV for Netlify CONTEXT
+  ---
+  duration_ms: 0.287261
+  type: 'test'
+  ...
+# Subtest: headers/redirects use the real Unicode path and isolate preview policy without losing CSP
+ok 24 - headers/redirects use the real Unicode path and isolate preview policy without losing CSP
+  ---
+  duration_ms: 34.220128
+  type: 'test'
+  ...
+# Subtest: redirect checker validates destination fragments, not just HTTP 200
+ok 25 - redirect checker validates destination fragments, not just HTTP 200
+  ---
+  duration_ms: 3957.928284
+  type: 'test'
+  ...
+# Subtest: unverified or absent approval hides all monetary data without mutating source
+ok 26 - unverified or absent approval hides all monetary data without mutating source
+  ---
+  duration_ms: 16.057998
+  type: 'test'
+  ...
+# Subtest: explicitly verified prices and tiers display independently of draft state
+ok 27 - explicitly verified prices and tiers display independently of draft state
+  ---
+  duration_ms: 0.412953
+  type: 'test'
+  ...
+# Subtest: missing and invalid prices stay unknown; an explicitly verified zero remains zero
+ok 28 - missing and invalid prices stay unknown; an explicitly verified zero remains zero
+  ---
+  duration_ms: 0.780481
+  type: 'test'
+  ...
+# Subtest: departures require their own approval regardless of price approval
+ok 29 - departures require their own approval regardless of price approval
+  ---
+  duration_ms: 0.457761
+  type: 'test'
+  ...
+# Subtest: UTC calendar cutoff includes today, excludes yesterday, sorts upcoming dates
+ok 30 - UTC calendar cutoff includes today, excludes yesterday, sorts upcoming dates
+  ---
+  duration_ms: 0.686604
+  type: 'test'
+  ...
+# Subtest: unknown HTML attributes parse as unknown and sort last in both directions
+ok 31 - unknown HTML attributes parse as unknown and sort last in both directions
+  ---
+  duration_ms: 0.522251
+  type: 'test'
+  ...
+# Subtest: founders depend only on explicit company relationships, never participation year
+ok 32 - founders depend only on explicit company relationships, never participation year
+  ---
+  duration_ms: 0.390178
+  type: 'test'
+  ...
+# Subtest: all company references use the configured root identity
+ok 33 - all company references use the configured root identity
+  ---
+  duration_ms: 0.193677
+  type: 'test'
+  ...
+# Subtest: Offers require publication and verified prices; empty schedules invent no availability
+ok 34 - Offers require publication and verified prices; empty schedules invent no availability
+  ---
+  duration_ms: 1.015298
+  type: 'test'
+  ...
+# Subtest: TravelAgency omits unapproved founders and resolves approved Person IDs
+ok 35 - TravelAgency omits unapproved founders and resolves approved Person IDs
+  ---
+  duration_ms: 0.880753
+  type: 'test'
+  ...
+# Subtest: required planning references fail visibly even before approval
+ok 36 - required planning references fail visibly even before approval
+  ---
+  duration_ms: 2.977214
+  type: 'test'
+  ...
+# Subtest: file presence and translation do not approve planning links
+ok 37 - file presence and translation do not approve planning links
+  ---
+  duration_ms: 1.699722
+  type: 'test'
+  ...
+# Subtest: approved planning references use an approved localized slug or the approved English source
+ok 38 - approved planning references use an approved localized slug or the approved English source
+  ---
+  duration_ms: 0.357788
+  type: 'test'
+  ...
+# Subtest: reading estimate uses body prose and labels short text as under one minute
+ok 39 - reading estimate uses body prose and labels short text as under one minute
+  ---
+  duration_ms: 3.70164
+  type: 'test'
+  ...
+# Subtest: every content identity has all four language records
+ok 40 - every content identity has all four language records
+  ---
+  duration_ms: 467.695035
+  type: 'test'
+  ...
+# Subtest: built content pages provide direct language links without English fallback
+ok 41 - built content pages provide direct language links without English fallback
+  ---
+  duration_ms: 2880.731203
+  type: 'test'
+  ...
+# Subtest: translations preserve publication state and exclude drafts from search
+ok 42 - translations preserve publication state and exclude drafts from search
+  ---
+  duration_ms: 4132.472597
+  type: 'test'
+  ...
+# Subtest: all glossary definitions and groups are translated with stable identifiers
+ok 43 - all glossary definitions and groups are translated with stable identifiers
+  ---
+  duration_ms: 273.246352
+  type: 'test'
+  ...
+# Subtest: editorial permission is independent of price verification and translation
+ok 44 - editorial permission is independent of price verification and translation
+  ---
+  duration_ms: 3.662956
+  type: 'test'
+  ...
+# Subtest: translation relationships allow localized slugs without changing legacy identities
+ok 45 - translation relationships allow localized slugs without changing legacy identities
+  ---
+  duration_ms: 0.258768
+  type: 'test'
+  ...
+# Subtest: approved tour and supported filter identities map between locales; no arbitrary parameters
+ok 46 - approved tour and supported filter identities map between locales; no arbitrary parameters
+  ---
+  duration_ms: 2.566294
+  type: 'test'
+  ...
+# Subtest: missing translated context is omitted with an explicit adjustment message
+ok 47 - missing translated context is omitted with an explicit adjustment message
+  ---
+  duration_ms: 0.492417
+  type: 'test'
+  ...
+# Subtest: invalid values and personal data never become language-link parameters
+ok 48 - invalid values and personal data never become language-link parameters
+  ---
+  duration_ms: 0.2474
+  type: 'test'
+  ...
+# Subtest: English fallback preserves supported context using English values
+ok 49 - English fallback preserves supported context using English values
+  ---
+  duration_ms: 0.284455
+  type: 'test'
+  ...
+# Subtest: localized section IDs map by explicit content relationship when present
+ok 50 - localized section IDs map by explicit content relationship when present
+  ---
+  duration_ms: 0.259726
+  type: 'test'
+  ...
+1..50
+# tests 50
+# suites 0
+# pass 50
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9885.035508

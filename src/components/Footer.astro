@@ -1,4 +1,5 @@
 ---
+import { getCompanyName } from '../lib/content';
 import ShyrdakRule from './ShyrdakRule.astro';
 import SiteMark from './SiteMark.astro';
 import LanguageSwitcher from './LanguageSwitcher.astro';
@@ -13,6 +14,7 @@ export interface Props {
   locale: Locale;
   /** Locales this page exists in; forwarded to the language switcher. */
   availableLocales?: readonly Locale[];
+  languageRoutes?: Partial<Record<Locale, string>>;
   /** Omit the switcher entirely, for pages with no locale variants. */
   hideLanguageSwitcher?: boolean;
   coordinates?: string;
@@ -22,6 +24,7 @@ export interface Props {
 const {
   locale,
   availableLocales,
+  languageRoutes,
   hideLanguageSwitcher = false,
   coordinates = '42.8766° N 74.6070° E',
   establishedYear = 1997,
@@ -33,22 +36,16 @@ const columns: { heading: UIKey; links: { path: string; key: UIKey }[] }[] = [
     links: [
       { path: '/tours/', key: 'nav.tours' },
       { path: '/destinations/', key: 'nav.destinations' },
-      { path: '/heritage/', key: 'nav.heritage' },
-      { path: '/blog/', key: 'nav.blog' },
     ],
   },
   {
     heading: 'footer.company',
-    links: [
-      { path: '/about/', key: 'nav.about' },
-      { path: '/reviews/', key: 'nav.reviews' },
-    ],
+    links: [{ path: '/about/', key: 'nav.about' }],
   },
   {
     heading: 'footer.support',
     links: [
       { path: '/compare/', key: 'nav.compare' },
-      { path: '/practical/', key: 'nav.practical' },
       { path: '/faq/', key: 'nav.faq' },
       { path: '/glossary/', key: 'nav.glossary' },
       { path: '/contact/', key: 'nav.contact' },
@@ -57,17 +54,17 @@ const columns: { heading: UIKey; links: { path: string; key: UIKey }[] }[] = [
 ];
 
 const year = new Date().getFullYear();
+const companyName = await getCompanyName();
 ---
 
 <footer class="mt-24">
-  <ShyrdakRule variant="horn" tone="rule" />
+  <ShyrdakRule variant="shyrdak" tone="primary" />
 
-  <div class="border-rule border-t">
+  <div>
     <div class="mx-auto max-w-6xl px-4 py-12">
       <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <SiteMark locale={locale} />
-          <p class="text-ink-muted measure-tight mt-2 text-sm">{t(locale, 'site.tagline')}</p>
           {/* Permanent, site-wide, and stated once. The year is a fact about
               the company, so it is set in the figure face like every other
               number on this site rather than styled as decoration. */}
@@ -75,7 +72,7 @@ const year = new Date().getFullYear();
           <p class="text-ink-faint mt-4 font-mono text-xs">
             {coordinates}
             <br />
-            Est. {establishedYear}
+            {t(locale, 'site.established')} {establishedYear}
           </p>
         </div>
 
@@ -100,12 +97,13 @@ const year = new Date().getFullYear();
 
       <div class="border-rule mt-8 flex flex-wrap items-center justify-between gap-4 border-t pt-4">
         <p class="text-ink-faint font-mono text-xs">
-          © {year} {t(locale, 'site.name')}. {t(locale, 'footer.rights')}
+          © {year} {companyName}. {t(locale, 'footer.rights')}
         </p>
         {!hideLanguageSwitcher && (
           <LanguageSwitcher
             locale={locale}
             availableLocales={availableLocales}
+            languageRoutes={languageRoutes}
             labelKey="lang.labelFooter"
           />
         )}

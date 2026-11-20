@@ -1,0 +1,3660 @@
+{
+  "slug": "skazka",
+  "searches": [
+    {
+      "query": "Skazka canyon",
+      "resultCount": 18,
+      "error": null
+    },
+    {
+      "query": "\"Сказка\" filetype:bitmap",
+      "resultCount": 15,
+      "error": null
+    }
+  ],
+  "pages": [
+    {
+      "pageid": 196237715,
+      "ns": 6,
+      "title": "File:Fairy Tale Canyon (22-06-2026) (113).jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7275953,
+          "width": 5184,
+          "height": 3888,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Fairy_Tale_Canyon_%2822-06-2026%29_%28113%29.jpg/500px-Fairy_Tale_Canyon_%2822-06-2026%29_%28113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Fairy_Tale_Canyon_%2822-06-2026%29_%28113%29.jpg/960px-Fairy_Tale_Canyon_%2822-06-2026%29_%28113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Fairy_Tale_Canyon_%2822-06-2026%29_%28113%29.jpg/500px-Fairy_Tale_Canyon_%2822-06-2026%29_%28113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Fairy_Tale_Canyon_%2822-06-2026%29_%28113%29.jpg/960px-Fairy_Tale_Canyon_%2822-06-2026%29_%28113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Fairy_Tale_Canyon_%2822-06-2026%29_%28113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Fairy_Tale_Canyon_(22-06-2026)_(113).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=196237715",
+          "sha1": "4d7a9ac849c19e65f05f87785a458d0bb1f872f0",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-07-26 15:02:14",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Fairy Tale Canyon (22-06-2026) (113)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC source of file|Images from Wiki Loves Earth missing SDC creator|Images from Wiki Loves Earth missing SDC participant in|Fairy tale canyon|Images from Wiki Loves Earth 2026|Images from Wiki Loves Earth 2026 in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairy Tale Canyon: Issyk-Kul Region, Jeti-Oguz District",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2026-06-22 12:54:37",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Incall\" class=\"mw-redirect\" title=\"User:Incall\">Incall</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 196186415,
+      "ns": 6,
+      "title": "File:Fairy Tale Canyon (22-06-2026) (42).jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 8166031,
+          "width": 5184,
+          "height": 3888,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fairy_Tale_Canyon_%2822-06-2026%29_%2842%29.jpg/500px-Fairy_Tale_Canyon_%2822-06-2026%29_%2842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fairy_Tale_Canyon_%2822-06-2026%29_%2842%29.jpg/960px-Fairy_Tale_Canyon_%2822-06-2026%29_%2842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fairy_Tale_Canyon_%2822-06-2026%29_%2842%29.jpg/500px-Fairy_Tale_Canyon_%2822-06-2026%29_%2842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fairy_Tale_Canyon_%2822-06-2026%29_%2842%29.jpg/960px-Fairy_Tale_Canyon_%2822-06-2026%29_%2842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Fairy_Tale_Canyon_%2822-06-2026%29_%2842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Fairy_Tale_Canyon_(22-06-2026)_(42).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=196186415",
+          "sha1": "bbb01800bbe03d0ad39310b2dad4c542fd76921f",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-07-25 14:23:42",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Fairy Tale Canyon (22-06-2026) (42)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC depicts|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC participant in|Fairy tale canyon|Images from Wiki Loves Earth 2026|Images from Wiki Loves Earth 2026 in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairy Tale Canyon: Issyk-Kul Region, Jeti-Oguz District",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2026-06-22 12:21:42",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Incall\" class=\"mw-redirect\" title=\"User:Incall\">Incall</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 196231639,
+      "ns": 6,
+      "title": "File:Fairy Tale Canyon (22-06-2026) (57).jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7784057,
+          "width": 5184,
+          "height": 3888,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Fairy_Tale_Canyon_%2822-06-2026%29_%2857%29.jpg/500px-Fairy_Tale_Canyon_%2822-06-2026%29_%2857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Fairy_Tale_Canyon_%2822-06-2026%29_%2857%29.jpg/960px-Fairy_Tale_Canyon_%2822-06-2026%29_%2857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Fairy_Tale_Canyon_%2822-06-2026%29_%2857%29.jpg/500px-Fairy_Tale_Canyon_%2822-06-2026%29_%2857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Fairy_Tale_Canyon_%2822-06-2026%29_%2857%29.jpg/960px-Fairy_Tale_Canyon_%2822-06-2026%29_%2857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Fairy_Tale_Canyon_%2822-06-2026%29_%2857%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Fairy_Tale_Canyon_(22-06-2026)_(57).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=196231639",
+          "sha1": "2ec2436abe155508437d71fca97a7e5be6185d08",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-07-26 13:19:31",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Fairy Tale Canyon (22-06-2026) (57)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC source of file|Images from Wiki Loves Earth missing SDC creator|Images from Wiki Loves Earth missing SDC inception|Images from Wiki Loves Earth missing SDC participant in|Fairy tale canyon|Images from Wiki Loves Earth 2026|Images from Wiki Loves Earth 2026 in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairy Tale Canyon: Issyk-Kul Region, Jeti-Oguz District",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2026-06-22 12:25:44",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Incall\" class=\"mw-redirect\" title=\"User:Incall\">Incall</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 196231868,
+      "ns": 6,
+      "title": "File:Fairy Tale Canyon (22-06-2026) (60).jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7564726,
+          "width": 5184,
+          "height": 3888,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Fairy_Tale_Canyon_%2822-06-2026%29_%2860%29.jpg/500px-Fairy_Tale_Canyon_%2822-06-2026%29_%2860%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Fairy_Tale_Canyon_%2822-06-2026%29_%2860%29.jpg/960px-Fairy_Tale_Canyon_%2822-06-2026%29_%2860%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Fairy_Tale_Canyon_%2822-06-2026%29_%2860%29.jpg/500px-Fairy_Tale_Canyon_%2822-06-2026%29_%2860%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Fairy_Tale_Canyon_%2822-06-2026%29_%2860%29.jpg/960px-Fairy_Tale_Canyon_%2822-06-2026%29_%2860%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Fairy_Tale_Canyon_%2822-06-2026%29_%2860%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Fairy_Tale_Canyon_(22-06-2026)_(60).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=196231868",
+          "sha1": "6ce202ebf80798ac988acac6e09f5151a231031f",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-07-26 13:23:06",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Fairy Tale Canyon (22-06-2026) (60)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Images from Wiki Loves Earth missing SDC source of file|Images from Wiki Loves Earth missing SDC creator|Images from Wiki Loves Earth missing SDC participant in|Fairy tale canyon|Images from Wiki Loves Earth 2026|Images from Wiki Loves Earth 2026 in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairy Tale Canyon: Issyk-Kul Region, Jeti-Oguz District",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2026-06-22 12:25:37",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Incall\" class=\"mw-redirect\" title=\"User:Incall\">Incall</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 145635820,
+      "ns": 6,
+      "title": "File:Fairy Tale Valley, Kyrgyzstan (17).jpg",
+      "index": 17,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 8044378,
+          "width": 4000,
+          "height": 3000,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Fairy_Tale_Valley%2C_Kyrgyzstan_%2817%29.jpg/500px-Fairy_Tale_Valley%2C_Kyrgyzstan_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Fairy_Tale_Valley%2C_Kyrgyzstan_%2817%29.jpg/960px-Fairy_Tale_Valley%2C_Kyrgyzstan_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Fairy_Tale_Valley%2C_Kyrgyzstan_%2817%29.jpg/500px-Fairy_Tale_Valley%2C_Kyrgyzstan_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Fairy_Tale_Valley%2C_Kyrgyzstan_%2817%29.jpg/960px-Fairy_Tale_Valley%2C_Kyrgyzstan_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Fairy_Tale_Valley%2C_Kyrgyzstan_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Fairy_Tale_Valley,_Kyrgyzstan_(17).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=145635820",
+          "sha1": "5650659310d05ee381e9b2733e39f32a1b687c76",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-02-21 15:38:55",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Fairy Tale Valley, Kyrgyzstan (17)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Kyrgyzstan photographs taken on 2023-07-20|Photographs by Richard Mortel|Fairy tale canyon",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.158342",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.354440",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairy Tale Valley",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "Taken on 20 July 2023, 11:15:10",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/43714545@N06/53182888910/\">https://www.flickr.com/photos/43714545@N06/53182888910/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/43714545@N06\">Prof. Mortel</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 145635835,
+      "ns": 6,
+      "title": "File:Fairy Tale Valley, Kyrgyzstan (22).jpg",
+      "index": 16,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 10111659,
+          "width": 4000,
+          "height": 3000,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Fairy_Tale_Valley%2C_Kyrgyzstan_%2822%29.jpg/500px-Fairy_Tale_Valley%2C_Kyrgyzstan_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Fairy_Tale_Valley%2C_Kyrgyzstan_%2822%29.jpg/960px-Fairy_Tale_Valley%2C_Kyrgyzstan_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Fairy_Tale_Valley%2C_Kyrgyzstan_%2822%29.jpg/500px-Fairy_Tale_Valley%2C_Kyrgyzstan_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Fairy_Tale_Valley%2C_Kyrgyzstan_%2822%29.jpg/960px-Fairy_Tale_Valley%2C_Kyrgyzstan_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Fairy_Tale_Valley%2C_Kyrgyzstan_%2822%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Fairy_Tale_Valley,_Kyrgyzstan_(22).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=145635835",
+          "sha1": "aad3834635e52627c5937c5683c3e7e713995eec",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-02-21 15:39:11",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Fairy Tale Valley, Kyrgyzstan (22)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Kyrgyzstan photographs taken on 2023-07-20|Photographs by Richard Mortel|Fairy tale canyon",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.156281",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.354543",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairy Tale Valley",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "Taken on 20 July 2023, 11:26:09",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/43714545@N06/53182888545/\">https://www.flickr.com/photos/43714545@N06/53182888545/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/43714545@N06\">Prof. Mortel</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74267086,
+      "ns": 6,
+      "title": "File:Skazka Canyon, Kyrgyzstan (29685812067).jpg",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7281305,
+          "width": 3240,
+          "height": 2160,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Skazka_Canyon%2C_Kyrgyzstan_%2829685812067%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2829685812067%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Skazka_Canyon%2C_Kyrgyzstan_%2829685812067%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2829685812067%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Skazka_Canyon%2C_Kyrgyzstan_%2829685812067%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2829685812067%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Skazka_Canyon%2C_Kyrgyzstan_%2829685812067%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2829685812067%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Skazka_Canyon%2C_Kyrgyzstan_%2829685812067%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Skazka_Canyon,_Kyrgyzstan_(29685812067).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74267086",
+          "sha1": "8d32dbf2e12c4256cc2d98dded54a7d8fc7dee7c",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:57:10",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Skazka Canyon, Kyrgyzstan (29685812067)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Images by Ninara|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Fairy tale canyon",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.155259",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.311992",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairytale Canyon",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-18 06:32",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/29685812067/\">Skazka Canyon, Kyrgyzstan</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74267082,
+      "ns": 6,
+      "title": "File:Skazka Canyon, Kyrgyzstan (30754163968).jpg",
+      "index": 9,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7352501,
+          "width": 3454,
+          "height": 2027,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Skazka_Canyon%2C_Kyrgyzstan_%2830754163968%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2830754163968%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 282,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Skazka_Canyon%2C_Kyrgyzstan_%2830754163968%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2830754163968%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Skazka_Canyon%2C_Kyrgyzstan_%2830754163968%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2830754163968%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 282,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Skazka_Canyon%2C_Kyrgyzstan_%2830754163968%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2830754163968%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Skazka_Canyon%2C_Kyrgyzstan_%2830754163968%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Skazka_Canyon,_Kyrgyzstan_(30754163968).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74267082",
+          "sha1": "a1b0e9ffb2906a58f7512ffcc655a8965db34fa7",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:57:01",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Skazka Canyon, Kyrgyzstan (30754163968)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Images by Ninara|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Fairy tale canyon",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.156341",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.294397",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairytale Canyon",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-18 06:20",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/30754163968/\">Skazka Canyon, Kyrgyzstan</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74267076,
+      "ns": 6,
+      "title": "File:Skazka Canyon, Kyrgyzstan (42813842430).jpg",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6922051,
+          "width": 3240,
+          "height": 2160,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Skazka_Canyon%2C_Kyrgyzstan_%2842813842430%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2842813842430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Skazka_Canyon%2C_Kyrgyzstan_%2842813842430%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2842813842430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Skazka_Canyon%2C_Kyrgyzstan_%2842813842430%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2842813842430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Skazka_Canyon%2C_Kyrgyzstan_%2842813842430%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2842813842430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Skazka_Canyon%2C_Kyrgyzstan_%2842813842430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Skazka_Canyon,_Kyrgyzstan_(42813842430).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74267076",
+          "sha1": "f1d63c1d93abd89376e76c20d8c2d872eba3166b",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:56:50",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Skazka Canyon, Kyrgyzstan (42813842430)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Images by Ninara|Flickr images reviewed by FlickreviewR 2|Fairy tale canyon",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairytale Canyon",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-18 06:13",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/42813842430/\">Skazka Canyon, Kyrgyzstan</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74267064,
+      "ns": 6,
+      "title": "File:Skazka Canyon, Kyrgyzstan (43713805835).jpg",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7992952,
+          "width": 3240,
+          "height": 2160,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Skazka_Canyon%2C_Kyrgyzstan_%2843713805835%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2843713805835%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Skazka_Canyon%2C_Kyrgyzstan_%2843713805835%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2843713805835%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Skazka_Canyon%2C_Kyrgyzstan_%2843713805835%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2843713805835%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Skazka_Canyon%2C_Kyrgyzstan_%2843713805835%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2843713805835%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Skazka_Canyon%2C_Kyrgyzstan_%2843713805835%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Skazka_Canyon,_Kyrgyzstan_(43713805835).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74267064",
+          "sha1": "5d4a49257af53b10eea8911c386b79fb0c1f5b7a",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:56:31",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Skazka Canyon, Kyrgyzstan (43713805835)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Unidentified Lamiales|Images by Ninara|Wild flowers in Kyrgyzstan|Flickr images reviewed by FlickreviewR 2|Unidentified Angiosperms in Kyrgyzstan|Fairy tale canyon",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Plant to ID, Fairytale Canyon, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-18 05:54",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "[<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/ninara/43713805835/\">https://www.flickr.com/photos/ninara/43713805835/</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74267077,
+      "ns": 6,
+      "title": "File:Skazka Canyon, Kyrgyzstan (43713843865).jpg",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6029703,
+          "width": 3433,
+          "height": 2039,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Skazka_Canyon%2C_Kyrgyzstan_%2843713843865%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2843713843865%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 285,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Skazka_Canyon%2C_Kyrgyzstan_%2843713843865%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2843713843865%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Skazka_Canyon%2C_Kyrgyzstan_%2843713843865%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2843713843865%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 285,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Skazka_Canyon%2C_Kyrgyzstan_%2843713843865%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2843713843865%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Skazka_Canyon%2C_Kyrgyzstan_%2843713843865%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Skazka_Canyon,_Kyrgyzstan_(43713843865).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74267077",
+          "sha1": "e384ab20abcd15afeeb506822a37ab574ca5fb8d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:56:53",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Skazka Canyon, Kyrgyzstan (43713843865)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Images by Ninara|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Fairy tale canyon|Flickr images missing SDC published in",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.158059",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.308216",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairytale Canyon",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-18 06:11",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/43713843865/\">Skazka Canyon, Kyrgyzstan</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74267088,
+      "ns": 6,
+      "title": "File:Skazka Canyon, Kyrgyzstan (43904244194).jpg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6940350,
+          "width": 3128,
+          "height": 2237,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Skazka_Canyon%2C_Kyrgyzstan_%2843904244194%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2843904244194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 343,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Skazka_Canyon%2C_Kyrgyzstan_%2843904244194%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2843904244194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Skazka_Canyon%2C_Kyrgyzstan_%2843904244194%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2843904244194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 343,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Skazka_Canyon%2C_Kyrgyzstan_%2843904244194%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2843904244194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Skazka_Canyon%2C_Kyrgyzstan_%2843904244194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Skazka_Canyon,_Kyrgyzstan_(43904244194).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74267088",
+          "sha1": "acc0be4804ece7679122a816c6408cd0238436b4",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:57:12",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Skazka Canyon, Kyrgyzstan (43904244194)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Images by Ninara|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Fairy tale canyon",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.153509",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.319416",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairytale Canyon",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-18 06:25",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/43904244194/\">Skazka Canyon, Kyrgyzstan</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74267073,
+      "ns": 6,
+      "title": "File:Skazka Canyon, Kyrgyzstan (44573302122).jpg",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6151309,
+          "width": 3385,
+          "height": 2067,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Skazka_Canyon%2C_Kyrgyzstan_%2844573302122%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2844573302122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 293,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Skazka_Canyon%2C_Kyrgyzstan_%2844573302122%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2844573302122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Skazka_Canyon%2C_Kyrgyzstan_%2844573302122%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2844573302122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 293,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Skazka_Canyon%2C_Kyrgyzstan_%2844573302122%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2844573302122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Skazka_Canyon%2C_Kyrgyzstan_%2844573302122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Skazka_Canyon,_Kyrgyzstan_(44573302122).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74267073",
+          "sha1": "84da1d41989ac2e6597fb2e9124b0b956a5c3152",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:56:45",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Skazka Canyon, Kyrgyzstan (44573302122)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Images by Ninara|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Fairy tale canyon",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.160095",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.315254",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairytale Canyon",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-18 06:11",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/44573302122/\">Skazka Canyon, Kyrgyzstan</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74267081,
+      "ns": 6,
+      "title": "File:Skazka Canyon, Kyrgyzstan (44573350192).jpg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6209713,
+          "width": 3134,
+          "height": 2233,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Skazka_Canyon%2C_Kyrgyzstan_%2844573350192%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2844573350192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 342,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Skazka_Canyon%2C_Kyrgyzstan_%2844573350192%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2844573350192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Skazka_Canyon%2C_Kyrgyzstan_%2844573350192%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2844573350192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 342,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Skazka_Canyon%2C_Kyrgyzstan_%2844573350192%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2844573350192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Skazka_Canyon%2C_Kyrgyzstan_%2844573350192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Skazka_Canyon,_Kyrgyzstan_(44573350192).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74267081",
+          "sha1": "3f5f823e3fbaab417e3e72dbb2ef7de22ac22f28",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:57:01",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Skazka Canyon, Kyrgyzstan (44573350192)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Images by Ninara|Flickr images reviewed by FlickreviewR 2|Fairy tale canyon",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairytale Canyon",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-18 06:23",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/44573350192/\">Skazka Canyon, Kyrgyzstan</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74267067,
+      "ns": 6,
+      "title": "File:Skazka Canyon, Kyrgyzstan (44623700211).jpg",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7020804,
+          "width": 3240,
+          "height": 2160,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Skazka_Canyon%2C_Kyrgyzstan_%2844623700211%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2844623700211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Skazka_Canyon%2C_Kyrgyzstan_%2844623700211%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2844623700211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Skazka_Canyon%2C_Kyrgyzstan_%2844623700211%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2844623700211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Skazka_Canyon%2C_Kyrgyzstan_%2844623700211%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2844623700211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Skazka_Canyon%2C_Kyrgyzstan_%2844623700211%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Skazka_Canyon,_Kyrgyzstan_(44623700211).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74267067",
+          "sha1": "29e888df1be4b4612da1b994372fc511dbb7e774",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:56:33",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Skazka Canyon, Kyrgyzstan (44623700211)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Unidentified plants in Kyrgyzstan|Images by Ninara|Flickr images reviewed by FlickreviewR 2|Fairy tale canyon",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairytale Canyon",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-18 05:39",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/44623700211/\">Skazka Canyon, Kyrgyzstan</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74267069,
+      "ns": 6,
+      "title": "File:Skazka Canyon, Kyrgyzstan (44623711181).jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5440343,
+          "width": 3130,
+          "height": 2236,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Skazka_Canyon%2C_Kyrgyzstan_%2844623711181%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2844623711181%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 343,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Skazka_Canyon%2C_Kyrgyzstan_%2844623711181%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2844623711181%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Skazka_Canyon%2C_Kyrgyzstan_%2844623711181%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2844623711181%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 343,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Skazka_Canyon%2C_Kyrgyzstan_%2844623711181%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2844623711181%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Skazka_Canyon%2C_Kyrgyzstan_%2844623711181%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Skazka_Canyon,_Kyrgyzstan_(44623711181).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74267069",
+          "sha1": "49783cd43f467169aa6eced9540061eb803bd119",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:56:38",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Skazka Canyon, Kyrgyzstan (44623711181)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Images by Ninara|Flickr images reviewed by FlickreviewR 2|Fairy tale canyon",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairytale Canyon",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-18 06:07",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/44623711181/\">Skazka Canyon, Kyrgyzstan</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74267085,
+      "ns": 6,
+      "title": "File:Skazka Canyon, Kyrgyzstan (44623799891).jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6588925,
+          "width": 3240,
+          "height": 2160,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Skazka_Canyon%2C_Kyrgyzstan_%2844623799891%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2844623799891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Skazka_Canyon%2C_Kyrgyzstan_%2844623799891%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2844623799891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Skazka_Canyon%2C_Kyrgyzstan_%2844623799891%29.jpg/500px-Skazka_Canyon%2C_Kyrgyzstan_%2844623799891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Skazka_Canyon%2C_Kyrgyzstan_%2844623799891%29.jpg/960px-Skazka_Canyon%2C_Kyrgyzstan_%2844623799891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Skazka_Canyon%2C_Kyrgyzstan_%2844623799891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Skazka_Canyon,_Kyrgyzstan_(44623799891).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74267085",
+          "sha1": "b1edaa976390950fa9e8ca36c1d07b5c19cf0665",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:57:09",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Skazka Canyon, Kyrgyzstan (44623799891)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Images by Ninara|Flickr images reviewed by FlickreviewR 2|Fairy tale canyon",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairytale Canyon",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-18 06:37",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/44623799891/\">Skazka Canyon, Kyrgyzstan</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 131654000,
+      "ns": 6,
+      "title": "File:Иссык-Кульская область, каньон Сказка сверху (2).jpg",
+      "index": 18,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3371705,
+          "width": 5272,
+          "height": 3948,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%D0%98%D1%81%D1%81%D1%8B%D0%BA-%D0%9A%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD_%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg/500px-%D0%98%D1%81%D1%81%D1%8B%D0%BA-%D0%9A%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD_%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 359,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%D0%98%D1%81%D1%81%D1%8B%D0%BA-%D0%9A%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD_%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg/960px-%D0%98%D1%81%D1%81%D1%8B%D0%BA-%D0%9A%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD_%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%D0%98%D1%81%D1%81%D1%8B%D0%BA-%D0%9A%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD_%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg/500px-%D0%98%D1%81%D1%81%D1%8B%D0%BA-%D0%9A%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD_%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 359,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%D0%98%D1%81%D1%81%D1%8B%D0%BA-%D0%9A%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD_%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg/960px-%D0%98%D1%81%D1%81%D1%8B%D0%BA-%D0%9A%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD_%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/%D0%98%D1%81%D1%81%D1%8B%D0%BA-%D0%9A%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD_%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%98%D1%81%D1%81%D1%8B%D0%BA-%D0%9A%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C,_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD_%D0%A1%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83_(2).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=131654000",
+          "sha1": "8910ca9042cad30f76d94b881804c2cd0b1b6cd2",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-05-08 03:31:43",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Иссык-Кульская область, каньон Сказка сверху (2)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Files with coordinates missing SDC location of creation|Content media by years - NWR-Hist - 2023|Aerial photographs of Issyk-Kul Region|Orthophotos of Kyrgyzstan|Fairy tale canyon|Aerial photographs by Nikolay Bulykin|Taken with NWR-Hist Drone (Mavic 3)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.154943",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "77.359067",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Fairy tale canyon, Issyk-Kul Province, Kyrgyzstan.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-04-27 15:53:44",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q99741741\" class=\"extiw\" title=\"d:Q99741741\"><span title=\"Wikimedian\">Nikolai Bulykin</span></a></bdi>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 174351024,
+      "ns": 6,
+      "title": "File:A-Anderson Beauty & Beast.png",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 831831,
+          "width": 582,
+          "height": 707,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/A-Anderson_Beauty_%26_Beast.png/500px-A-Anderson_Beauty_%26_Beast.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 583,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/7/73/A-Anderson_Beauty_%26_Beast.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/A-Anderson_Beauty_%26_Beast.png/500px-A-Anderson_Beauty_%26_Beast.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 583,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/7/73/A-Anderson_Beauty_%26_Beast.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/A-Anderson_Beauty_%26_Beast.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:A-Anderson_Beauty_%26_Beast.png",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=174351024",
+          "sha1": "416e1494fca5a5b764e174c49201c5591f11ff6d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2025-09-04 07:26:59",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "A-Anderson Beauty & Beast",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "La Belle et la Bête (1740, de Villeneuve)|PD US expired",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Anne Anderson (illustrator), Old, Old Fairy Tales. Thomas Nelson &amp; Sons of New York, c. 1910",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1910",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://artpassions.net/cgi-bin/anderson.pl?artist=anderson&amp;img=anderson_old_beautybeast.jpg\">https://artpassions.net/cgi-bin/anderson.pl?artist=anderson&amp;img=anderson_old_beautybeast.jpg</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Anne Anderson",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 186499855,
+      "ns": 6,
+      "title": "File:A young woman uses a hammer and chisel to shape traditional stone grinding discs (chakki) at an outdoor fair..jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 4843748,
+          "width": 3072,
+          "height": 4096,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/A_young_woman_uses_a_hammer_and_chisel_to_shape_traditional_stone_grinding_discs_%28chakki%29_at_an_outdoor_fair..jpg/500px-A_young_woman_uses_a_hammer_and_chisel_to_shape_traditional_stone_grinding_discs_%28chakki%29_at_an_outdoor_fair..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 640,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/A_young_woman_uses_a_hammer_and_chisel_to_shape_traditional_stone_grinding_discs_%28chakki%29_at_an_outdoor_fair..jpg/960px-A_young_woman_uses_a_hammer_and_chisel_to_shape_traditional_stone_grinding_discs_%28chakki%29_at_an_outdoor_fair..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/A_young_woman_uses_a_hammer_and_chisel_to_shape_traditional_stone_grinding_discs_%28chakki%29_at_an_outdoor_fair..jpg/500px-A_young_woman_uses_a_hammer_and_chisel_to_shape_traditional_stone_grinding_discs_%28chakki%29_at_an_outdoor_fair..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 640,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/A_young_woman_uses_a_hammer_and_chisel_to_shape_traditional_stone_grinding_discs_%28chakki%29_at_an_outdoor_fair..jpg/960px-A_young_woman_uses_a_hammer_and_chisel_to_shape_traditional_stone_grinding_discs_%28chakki%29_at_an_outdoor_fair..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/A_young_woman_uses_a_hammer_and_chisel_to_shape_traditional_stone_grinding_discs_%28chakki%29_at_an_outdoor_fair..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:A_young_woman_uses_a_hammer_and_chisel_to_shape_traditional_stone_grinding_discs_(chakki)_at_an_outdoor_fair..jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=186499855",
+          "sha1": "728e29432ef81fb839e1575ed40fe39765b5066a",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-03-19 18:38:17",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "A young woman uses a hammer and chisel to shape traditional stone grinding discs (chakki) at an outdoor fair.",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Uploaded with Mobile/Android|Files with coordinates missing SDC location of creation|Images from Wiki Loves Folklore 2026|Images from Wiki Loves Folklore 2026 in India|Photographs taken on 2026-02-23",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "24.848437",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "79.924723",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "A young woman artisan sits cross-legged on a gravel-covered ground, using a metal hammer and chisel to shape a sandstone block. Beside her is a tall stack of traditional circular grinding stones (chakki or silbatta), used for grinding grain and spices in Indian households. Stone chips and dust surround her workspace under a makeshift shade. Her focused expression and skilled posture reflect the continuation of a traditional stone-crafting heritage that is often passed down within families in the stone artisan communities of Madhya Pradesh, India.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "23 February 2026 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Archies2804\" title=\"User:Archies2804\">Archies2804</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 102154607,
+      "ns": 6,
+      "title": "File:Andaman Islands, Trees by the sea at night, Full moon night.jpg",
+      "index": 9,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7408559,
+          "width": 4032,
+          "height": 2688,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Andaman_Islands%2C_Trees_by_the_sea_at_night%2C_Full_moon_night.jpg/500px-Andaman_Islands%2C_Trees_by_the_sea_at_night%2C_Full_moon_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Andaman_Islands%2C_Trees_by_the_sea_at_night%2C_Full_moon_night.jpg/960px-Andaman_Islands%2C_Trees_by_the_sea_at_night%2C_Full_moon_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Andaman_Islands%2C_Trees_by_the_sea_at_night%2C_Full_moon_night.jpg/500px-Andaman_Islands%2C_Trees_by_the_sea_at_night%2C_Full_moon_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Andaman_Islands%2C_Trees_by_the_sea_at_night%2C_Full_moon_night.jpg/960px-Andaman_Islands%2C_Trees_by_the_sea_at_night%2C_Full_moon_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Andaman_Islands%2C_Trees_by_the_sea_at_night%2C_Full_moon_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Andaman_Islands,_Trees_by_the_sea_at_night,_Full_moon_night.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=102154607",
+          "sha1": "d300eafcfeb9940b827653ee83b7063ee6d01746",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-23 15:52:50",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Andaman Islands, Trees by the sea at night, Full moon night",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Photos by Vyacheslav Argenberg|Taken with Olympus E-P1|Neil Island|ISO speed rating 1600|Self-published work|Long exposure photography in nature|F-number f/3.5|Night in Andaman and Nicobar Islands|Nature of the Andaman and Nicobar Islands|Trees in Andaman and Nicobar Islands|Long exposure photographs of India|Exposure time 2.5 sec|Taken under moonlight|Moonlight in India|Long exposures (clouds)|Night landscapes|India photographs taken on 2009-12-03|Clouds and night sky in India|Full moon in India|Photos by Vyacheslav Argenberg in South India|Lens focal length 14 mm|Photos by Vyacheslav Argenberg in 2009",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "A night of mystery, silence and magic on the coast of Andaman Sea. The settlers named the beaches of Neil Island after mythical characters of the epic Ramayana (Bharatpur, Laxmanpur, Sitapur, Ramnagar). Shaheed Dweep, Neil Island, Andaman and Nicobar Islands, Indian Ocean.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "Taken on 3 December 2009, 19:41:50",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Argenberg\" title=\"User:Argenberg\">Vyacheslav Argenberg</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Attribution": {
+              "value": "© <a href=\"//commons.wikimedia.org/wiki/User:Argenberg\" title=\"User:Argenberg\">Vyacheslav Argenberg</a>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 100175727,
+      "ns": 6,
+      "title": "File:Come And Go With Empty Hand.jpg",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7978640,
+          "width": 5600,
+          "height": 4000,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Come_And_Go_With_Empty_Hand.jpg/500px-Come_And_Go_With_Empty_Hand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 343,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Come_And_Go_With_Empty_Hand.jpg/960px-Come_And_Go_With_Empty_Hand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Come_And_Go_With_Empty_Hand.jpg/500px-Come_And_Go_With_Empty_Hand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 343,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Come_And_Go_With_Empty_Hand.jpg/960px-Come_And_Go_With_Empty_Hand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Come_And_Go_With_Empty_Hand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Come_And_Go_With_Empty_Hand.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=100175727",
+          "sha1": "a79651db4bfe439707d83febd9a0eb1068f42e23",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-02-21 16:13:02",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Come And Go With Empty Hand",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Indian religions|Karma|Hindu philosophical concepts|Folk religion|Personifications of death|Afterlife|Motion blur|Dialogue|Jatra (theatre)|Self-published work|Images from Wiki Loves Folklore 2021|Images from Wiki Loves Folklore 2021 in India|Folktales|Images from Wiki Loves Folklore 2021 to check|Uploaded via Campaign:wlf 2021",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "When we born at the time, we came out from our mother’s womb with empty hand and when we die we can not bring anything from the earth and we become a dust. We do not know where we came from and we have no idea where we going.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2020-03-16 15:34:40",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:TAPAS_KUMAR_HALDER&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:TAPAS KUMAR HALDER (page does not exist)\">TAPAS KUMAR HALDER</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 93331970,
+      "ns": 6,
+      "title": "File:Jhuli.jpg",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 60773,
+          "width": 400,
+          "height": 513,
+          "thumburl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Jhuli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "thumbwidth": 480,
+          "thumbheight": 616,
+          "thumbattribs": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Jhuli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 616
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Jhuli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jhuli.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=93331970",
+          "sha1": "29ba0d276374d8abbb91d33fe58ea1ede510f1d3",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2020-08-20 11:27:23",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Jhuli",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD India|Bengali language|Folktales|PD-old missing SDC copyright status|Bengali-language literature",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Cover design of Thakurmar Jhuli (1907)",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1907",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "Thakurmar Jhuli (1907). (Book)",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Dakshinaranjan Mitra Majumdar",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 129556342,
+      "ns": 6,
+      "title": "File:Lakshmi Pooja.jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6412308,
+          "width": 3024,
+          "height": 4032,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lakshmi_Pooja.jpg/500px-Lakshmi_Pooja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 640,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lakshmi_Pooja.jpg/960px-Lakshmi_Pooja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lakshmi_Pooja.jpg/500px-Lakshmi_Pooja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 640,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lakshmi_Pooja.jpg/960px-Lakshmi_Pooja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Lakshmi_Pooja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lakshmi_Pooja.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=129556342",
+          "sha1": "d2b6820544795c11e099551ca9f6b35d2c05622e",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-03-13 10:18:22",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Lakshmi Pooja",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Self-published work|Images from Wiki Loves Folklore 2023|Images from Wiki Loves Folklore 2023 in India|Folktales|Images from Wiki Loves Folklore 2023 to check|Uploaded via Campaign:wlf 2023",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "The Lakshmi pooja happens once a year in every household. It depicts the folklore where goddess Lakhsmi represents wealth and prosperity and each individual prays and performs this ritual (pooja) to seek her blessings.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2022-12-22 15:32:46",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Rshenoy917&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Rshenoy917 (page does not exist)\">Rshenoy917</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 1125049,
+      "ns": 6,
+      "title": "File:Poor little birdie teased by Richard Doyle.jpg",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 67184,
+          "width": 625,
+          "height": 407,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Poor_little_birdie_teased_by_Richard_Doyle.jpg/500px-Poor_little_birdie_teased_by_Richard_Doyle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 313,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Poor_little_birdie_teased_by_Richard_Doyle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Poor_little_birdie_teased_by_Richard_Doyle.jpg/500px-Poor_little_birdie_teased_by_Richard_Doyle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 313,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Poor_little_birdie_teased_by_Richard_Doyle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Poor_little_birdie_teased_by_Richard_Doyle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Poor_little_birdie_teased_by_Richard_Doyle.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=1125049",
+          "sha1": "ee05909fa87923e254ef5ce013b07071693c04a3",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2006-09-01 10:13:34",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Poor little birdie teased by Richard Doyle",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Birds in art|PD Old|Elves in art|CC-PD-Mark|Pointing right in art|People with birds in art|In Fairy Land (1870) by Richard Doyle|WikiElf users",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<i>Poor little birdie teased</i>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "See, for example, <a rel=\"nofollow\" class=\"external text\" href=\"http://www.art.com/asp/sp-asp/_/PD--12256670/SP--A/IGID--1630633/Poor_Little_Birdie_Teased.htm\">Art.com</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Richard_Doyle_(illustrator)\" class=\"extiw\" title=\"w:en:Richard Doyle (illustrator)\"><span title=\"British illustrator (1824-1883)\">Richard Doyle</span></a></bdi>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "PD",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 114803383,
+      "ns": 6,
+      "title": "File:Stamp of Indonesia - 1999 - Colnect 254884 - Folk Tales.jpeg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 86276,
+          "width": 548,
+          "height": 475,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Stamp_of_Indonesia_-_1999_-_Colnect_254884_-_Folk_Tales.jpeg/500px-Stamp_of_Indonesia_-_1999_-_Colnect_254884_-_Folk_Tales.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 416,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Stamp_of_Indonesia_-_1999_-_Colnect_254884_-_Folk_Tales.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Stamp_of_Indonesia_-_1999_-_Colnect_254884_-_Folk_Tales.jpeg/500px-Stamp_of_Indonesia_-_1999_-_Colnect_254884_-_Folk_Tales.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 416,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Stamp_of_Indonesia_-_1999_-_Colnect_254884_-_Folk_Tales.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Stamp_of_Indonesia_-_1999_-_Colnect_254884_-_Folk_Tales.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Stamp_of_Indonesia_-_1999_-_Colnect_254884_-_Folk_Tales.jpeg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=114803383",
+          "sha1": "68fcb2374e5eef91f3895c9c1d4c55ef7fcfba2c",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2022-01-30 10:04:28",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Stamp of Indonesia - 1999 - Colnect 254884 - Folk Tales",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD Indonesian Government|1999 stamps of Indonesia|5000 Indonesian rupiahs stamps",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "souvenir sheet",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1999",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://colnect.com/en/stamps/stamp/254884-Folk_Tales-Folk_tales-Indonesia\">https://colnect.com/en/stamps/stamp/254884-Folk_Tales-Folk_tales-Indonesia</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Post of Indonesia",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This file is in the <b><a href=\"https://en.wikipedia.org/wiki/Public_domain\" class=\"extiw\" title=\"w:Public domain\">public domain</a></b> in <a href=\"https://en.wikipedia.org/wiki/Indonesia\" class=\"extiw\" title=\"w:Indonesia\">Indonesia</a>, because it is published and distributed by the Government of Republic of Indonesia, according to <b>Article 43 of <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/Law-ID-No-28-of-2014/page/n17/mode/2up\">Law 28 of 2014 on copyrights</a></b>.</i>\n<div style=\"font-size:small; font-style:italic; margin-left:1em;\">\n<p>Any of the following acts are not considered Copyright infringement:\n</p>\n<ol style=\"list-style-type:lower-alpha;\">\n<li> Publication, Distribution, Communication, and/or Reproduction of State emblems and national anthem in accordance with their original nature;</li>\n<li> Any Publication, Distribution, Communication, and/or Reproduction executed by or on behalf of the government, unless stated to be protected by laws and regulations, a statement to such Works, or when Publication, Distribution, Communication, and/or Reproduction to such Works are made;</li>\n...\n<li value=\"5\"> Reproduction, Publication, and/or Distribution of Portraits of the President, Vice President, former Presidents, former Vice Presidents, National Heroes, heads of State institutions, heads of ministries/nonministerial government agencies, and/or the heads of regions by taking into account the dignity and appropriateness in accordance with the provisions of laws and regulations.</li>\n</ol>\n</div>\n<hr>\n<p><span style=\"font-size:small;line-height:1.4\" class=\"plainlinks noprint\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ar\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ar\"><bdi class=\"language lang-ar\" lang=\"ar\">العربية</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ban\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ban\"><bdi class=\"language lang-ban\" lang=\"en\">Basa Bali</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/en\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/en\"><bdi class=\"language lang-en\" lang=\"en\">English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/id\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/id\"><bdi class=\"language lang-id\" lang=\"id\">Bahasa Indonesia</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ja\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ja\"><bdi class=\"language lang-ja\" lang=\"ja\">日本語</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/jax\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/jax\"><bdi class=\"language lang-jax\" lang=\"jax\">Bahaso Jambi</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/jv\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/jv\"><bdi class=\"language lang-jv\" lang=\"jv\">Jawa</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ko\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ko\"><bdi class=\"language lang-ko\" lang=\"ko\">한국어</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/min\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/min\"><bdi class=\"language lang-min\" lang=\"min\">Minangkabau</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/mk\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/mk\"><bdi class=\"language lang-mk\" lang=\"mk\">македонски</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ms\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ms\"><bdi class=\"language lang-ms\" lang=\"ms\">Bahasa Melayu</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/pt\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/pt\"><bdi class=\"language lang-pt\" lang=\"pt\">português</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ru\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ru\"><bdi class=\"language lang-ru\" lang=\"ru\">русский</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/su\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/su\"><bdi class=\"language lang-su\" lang=\"su\">Sunda</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/zh\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/zh\"><bdi class=\"language lang-zh\" lang=\"zh\">中文</bdi></a> <b>∙</b> <small class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/w/index.php?title=Template:PD-IDGov/lang&amp;action=edit\" href=\"https://commons.wikimedia.org/w/index.php?title=Template:PD-IDGov/lang&amp;action=edit\">+/−</a></small></span>\n</p>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:National_emblem_of_Indonesia_Garuda_Pancasila.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/National_emblem_of_Indonesia_Garuda_Pancasila.svg/120px-National_emblem_of_Indonesia_Garuda_Pancasila.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"69\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/National_emblem_of_Indonesia_Garuda_Pancasila.svg/250px-National_emblem_of_Indonesia_Garuda_Pancasila.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"550\"></a><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 114868282,
+      "ns": 6,
+      "title": "File:Stamp of Indonesia - 2001 - Colnect 261502 - Folk Tales - Batang Tuaka.jpeg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 53116,
+          "width": 503,
+          "height": 310,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Stamp_of_Indonesia_-_2001_-_Colnect_261502_-_Folk_Tales_-_Batang_Tuaka.jpeg/500px-Stamp_of_Indonesia_-_2001_-_Colnect_261502_-_Folk_Tales_-_Batang_Tuaka.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 296,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Stamp_of_Indonesia_-_2001_-_Colnect_261502_-_Folk_Tales_-_Batang_Tuaka.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Stamp_of_Indonesia_-_2001_-_Colnect_261502_-_Folk_Tales_-_Batang_Tuaka.jpeg/500px-Stamp_of_Indonesia_-_2001_-_Colnect_261502_-_Folk_Tales_-_Batang_Tuaka.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 296,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Stamp_of_Indonesia_-_2001_-_Colnect_261502_-_Folk_Tales_-_Batang_Tuaka.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Stamp_of_Indonesia_-_2001_-_Colnect_261502_-_Folk_Tales_-_Batang_Tuaka.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Stamp_of_Indonesia_-_2001_-_Colnect_261502_-_Folk_Tales_-_Batang_Tuaka.jpeg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=114868282",
+          "sha1": "865770d4f748b739186a275ebd8462c454fa58c4",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2022-02-01 06:08:55",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Stamp of Indonesia - 2001 - Colnect 261502 - Folk Tales - Batang Tuaka",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD Indonesian Government|2001 stamps of Indonesia|900 Indonesian rupiahs stamps",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Stamp",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2001",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://colnect.com/en/stamps/stamp/261502-Folk_Tales-_Batang_Tuaka-Folk_tales-Indonesia\">https://colnect.com/en/stamps/stamp/261502-Folk_Tales-_Batang_Tuaka-Folk_tales-Indonesia</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Post of Indonesia",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This file is in the <b><a href=\"https://en.wikipedia.org/wiki/Public_domain\" class=\"extiw\" title=\"w:Public domain\">public domain</a></b> in <a href=\"https://en.wikipedia.org/wiki/Indonesia\" class=\"extiw\" title=\"w:Indonesia\">Indonesia</a>, because it is published and distributed by the Government of Republic of Indonesia, according to <b>Article 43 of <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/Law-ID-No-28-of-2014/page/n17/mode/2up\">Law 28 of 2014 on copyrights</a></b>.</i>\n<div style=\"font-size:small; font-style:italic; margin-left:1em;\">\n<p>Any of the following acts are not considered Copyright infringement:\n</p>\n<ol style=\"list-style-type:lower-alpha;\">\n<li> Publication, Distribution, Communication, and/or Reproduction of State emblems and national anthem in accordance with their original nature;</li>\n<li> Any Publication, Distribution, Communication, and/or Reproduction executed by or on behalf of the government, unless stated to be protected by laws and regulations, a statement to such Works, or when Publication, Distribution, Communication, and/or Reproduction to such Works are made;</li>\n...\n<li value=\"5\"> Reproduction, Publication, and/or Distribution of Portraits of the President, Vice President, former Presidents, former Vice Presidents, National Heroes, heads of State institutions, heads of ministries/nonministerial government agencies, and/or the heads of regions by taking into account the dignity and appropriateness in accordance with the provisions of laws and regulations.</li>\n</ol>\n</div>\n<hr>\n<p><span style=\"font-size:small;line-height:1.4\" class=\"plainlinks noprint\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ar\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ar\"><bdi class=\"language lang-ar\" lang=\"ar\">العربية</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ban\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ban\"><bdi class=\"language lang-ban\" lang=\"en\">Basa Bali</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/en\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/en\"><bdi class=\"language lang-en\" lang=\"en\">English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/id\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/id\"><bdi class=\"language lang-id\" lang=\"id\">Bahasa Indonesia</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ja\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ja\"><bdi class=\"language lang-ja\" lang=\"ja\">日本語</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/jax\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/jax\"><bdi class=\"language lang-jax\" lang=\"jax\">Bahaso Jambi</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/jv\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/jv\"><bdi class=\"language lang-jv\" lang=\"jv\">Jawa</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ko\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ko\"><bdi class=\"language lang-ko\" lang=\"ko\">한국어</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/min\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/min\"><bdi class=\"language lang-min\" lang=\"min\">Minangkabau</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/mk\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/mk\"><bdi class=\"language lang-mk\" lang=\"mk\">македонски</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ms\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ms\"><bdi class=\"language lang-ms\" lang=\"ms\">Bahasa Melayu</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/pt\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/pt\"><bdi class=\"language lang-pt\" lang=\"pt\">português</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ru\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ru\"><bdi class=\"language lang-ru\" lang=\"ru\">русский</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/su\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/su\"><bdi class=\"language lang-su\" lang=\"su\">Sunda</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/zh\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/zh\"><bdi class=\"language lang-zh\" lang=\"zh\">中文</bdi></a> <b>∙</b> <small class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/w/index.php?title=Template:PD-IDGov/lang&amp;action=edit\" href=\"https://commons.wikimedia.org/w/index.php?title=Template:PD-IDGov/lang&amp;action=edit\">+/−</a></small></span>\n</p>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:National_emblem_of_Indonesia_Garuda_Pancasila.svg\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/National_emblem_of_Indonesia_Garuda_Pancasila.svg/120px-National_emblem_of_Indonesia_Garuda_Pancasila.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"69\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/National_emblem_of_Indonesia_Garuda_Pancasila.svg/250px-National_emblem_of_Indonesia_Garuda_Pancasila.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"550\"></a><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 114868664,
+      "ns": 6,
+      "title": "File:Stamp of Indonesia - 2001 - Colnect 261516 - Folk Tales - Ile Mauraja.jpeg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 11135,
+          "width": 103,
+          "height": 65,
+          "thumburl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Stamp_of_Indonesia_-_2001_-_Colnect_261516_-_Folk_Tales_-_Ile_Mauraja.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "thumbwidth": 480,
+          "thumbheight": 303,
+          "thumbattribs": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Stamp_of_Indonesia_-_2001_-_Colnect_261516_-_Folk_Tales_-_Ile_Mauraja.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 303
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Stamp_of_Indonesia_-_2001_-_Colnect_261516_-_Folk_Tales_-_Ile_Mauraja.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Stamp_of_Indonesia_-_2001_-_Colnect_261516_-_Folk_Tales_-_Ile_Mauraja.jpeg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=114868664",
+          "sha1": "d44810d5cb52fd051242ebaf4a54aeffb0f84a92",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2022-02-01 06:35:16",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Stamp of Indonesia - 2001 - Colnect 261516 - Folk Tales - Ile Mauraja",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD Indonesian Government|2001 stamps of Indonesia|900 Indonesian rupiahs stamps",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Stamp",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2001",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://colnect.com/en/stamps/stamp/261516-Folk_Tales-_Ile_Mauraja-Folk_tales-Indonesia\">https://colnect.com/en/stamps/stamp/261516-Folk_Tales-_Ile_Mauraja-Folk_tales-Indonesia</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Post of Indonesia",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This file is in the <b><a href=\"https://en.wikipedia.org/wiki/Public_domain\" class=\"extiw\" title=\"w:Public domain\">public domain</a></b> in <a href=\"https://en.wikipedia.org/wiki/Indonesia\" class=\"extiw\" title=\"w:Indonesia\">Indonesia</a>, because it is published and distributed by the Government of Republic of Indonesia, according to <b>Article 43 of <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/Law-ID-No-28-of-2014/page/n17/mode/2up\">Law 28 of 2014 on copyrights</a></b>.</i>\n<div style=\"font-size:small; font-style:italic; margin-left:1em;\">\n<p>Any of the following acts are not considered Copyright infringement:\n</p>\n<ol style=\"list-style-type:lower-alpha;\">\n<li> Publication, Distribution, Communication, and/or Reproduction of State emblems and national anthem in accordance with their original nature;</li>\n<li> Any Publication, Distribution, Communication, and/or Reproduction executed by or on behalf of the government, unless stated to be protected by laws and regulations, a statement to such Works, or when Publication, Distribution, Communication, and/or Reproduction to such Works are made;</li>\n...\n<li value=\"5\"> Reproduction, Publication, and/or Distribution of Portraits of the President, Vice President, former Presidents, former Vice Presidents, National Heroes, heads of State institutions, heads of ministries/nonministerial government agencies, and/or the heads of regions by taking into account the dignity and appropriateness in accordance with the provisions of laws and regulations.</li>\n</ol>\n</div>\n<hr>\n<p><span style=\"font-size:small;line-height:1.4\" class=\"plainlinks noprint\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ar\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ar\"><bdi class=\"language lang-ar\" lang=\"ar\">العربية</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ban\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ban\"><bdi class=\"language lang-ban\" lang=\"en\">Basa Bali</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/en\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/en\"><bdi class=\"language lang-en\" lang=\"en\">English</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/id\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/id\"><bdi class=\"language lang-id\" lang=\"id\">Bahasa Indonesia</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ja\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ja\"><bdi class=\"language lang-ja\" lang=\"ja\">日本語</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/jax\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/jax\"><bdi class=\"language lang-jax\" lang=\"jax\">Bahaso Jambi</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/jv\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/jv\"><bdi class=\"language lang-jv\" lang=\"jv\">Jawa</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ko\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ko\"><bdi class=\"language lang-ko\" lang=\"ko\">한국어</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/min\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/min\"><bdi class=\"language lang-min\" lang=\"min\">Minangkabau</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/mk\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/mk\"><bdi class=\"language lang-mk\" lang=\"mk\">македонски</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ms\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ms\"><bdi class=\"language lang-ms\" lang=\"ms\">Bahasa Melayu</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/pt\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/pt\"><bdi class=\"language lang-pt\" lang=\"pt\">português</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/ru\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/ru\"><bdi class=\"language lang-ru\" lang=\"ru\">русский</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/su\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/su\"><bdi class=\"language lang-su\" lang=\"su\">Sunda</bdi></a> <b>∙</b> <a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/Template:PD-IDGov/zh\" href=\"https://commons.wikimedia.org/wiki/Template:PD-IDGov/zh\"><bdi class=\"language lang-zh\" lang=\"zh\">中文</bdi></a> <b>∙</b> <small class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/w/index.php?title=Template:PD-IDGov/lang&amp;action=edit\" href=\"https://commons.wikimedia.org/w/index.php?title=Template:PD-IDGov/lang&amp;action=edit\">+/−</a></small></span>\n</p>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:National_emblem_of_Indonesia_Garuda_Pancasila.svg\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/National_emblem_of_Indonesia_Garuda_Pancasila.svg/120px-National_emblem_of_Indonesia_Garuda_Pancasila.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"69\" class=\"mw-file-element\" srcset=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/National_emblem_of_Indonesia_Garuda_Pancasila.svg/250px-National_emblem_of_Indonesia_Garuda_Pancasila.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"550\"></a><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 118174528,
+      "ns": 6,
+      "title": "File:Stone soup preparation.gif",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 4498256,
+          "width": 1024,
+          "height": 681,
+          "duration": 0.9999999999999999,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Stone_soup_preparation.gif/500px-Stone_soup_preparation.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 319,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Stone_soup_preparation.gif/960px-Stone_soup_preparation.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Stone_soup_preparation.gif/500px-Stone_soup_preparation.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 319,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Stone_soup_preparation.gif/960px-Stone_soup_preparation.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Stone_soup_preparation.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Stone_soup_preparation.gif",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=118174528",
+          "sha1": "8063930ab1678900bd2d4c62ae977b1abe74b5e8",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2022-05-20 07:38:15",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Stone soup preparation",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Potato soup|Stone Soup|Self-published work|Stop motion animations|Ladles in art|Carrot stews",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "A stone soup is prepared by starting with a mere stone, adding more ingredients, and finally removing the stone",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2022-05-18",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Diomidis_Spinellis\" title=\"User:Diomidis Spinellis\">Diomidis Spinellis</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 136518524,
+      "ns": 6,
+      "title": "File:The Negotiation 1999.jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 14772385,
+          "width": 3307,
+          "height": 4120,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Negotiation_1999.jpg/500px-The_Negotiation_1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 598,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Negotiation_1999.jpg/960px-The_Negotiation_1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Negotiation_1999.jpg/500px-The_Negotiation_1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 598,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Negotiation_1999.jpg/960px-The_Negotiation_1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/The_Negotiation_1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Negotiation_1999.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=136518524",
+          "sha1": "b4dcd42942eee6393b7b1cb05cb3d67cd4ce14df",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-08-27 14:23:52",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "The Negotiation 1999",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Mezzotints|Self-published work|Twrch Trwyth|Gwrhyr Gwalstawd Ieithoedd|Shirley Jones (artist)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<a class=\"external text\" href=\"https://en.wikipedia.org/wiki/Mezzotint\">Mezzotint</a> inspired by Jones' translation of part of the tale of <a class=\"external text\" href=\"https://en.wikipedia.org/wiki/Culhwch_and_Olwen\">Culhwch and Olwen</a> in <a class=\"external text\" href=\"https://en.wikipedia.org/wiki/Mabinogion\">The Mabinogion</a>. In this story, the hardest task set Culhwch is to obtain the comb, razor and scissors from behind the ear of the giant boar, <a class=\"external text\" href=\"https://en.wikipedia.org/wiki/Twrch_Trwyth\">Twrch Trwyth</a>. This is eventually achieved following a negotiation between <a class=\"external text\" href=\"https://en.wikipedia.org/wiki/Gwrhyr_Gwalstawd_Ieithoedd\">Gwrhyr</a>, in the form of a bird, and Grugyn Silver Bristle, Twrch's son.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1999",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/jones-y-morgrugyn-cloff/page/n15/mode/2up\">Shirley Jones, 'Culhwch and Olwen: The Negotiation',<i>Y Morgrugyn Cloff</i> (The Red Hen Press, 1999)</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a class=\"external text\" href=\"https://en.wikipedia.org/wiki/Shirley_Jones_(artist)\">Shirley Jones</a>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "If using in whole or part, cite: Shirley Jones, <i>Y Morgrugyn Cloff</i> (The Red Hen Press, 1999)",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 186774308,
+      "ns": 6,
+      "title": "File:The Volcanic Rock Formation \"The Bride\" (\"Brura\") on Jeloy Island in the Norwegian Oslofjord.jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3956367,
+          "width": 4368,
+          "height": 2912,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/The_Volcanic_Rock_Formation_%22The_Bride%22_%28%22Brura%22%29_on_Jeloy_Island_in_the_Norwegian_Oslofjord.jpg/500px-The_Volcanic_Rock_Formation_%22The_Bride%22_%28%22Brura%22%29_on_Jeloy_Island_in_the_Norwegian_Oslofjord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/The_Volcanic_Rock_Formation_%22The_Bride%22_%28%22Brura%22%29_on_Jeloy_Island_in_the_Norwegian_Oslofjord.jpg/960px-The_Volcanic_Rock_Formation_%22The_Bride%22_%28%22Brura%22%29_on_Jeloy_Island_in_the_Norwegian_Oslofjord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/The_Volcanic_Rock_Formation_%22The_Bride%22_%28%22Brura%22%29_on_Jeloy_Island_in_the_Norwegian_Oslofjord.jpg/500px-The_Volcanic_Rock_Formation_%22The_Bride%22_%28%22Brura%22%29_on_Jeloy_Island_in_the_Norwegian_Oslofjord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/The_Volcanic_Rock_Formation_%22The_Bride%22_%28%22Brura%22%29_on_Jeloy_Island_in_the_Norwegian_Oslofjord.jpg/960px-The_Volcanic_Rock_Formation_%22The_Bride%22_%28%22Brura%22%29_on_Jeloy_Island_in_the_Norwegian_Oslofjord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/The_Volcanic_Rock_Formation_%22The_Bride%22_%28%22Brura%22%29_on_Jeloy_Island_in_the_Norwegian_Oslofjord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Volcanic_Rock_Formation_%22The_Bride%22_(%22Brura%22)_on_Jeloy_Island_in_the_Norwegian_Oslofjord.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=186774308",
+          "sha1": "fcf960eb34bef88b32192eb18066c6031a03cc96",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-03-23 12:05:12",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "The Volcanic Rock Formation \"The Bride\" (\"Brura\") on Jeloy Island in the Norwegian Oslofjord",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Creative Commons Attribution-Share Alike missing SDC copyright status|Self-published work|Creative Commons Attribution-Share Alike 4.0 missing SDC copyright license|Self-published work missing SDC copyright license|Photographic silhouettes of rocks|Images from Wiki Loves Folklore 2026|Images from Wiki Loves Folklore 2026 in Norway|Images from Wiki Loves Folklore 2026 to check|Uploaded via Campaign:wlf 2026",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "A unique rock formation associated with an old fairy tale was photographed against a crystal clear winter evening sky and the glowing sunset",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2006-11-12 17:49:46",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Professionalnorwegianphotographer\" title=\"User:Professionalnorwegianphotographer\">Professionalnorwegianphotographer</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 112815796,
+      "ns": 6,
+      "title": "File:চম্পাৱতী.jpg",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 502774,
+          "width": 2200,
+          "height": 1439,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E0%A6%9A%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A7%B1%E0%A6%A4%E0%A7%80.jpg/500px-%E0%A6%9A%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A7%B1%E0%A6%A4%E0%A7%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 314,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E0%A6%9A%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A7%B1%E0%A6%A4%E0%A7%80.jpg/960px-%E0%A6%9A%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A7%B1%E0%A6%A4%E0%A7%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E0%A6%9A%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A7%B1%E0%A6%A4%E0%A7%80.jpg/500px-%E0%A6%9A%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A7%B1%E0%A6%A4%E0%A7%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 314,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%E0%A6%9A%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A7%B1%E0%A6%A4%E0%A7%80.jpg/960px-%E0%A6%9A%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A7%B1%E0%A6%A4%E0%A7%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%E0%A6%9A%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A7%B1%E0%A6%A4%E0%A7%80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A7%B1%E0%A6%A4%E0%A7%80.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=112815796",
+          "sha1": "88d5a5bea072f07a6241cfdeade9deb4a0c05d3d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-11-25 19:03:40",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "চম্পাৱতী",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Culture of Assam|Assamese Wikipedia|Self-published work|Uploaded with Mobile/Android|Photographs taken on 2021-11-26|Folktales",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "লক্ষ্মীনাথ বেজবৰুৱাদেৱৰ \"বুঢ়ী আইৰ সাধু\" পুথিখনৰ এটা সাধু \"চম্পাৱতী\" ।\n<p>ছবি :- ভাৰ্গৱ জ্যোতি বুঢ়া গোহাঁই\n</p>\n( ডিজিটেল আৰ্ট )",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "26 November 2021 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Bhargov_Buragohain&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Bhargov Buragohain (page does not exist)\">Bhargov Buragohain</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 112816053,
+      "ns": 6,
+      "title": "File:চিলনীৰ জীয়েকৰ সাধু.jpg",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 665411,
+          "width": 2280,
+          "height": 3000,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/%E0%A6%9A%E0%A6%BF%E0%A6%B2%E0%A6%A8%E0%A7%80%E0%A7%B0_%E0%A6%9C%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%95%E0%A7%B0_%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A7%81.jpg/500px-%E0%A6%9A%E0%A6%BF%E0%A6%B2%E0%A6%A8%E0%A7%80%E0%A7%B0_%E0%A6%9C%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%95%E0%A7%B0_%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A7%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 632,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/%E0%A6%9A%E0%A6%BF%E0%A6%B2%E0%A6%A8%E0%A7%80%E0%A7%B0_%E0%A6%9C%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%95%E0%A7%B0_%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A7%81.jpg/960px-%E0%A6%9A%E0%A6%BF%E0%A6%B2%E0%A6%A8%E0%A7%80%E0%A7%B0_%E0%A6%9C%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%95%E0%A7%B0_%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A7%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/%E0%A6%9A%E0%A6%BF%E0%A6%B2%E0%A6%A8%E0%A7%80%E0%A7%B0_%E0%A6%9C%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%95%E0%A7%B0_%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A7%81.jpg/500px-%E0%A6%9A%E0%A6%BF%E0%A6%B2%E0%A6%A8%E0%A7%80%E0%A7%B0_%E0%A6%9C%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%95%E0%A7%B0_%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A7%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 632,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/%E0%A6%9A%E0%A6%BF%E0%A6%B2%E0%A6%A8%E0%A7%80%E0%A7%B0_%E0%A6%9C%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%95%E0%A7%B0_%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A7%81.jpg/960px-%E0%A6%9A%E0%A6%BF%E0%A6%B2%E0%A6%A8%E0%A7%80%E0%A7%B0_%E0%A6%9C%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%95%E0%A7%B0_%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A7%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/%E0%A6%9A%E0%A6%BF%E0%A6%B2%E0%A6%A8%E0%A7%80%E0%A7%B0_%E0%A6%9C%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%95%E0%A7%B0_%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A7%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%BF%E0%A6%B2%E0%A6%A8%E0%A7%80%E0%A7%B0_%E0%A6%9C%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%95%E0%A7%B0_%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A7%81.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=112816053",
+          "sha1": "a5410f44a4814ca6a04d423dc7f5a0ec7c78b705",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-11-25 19:10:40",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "চিলনীৰ জীয়েকৰ সাধু",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Culture of Assam|Assamese language|Assamese Wikipedia|Ethnobotany|Assamese Wikisource|Self-published work|Uploaded with Mobile/Android|Photographs taken on 2021-11-26|Folktales",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "লক্ষ্মীনাথ বেজবৰুৱাদেৱৰ \"বুঢ়ী আইৰ সাধু'ৰ এটা অন্যতম জনপ্ৰিয় সাধু \"চিলনীৰ জীয়েকৰ সাধু \" ।\n<p>ছবি :- ভাৰ্গৱ জ্যোতি বুঢ়া গোহাঁই\n</p>\n( ডিজিটেল আৰ্ট )",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "26 November 2021 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Bhargov_Buragohain&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Bhargov Buragohain (page does not exist)\">Bhargov Buragohain</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

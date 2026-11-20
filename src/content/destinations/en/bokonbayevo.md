@@ -50,7 +50,6 @@ firstHand:
       Anastasia's felt workshops are with the same two families in Bokonbayevo every time, and they
       take three hours rather than forty minutes. Rolling a shyrdak is physical work and the
       point is to do it badly for an afternoon, not to be shown a finished one and sold it.
-    guide: anastasia
   - note: >-
       Salburun, the hunting festival, moves — it is usually held in a valley outside the town in
       late summer or early autumn and the date is announced a few weeks ahead, not a year. If a
@@ -75,7 +74,6 @@ sources:
       Bokonbayevo as the principal place for berkutchi demonstrations; winter as the actual
       hunting season
     retrieved: 2026-09-15
-heroImage: ../../../assets/felt.jpg
 featured: false
 order: 17
 seo:

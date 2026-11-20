@@ -70,7 +70,6 @@ sources:
       Alplager at 2 100 m; 11 km of unsurfaced road between the park gate and the alplager, with
       no public transport over it
     retrieved: 2026-09-15
-heroImage: ../../../assets/ridge-now.jpg
 featured: true
 order: 4
 seo:

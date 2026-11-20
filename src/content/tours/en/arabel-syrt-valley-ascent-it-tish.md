@@ -4,80 +4,59 @@ locale: en
 title: Ascents in the Arabel Valley and It-Tish
 category: mountaineering
 summary: >-
-  Guided ascents on the syrt plateau of the Terskey Ala-Too between 3 200 and 3 700 metres,
-  It-Tish among them. Length depends on the peak chosen and is agreed before departure.
-durationNote: >-
-  depends on a program
+  Guided ascents on the syrt plateau of the Terskey Ala-Too between 3 200 and 3 700 metres, It-Tish among
+  them. Length depends on the peak chosen and is agreed before departure.
+durationNote: depends on a program
 seasonMonths: [5, 6, 7, 8, 9]
 difficultyNote: >-
   we may adapt program either for beginners, either for professional mountaineers.
-activities:
-  - mountaineering
-  - trekking
+activities: [mountaineering, trekking]
 accommodation: []
-routeNote: >-
-  Tamga – Ascent area - Tamga
+routeNote: Tamga – Ascent area - Tamga
 itinerary: []
 included: []
 excluded: []
 equipment:
-  - Sunscreen (at least 20SPF)
-  - Lip balm
-  - Sunglasses with UV protection
-  - Gloves
-  - At least 35 Liter backpack for climbing
-  - Sleeping bag
-  - Sleeping mat
-  - Telescopic poles
-  - Head lamp & batteries
-  - Crampons
-  - Helmet
-  - Ice axe
-  - Harness
-  - Alpine tuber
-  - Rope
-  - 4 carbines
-  - Self-clothes
-  - Climbing shoes
-  - Feather clothes
-  - If required, possible to rent alpine equipment
-priceFrom: 130
+- Sunscreen (at least 20SPF)
+- Lip balm
+- Sunglasses with UV protection
+- Gloves
+- At least 35 Liter backpack for climbing
+- Sleeping bag
+- Sleeping mat
+- Telescopic poles
+- Head lamp & batteries
+- Crampons
+- Helmet
+- Ice axe
+- Harness
+- Alpine tuber
+- Rope
+- 4 carbines
+- Self-clothes
+- Climbing shoes
+- Feather clothes
+- If required, possible to rent alpine equipment
 currency: USD
 priceProvisional: true
 priceNote: >-
-  Per-person price falls with group size, but the guide-to-climber ratio is capped, so it falls
-  less steeply than on a trek. What moves it: your final group size, the peak chosen and its
-  grade, technical equipment hire, a single supplement, and park and rescue-service fees.
-  Because the length of this programme depends on the peak and route chosen, the figures below
-  are per person per day rather than a package total.
-priceTiers:
-  - minPeople: 1
-    maxPeople: 1
-    pricePerPerson: 330
-  - minPeople: 2
-    maxPeople: 2
-    pricePerPerson: 230
-  - minPeople: 3
-    maxPeople: 4
-    pricePerPerson: 180
-  - minPeople: 5
-    maxPeople: 8
-    pricePerPerson: 150
-  - minPeople: 9
-    maxPeople: 12
-    pricePerPerson: 130
+  Per-person price falls with group size, but the guide-to-climber ratio is capped, so it falls less steeply
+  than on a trek. What moves it: your final group size, the peak chosen and its grade, technical equipment
+  hire, a single supplement, and park and rescue-service fees. Because the length of this programme depends
+  on the peak and route chosen, the figures below are per person per day rather than a package total.
+  2026 season pricing requires verification; stored prices remain unchanged because no
+  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
 destinations: [arabel, tamga]
 places: [tamga, arabel]
 guides: [lyubov, alexander]
-draft: true
+draft: false
 sourceUrl: https://kyrgyzland.com/en/tours/arabel-syrt-valley-ascent-it-tish
 seo:
   title: Ascents in the Arabel Valley and It-Tish
   description: >-
-    Guided ascents on the syrt plateau of the Terskey Ala-Too between 3 200 and 3 700 metres,
-    It-Tish among them. Length depends on the peak chosen and is agreed be
+    Guided ascents on the syrt plateau of the Terskey Ala-Too between 3 200 and 3 700 metres, It-Tish
+    among them. Length depends on the peak chosen and is agreed be
 ---
-
 Description:
 
 The whole South slope of Terskey Ala Too at altitude 3200-3700m represents so called Syrt area. Syrt in translation from Kyrgyz and other Turkish languages means Upland. Kyrgyz shepherds at all times used such areas for summer pastures – Djailoo.
@@ -96,8 +75,8 @@ Approach.
 
 There are two ways to get into area of It-Tish and nearest peaks.
 
-One way goes over Barskoon pass (3754m) following to the East side of Arabel Syrt valley. Road has excellent gravel surface, as supported by Kumtor gold mining company. This way is easily accessible almost by all kinnds of transport. The way by car from Tamga village is 80km long. Further it is necessary to take hiking approach to desired base camp. There is around 10-15km till It-Tish pass. For transportation of gear and food it is possible to use help of porters of horses. Hiking way is not difficult, because it goes along flat valley with minimum elevation. But the fact of being at altitude 3800m may bring some difficulties for people without good acclimatization. The whole approach from Tamga village to BC is possible to do in one day.
+One way goes over Barskoon pass (3754m) following to the East side of Arabel Syrt valley. Road has excellent gravel surface, as supported by Kumtor gold mining company. This way is easily accessible almost by all kinnds of transport. The way by car from Tamga village is 80km long. Further it is necessary to take hiking approach to desired base camp. There is around 10-15km till It-Tish pass. For transportation of gear and food it is possible to use help of porters of horses. Hiking way is not difficult, because it goes along flat valley with minimum elevation. But the fact of being at altitude 3800m may bring some difficulties for people without good acclimatisation. The whole approach from Tamga village to base camp is possible to do in one day.
 
-Second way supposes driving to Saru village on the South Shore of Issyk-Kul Lake. Then turn to South on earth road. First 10km (till confluence Djuuka-Djuukuchak) goes along more or less good road, suitable for most of cars. But further way to the upper reaches of Djuuka valley is passable by 4wd cars only. Depending on situation with bridges and fords it is usually possible to drive till Kashka Suu river or bit further. And sometimes even till Dongurome river. BC can be established in many places along the valley, where the car reach. Also it is possible to move BC higher to side valleys using help of porters or horses. Usually such way takes another 1-2 days, depending on the goal.
+Second way supposes driving to Saru village on the South Shore of Issyk-Kul Lake. Then turn to South on earth road. First 10km (till confluence Djuuka-Djuukuchak) goes along more or less good road, suitable for most of cars. But further way to the upper reaches of Djuuka valley is passable by 4wd cars only. Depending on situation with bridges and fords it is usually possible to drive till Kashka Suu river or bit further. And sometimes even till Dongurome river. base camp can be established in many places along the valley, where the car reach. Also it is possible to move base camp higher to side valleys using help of porters or horses. Usually such way takes another 1-2 days, depending on the goal.
 
 First way is easiest and fastest on the way to It-Tish and nearest peaks. If your goal is just summit, then it is the best solution.

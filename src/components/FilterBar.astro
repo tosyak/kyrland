@@ -1,215 +1,312 @@
 ---
-import Button from './Button.astro';
 import Icon from './Icon.astro';
 import { t, localeTags, type Locale } from '../i18n';
 
-/**
- * Catalogue filtering, done with native <select>s.
- *
- * Native controls are the right call here: they are keyboard-operable, work
- * with every assistive technology, and open the platform picker on a phone —
- * all things a custom listbox has to re-earn. Every control carries a visible
- * label, not a placeholder pretending to be one.
- *
- * Filtering runs against `data-` attributes on the cards, so the markup stays
- * static and the whole thing degrades to "all tours shown" without JS.
- */
 export interface Props {
   locale: Locale;
-  categories: { value: string; label: string }[];
-  /** id of the element holding the filterable cards. */
+  categories: { value: string; label: string; contextKey?: string }[];
   targetId: string;
   resultCount: number;
+  syncUrl?: boolean;
   class?: string;
 }
 
-const { locale, categories, targetId, resultCount, class: className } = Astro.props;
+const {
+  locale,
+  categories,
+  targetId,
+  resultCount,
+  syncUrl = false,
+  class: className,
+} = Astro.props;
 const nf = new Intl.NumberFormat(localeTags[locale]);
-
-const monthFormat = new Intl.DateTimeFormat(localeTags[locale], { month: 'long' });
-const months = Array.from({ length: 12 }, (_, index) => ({
-  value: String(index + 1),
-  label: monthFormat.format(new Date(Date.UTC(2024, index, 1))),
-}));
-
-const difficulties = [1, 2, 3, 4, 5].map((level) => ({
-  value: String(level),
-  label: `${level} · ${t(locale, `difficulty.${level}` as 'difficulty.1')}`,
-}));
-
-const sorts = [
-  { value: 'recommended', label: t(locale, 'sort.recommended') },
-  { value: 'price-asc', label: t(locale, 'sort.priceLow') },
-  { value: 'price-desc', label: t(locale, 'sort.priceHigh') },
-  { value: 'days-asc', label: t(locale, 'sort.durationShort') },
-  { value: 'alt-desc', label: t(locale, 'sort.altitudeHigh') },
-];
-
-const selectClass =
-  'border-rule bg-surface text-ink rounded-sm border px-2 py-1 text-sm ' +
-  'hover:border-rule-strong transition-colors';
-const labelClass = 'caps text-ink-faint mb-1 block';
+// Kyrgyzstan's meteorological seasons; a tour may run in several seasons.
+const seasons = [
+  { value: 'winter', months: [12, 1, 2] },
+  { value: 'spring', months: [3, 4, 5] },
+  { value: 'summer', months: [6, 7, 8] },
+  { value: 'autumn', months: [9, 10, 11] },
+] as const;
 ---
 
-<form
-  class:list={['border-rule bg-sunk border p-4', className]}
-  aria-label={t(locale, 'filter.label')}
-  data-filter-bar
-  data-filter-target={targetId}
->
-  <p class="caps text-ink-faint mb-2 flex items-center gap-1">
-    <Icon name="filter" size={14} />
-    {t(locale, 'filter.label')}
-  </p>
-
-  <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-    <div>
-      <label class={labelClass} for="filter-category">
-        {t(locale, 'filter.category')}
-      </label>
-      <select
-        class:list={[selectClass, 'w-full']}
-        id="filter-category"
-        name="category"
-        data-filter="category"
-      >
-        <option value="">{t(locale, 'filter.any')}</option>
-        {categories.map((item) => (
-          <option value={item.value}>{item.label}</option>
-        ))}
-      </select>
-    </div>
-
-    <div>
-      <label class={labelClass} for="filter-difficulty">
-        {t(locale, 'difficulty.label')}
-      </label>
-      <select
-        class:list={[selectClass, 'w-full']}
-        id="filter-difficulty"
-        name="difficulty"
-        data-filter="difficulty"
-      >
-        <option value="">{t(locale, 'filter.any')}</option>
-        {difficulties.map((item) => (
-          <option value={item.value}>{item.label}</option>
-        ))}
-      </select>
-    </div>
-
-    <div>
-      <label class={labelClass} for="filter-month">
-        {t(locale, 'season.label')}
-      </label>
-      <select
-        class:list={[selectClass, 'w-full']}
-        id="filter-month"
-        name="month"
-        data-filter="month"
-      >
-        <option value="">{t(locale, 'filter.any')}</option>
-        {months.map((item) => (
-          <option value={item.value}>{item.label}</option>
-        ))}
-      </select>
-    </div>
-
-    <div>
-      <label class={labelClass} for="filter-sort">
-        {t(locale, 'sort.label')}
-      </label>
-      <select
-        class:list={[selectClass, 'w-full']}
-        id="filter-sort"
-        name="sort"
-        data-filter="sort"
-      >
-        {sorts.map((item) => (
-          <option value={item.value}>{item.label}</option>
-        ))}
-      </select>
-    </div>
-  </div>
-
-  <div class="border-rule mt-4 flex flex-wrap items-center justify-between gap-4 border-t pt-2">
-    <p class="text-ink-muted text-sm" role="status" aria-live="polite" data-filter-count>
-      <span class="text-ink font-mono font-semibold" data-filter-count-value>
-        {nf.format(resultCount)}
-      </span>{' '}
-      {t(locale, 'filter.results')}
+<div class={className} data-filter-bar data-sync-url={syncUrl} data-locale={localeTags[locale]}>
+  <form
+    class="border-rule border-y py-6 sm:py-8"
+    data-catalog-filters
+    data-filter-target={targetId}
+    aria-label={t(locale, 'filter.legend')}
+    aria-describedby={`${targetId}-hint`}
+    hidden
+  >
+    <p id={`${targetId}-hint`} class="text-ink-muted mb-5 text-sm">
+      {t(locale, 'filter.toggleHint')}
     </p>
-    <Button variant="quiet" size="sm" type="reset" iconStart="close" data-filter-clear>
-      {t(locale, 'filter.clear')}
-    </Button>
+    <div class="space-y-6">
+      <fieldset class="min-w-0">
+        <legend class="text-ink mb-3 text-base font-semibold">
+          {t(locale, 'filter.categories')}
+        </legend>
+        <div class="flex flex-wrap gap-3">
+          {categories.map((category) => (
+            <button
+              class="filter-toggle"
+              type="button"
+              data-filter="category"
+              data-context-key={category.contextKey ?? category.value}
+              value={category.value}
+              aria-pressed="false"
+              aria-controls={targetId}
+            >
+              <Icon name="check" size={16} class="toggle-check" />
+              <span>{category.label}</span>
+            </button>
+          ))}
+        </div>
+      </fieldset>
+      <fieldset class="min-w-0">
+        <legend class="text-ink mb-3 text-base font-semibold">
+          {t(locale, 'filter.seasons')}
+        </legend>
+        <div class="grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
+          {seasons.map((season) => (
+            <button
+              class="filter-toggle season-toggle"
+              type="button"
+              data-filter="season"
+              data-months={season.months.join(' ')}
+              value={season.value}
+              aria-pressed="false"
+              aria-controls={targetId}
+            >
+              <Icon name="check" size={16} class="toggle-check" />
+              <span>{t(locale, `filter.${season.value}`)}</span>
+            </button>
+          ))}
+        </div>
+      </fieldset>
+    </div>
+    <div class="mt-6 flex min-h-11 flex-wrap items-center justify-between gap-x-4 gap-y-1">
+      <p class="text-ink-muted text-sm" role="status" aria-live="polite" aria-atomic="true">
+        {t(locale, 'filter.showing')}{' '}
+        <span class="text-ink font-mono font-semibold" data-count-shown>
+          {nf.format(resultCount)}
+        </span>{' '}
+        {t(locale, 'filter.of')} <span class="font-mono">{nf.format(resultCount)}</span>
+      </p>
+      <button
+        type="reset"
+        class="text-ink-muted hover:text-ink min-h-11 cursor-pointer text-sm underline underline-offset-4 disabled:invisible"
+        data-clear-all
+        disabled
+      >
+        {t(locale, 'filter.clearAll')}
+      </button>
+    </div>
+  </form>
+  <script is:inline>
+    // Reveal before the first paint; with scripting off, all tours remain readable.
+    document.currentScript.previousElementSibling.hidden = false;
+  </script>
+  <slot />
+  <div class="border-rule bg-surface mt-8 border p-6" data-catalog-empty hidden>
+    <p class="text-ink font-medium">{t(locale, 'filter.noResults')}</p>
+    <p class="text-ink-muted mt-1 text-sm">{t(locale, 'filter.relaxHint')}</p>
+    <ul role="list" class="mt-3 space-y-2 text-sm" data-relax-list></ul>
   </div>
-</form>
+</div>
+
+<style>
+  .filter-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+    max-width: 100%;
+    padding: 0.625rem 1rem;
+    border: 1px solid var(--color-rule-strong);
+    border-radius: var(--radius-sm);
+    background: var(--color-accent);
+    color: var(--color-accent-ink);
+    box-shadow: var(--shadow-raised);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    line-height: var(--leading-snug);
+    cursor: pointer;
+    user-select: none;
+    transition:
+      transform 150ms,
+      box-shadow 150ms,
+      background-color 150ms,
+      border-color 150ms,
+      color 150ms;
+  }
+  .filter-toggle:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: var(--shadow-overlay);
+  }
+  .filter-toggle[aria-pressed='true'] {
+    box-shadow:
+      inset 0 0 0 1px var(--color-rule-strong),
+      var(--shadow-raised);
+  }
+  .filter-toggle[aria-pressed='true']:hover {
+    box-shadow:
+      inset 0 0 0 1px var(--color-rule-strong),
+      var(--shadow-overlay);
+  }
+  .filter-toggle:active {
+    transform: translate(1px, 1px);
+    box-shadow: none;
+  }
+  .filter-toggle[aria-pressed='true']:active {
+    box-shadow: inset 0 0 0 1px var(--color-rule-strong);
+  }
+  .filter-toggle :global(.toggle-check) {
+    flex-shrink: 0;
+    visibility: hidden;
+  }
+  .filter-toggle[aria-pressed='true'] :global(.toggle-check) {
+    visibility: visible;
+  }
+  .season-toggle {
+    min-width: 7.5rem;
+  }
+  @media (forced-colors: active) {
+    .filter-toggle[aria-pressed='true'] {
+      outline: 2px solid ButtonText;
+      outline-offset: -4px;
+    }
+  }
+</style>
 
 <script>
-  function activate(bar: HTMLFormElement): void {
-    const targetId = bar.dataset.filterTarget;
-    const target = targetId ? document.getElementById(targetId) : null;
-    if (!target) return;
+  type Axis = 'category' | 'season';
+  const axes: Axis[] = ['category', 'season'];
 
-    const list = target;
-    const items = Array.from(list.querySelectorAll<HTMLElement>('[data-tour]'));
-    const countValue = bar.querySelector<HTMLElement>('[data-filter-count-value]');
-    const controls = Array.from(bar.querySelectorAll<HTMLSelectElement>('[data-filter]'));
-    const order = new Map(items.map((item, index) => [item, index]));
+  function activate(root: HTMLElement): void {
+    const form = root.querySelector<HTMLFormElement>('[data-catalog-filters]');
+    const grid = document.getElementById(form?.dataset.filterTarget ?? '');
+    const empty = root.querySelector<HTMLElement>('[data-catalog-empty]');
+    const relaxList = root.querySelector<HTMLElement>('[data-relax-list]');
+    const shownEl = root.querySelector<HTMLElement>('[data-count-shown]');
+    const clear = root.querySelector<HTMLButtonElement>('[data-clear-all]');
+    if (!form || !grid || !empty || !relaxList || !shownEl || !clear) return;
 
-    const read = (name: string) =>
-      controls.find((control) => control.dataset.filter === name)?.value ?? '';
+    const syncUrl = root.dataset.syncUrl === 'true';
+    const nf = new Intl.NumberFormat(root.dataset.locale);
+    const toggles = [...form.querySelectorAll<HTMLButtonElement>('button[data-filter]')];
+    const selected: Record<Axis, Set<string>> = { category: new Set(), season: new Set() };
+    const rows = [...grid.querySelectorAll<HTMLElement>('[data-tour]')].map((el) => ({
+      el,
+      category: el.dataset.category ?? '',
+      months: (el.dataset.months ?? '').split(' '),
+    }));
+    const seasonMonths = new Map(
+      toggles
+        .filter((el) => el.dataset.filter === 'season')
+        .map((el) => [el.value, (el.dataset.months ?? '').split(' ')]),
+    );
 
-    const num = (item: HTMLElement, key: string) => Number(item.dataset[key] ?? '0');
+    const matches = (row: (typeof rows)[number], axis: Axis): boolean => {
+      if (!selected[axis].size) return true;
+      if (axis === 'category') return selected.category.has(row.category);
+      return [...selected.season].some((season) =>
+        seasonMonths.get(season)?.some((month) => row.months.includes(month)),
+      );
+    };
 
     function apply(): void {
-      const category = read('category');
-      const difficulty = read('difficulty');
-      const month = read('month');
-      const sort = read('sort');
-
       let shown = 0;
-      for (const item of items) {
-        const months = (item.dataset.tourMonths ?? '').split(',');
-        const matches =
-          (category === '' || item.dataset.tourCategory === category) &&
-          (difficulty === '' || item.dataset.tourDifficulty === difficulty) &&
-          (month === '' || months.includes(month));
-
-        item.hidden = !matches;
-        if (matches) shown += 1;
+      for (const row of rows) {
+        row.el.hidden = !axes.every((axis) => matches(row, axis));
+        if (!row.el.hidden) shown++;
       }
-
-      const visible = items.filter((item) => !item.hidden);
-      visible.sort((a, b) => {
-        switch (sort) {
-          case 'price-asc':
-            return num(a, 'tourPrice') - num(b, 'tourPrice');
-          case 'price-desc':
-            return num(b, 'tourPrice') - num(a, 'tourPrice');
-          case 'days-asc':
-            return num(a, 'tourDays') - num(b, 'tourDays');
-          case 'alt-desc':
-            return num(b, 'tourAltitude') - num(a, 'tourAltitude');
-          default:
-            return (order.get(a) ?? 0) - (order.get(b) ?? 0);
+      for (const toggle of toggles) {
+        toggle.setAttribute(
+          'aria-pressed',
+          String(selected[toggle.dataset.filter as Axis].has(toggle.value)),
+        );
+      }
+      shownEl!.textContent = nf.format(shown);
+      clear!.disabled = !axes.some((axis) => selected[axis].size);
+      empty!.hidden = shown !== 0;
+      grid!.hidden = shown === 0;
+      relaxList!.replaceChildren();
+      if (shown === 0) {
+        for (const axis of axes.filter((axis) => selected[axis].size)) {
+          const without = rows.filter((row) =>
+            axes.every((other) => other === axis || matches(row, other)),
+          ).length;
+          if (!without) continue;
+          const chosen = toggles.filter(
+            (toggle) => toggle.dataset.filter === axis && selected[axis].has(toggle.value),
+          );
+          const label =
+            chosen[0]?.closest('fieldset')?.querySelector('legend')?.textContent?.trim() ?? '';
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.className =
+            'text-ink min-h-11 cursor-pointer text-left underline underline-offset-4 hover:no-underline';
+          button.textContent = `${label}: ${chosen.map((toggle) => toggle.textContent?.trim()).join(', ')} — ${nf.format(without)}`;
+          button.addEventListener('click', () => {
+            selected[axis].clear();
+            apply();
+            // The recovery action disappears; return focus to its now-cleared group.
+            chosen[0]?.focus();
+          });
+          const li = document.createElement('li');
+          li.append(button);
+          relaxList!.append(li);
         }
+      }
+      if (syncUrl) {
+        const url = new URL(location.href);
+        // Retired controls must never remain as invisible filters in a shared URL.
+        for (const key of [...axes, 'place', 'month', 'duration', 'difficulty', 'sort'])
+          url.searchParams.delete(key);
+        for (const axis of axes)
+          for (const value of selected[axis]) url.searchParams.append(axis, value);
+        history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+        document.dispatchEvent(new Event('language-context-change'));
+      }
+    }
+
+    function restore(): void {
+      for (const axis of axes) selected[axis].clear();
+      if (syncUrl) {
+        const params = new URLSearchParams(location.search);
+        for (const toggle of toggles) {
+          const axis = toggle.dataset.filter as Axis;
+          if (params.getAll(axis).includes(toggle.value)) selected[axis].add(toggle.value);
+        }
+        // Old month links open the corresponding, visibly selected season.
+        if (!params.has('season')) {
+          for (const month of params.getAll('month')) {
+            for (const [season, months] of seasonMonths)
+              if (months.includes(month)) selected.season.add(season);
+          }
+        }
+      }
+      apply();
+    }
+    for (const toggle of toggles)
+      toggle.addEventListener('click', () => {
+        const values = selected[toggle.dataset.filter as Axis];
+        if (values.has(toggle.value)) values.delete(toggle.value);
+        else values.add(toggle.value);
+        apply();
       });
-      for (const item of visible) list.appendChild(item);
-
-      if (countValue) countValue.textContent = String(shown);
-    }
-
-    bar.addEventListener('change', apply);
-    // `reset` fires before the controls are cleared.
-    bar.addEventListener('reset', () => window.setTimeout(apply, 0));
-    apply();
+    form.addEventListener('submit', (event) => event.preventDefault());
+    form.addEventListener('reset', (event) => {
+      event.preventDefault();
+      for (const axis of axes) selected[axis].clear();
+      apply();
+      toggles[0]?.focus();
+    });
+    if (syncUrl) window.addEventListener('popstate', restore);
+    restore();
   }
-
-  function init(): void {
-    for (const bar of document.querySelectorAll<HTMLFormElement>('[data-filter-bar]')) {
-      activate(bar);
-    }
-  }
-
-  init();
+  for (const root of document.querySelectorAll<HTMLElement>('[data-filter-bar]'))
+    activate(root);
 </script>

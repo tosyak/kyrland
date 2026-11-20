@@ -1,0 +1,3558 @@
+{
+  "slug": "sary-chelek",
+  "searches": [
+    {
+      "query": "Sary-Chelek",
+      "resultCount": 18,
+      "error": null
+    },
+    {
+      "query": "\"Сары-Челек\" filetype:bitmap",
+      "resultCount": 15,
+      "error": null
+    }
+  ],
+  "pages": [
+    {
+      "pageid": 149553703,
+      "ns": 6,
+      "title": "File:Aram-Kol lake is located in the Sary-Chelek Biosphere Reserve.jpg",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 8758766,
+          "width": 5184,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Aram-Kol_lake_is_located_in_the_Sary-Chelek_Biosphere_Reserve.jpg/500px-Aram-Kol_lake_is_located_in_the_Sary-Chelek_Biosphere_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Aram-Kol_lake_is_located_in_the_Sary-Chelek_Biosphere_Reserve.jpg/960px-Aram-Kol_lake_is_located_in_the_Sary-Chelek_Biosphere_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Aram-Kol_lake_is_located_in_the_Sary-Chelek_Biosphere_Reserve.jpg/500px-Aram-Kol_lake_is_located_in_the_Sary-Chelek_Biosphere_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Aram-Kol_lake_is_located_in_the_Sary-Chelek_Biosphere_Reserve.jpg/960px-Aram-Kol_lake_is_located_in_the_Sary-Chelek_Biosphere_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Aram-Kol_lake_is_located_in_the_Sary-Chelek_Biosphere_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Aram-Kol_lake_is_located_in_the_Sary-Chelek_Biosphere_Reserve.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149553703",
+          "sha1": "ef04d50a9dd49594eb90628e66356dcf93f0afc4",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 09:33:35",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Aram-Kol lake is located in the Sary-Chelek Biosphere Reserve",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC depicts|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Aram-Kol lake is located in the Sary-Chelek Biosphere Reserve.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-09 13:42:44",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%AD%D0%BB%D0%B4%D0%B8%D0%BD_%D0%B1%D0%B5%D0%B3%D0%B8\" title=\"User:Элдин беги\">Элдин беги</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 196483433,
+      "ns": 6,
+      "title": "File:Sary-Chelek 2025.jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6120081,
+          "width": 4320,
+          "height": 3240,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Sary-Chelek_2025.jpg/500px-Sary-Chelek_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Sary-Chelek_2025.jpg/960px-Sary-Chelek_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Sary-Chelek_2025.jpg/500px-Sary-Chelek_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Sary-Chelek_2025.jpg/960px-Sary-Chelek_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Sary-Chelek_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary-Chelek_2025.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=196483433",
+          "sha1": "c13b5106273921ae64edfe3930bb68e204e8cfbe",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-07-30 02:17:15",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary-Chelek 2025",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth 2026 Human Rights and Environment Special Nomination",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Sary-Chelek Nature Reserve: Jalal-Abad Region, Aksy District",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2025-07-05 14:11:28",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Nurkama1&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Nurkama1 (page does not exist)\">Nurkama1</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149564289,
+      "ns": 6,
+      "title": "File:Sary-Chelek Reserve.jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3321548,
+          "width": 2545,
+          "height": 3323,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sary-Chelek_Reserve.jpg/500px-Sary-Chelek_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 627,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sary-Chelek_Reserve.jpg/960px-Sary-Chelek_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sary-Chelek_Reserve.jpg/500px-Sary-Chelek_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 627,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sary-Chelek_Reserve.jpg/960px-Sary-Chelek_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Sary-Chelek_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary-Chelek_Reserve.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149564289",
+          "sha1": "945461baae39c3aa5fc41f560ac5f611d5f33f41",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 16:59:29",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary-Chelek Reserve",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челекский заповедник: Джалал-Абадская область, Аксыйский район",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-15 11:29:44",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mixathefast24&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mixathefast24 (page does not exist)\">Mixathefast24</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149564307,
+      "ns": 6,
+      "title": "File:Sary-Chelek Reserve (14).jpg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5269971,
+          "width": 4272,
+          "height": 2848,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sary-Chelek_Reserve_%2814%29.jpg/500px-Sary-Chelek_Reserve_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sary-Chelek_Reserve_%2814%29.jpg/960px-Sary-Chelek_Reserve_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sary-Chelek_Reserve_%2814%29.jpg/500px-Sary-Chelek_Reserve_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sary-Chelek_Reserve_%2814%29.jpg/960px-Sary-Chelek_Reserve_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Sary-Chelek_Reserve_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary-Chelek_Reserve_(14).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149564307",
+          "sha1": "8967feece2e9c802865995d82a39e120be160e8c",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 16:59:46",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary-Chelek Reserve (14)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челекский заповедник: Джалал-Абадская область, Аксыйский район",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-15 11:36:54",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mixathefast24&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mixathefast24 (page does not exist)\">Mixathefast24</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149564311,
+      "ns": 6,
+      "title": "File:Sary-Chelek Reserve (17).jpg",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 4212984,
+          "width": 4272,
+          "height": 2848,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Sary-Chelek_Reserve_%2817%29.jpg/500px-Sary-Chelek_Reserve_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Sary-Chelek_Reserve_%2817%29.jpg/960px-Sary-Chelek_Reserve_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Sary-Chelek_Reserve_%2817%29.jpg/500px-Sary-Chelek_Reserve_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Sary-Chelek_Reserve_%2817%29.jpg/960px-Sary-Chelek_Reserve_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Sary-Chelek_Reserve_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary-Chelek_Reserve_(17).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149564311",
+          "sha1": "986b4342321666b85143c6775cbd7c72cc397c3f",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 16:59:50",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary-Chelek Reserve (17)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челекский заповедник: Джалал-Абадская область, Аксыйский район",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-15 11:42:36",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mixathefast24&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mixathefast24 (page does not exist)\">Mixathefast24</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149564312,
+      "ns": 6,
+      "title": "File:Sary-Chelek Reserve (18).jpg",
+      "index": 17,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5924561,
+          "width": 4272,
+          "height": 2848,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sary-Chelek_Reserve_%2818%29.jpg/500px-Sary-Chelek_Reserve_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sary-Chelek_Reserve_%2818%29.jpg/960px-Sary-Chelek_Reserve_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sary-Chelek_Reserve_%2818%29.jpg/500px-Sary-Chelek_Reserve_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sary-Chelek_Reserve_%2818%29.jpg/960px-Sary-Chelek_Reserve_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sary-Chelek_Reserve_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary-Chelek_Reserve_(18).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149564312",
+          "sha1": "f0205c9a6eabfe3b668933e47c85faff2cd8027b",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 16:59:53",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary-Chelek Reserve (18)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челекский заповедник: Джалал-Абадская область, Аксыйский район",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-15 11:42:49",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mixathefast24&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mixathefast24 (page does not exist)\">Mixathefast24</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149564313,
+      "ns": 6,
+      "title": "File:Sary-Chelek Reserve (19).jpg",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 4356508,
+          "width": 4272,
+          "height": 2848,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Sary-Chelek_Reserve_%2819%29.jpg/500px-Sary-Chelek_Reserve_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Sary-Chelek_Reserve_%2819%29.jpg/960px-Sary-Chelek_Reserve_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Sary-Chelek_Reserve_%2819%29.jpg/500px-Sary-Chelek_Reserve_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Sary-Chelek_Reserve_%2819%29.jpg/960px-Sary-Chelek_Reserve_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Sary-Chelek_Reserve_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary-Chelek_Reserve_(19).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149564313",
+          "sha1": "05c97117ac931d634474251eb081b1bdd0123ae7",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 16:59:54",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary-Chelek Reserve (19)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челекский заповедник: Джалал-Абадская область, Аксыйский район",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-15 11:42:56",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mixathefast24&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mixathefast24 (page does not exist)\">Mixathefast24</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149564329,
+      "ns": 6,
+      "title": "File:Sary-Chelek Reserve (30).jpg",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 4335736,
+          "width": 3873,
+          "height": 2579,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sary-Chelek_Reserve_%2830%29.jpg/500px-Sary-Chelek_Reserve_%2830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sary-Chelek_Reserve_%2830%29.jpg/960px-Sary-Chelek_Reserve_%2830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sary-Chelek_Reserve_%2830%29.jpg/500px-Sary-Chelek_Reserve_%2830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sary-Chelek_Reserve_%2830%29.jpg/960px-Sary-Chelek_Reserve_%2830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Sary-Chelek_Reserve_%2830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary-Chelek_Reserve_(30).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149564329",
+          "sha1": "2f357214356c1f4fbd49e2edb784cc77abbbb9e0",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 17:00:10",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary-Chelek Reserve (30)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC depicts|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челекский заповедник: Джалал-Абадская область, Аксыйский район",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-15 11:45:13",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mixathefast24&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mixathefast24 (page does not exist)\">Mixathefast24</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149564335,
+      "ns": 6,
+      "title": "File:Sary-Chelek Reserve (34).jpg",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5055968,
+          "width": 4272,
+          "height": 2848,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Sary-Chelek_Reserve_%2834%29.jpg/500px-Sary-Chelek_Reserve_%2834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Sary-Chelek_Reserve_%2834%29.jpg/960px-Sary-Chelek_Reserve_%2834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Sary-Chelek_Reserve_%2834%29.jpg/500px-Sary-Chelek_Reserve_%2834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Sary-Chelek_Reserve_%2834%29.jpg/960px-Sary-Chelek_Reserve_%2834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Sary-Chelek_Reserve_%2834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary-Chelek_Reserve_(34).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149564335",
+          "sha1": "7be706236b81c62681d16825317a48e5e8764c3e",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 17:00:15",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary-Chelek Reserve (34)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC depicts|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челекский заповедник: Джалал-Абадская область, Аксыйский район",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-15 11:45:52",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mixathefast24&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mixathefast24 (page does not exist)\">Mixathefast24</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149564359,
+      "ns": 6,
+      "title": "File:Sary-Chelek Reserve (46).jpg",
+      "index": 16,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5600334,
+          "width": 4272,
+          "height": 2848,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Sary-Chelek_Reserve_%2846%29.jpg/500px-Sary-Chelek_Reserve_%2846%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Sary-Chelek_Reserve_%2846%29.jpg/960px-Sary-Chelek_Reserve_%2846%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Sary-Chelek_Reserve_%2846%29.jpg/500px-Sary-Chelek_Reserve_%2846%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Sary-Chelek_Reserve_%2846%29.jpg/960px-Sary-Chelek_Reserve_%2846%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sary-Chelek_Reserve_%2846%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary-Chelek_Reserve_(46).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149564359",
+          "sha1": "a039ab3fbf31e619da70ccd1b363937436266c37",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 17:00:34",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary-Chelek Reserve (46)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC depicts|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челекский заповедник: Джалал-Абадская область, Аксыйский район",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-15 12:04:54",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mixathefast24&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mixathefast24 (page does not exist)\">Mixathefast24</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149564299,
+      "ns": 6,
+      "title": "File:Sary-Chelek Reserve (8).jpg",
+      "index": 18,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 4155319,
+          "width": 4272,
+          "height": 2848,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sary-Chelek_Reserve_%288%29.jpg/500px-Sary-Chelek_Reserve_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sary-Chelek_Reserve_%288%29.jpg/960px-Sary-Chelek_Reserve_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sary-Chelek_Reserve_%288%29.jpg/500px-Sary-Chelek_Reserve_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sary-Chelek_Reserve_%288%29.jpg/960px-Sary-Chelek_Reserve_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Sary-Chelek_Reserve_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary-Chelek_Reserve_(8).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149564299",
+          "sha1": "dd527ed95c0dd8a6c24ea3e0792e7dafbdedde0d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 16:59:37",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary-Chelek Reserve (8)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челекский заповедник: Джалал-Абадская область, Аксыйский район",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-15 11:33:37",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mixathefast24&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mixathefast24 (page does not exist)\">Mixathefast24</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 196483432,
+      "ns": 6,
+      "title": "File:Sary-Chelek lake 2025.jpg",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5507220,
+          "width": 4320,
+          "height": 3240,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sary-Chelek_lake_2025.jpg/500px-Sary-Chelek_lake_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sary-Chelek_lake_2025.jpg/960px-Sary-Chelek_lake_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sary-Chelek_lake_2025.jpg/500px-Sary-Chelek_lake_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sary-Chelek_lake_2025.jpg/960px-Sary-Chelek_lake_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sary-Chelek_lake_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary-Chelek_lake_2025.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=196483432",
+          "sha1": "e6a1b875da163c72e24dd172e2b87dc16a53eb30",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-07-30 02:17:11",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary-Chelek lake 2025",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth 2026 Human Rights and Environment Special Nomination",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Sary-Chelek Nature Reserve: Jalal-Abad Region, Aksy District",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2025-07-05 18:19:20",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Nurkama1&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Nurkama1 (page does not exist)\">Nurkama1</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 196483434,
+      "ns": 6,
+      "title": "File:Sary-Chelek view 2025.jpg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6084591,
+          "width": 4320,
+          "height": 3240,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Sary-Chelek_view_2025.jpg/500px-Sary-Chelek_view_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Sary-Chelek_view_2025.jpg/960px-Sary-Chelek_view_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Sary-Chelek_view_2025.jpg/500px-Sary-Chelek_view_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Sary-Chelek_view_2025.jpg/960px-Sary-Chelek_view_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Sary-Chelek_view_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary-Chelek_view_2025.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=196483434",
+          "sha1": "4c49eb8888945fa3659b413cb80345714a7cb039",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-07-30 02:17:15",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary-Chelek view 2025",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth 2026 Human Rights and Environment Special Nomination",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Sary-Chelek Nature Reserve: Jalal-Abad Region, Aksy District",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2025-07-05 14:11:34",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Nurkama1&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Nurkama1 (page does not exist)\">Nurkama1</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 62320133,
+      "ns": 6,
+      "title": "File:Sary Chelek Lake.jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 4712118,
+          "width": 4592,
+          "height": 3056,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Sary_Chelek_Lake.jpg/500px-Sary_Chelek_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 319,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Sary_Chelek_Lake.jpg/960px-Sary_Chelek_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Sary_Chelek_Lake.jpg/500px-Sary_Chelek_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 319,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Sary_Chelek_Lake.jpg/960px-Sary_Chelek_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Sary_Chelek_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary_Chelek_Lake.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=62320133",
+          "sha1": "bbc3e285c5df224003d9bb9e2df59acce0931f0c",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2017-09-10 08:55:22",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary Chelek Lake",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek|Self-published work|Files with coordinates missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "41.877100",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "71.981900",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Sary-Chelek lake. Sary-Chelek reserve, Aksy District, Jalal-Abad Region, Kyrgyzstan.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2017-08-11 09:47:53",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kondephy\" title=\"User:Kondephy\">Kondephy</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 62320135,
+      "ns": 6,
+      "title": "File:Sary Chelek Lake 2.1.jpg",
+      "index": 9,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2834044,
+          "width": 4592,
+          "height": 1531,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sary_Chelek_Lake_2.1.jpg/500px-Sary_Chelek_Lake_2.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 160,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sary_Chelek_Lake_2.1.jpg/960px-Sary_Chelek_Lake_2.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sary_Chelek_Lake_2.1.jpg/500px-Sary_Chelek_Lake_2.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 160,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sary_Chelek_Lake_2.1.jpg/960px-Sary_Chelek_Lake_2.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Sary_Chelek_Lake_2.1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary_Chelek_Lake_2.1.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=62320135",
+          "sha1": "947c5d8aa363157342b735f7400c666f3ee346a0",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2017-09-10 08:55:22",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary Chelek Lake 2.1",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek|Self-published work|Files with coordinates missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "41.877100",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "71.981900",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Sary-Chelek lake. Sary-Chelek reserve, Aksy District, Jalal-Abad Region, Kyrgyzstan.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2017-08-11 09:47:53",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kondephy\" title=\"User:Kondephy\">Kondephy</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 62320344,
+      "ns": 6,
+      "title": "File:Sary Chelek Nature Reserve.jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3746687,
+          "width": 4330,
+          "height": 2881,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Sary_Chelek_Nature_Reserve.jpg/500px-Sary_Chelek_Nature_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 319,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Sary_Chelek_Nature_Reserve.jpg/960px-Sary_Chelek_Nature_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Sary_Chelek_Nature_Reserve.jpg/500px-Sary_Chelek_Nature_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 319,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Sary_Chelek_Nature_Reserve.jpg/960px-Sary_Chelek_Nature_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Sary_Chelek_Nature_Reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary_Chelek_Nature_Reserve.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=62320344",
+          "sha1": "74da2f79f03a17a420fa7cbb991e3e9ce0266ae0",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2017-09-10 09:11:35",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary Chelek Nature Reserve",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek|Self-published work|Files with coordinates missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "41.847000",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "71.988500",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "View over lake Кылс-Кёль in Sary Chelek Nature Reserve",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2017-08-11 12:47:04",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kondephy\" title=\"User:Kondephy\">Kondephy</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 10489428,
+      "ns": 6,
+      "title": "File:Sary Chelek and bird.jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 138648,
+          "width": 1600,
+          "height": 1200,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sary_Chelek_and_bird.jpg/500px-Sary_Chelek_and_bird.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sary_Chelek_and_bird.jpg/960px-Sary_Chelek_and_bird.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sary_Chelek_and_bird.jpg/500px-Sary_Chelek_and_bird.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sary_Chelek_and_bird.jpg/960px-Sary_Chelek_and_bird.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Sary_Chelek_and_bird.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary_Chelek_and_bird.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=10489428",
+          "sha1": "12070eed99062994273d606f0295d22b7cfbcf20",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2010-05-29 21:35:03",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary Chelek and bird",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Taken with Canon PowerShot A620|Sary Chelek|License migration redundant|Birds of Kyrgyzstan|Self-published work|Unidentified Corvus (silhouettes)",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "A view of Sary Chelek lake in Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2006-08-09",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Firespeaker\" title=\"User:Firespeaker\">Firespeaker</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 62320346,
+      "ns": 6,
+      "title": "File:Sary Chelek beehives.jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3608302,
+          "width": 4005,
+          "height": 2665,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sary_Chelek_beehives.jpg/500px-Sary_Chelek_beehives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 319,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sary_Chelek_beehives.jpg/960px-Sary_Chelek_beehives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sary_Chelek_beehives.jpg/500px-Sary_Chelek_beehives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 319,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sary_Chelek_beehives.jpg/960px-Sary_Chelek_beehives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sary_Chelek_beehives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sary_Chelek_beehives.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=62320346",
+          "sha1": "e031d7e581145a79c83bf9d43b86faeaa6a4bbb8",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2017-09-10 09:11:36",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Sary Chelek beehives",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek|Self-published work|Files with coordinates missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "41.875050",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "71.980240",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Beehives at Lake Sary Chelek",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2017-08-11 09:30:06",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kondephy\" title=\"User:Kondephy\">Kondephy</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149524897,
+      "ns": 6,
+      "title": "File:Дорога к озеру Сары-Челек.jpg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 8351006,
+          "width": 4284,
+          "height": 5712,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%BA_%D0%BE%D0%B7%D0%B5%D1%80%D1%83_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA.jpg/500px-%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%BA_%D0%BE%D0%B7%D0%B5%D1%80%D1%83_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 640,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%BA_%D0%BE%D0%B7%D0%B5%D1%80%D1%83_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA.jpg/960px-%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%BA_%D0%BE%D0%B7%D0%B5%D1%80%D1%83_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%BA_%D0%BE%D0%B7%D0%B5%D1%80%D1%83_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA.jpg/500px-%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%BA_%D0%BE%D0%B7%D0%B5%D1%80%D1%83_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 640,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%BA_%D0%BE%D0%B7%D0%B5%D1%80%D1%83_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA.jpg/960px-%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%BA_%D0%BE%D0%B7%D0%B5%D1%80%D1%83_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%BA_%D0%BE%D0%B7%D0%B5%D1%80%D1%83_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%BA_%D0%BE%D0%B7%D0%B5%D1%80%D1%83_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149524897",
+          "sha1": "df2eb555dde99683df76c493242a8ec29f35a32d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-19 10:51:47",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Дорога к озеру Сары-Челек",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Files with coordinates missing SDC location of creation|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "41.873089",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "71.977006",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Road to Sary Chelek lake, Sary Chelek reserve, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-15 13:48:53",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Panpanchik\" title=\"User:Panpanchik\">Panpanchik</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149555989,
+      "ns": 6,
+      "title": "File:Ийри-Көл, Сары-Челек биосфералык аймагында.jpg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 8235016,
+          "width": 5184,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%B0%D0%B9%D0%BC%D0%B0%D0%B3%D1%8B%D0%BD%D0%B4%D0%B0.jpg/500px-%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%B0%D0%B9%D0%BC%D0%B0%D0%B3%D1%8B%D0%BD%D0%B4%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%B0%D0%B9%D0%BC%D0%B0%D0%B3%D1%8B%D0%BD%D0%B4%D0%B0.jpg/960px-%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%B0%D0%B9%D0%BC%D0%B0%D0%B3%D1%8B%D0%BD%D0%B4%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%B0%D0%B9%D0%BC%D0%B0%D0%B3%D1%8B%D0%BD%D0%B4%D0%B0.jpg/500px-%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%B0%D0%B9%D0%BC%D0%B0%D0%B3%D1%8B%D0%BD%D0%B4%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%B0%D0%B9%D0%BC%D0%B0%D0%B3%D1%8B%D0%BD%D0%B4%D0%B0.jpg/960px-%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%B0%D0%B9%D0%BC%D0%B0%D0%B3%D1%8B%D0%BD%D0%B4%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%B0%D0%B9%D0%BC%D0%B0%D0%B3%D1%8B%D0%BD%D0%B4%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB,_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%B0%D0%B9%D0%BC%D0%B0%D0%B3%D1%8B%D0%BD%D0%B4%D0%B0.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149555989",
+          "sha1": "4e921f293b4b42fa67c150c74e093e18f3b744a3",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 10:24:49",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ийри-Көл, Сары-Челек биосфералык аймагында",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Ийри-Көл, Сары-Челек биосфералык коругу: Жалал-Абад облусу, Аксы району",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-09 14:50:10",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%AD%D0%BB%D0%B4%D0%B8%D0%BD_%D0%B1%D0%B5%D0%B3%D0%B8\" title=\"User:Элдин беги\">Элдин беги</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149557525,
+      "ns": 6,
+      "title": "File:Ийри-Көл, Сары-Челектеги көл.jpg",
+      "index": 9,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7637425,
+          "width": 5184,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%B5%D0%B3%D0%B8_%D0%BA%D3%A9%D0%BB.jpg/500px-%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%B5%D0%B3%D0%B8_%D0%BA%D3%A9%D0%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%B5%D0%B3%D0%B8_%D0%BA%D3%A9%D0%BB.jpg/960px-%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%B5%D0%B3%D0%B8_%D0%BA%D3%A9%D0%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%B5%D0%B3%D0%B8_%D0%BA%D3%A9%D0%BB.jpg/500px-%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%B5%D0%B3%D0%B8_%D0%BA%D3%A9%D0%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%B5%D0%B3%D0%B8_%D0%BA%D3%A9%D0%BB.jpg/960px-%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%B5%D0%B3%D0%B8_%D0%BA%D3%A9%D0%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%B5%D0%B3%D0%B8_%D0%BA%D3%A9%D0%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB,_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%B5%D0%B3%D0%B8_%D0%BA%D3%A9%D0%BB.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149557525",
+          "sha1": "a4fbc1bb9403b451bc8eca94b099fd092c24cce3",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 11:48:38",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ийри-Көл, Сары-Челектеги көл",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челек: Жалал-Абад облусу, Аксы району",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-09 15:30:49",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%AD%D0%BB%D0%B4%D0%B8%D0%BD_%D0%B1%D0%B5%D0%B3%D0%B8\" title=\"User:Элдин беги\">Элдин беги</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149556218,
+      "ns": 6,
+      "title": "File:Ийри-Көл кооздугу.jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7652826,
+          "width": 5184,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB_%D0%BA%D0%BE%D0%BE%D0%B7%D0%B4%D1%83%D0%B3%D1%83.jpg/500px-%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB_%D0%BA%D0%BE%D0%BE%D0%B7%D0%B4%D1%83%D0%B3%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB_%D0%BA%D0%BE%D0%BE%D0%B7%D0%B4%D1%83%D0%B3%D1%83.jpg/960px-%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB_%D0%BA%D0%BE%D0%BE%D0%B7%D0%B4%D1%83%D0%B3%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB_%D0%BA%D0%BE%D0%BE%D0%B7%D0%B4%D1%83%D0%B3%D1%83.jpg/500px-%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB_%D0%BA%D0%BE%D0%BE%D0%B7%D0%B4%D1%83%D0%B3%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB_%D0%BA%D0%BE%D0%BE%D0%B7%D0%B4%D1%83%D0%B3%D1%83.jpg/960px-%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB_%D0%BA%D0%BE%D0%BE%D0%B7%D0%B4%D1%83%D0%B3%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB_%D0%BA%D0%BE%D0%BE%D0%B7%D0%B4%D1%83%D0%B3%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B9%D1%80%D0%B8-%D0%9A%D3%A9%D0%BB_%D0%BA%D0%BE%D0%BE%D0%B7%D0%B4%D1%83%D0%B3%D1%83.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149556218",
+          "sha1": "f1ebf6f4a2403dd931527c99427a83edeb06cbae",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 10:37:12",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Ийри-Көл кооздугу",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челек биосфералык коругу: Жалал-Абад облусу, Аксы району",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-09 14:42:11",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%AD%D0%BB%D0%B4%D0%B8%D0%BD_%D0%B1%D0%B5%D0%B3%D0%B8\" title=\"User:Элдин беги\">Элдин беги</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149557445,
+      "ns": 6,
+      "title": "File:Нектар жыйнаган аары.jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 4497049,
+          "width": 5184,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/%D0%9D%D0%B5%D0%BA%D1%82%D0%B0%D1%80_%D0%B6%D1%8B%D0%B9%D0%BD%D0%B0%D0%B3%D0%B0%D0%BD_%D0%B0%D0%B0%D1%80%D1%8B.jpg/500px-%D0%9D%D0%B5%D0%BA%D1%82%D0%B0%D1%80_%D0%B6%D1%8B%D0%B9%D0%BD%D0%B0%D0%B3%D0%B0%D0%BD_%D0%B0%D0%B0%D1%80%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/%D0%9D%D0%B5%D0%BA%D1%82%D0%B0%D1%80_%D0%B6%D1%8B%D0%B9%D0%BD%D0%B0%D0%B3%D0%B0%D0%BD_%D0%B0%D0%B0%D1%80%D1%8B.jpg/960px-%D0%9D%D0%B5%D0%BA%D1%82%D0%B0%D1%80_%D0%B6%D1%8B%D0%B9%D0%BD%D0%B0%D0%B3%D0%B0%D0%BD_%D0%B0%D0%B0%D1%80%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/%D0%9D%D0%B5%D0%BA%D1%82%D0%B0%D1%80_%D0%B6%D1%8B%D0%B9%D0%BD%D0%B0%D0%B3%D0%B0%D0%BD_%D0%B0%D0%B0%D1%80%D1%8B.jpg/500px-%D0%9D%D0%B5%D0%BA%D1%82%D0%B0%D1%80_%D0%B6%D1%8B%D0%B9%D0%BD%D0%B0%D0%B3%D0%B0%D0%BD_%D0%B0%D0%B0%D1%80%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/%D0%9D%D0%B5%D0%BA%D1%82%D0%B0%D1%80_%D0%B6%D1%8B%D0%B9%D0%BD%D0%B0%D0%B3%D0%B0%D0%BD_%D0%B0%D0%B0%D1%80%D1%8B.jpg/960px-%D0%9D%D0%B5%D0%BA%D1%82%D0%B0%D1%80_%D0%B6%D1%8B%D0%B9%D0%BD%D0%B0%D0%B3%D0%B0%D0%BD_%D0%B0%D0%B0%D1%80%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/%D0%9D%D0%B5%D0%BA%D1%82%D0%B0%D1%80_%D0%B6%D1%8B%D0%B9%D0%BD%D0%B0%D0%B3%D0%B0%D0%BD_%D0%B0%D0%B0%D1%80%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B5%D0%BA%D1%82%D0%B0%D1%80_%D0%B6%D1%8B%D0%B9%D0%BD%D0%B0%D0%B3%D0%B0%D0%BD_%D0%B0%D0%B0%D1%80%D1%8B.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149557445",
+          "sha1": "2a70afe246fd2c9b57dec9907e1954ee3a5a8b45",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 11:45:02",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Нектар жыйнаган аары",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челек: Жалал-Абад облусу, Аксы району",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-09 15:12:23",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%AD%D0%BB%D0%B4%D0%B8%D0%BD_%D0%B1%D0%B5%D0%B3%D0%B8\" title=\"User:Элдин беги\">Элдин беги</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149525051,
+      "ns": 6,
+      "title": "File:Растительность Сары-Челекского заповедника.jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 11288391,
+          "width": 5712,
+          "height": 4284,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0.jpg/500px-%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0.jpg/960px-%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0.jpg/500px-%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0.jpg/960px-%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149525051",
+          "sha1": "10379f579d817b1375856ba63adff39d74f834ea",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-19 11:00:16",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Растительность Сары-Челекского заповедника",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Files with coordinates missing SDC location of creation|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "41.857456",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "71.966417",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челекский заповедник: Джалал-Абадская область, Аксыйский район",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-15 14:35:23",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Panpanchik\" title=\"User:Panpanchik\">Panpanchik</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149525173,
+      "ns": 6,
+      "title": "File:Растительность Сары-Челекского заповедника 02.jpg",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 11181646,
+          "width": 5712,
+          "height": 4284,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0_02.jpg/500px-%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0_02.jpg/960px-%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0_02.jpg/500px-%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0_02.jpg/960px-%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B0%D1%81%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0_02.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149525173",
+          "sha1": "bb150b4cb5e082d440bbd16fca4d0d2869fd9e94",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-19 11:05:44",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Растительность Сары-Челекского заповедника 02",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Files with coordinates missing SDC location of creation|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "41.857892",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "71.950158",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челекский заповедник: Джалал-Абадская область, Аксыйский район",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-15 14:58:02",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Panpanchik\" title=\"User:Panpanchik\">Panpanchik</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149522453,
+      "ns": 6,
+      "title": "File:Река Кожо Ата.jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 8714645,
+          "width": 5712,
+          "height": 4284,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%D0%A0%D0%B5%D0%BA%D0%B0_%D0%9A%D0%BE%D0%B6%D0%BE_%D0%90%D1%82%D0%B0.jpg/500px-%D0%A0%D0%B5%D0%BA%D0%B0_%D0%9A%D0%BE%D0%B6%D0%BE_%D0%90%D1%82%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%D0%A0%D0%B5%D0%BA%D0%B0_%D0%9A%D0%BE%D0%B6%D0%BE_%D0%90%D1%82%D0%B0.jpg/960px-%D0%A0%D0%B5%D0%BA%D0%B0_%D0%9A%D0%BE%D0%B6%D0%BE_%D0%90%D1%82%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%D0%A0%D0%B5%D0%BA%D0%B0_%D0%9A%D0%BE%D0%B6%D0%BE_%D0%90%D1%82%D0%B0.jpg/500px-%D0%A0%D0%B5%D0%BA%D0%B0_%D0%9A%D0%BE%D0%B6%D0%BE_%D0%90%D1%82%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%D0%A0%D0%B5%D0%BA%D0%B0_%D0%9A%D0%BE%D0%B6%D0%BE_%D0%90%D1%82%D0%B0.jpg/960px-%D0%A0%D0%B5%D0%BA%D0%B0_%D0%9A%D0%BE%D0%B6%D0%BE_%D0%90%D1%82%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%D0%A0%D0%B5%D0%BA%D0%B0_%D0%9A%D0%BE%D0%B6%D0%BE_%D0%90%D1%82%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%9A%D0%BE%D0%B6%D0%BE_%D0%90%D1%82%D0%B0.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149522453",
+          "sha1": "5cd0081ae88e1eede05ef599e8fa29d967ad8989",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-19 08:36:04",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Река Кожо Ата",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Files with coordinates missing SDC location of creation|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "41.770836",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "71.966789",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челекский заповедник: Джалал-Абадская область, Аксыйский район",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-15 10:49:53",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Panpanchik\" title=\"User:Panpanchik\">Panpanchik</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149524154,
+      "ns": 6,
+      "title": "File:Сары-Челек биосфералык коругу, Сары-Челек көлүнө бара жаткандагы пейзаж.jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7793544,
+          "width": 5184,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg/500px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg/960px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg/500px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg/960px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83%2C_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83,_%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149524154",
+          "sha1": "8fe46c29c899d2857dc23535c534387778ff3449",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-19 10:10:51",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Сары-Челек биосфералык коругу, Сары-Челек көлүнө бара жаткандагы пейзаж",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation|Коруктар",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Sary-Chelek Biosphere Reserve",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-09 10:43:26",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%AD%D0%BB%D0%B4%D0%B8%D0%BD_%D0%B1%D0%B5%D0%B3%D0%B8\" title=\"User:Элдин беги\">Элдин беги</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149540130,
+      "ns": 6,
+      "title": "File:Сары-Челек биосфералык коругу. Жай мезгилинде.jpg",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 8233346,
+          "width": 5184,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%96%D0%B0%D0%B9_%D0%BC%D0%B5%D0%B7%D0%B3%D0%B8%D0%BB%D0%B8%D0%BD%D0%B4%D0%B5.jpg/500px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%96%D0%B0%D0%B9_%D0%BC%D0%B5%D0%B7%D0%B3%D0%B8%D0%BB%D0%B8%D0%BD%D0%B4%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%96%D0%B0%D0%B9_%D0%BC%D0%B5%D0%B7%D0%B3%D0%B8%D0%BB%D0%B8%D0%BD%D0%B4%D0%B5.jpg/960px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%96%D0%B0%D0%B9_%D0%BC%D0%B5%D0%B7%D0%B3%D0%B8%D0%BB%D0%B8%D0%BD%D0%B4%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%96%D0%B0%D0%B9_%D0%BC%D0%B5%D0%B7%D0%B3%D0%B8%D0%BB%D0%B8%D0%BD%D0%B4%D0%B5.jpg/500px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%96%D0%B0%D0%B9_%D0%BC%D0%B5%D0%B7%D0%B3%D0%B8%D0%BB%D0%B8%D0%BD%D0%B4%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%96%D0%B0%D0%B9_%D0%BC%D0%B5%D0%B7%D0%B3%D0%B8%D0%BB%D0%B8%D0%BD%D0%B4%D0%B5.jpg/960px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%96%D0%B0%D0%B9_%D0%BC%D0%B5%D0%B7%D0%B3%D0%B8%D0%BB%D0%B8%D0%BD%D0%B4%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%96%D0%B0%D0%B9_%D0%BC%D0%B5%D0%B7%D0%B3%D0%B8%D0%BB%D0%B8%D0%BD%D0%B4%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%96%D0%B0%D0%B9_%D0%BC%D0%B5%D0%B7%D0%B3%D0%B8%D0%BB%D0%B8%D0%BD%D0%B4%D0%B5.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149540130",
+          "sha1": "a6ab7c4569a8b31e4633c45a316d849c9ed26264",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-19 19:31:38",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Сары-Челек биосфералык коругу. Жай мезгилинде",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Sary-Chelek Nature Reserve: Jalal-Abad region, Aksy district",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-09 10:48:10",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%AD%D0%BB%D0%B4%D0%B8%D0%BD_%D0%B1%D0%B5%D0%B3%D0%B8\" title=\"User:Элдин беги\">Элдин беги</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149524155,
+      "ns": 6,
+      "title": "File:Сары-Челек биосфералык коругу. Сары-Челек көлүнө бара жаткандагы пейзаж.jpg",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 8689010,
+          "width": 5184,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg/500px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg/960px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg/500px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg/960px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%BA%D3%A9%D0%BB%D2%AF%D0%BD%D3%A9_%D0%B1%D0%B0%D1%80%D0%B0_%D0%B6%D0%B0%D1%82%D0%BA%D0%B0%D0%BD%D0%B4%D0%B0%D0%B3%D1%8B_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149524155",
+          "sha1": "8eefa1bf0dfb8c45f7d9ce769483a75bf23cb794",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-19 10:10:51",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Сары-Челек биосфералык коругу. Сары-Челек көлүнө бара жаткандагы пейзаж",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Sary-Chelek Biosphere Reserve",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-09 10:43:42",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%AD%D0%BB%D0%B4%D0%B8%D0%BD_%D0%B1%D0%B5%D0%B3%D0%B8\" title=\"User:Элдин беги\">Элдин беги</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149563103,
+      "ns": 6,
+      "title": "File:Сары-Челек биосфералык коругу 7.jpg",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 183978,
+          "width": 960,
+          "height": 1280,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83_7.jpg/500px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 640,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/9/94/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83_7.jpg/500px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 640,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/9/94/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%81%D1%84%D0%B5%D1%80%D0%B0%D0%BB%D1%8B%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83_7.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149563103",
+          "sha1": "fdbdce73a541575fd06f077b56700ecca33e7216",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-20 15:57:33",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Сары-Челек биосфералык коругу 7",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челекский заповедник: Джалал-Абадская область, Аксыйский район",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-20",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Mamatkazy\" title=\"User:Mamatkazy\">Mamatkazy</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149540132,
+      "ns": 6,
+      "title": "File:Сары-Челек биочөйрөлүк коругу. Кемпинг жасоочу аймак жана пейзаж.jpg",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7055354,
+          "width": 5184,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%87%D3%A9%D0%B9%D1%80%D3%A9%D0%BB%D2%AF%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%9A%D0%B5%D0%BC%D0%BF%D0%B8%D0%BD%D0%B3_%D0%B6%D0%B0%D1%81%D0%BE%D0%BE%D1%87%D1%83_%D0%B0%D0%B9%D0%BC%D0%B0%D0%BA_%D0%B6%D0%B0%D0%BD%D0%B0_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg/500px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%87%D3%A9%D0%B9%D1%80%D3%A9%D0%BB%D2%AF%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%9A%D0%B5%D0%BC%D0%BF%D0%B8%D0%BD%D0%B3_%D0%B6%D0%B0%D1%81%D0%BE%D0%BE%D1%87%D1%83_%D0%B0%D0%B9%D0%BC%D0%B0%D0%BA_%D0%B6%D0%B0%D0%BD%D0%B0_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%87%D3%A9%D0%B9%D1%80%D3%A9%D0%BB%D2%AF%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%9A%D0%B5%D0%BC%D0%BF%D0%B8%D0%BD%D0%B3_%D0%B6%D0%B0%D1%81%D0%BE%D0%BE%D1%87%D1%83_%D0%B0%D0%B9%D0%BC%D0%B0%D0%BA_%D0%B6%D0%B0%D0%BD%D0%B0_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg/960px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%87%D3%A9%D0%B9%D1%80%D3%A9%D0%BB%D2%AF%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%9A%D0%B5%D0%BC%D0%BF%D0%B8%D0%BD%D0%B3_%D0%B6%D0%B0%D1%81%D0%BE%D0%BE%D1%87%D1%83_%D0%B0%D0%B9%D0%BC%D0%B0%D0%BA_%D0%B6%D0%B0%D0%BD%D0%B0_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%87%D3%A9%D0%B9%D1%80%D3%A9%D0%BB%D2%AF%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%9A%D0%B5%D0%BC%D0%BF%D0%B8%D0%BD%D0%B3_%D0%B6%D0%B0%D1%81%D0%BE%D0%BE%D1%87%D1%83_%D0%B0%D0%B9%D0%BC%D0%B0%D0%BA_%D0%B6%D0%B0%D0%BD%D0%B0_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg/500px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%87%D3%A9%D0%B9%D1%80%D3%A9%D0%BB%D2%AF%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%9A%D0%B5%D0%BC%D0%BF%D0%B8%D0%BD%D0%B3_%D0%B6%D0%B0%D1%81%D0%BE%D0%BE%D1%87%D1%83_%D0%B0%D0%B9%D0%BC%D0%B0%D0%BA_%D0%B6%D0%B0%D0%BD%D0%B0_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%87%D3%A9%D0%B9%D1%80%D3%A9%D0%BB%D2%AF%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%9A%D0%B5%D0%BC%D0%BF%D0%B8%D0%BD%D0%B3_%D0%B6%D0%B0%D1%81%D0%BE%D0%BE%D1%87%D1%83_%D0%B0%D0%B9%D0%BC%D0%B0%D0%BA_%D0%B6%D0%B0%D0%BD%D0%B0_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg/960px-%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%87%D3%A9%D0%B9%D1%80%D3%A9%D0%BB%D2%AF%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%9A%D0%B5%D0%BC%D0%BF%D0%B8%D0%BD%D0%B3_%D0%B6%D0%B0%D1%81%D0%BE%D0%BE%D1%87%D1%83_%D0%B0%D0%B9%D0%BC%D0%B0%D0%BA_%D0%B6%D0%B0%D0%BD%D0%B0_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%87%D3%A9%D0%B9%D1%80%D3%A9%D0%BB%D2%AF%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%9A%D0%B5%D0%BC%D0%BF%D0%B8%D0%BD%D0%B3_%D0%B6%D0%B0%D1%81%D0%BE%D0%BE%D1%87%D1%83_%D0%B0%D0%B9%D0%BC%D0%B0%D0%BA_%D0%B6%D0%B0%D0%BD%D0%B0_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D1%80%D1%8B-%D0%A7%D0%B5%D0%BB%D0%B5%D0%BA_%D0%B1%D0%B8%D0%BE%D1%87%D3%A9%D0%B9%D1%80%D3%A9%D0%BB%D2%AF%D0%BA_%D0%BA%D0%BE%D1%80%D1%83%D0%B3%D1%83._%D0%9A%D0%B5%D0%BC%D0%BF%D0%B8%D0%BD%D0%B3_%D0%B6%D0%B0%D1%81%D0%BE%D0%BE%D1%87%D1%83_%D0%B0%D0%B9%D0%BC%D0%B0%D0%BA_%D0%B6%D0%B0%D0%BD%D0%B0_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149540132",
+          "sha1": "0bfc4757b4ee277cdc6db70a900ceca0e2200c1c",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-19 19:31:43",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Сары-Челек биочөйрөлүк коругу. Кемпинг жасоочу аймак жана пейзаж",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Sary-Chelek Biosphere Reserve. Camping area and scenery.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-09 10:59:57",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%AD%D0%BB%D0%B4%D0%B8%D0%BD_%D0%B1%D0%B5%D0%B3%D0%B8\" title=\"User:Элдин беги\">Элдин беги</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 149522736,
+      "ns": 6,
+      "title": "File:Северная часть озеры Кыла-куль 01.jpg",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7802095,
+          "width": 5712,
+          "height": 4284,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D1%87%D0%B0%D1%81%D1%82%D1%8C_%D0%BE%D0%B7%D0%B5%D1%80%D1%8B_%D0%9A%D1%8B%D0%BB%D0%B0-%D0%BA%D1%83%D0%BB%D1%8C_01.jpg/500px-%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D1%87%D0%B0%D1%81%D1%82%D1%8C_%D0%BE%D0%B7%D0%B5%D1%80%D1%8B_%D0%9A%D1%8B%D0%BB%D0%B0-%D0%BA%D1%83%D0%BB%D1%8C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D1%87%D0%B0%D1%81%D1%82%D1%8C_%D0%BE%D0%B7%D0%B5%D1%80%D1%8B_%D0%9A%D1%8B%D0%BB%D0%B0-%D0%BA%D1%83%D0%BB%D1%8C_01.jpg/960px-%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D1%87%D0%B0%D1%81%D1%82%D1%8C_%D0%BE%D0%B7%D0%B5%D1%80%D1%8B_%D0%9A%D1%8B%D0%BB%D0%B0-%D0%BA%D1%83%D0%BB%D1%8C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D1%87%D0%B0%D1%81%D1%82%D1%8C_%D0%BE%D0%B7%D0%B5%D1%80%D1%8B_%D0%9A%D1%8B%D0%BB%D0%B0-%D0%BA%D1%83%D0%BB%D1%8C_01.jpg/500px-%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D1%87%D0%B0%D1%81%D1%82%D1%8C_%D0%BE%D0%B7%D0%B5%D1%80%D1%8B_%D0%9A%D1%8B%D0%BB%D0%B0-%D0%BA%D1%83%D0%BB%D1%8C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D1%87%D0%B0%D1%81%D1%82%D1%8C_%D0%BE%D0%B7%D0%B5%D1%80%D1%8B_%D0%9A%D1%8B%D0%BB%D0%B0-%D0%BA%D1%83%D0%BB%D1%8C_01.jpg/960px-%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D1%87%D0%B0%D1%81%D1%82%D1%8C_%D0%BE%D0%B7%D0%B5%D1%80%D1%8B_%D0%9A%D1%8B%D0%BB%D0%B0-%D0%BA%D1%83%D0%BB%D1%8C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D1%87%D0%B0%D1%81%D1%82%D1%8C_%D0%BE%D0%B7%D0%B5%D1%80%D1%8B_%D0%9A%D1%8B%D0%BB%D0%B0-%D0%BA%D1%83%D0%BB%D1%8C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D1%87%D0%B0%D1%81%D1%82%D1%8C_%D0%BE%D0%B7%D0%B5%D1%80%D1%8B_%D0%9A%D1%8B%D0%BB%D0%B0-%D0%BA%D1%83%D0%BB%D1%8C_01.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=149522736",
+          "sha1": "f1405a620fb3980c79de0d0994fdc8c46fded653",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-06-19 08:53:55",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Северная часть озеры Кыла-куль 01",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Sary Chelek reserve|Self-published work|Files with coordinates missing SDC location of creation|Images from Wiki Loves Earth 2024|Images from Wiki Loves Earth 2024 in Kyrgyzstan|Uploaded via Campaign:wle-kg|Images from Wiki Loves Earth missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "41.866847",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "71.976564",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Сары-Челекский заповедник: Джалал-Абадская область, Аксыйский район",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2024-06-15 12:43:25",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Panpanchik\" title=\"User:Panpanchik\">Panpanchik</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

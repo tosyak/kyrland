@@ -8,30 +8,11 @@
 
 [build.environment]
   NODE_VERSION = "24"
-  PNPM_VERSION = "10"
-  # Fail the build rather than ship a site whose enquiry form is a dead end.
-  # Every other PUBLIC_* variable is optional; see .env.example.
+  # Netlify/Corepack reads the exact pnpm version from package.json#packageManager.
   NPM_FLAGS = "--version"
 
-# Deploy previews get their own origin, so SITE_URL has to follow or every
-# canonical, hreflang and sitemap URL on the preview points at production.
-[context.production.environment]
-  SITE_URL = "https://alatooguides.com"
-
-[context.deploy-preview.environment]
-  SITE_URL = "$DEPLOY_PRIME_URL"
-
-[context.branch-deploy.environment]
-  SITE_URL = "$DEPLOY_PRIME_URL"
-
-# Previews must never be indexed, and robots.txt alone is not enough — a page
-# can be linked from elsewhere and indexed without ever being crawled.
-[[context.deploy-preview.headers]]
-  for = "/*"
-  [context.deploy-preview.headers.values]
-    X-Robots-Tag = "noindex, nofollow"
-
-[[context.branch-deploy.headers]]
-  for = "/*"
-  [context.branch-deploy.headers.values]
-    X-Robots-Tag = "noindex, nofollow"
+# Set SITE_URL in Netlify's production build environment to the approved origin.
+# No domain is inferred from legacy content. Missing/placeholder values fail.
+# Previews resolve DEPLOY_PRIME_URL (then DEPLOY_URL) from the actual build env.
+# Context-specific noindex is generated in dist/_headers, not scoped TOML rules.
+# See docs/build-environment.md for precedence and local verification.

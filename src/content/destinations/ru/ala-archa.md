@@ -69,7 +69,6 @@ sources:
       Альплагерь на 2100 м; 11 км дороги без покрытия между воротами парка и альплагерем, без
       общественного транспорта
     retrieved: 2026-09-15
-heroImage: ../../../assets/ridge-now.jpg
 featured: true
 order: 4
 seo:

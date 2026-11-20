@@ -23,7 +23,7 @@ const { locale, heading, lead, eyebrow, breadcrumb, class: className } = Astro.p
 <header class:list={['mb-12', className]}>
   {breadcrumb && <Breadcrumb locale={locale} items={breadcrumb} class="mb-4" />}
   {eyebrow && <p class="caps text-accent-text mb-2">{eyebrow}</p>}
-  <h1 class="text-4xl">{heading}</h1>
+  <h1 class="text-4xl [overflow-wrap:anywhere]">{heading}</h1>
   {lead && <p class="text-ink-muted measure mt-4 text-lg">{lead}</p>}
   <slot />
 </header>

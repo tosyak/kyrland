@@ -1,0 +1,146 @@
+{
+  "preselect": "aksuu-traverse",
+  "langLink": "/ru/contact/",
+  "required": {
+    "focused": "enq-name",
+    "invalid": [
+      "enq-name",
+      "enq-email"
+    ],
+    "summary": "That was submitted unusually quickly. Please check the form and send it again."
+  },
+  "fields": [
+    {
+      "name": "_redirect",
+      "type": "hidden"
+    },
+    {
+      "name": "locale",
+      "type": "hidden"
+    },
+    {
+      "name": "source_page",
+      "type": "hidden"
+    },
+    {
+      "name": "company_website",
+      "type": "text"
+    },
+    {
+      "name": "started_at",
+      "type": "hidden"
+    },
+    {
+      "name": "tour",
+      "type": "select-one"
+    },
+    {
+      "name": "when",
+      "type": "text"
+    },
+    {
+      "name": "travellers",
+      "type": "number"
+    },
+    {
+      "name": "name",
+      "type": "text"
+    },
+    {
+      "name": "email",
+      "type": "email"
+    },
+    {
+      "name": "country",
+      "type": "text"
+    },
+    {
+      "name": "channel",
+      "type": "radio"
+    },
+    {
+      "name": "channel",
+      "type": "radio"
+    },
+    {
+      "name": "channel",
+      "type": "radio"
+    },
+    {
+      "name": "message",
+      "type": "textarea"
+    }
+  ],
+  "invalidTravellers": {
+    "wouldSubmit": true,
+    "value": "0",
+    "disabled": true,
+    "invalid": null
+  },
+  "success": {
+    "url": "http://127.0.0.1:4322/contact/thank-you/",
+    "posts": [
+      {
+        "url": "https://audit.invalid/enquiry",
+        "method": "POST",
+        "body": "_redirect=https%3A%2F%2Faudit.invalid%2Fcontact%2Fthank-you%2F&locale=en&source_page=%2Fcontact%2F&company_website=&started_at=1789979028338&tour=aksuu-traverse&when=&travellers=2&name=Audit+Test&email=audit%40example.invalid&country=&channel=email&message="
+      }
+    ]
+  },
+  "backAfterSuccess": {
+    "url": "http://127.0.0.1:4322/contact/?tour=aksuu-traverse",
+    "disabled": true,
+    "label": "Sending…"
+  },
+  "failure": {
+    "url": "https://audit.invalid/enquiry",
+    "text": "Simulated endpoint unavailable"
+  },
+  "backAfterFailure": {
+    "url": "http://127.0.0.1:4322/contact/?tour=aksuu-traverse",
+    "disabled": true,
+    "name": "Audit Test"
+  },
+  "noJs": {
+    "action": "https://audit.invalid/enquiry",
+    "novalidate": false,
+    "required": 2,
+    "preselect": ""
+  },
+  "gallerySelectorFound": false,
+  "galleryLinks": [
+    {
+      "href": "http://127.0.0.1:4322/_astro/kel-suu-lake-full-granite-walls-september.Cuiod0oz_UB6ic.jpeg",
+      "attrs": "<a href=\"/_astro/kel-suu-lake-full-granite-walls-september.Cuiod0oz_UB6ic.jpeg\" class=\"group bg-sunk focus-visible:outline-accent block overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2\" style=\"aspect-ratio: 1600 / 1067\" data-lightbox=\"0\" data-avif=\"/_astro/kel-suu-lake-full-granite-walls-september.Cuiod0oz_2YjAC.avif\" data-web"
+    },
+    {
+      "href": "http://127.0.0.1:4322/_astro/kel-suu-looking-down-lake-between-buttresses.kN1NmbwW_2hWgs0.jpeg",
+      "attrs": "<a href=\"/_astro/kel-suu-looking-down-lake-between-buttresses.kN1NmbwW_2hWgs0.jpeg\" class=\"group bg-sunk focus-visible:outline-accent block overflow-hidden focus-visible:outline-2 focus-visible:outline-offset-2\" style=\"aspect-ratio: 1600 / 1067\" data-lightbox=\"1\" data-avif=\"/_astro/kel-suu-looking-down-lake-between-buttresses.kN1NmbwW_ZjJUCP.avif\" "
+    }
+  ],
+  "firstTab": {
+    "text": "Skip to content",
+    "href": "#main",
+    "outline": "oklch(0.88 0.048 228) solid 2px"
+  },
+  "text200": {
+    "width": 390,
+    "scrollWidth": 469
+  },
+  "reflow320": {
+    "width": 320,
+    "scrollWidth": 320
+  },
+  "posts": [
+    {
+      "url": "https://audit.invalid/enquiry",
+      "method": "POST",
+      "body": "_redirect=https%3A%2F%2Faudit.invalid%2Fcontact%2Fthank-you%2F&locale=en&source_page=%2Fcontact%2F&company_website=&started_at=1789979028338&tour=aksuu-traverse&when=&travellers=2&name=Audit+Test&email=audit%40example.invalid&country=&channel=email&message="
+    },
+    {
+      "url": "https://audit.invalid/enquiry",
+      "method": "POST",
+      "body": "_redirect=https%3A%2F%2Faudit.invalid%2Fcontact%2Fthank-you%2F&locale=en&source_page=%2Fcontact%2F&company_website=&started_at=1789979030703&tour=aksuu-traverse&when=&travellers=2&name=Audit+Test&email=audit%40example.invalid&country=&channel=email&message="
+    }
+  ]
+}

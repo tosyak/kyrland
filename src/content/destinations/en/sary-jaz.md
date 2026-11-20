@@ -56,7 +56,14 @@ sources:
       Border permit required; access over the Chon-Ashu pass at 3 822 m, about 150 km from
       Karakol; homestay accommodation in Engilchek; hot springs at Kara-Tash
     retrieved: 2026-09-19
-heroImage: ../../../assets/archive-pass.jpg
+  - label: Kumtor — Sarychat-Ertash biodiversity strategy
+    url: https://www.kumtor.kg/wp-content/uploads/2018/07/2017_REVISION_Kumtor_BD_Strategy_Eng.pdf
+    confirms: Reserve status, conservation purpose and restricted economic use
+    retrieved: 2026-11-04
+  - label: Visit Kyrgyzstan — Border permits
+    url: https://visitkyrgyzstan.kg/tour/border-permits/
+    confirms: Border-zone permit requirements that apply to the Sary-Jaz area
+    retrieved: 2026-11-04
 featured: false
 order: 34
 seo:
@@ -126,3 +133,5 @@ arranged homestay has nowhere to go.
 We treat Sary-Jaz as a genuine expedition rather than an extension of an Issyk-Kul itinerary — it
 needs its own days, its own permit lead time, and travellers who understand they are visiting a
 community, not a sight.
+
+The Sarychat-Ertash State Nature Reserve protects part of this high Central Tien Shan landscape. It was established for research and conservation, and public access is restricted; a border-zone permit alone should not be treated as permission to enter the reserve. The open valley and the protected reserve are not interchangeable destinations. Anyone planning research or an organised conservation visit should arrange approval with the reserve authorities in advance, and ordinary travellers should stay on routes confirmed as outside restricted land.

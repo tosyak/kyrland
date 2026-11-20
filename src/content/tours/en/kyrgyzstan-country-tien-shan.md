@@ -2,7 +2,7 @@
 slug: kyrgyzstan-country-tien-shan
 locale: en
 title: Kyrgyzstan — Land of the Tien Shan
-category: classic
+category: roadtrip
 summary: >-
   Ten days across the Chui, Issyk-Kul and Naryn regions, taking in both of the country's great
   lakes, the summer pastures of herding families, and the Tien Shan ranges that enclose them.
@@ -144,7 +144,6 @@ equipment:
   - Warm fleece hat or light balaclava
   - Trekking/Hiking boots with spare laces
   - Footwear for around camp
-priceFrom: 1050
 currency: USD
 priceProvisional: true
 priceNote: >-
@@ -152,52 +151,32 @@ priceNote: >-
   same whether two people travel or ten. What moves it: which tier your final group size lands
   in, a single supplement if you want your own room, whether you join a scheduled departure or
   book the tour privately, hotel category in Bishkek, and national park entry fees.
-priceTiers:
-  - minPeople: 1
-    maxPeople: 1
-    pricePerPerson: 2625
-  - minPeople: 2
-    maxPeople: 2
-    pricePerPerson: 1840
-  - minPeople: 3
-    maxPeople: 4
-    pricePerPerson: 1420
-  - minPeople: 5
-    maxPeople: 8
-    pricePerPerson: 1175
-  - minPeople: 9
-    maxPeople: 12
-    pricePerPerson: 1050
+  2026 season pricing requires verification; stored prices remain unchanged because no
+  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
 departures:
   - startDate: 2026-06-08
     endDate: 2026-06-17
-    priceFrom: 1050
     status: limited
   - startDate: 2026-06-23
     endDate: 2026-07-02
-    priceFrom: 1050
     status: limited
   - startDate: 2026-07-07
     endDate: 2026-07-16
-    priceFrom: 1135
     status: full
   - startDate: 2026-07-20
     endDate: 2026-07-29
-    priceFrom: 1135
     status: open
   - startDate: 2026-08-09
     endDate: 2026-08-18
-    priceFrom: 1135
     status: full
   - startDate: 2026-08-21
     endDate: 2026-08-30
-    priceFrom: 1135
     status: full
 destinations: [barskoon, burana, issyk-kul, jeti-oguz, karakol, skazka, song-kul, tamga]
 places:
   [issyk-kul, naryn, bishkek, karakol, jeti-oguz, tamga, barskoon, skazka, kochkor, song-kul]
-guides: [anastasia, mikhail]
-draft: true
+guides: [mikhail]
+draft: false
 sourceUrl: https://kyrgyzland.com/en/tours/kyrgyzstan-country-tien-shan
 seo:
   title: Kyrgyzstan — Land of the Tien Shan
@@ -205,13 +184,4 @@ seo:
     Ten days across the Chui, Issyk-Kul and Naryn regions, taking in both of the country's great
     lakes, the summer pastures of herding families, and the Tien Shan r
 ---
-
-Tour “Kyrgyzstan – the country of Tien-Shan” gives a great opportunity to get involved in the culture and daily life in Kyrgyzstan. You will see the life of the nomads and feel yourself nomad.
-
-During the tour you will visit two great lakes of Kyrgyzstan – Issyk Kul and Son Kul.
-
-Issyk Kul is an endorheic lake in the northern Tien Shan mountains in eastern Kyrgyzstan. It is the tenth-largest lake in the world by volume (though not in surface area), and the second-largest saline lake after the Caspian Sea. Issyk-Kul means "warm lake" in the Kyrgyz language; although it is surrounded by snow-capped peaks, it never freezes.
-
-Song Kul is an alpine lake in northern Naryn Province, Kyrgyzstan. It lies at an altitude of 3016 m. It is the second-largest lake after Issyk Kul Lake, and the largest freshwater lake in Kyrgyzstan. Its name, meaning "following lake", is popularly considered to refer to this relation. It is surrounded by a broad summer pasture and then mountains. Its beauty is greatly praised, but it is rather inaccessible. There are no facilities on the lake, but local herders will provide supplies and rent yurts. The area is inhabited and safely accessible only from June to September.
-
-Both valleys had always attracted lots of people living around. There were found ancient cities at the Issyk-Kul Lake. Most of them are submerged. Part of Great Silk Road laid along the Issyk-Kul valley and further over the passes of Terskey Ala-Too and Bedel pass to China. It was a quite important part of the caravan path.
+This ten-day route links Bishkek with the north shore of Issyk-Kul and Karakol, then follows the southern shore through Jeti-Oguz, Tamga, Barskoon and Skazka Canyon. It continues inland through Kochkor to Son-Kul, where the programme includes a day by the lake and an overnight in a yurt. The return to Bishkek includes a stop at Burana Tower.

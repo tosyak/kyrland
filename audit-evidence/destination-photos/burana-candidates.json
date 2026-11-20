@@ -1,0 +1,2824 @@
+{
+  "slug": "burana",
+  "searches": [
+    {
+      "query": "Burana",
+      "resultCount": 18,
+      "error": null
+    },
+    {
+      "query": "\"Бурана\" filetype:bitmap",
+      "resultCount": 15,
+      "error": null
+    }
+  ],
+  "pages": [
+    {
+      "pageid": 181802216,
+      "ns": 6,
+      "title": "File:Afro Poli in \"Carmina Burana\", Teatro alla Scala, Milano, 1945 - collezione Tino Barindelli.tiff",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 109541608,
+          "width": 5087,
+          "height": 7175,
+          "pagecount": 1,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Afro_Poli_in_%22Carmina_Burana%22%2C_Teatro_alla_Scala%2C_Milano%2C_1945_-_collezione_Tino_Barindelli.tiff/lossy-page1-500px-Afro_Poli_in_%22Carmina_Burana%22%2C_Teatro_alla_Scala%2C_Milano%2C_1945_-_collezione_Tino_Barindelli.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 677,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Afro_Poli_in_%22Carmina_Burana%22%2C_Teatro_alla_Scala%2C_Milano%2C_1945_-_collezione_Tino_Barindelli.tiff/lossy-page1-960px-Afro_Poli_in_%22Carmina_Burana%22%2C_Teatro_alla_Scala%2C_Milano%2C_1945_-_collezione_Tino_Barindelli.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Afro_Poli_in_%22Carmina_Burana%22%2C_Teatro_alla_Scala%2C_Milano%2C_1945_-_collezione_Tino_Barindelli.tiff/lossy-page1-500px-Afro_Poli_in_%22Carmina_Burana%22%2C_Teatro_alla_Scala%2C_Milano%2C_1945_-_collezione_Tino_Barindelli.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 677,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Afro_Poli_in_%22Carmina_Burana%22%2C_Teatro_alla_Scala%2C_Milano%2C_1945_-_collezione_Tino_Barindelli.tiff/lossy-page1-960px-Afro_Poli_in_%22Carmina_Burana%22%2C_Teatro_alla_Scala%2C_Milano%2C_1945_-_collezione_Tino_Barindelli.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Afro_Poli_in_%22Carmina_Burana%22%2C_Teatro_alla_Scala%2C_Milano%2C_1945_-_collezione_Tino_Barindelli.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Afro_Poli_in_%22Carmina_Burana%22,_Teatro_alla_Scala,_Milano,_1945_-_collezione_Tino_Barindelli.tiff",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=181802216",
+          "sha1": "b7392fb94c6151009b05964c65f79c28c81e6b09",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-01-14 11:13:03",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Afro Poli in \"Carmina Burana\", Teatro alla Scala, Milan, 1945",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Carmina Burana by Carl Orff|Afro Poli|PD Italy (20 years after creation)|Uploaded with OpenRefine|PD-1996|Images with extracted images|Template Unknown (unspecified)|1945 black and white portrait photographs of men|Media from Collezione Tino Barindelli - portrait photographs|Media from Collezione Tino Barindelli - baritones|Teatro alla Scala in 1945",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\nUnknown<span style=\"display: none;\">Unknown </span></div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "Black and white portrait photograph of baritone Afro Poli in \"Carmina Burana\", Teatro alla Scala, Milan, year XXI, inscribed to Tino Barindelli, 1945.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1945<div style=\"display: none;\">date QS:P571,+1945-00-00T00:00:00Z/9</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q134973342\" class=\"extiw\" title=\"d:Q134973342\">Tino Barindelli collection</a>\n</bdi>",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "For background information, see the explanations on <a href=\"https://en.wikipedia.org/wiki/Wikipedia:Non-U.S._copyrights\" class=\"extiw\" title=\"w:Wikipedia:Non-U.S. copyrights\">Non-U.S. copyrights</a>.<br><b>Note:</b> This tag should <i>not</i> be used for sound recordings.",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 113543006,
+      "ns": 6,
+      "title": "File:Buch - Carmina Burana - Hrsg Schmeller.pdf",
+      "index": 18,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 12496623,
+          "width": 837,
+          "height": 1310,
+          "pagecount": 296,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Buch_-_Carmina_Burana_-_Hrsg_Schmeller.pdf/page1-500px-Buch_-_Carmina_Burana_-_Hrsg_Schmeller.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 751,
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Buch_-_Carmina_Burana_-_Hrsg_Schmeller.pdf/page1-500px-Buch_-_Carmina_Burana_-_Hrsg_Schmeller.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 751
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Buch_-_Carmina_Burana_-_Hrsg_Schmeller.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Buch_-_Carmina_Burana_-_Hrsg_Schmeller.pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=113543006",
+          "sha1": "5ad4cdbdb77d74358869f813075fe231f9b41b8f",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-12-21 16:35:18",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Buch - Carmina Burana - Hrsg Schmeller",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "1883 books from Germany|Johann Andreas Schmeller|Carmina Burana manuscript|PD-old-70-expired|Template Unknown (author)|CC-PD-Mark|PD-old missing SDC copyright status",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Buch - Carmina Burana - Hrsg J. A. Schmeller\n<p>2. Auflage Breslau 1883\nLATEINISCHE UND DEUTSCHE\nLIEDER UND GEDICHTE\nEINER \nHANDSCHRIFT DES XIII. JAHRHUNDERTS\n</p>\nAUS BENEDICTBEUREN",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1883",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://ia902701.us.archive.org/19/items/carminaburanalat00schmuoft/carminaburanalat00schmuoft.pdf\">https://ia902701.us.archive.org/19/items/carminaburanalat00schmuoft/carminaburanalat00schmuoft.pdf</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 141685917,
+      "ns": 6,
+      "title": "File:Burana Tower, Kyrgyzstan.jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3839506,
+          "width": 2361,
+          "height": 3305,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Burana_Tower%2C_Kyrgyzstan.jpg/500px-Burana_Tower%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 672,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Burana_Tower%2C_Kyrgyzstan.jpg/960px-Burana_Tower%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Burana_Tower%2C_Kyrgyzstan.jpg/500px-Burana_Tower%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 672,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Burana_Tower%2C_Kyrgyzstan.jpg/960px-Burana_Tower%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Burana_Tower%2C_Kyrgyzstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Burana_Tower,_Kyrgyzstan.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=141685917",
+          "sha1": "43d3c3ed35b085b7f97909ad75fd9bae063b29f6",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-12-03 17:46:01",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Burana Tower, Kyrgyzstan",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "CC-Zero|Burana tower|Self-published work|September 2023 Kyrgyzstan photographs|Files with coordinates missing SDC location of creation",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.746944",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "75.248611",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Burana Tower near Tokmok, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-25",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Bgag\" title=\"User:Bgag\">Bernard Gagnon</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143151606,
+      "ns": 6,
+      "title": "File:Burana Tower site 05.jpg",
+      "index": 16,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5362188,
+          "width": 4230,
+          "height": 2820,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Burana_Tower_site_05.jpg/500px-Burana_Tower_site_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Burana_Tower_site_05.jpg/960px-Burana_Tower_site_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Burana_Tower_site_05.jpg/500px-Burana_Tower_site_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Burana_Tower_site_05.jpg/960px-Burana_Tower_site_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Burana_Tower_site_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Burana_Tower_site_05.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143151606",
+          "sha1": "803323d41ab9b8456d2d5c52a00a9cd6b162b9d3",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-12-30 16:28:45",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Burana Tower site 05",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "CC-Zero|Self-published work|Files with coordinates missing SDC location of creation|Kurgan steles in Kyrgyzstan|Steles in Burana Tower site|Balbal in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.748108",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "75.249225",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Steles in Burana Tower site, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-25",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143151614,
+      "ns": 6,
+      "title": "File:Burana Tower site 08.jpg",
+      "index": 17,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5393932,
+          "width": 4418,
+          "height": 2945,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Burana_Tower_site_08.jpg/500px-Burana_Tower_site_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Burana_Tower_site_08.jpg/960px-Burana_Tower_site_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Burana_Tower_site_08.jpg/500px-Burana_Tower_site_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Burana_Tower_site_08.jpg/960px-Burana_Tower_site_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Burana_Tower_site_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Burana_Tower_site_08.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143151614",
+          "sha1": "57060cbedea0ae084c90297bbcae62fe85a16601",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-12-30 16:28:49",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Burana Tower site 08",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "CC-Zero|Self-published work|Files with coordinates missing SDC location of creation|Kurgan steles in Kyrgyzstan|Steles in Burana Tower site|Balbal in Kyrgyzstan",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.748108",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "75.249225",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Steles in Burana Tower site, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-25",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 143152349,
+      "ns": 6,
+      "title": "File:Burana Tower site 11.jpg",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7542025,
+          "width": 4856,
+          "height": 3237,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Burana_Tower_site_11.jpg/500px-Burana_Tower_site_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Burana_Tower_site_11.jpg/960px-Burana_Tower_site_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Burana_Tower_site_11.jpg/500px-Burana_Tower_site_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Burana_Tower_site_11.jpg/960px-Burana_Tower_site_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Burana_Tower_site_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Burana_Tower_site_11.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=143152349",
+          "sha1": "5cccc0a4e9304c1a05c4996561ad956b1690edeb",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2024-01-08 15:35:03",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Burana Tower site 11",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "CC-Zero|Self-published work|Files with coordinates missing SDC location of creation|Petroglyphs in Burana Tower site",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "quality",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "42.748392",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "75.249364",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Petroglyphs in Burana Tower site, Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2023-09-25",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Bgag",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 133473794,
+      "ns": 6,
+      "title": "File:Carl Orff - «Carmina Burana» - «Fortuna imperatrix mundi» - (prime 30 battute).ogg",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1904671,
+          "width": 0,
+          "height": 0,
+          "duration": 86.61043083900226,
+          "thumburl": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+          "thumbwidth": 480,
+          "thumbheight": 480,
+          "thumbattribs": [],
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Carl_Orff_-_%C2%ABCarmina_Burana%C2%BB_-_%C2%ABFortuna_imperatrix_mundi%C2%BB_-_%28prime_30_battute%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Carl_Orff_-_%C2%ABCarmina_Burana%C2%BB_-_%C2%ABFortuna_imperatrix_mundi%C2%BB_-_(prime_30_battute).ogg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=133473794",
+          "sha1": "c66869f4a8e9b9a9334436ecc8efb6c784753929",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2015-06-20 09:39:12",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Carl Orff - «Carmina Burana» - «Fortuna imperatrix mundi» - (prime 30 battute)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Carmina Burana by Carl Orff|License migration redundant|CC-BY-SA-4.0,3.0,2.5,2.0,1.0|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Carl Orff: «Carmina Burana», «Fortuna imperatrix mundi», (prime 30 battute). File ottenuto al sintetizzatore con tre banchi audio: Giant SoundFont 1.0 - Melodic (262 MB), Titanic 200 GS 1.2 (275 MB), Real choir oohs (25,2 MB).",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Pracchia-78",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 72984258,
+      "ns": 6,
+      "title": "File:Carmina Burana (Parchim).JPG",
+      "index": 9,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 4862221,
+          "width": 4608,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Carmina_Burana_%28Parchim%29.JPG/500px-Carmina_Burana_%28Parchim%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Carmina_Burana_%28Parchim%29.JPG/960px-Carmina_Burana_%28Parchim%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Carmina_Burana_%28Parchim%29.JPG/500px-Carmina_Burana_%28Parchim%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Carmina_Burana_%28Parchim%29.JPG/960px-Carmina_Burana_%28Parchim%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Carmina_Burana_%28Parchim%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Carmina_Burana_(Parchim).JPG",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=72984258",
+          "sha1": "3077cef226f1f4f941f9bfa8a1808457732aecd1",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-09-23 17:56:49",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Carmina Burana (Parchim)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Choirs from Germany|GFDL|Carmina Burana by Carl Orff|License migration redundant|CC-BY-SA-4.0,3.0,2.5,2.0,1.0|Self-published work|2018 in Parchim|Events in Parchim|Amateur musicians",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Chor Wilsnack Cantabile vor Beginn der Aufführung der Carmina Burana (Orff) in der Stadthalle Parchim, im Vordergrund Musiker des Symphonischen Orchesters der Kreismusikschule Prignitz <a rel=\"nofollow\" class=\"external autonumber\" href=\"https://daten.verwaltungsportal.de/dateien/news/4/6/2/1/2/5/03_carmina_plakat-parchim_a4.pdf\">[1]</a>.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-09-08",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "eigenes Archiv",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Mehlauge",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 1212845,
+      "ns": 6,
+      "title": "File:Carmina Burana - Wheel of Fortune.JPG",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 226242,
+          "width": 500,
+          "height": 736,
+          "thumburl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Carmina_Burana_-_Wheel_of_Fortune.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "thumbwidth": 480,
+          "thumbheight": 707,
+          "thumbattribs": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Carmina_Burana_-_Wheel_of_Fortune.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 707
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Carmina_Burana_-_Wheel_of_Fortune.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Carmina_Burana_-_Wheel_of_Fortune.JPG",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=1212845",
+          "sha1": "2caaa6b28bf79b71079e38d7445884ebfa633f7f",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2006-09-25 09:11:46",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Carmina Burana - Wheel of Fortune",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Carmina Burana manuscript|Files with no machine-readable author|Files with no machine-readable source|Media missing infobox template|PD Old|CC-PD-Mark|PD-old missing SDC copyright status|Wheel of Fortune in art",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 7814333,
+      "ns": 6,
+      "title": "File:Carmina Burana 30.JPG",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 9661522,
+          "width": 3504,
+          "height": 2336,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Carmina_Burana_30.JPG/500px-Carmina_Burana_30.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Carmina_Burana_30.JPG/960px-Carmina_Burana_30.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Carmina_Burana_30.JPG/500px-Carmina_Burana_30.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Carmina_Burana_30.JPG/960px-Carmina_Burana_30.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Carmina_Burana_30.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Carmina_Burana_30.JPG",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=7814333",
+          "sha1": "1b8b2daa1bd52769e5fbe05ac8bba11f90884519",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2009-09-14 21:36:49",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Carmina Burana 30",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Taken with Canon EOS 30D|Carmina Burana by Carl Orff|CC-BY-SA-3.0,2.5,2.0,1.0|License migration redundant|State Opera, Stara Zagora|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Carmina Burana State Opera Stara Zagora",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:ZYN&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:ZYN (page does not exist)\">ZYN</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 200016089,
+      "ns": 6,
+      "title": "File:Carmina Burana Overture 1.jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 7637465,
+          "width": 2560,
+          "height": 3776,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Carmina_Burana_Overture_1.jpg/500px-Carmina_Burana_Overture_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 708,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Carmina_Burana_Overture_1.jpg/960px-Carmina_Burana_Overture_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Carmina_Burana_Overture_1.jpg/500px-Carmina_Burana_Overture_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 708,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Carmina_Burana_Overture_1.jpg/960px-Carmina_Burana_Overture_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Carmina_Burana_Overture_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Carmina_Burana_Overture_1.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=200016089",
+          "sha1": "45ec3290c6aa1beb6f7c83dfb8face58d7c85c4b",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2026-09-22 19:57:48",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Carmina Burana Overture 1",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Arrangement (music)|CC-Zero|Sheet music|Musical manuscripts|Creative Commons CC0 1.0 Universal Public Domain Dedication missing SDC copyright license|Self-published work|Musical autographs|Self-published work missing SDC copyright license|Banda Municipal de Tibagi|Maestro José do Carmo Silveira Junior",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Carmina Burana - Overture. Manuscrito do Arranjo original elaborado pelo Maestro José do Carmo Silveira Junior para a Banda Municipal de Tibagi.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2026-09-21 10:50:15",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:JoseDoCarmoSJ\" title=\"User:JoseDoCarmoSJ\">JoseDoCarmoSJ</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 42677142,
+      "ns": 6,
+      "title": "File:Carmina burana Wolkenturm Grafenegg 2015 (1).jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 71841,
+          "width": 720,
+          "height": 405,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Carmina_burana_Wolkenturm_Grafenegg_2015_%281%29.jpg/500px-Carmina_burana_Wolkenturm_Grafenegg_2015_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 270,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Carmina_burana_Wolkenturm_Grafenegg_2015_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Carmina_burana_Wolkenturm_Grafenegg_2015_%281%29.jpg/500px-Carmina_burana_Wolkenturm_Grafenegg_2015_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 270,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Carmina_burana_Wolkenturm_Grafenegg_2015_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Carmina_burana_Wolkenturm_Grafenegg_2015_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Carmina_burana_Wolkenturm_Grafenegg_2015_(1).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=42677142",
+          "sha1": "26fe7f0d5e5e4040793966c1b88035a700c24176",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2015-08-26 21:35:02",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Carmina burana Wolkenturm Grafenegg 2015 (1)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Carmina Burana by Carl Orff|Wiener Singverein|Tonkünstler-Orchester|Andrés Orozco-Estrada",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Carmina burana Wolkenturm Grafenegg 2015",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2015-08-14",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "Wiener Singverein, NÖ Tonkünstler",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Fotograf: Sebastian Philipp",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 42677141,
+      "ns": 6,
+      "title": "File:Carmina burana Wolkenturm Grafenegg 2015 (2).jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 65585,
+          "width": 720,
+          "height": 405,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Carmina_burana_Wolkenturm_Grafenegg_2015_%282%29.jpg/500px-Carmina_burana_Wolkenturm_Grafenegg_2015_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 270,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Carmina_burana_Wolkenturm_Grafenegg_2015_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Carmina_burana_Wolkenturm_Grafenegg_2015_%282%29.jpg/500px-Carmina_burana_Wolkenturm_Grafenegg_2015_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 270,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Carmina_burana_Wolkenturm_Grafenegg_2015_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Carmina_burana_Wolkenturm_Grafenegg_2015_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Carmina_burana_Wolkenturm_Grafenegg_2015_(2).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=42677141",
+          "sha1": "df9adee4cba782039cb26f04e6346b612ca78d3a",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2015-08-26 21:35:02",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Carmina burana Wolkenturm Grafenegg 2015 (2)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Carmina Burana by Carl Orff|Wiener Singverein|Tonkünstler-Orchester|Andrés Orozco-Estrada",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Carmina burana Wolkenturm Grafenegg 2015",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2015-08-14",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "Wiener Singverein, NÖ Tonkünstler",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Fotograf: Sebastian Philipp",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 42677143,
+      "ns": 6,
+      "title": "File:Carmina burana Wolkenturm Grafenegg 2015 (3).jpg",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 26330,
+          "width": 720,
+          "height": 480,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Carmina_burana_Wolkenturm_Grafenegg_2015_%283%29.jpg/500px-Carmina_burana_Wolkenturm_Grafenegg_2015_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Carmina_burana_Wolkenturm_Grafenegg_2015_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Carmina_burana_Wolkenturm_Grafenegg_2015_%283%29.jpg/500px-Carmina_burana_Wolkenturm_Grafenegg_2015_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Carmina_burana_Wolkenturm_Grafenegg_2015_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Carmina_burana_Wolkenturm_Grafenegg_2015_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Carmina_burana_Wolkenturm_Grafenegg_2015_(3).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=42677143",
+          "sha1": "63c7f4b8e119c2ad8acb9377f0c8d24d46ab018d",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2015-08-26 21:35:02",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Carmina burana Wolkenturm Grafenegg 2015 (3)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Carmina Burana by Carl Orff|Wiener Singverein|Tonkünstler-Orchester|Andrés Orozco-Estrada|Schloss Grafenegg - Wolkenturm|Grafenegg Festival",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Carmina burana Wolkenturm Grafenegg 2015",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2015-08-14",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "Wiener Singverein, NÖ Tonkünstler",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Fotograf: Sebastian Philipp",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 27096761,
+      "ns": 6,
+      "title": "File:Estreno de Carmina Burana en Valencia 1960.jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 589680,
+          "width": 794,
+          "height": 600,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Estreno_de_Carmina_Burana_en_Valencia_1960.jpg/500px-Estreno_de_Carmina_Burana_en_Valencia_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 363,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Estreno_de_Carmina_Burana_en_Valencia_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Estreno_de_Carmina_Burana_en_Valencia_1960.jpg/500px-Estreno_de_Carmina_Burana_en_Valencia_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 363,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Estreno_de_Carmina_Burana_en_Valencia_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Estreno_de_Carmina_Burana_en_Valencia_1960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Estreno_de_Carmina_Burana_en_Valencia_1960.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=27096761",
+          "sha1": "7cc49638119dd77c68c08a857e984f9f34ee3966",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2013-07-06 11:51:43",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Estreno de Carmina Burana en Valencia 1960",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Carmina Burana by Carl Orff|Conductors from Mexico|Orchestras from Spain|Self-published work|1960 concerts|Concerts in Valencia",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Billboard announcing the premiere of Carl Orff's Carmina Burana in the city of Valencia, Spain, with Luis Ximénez Caballero conducting the Municipal Orchestra of Valencia (Sunday, February 21, 1960)",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2012-09-23 10:10:40",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Laurieximenez\" title=\"User:Laurieximenez\">Laurieximenez</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 23585252,
+      "ns": 6,
+      "title": "File:Orff, C. Carmina Burana (München, 1959).JPG",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5892575,
+          "width": 3532,
+          "height": 2541,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Orff%2C_C._Carmina_Burana_%28M%C3%BCnchen%2C_1959%29.JPG/500px-Orff%2C_C._Carmina_Burana_%28M%C3%BCnchen%2C_1959%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 345,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Orff%2C_C._Carmina_Burana_%28M%C3%BCnchen%2C_1959%29.JPG/960px-Orff%2C_C._Carmina_Burana_%28M%C3%BCnchen%2C_1959%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Orff%2C_C._Carmina_Burana_%28M%C3%BCnchen%2C_1959%29.JPG/500px-Orff%2C_C._Carmina_Burana_%28M%C3%BCnchen%2C_1959%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 345,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Orff%2C_C._Carmina_Burana_%28M%C3%BCnchen%2C_1959%29.JPG/960px-Orff%2C_C._Carmina_Burana_%28M%C3%BCnchen%2C_1959%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Orff%2C_C._Carmina_Burana_%28M%C3%BCnchen%2C_1959%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Orff,_C._Carmina_Burana_(M%C3%BCnchen,_1959).JPG",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=23585252",
+          "sha1": "a9b25b56287441f5f0b2f3022b87e0514aa090f2",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2013-01-04 16:59:52",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Orff, C. Carmina Burana (München, 1959)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "GFDL|Taken with Panasonic Lumix DMC-ZX1|Carmina Burana by Carl Orff|CC-BY-SA-3.0,2.5,2.0,1.0|License migration redundant|Self-published work|Set designs by Helmut Jürgens",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Bühnenbildentwurf von Helmut Jürgens für \"Carmina Burana\" von C. Orff, Aufführung München 1959",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2013-01-04",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:UweJuergens&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:UweJuergens (page does not exist)\">UweJuergens</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 69450968,
+      "ns": 6,
+      "title": "File:Uherské Hradiště, Carmina Burana 2018 (1).jpg",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2005532,
+          "width": 3968,
+          "height": 2976,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%281%29.jpg/500px-Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%281%29.jpg/960px-Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%281%29.jpg/500px-Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%281%29.jpg/960px-Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Uhersk%C3%A9_Hradi%C5%A1t%C4%9B,_Carmina_Burana_2018_(1).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=69450968",
+          "sha1": "3a60e21910b682ddb131fa178399e4170b7aafc3",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-05-25 21:41:03",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Uherské Hradiště, Carmina Burana 2018 (1)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Carmina Burana by Carl Orff|Events in Uherské Hradiště|Culture of Uherské Hradiště|Masarykovo náměstí (Uherské Hradiště)|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Uherské Hradiště, Czech Republic.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-05-20 20:42:23",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Palickap&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Palickap (page does not exist)\">Palickap</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 69450967,
+      "ns": 6,
+      "title": "File:Uherské Hradiště, Carmina Burana 2018 (2).jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1898706,
+          "width": 3491,
+          "height": 2410,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%282%29.jpg/500px-Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 331,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%282%29.jpg/960px-Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%282%29.jpg/500px-Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 331,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%282%29.jpg/960px-Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Uhersk%C3%A9_Hradi%C5%A1t%C4%9B%2C_Carmina_Burana_2018_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Uhersk%C3%A9_Hradi%C5%A1t%C4%9B,_Carmina_Burana_2018_(2).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=69450967",
+          "sha1": "ec31db997582862612c3c124e5f7ee90bf9ab218",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-05-25 21:41:02",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Uherské Hradiště, Carmina Burana 2018 (2)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Carmina Burana by Carl Orff|Events in Uherské Hradiště|Culture of Uherské Hradiště|Masarykovo náměstí (Uherské Hradiště)|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Uherské Hradiště, Czech Republic.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-05-20 20:58:42",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Palickap&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Palickap (page does not exist)\">Palickap</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 139032909,
+      "ns": 6,
+      "title": "File:CB 61r Morungen.jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 36954,
+          "width": 653,
+          "height": 240,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/CB_61r_Morungen.jpg/500px-CB_61r_Morungen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 176,
+          "responsiveUrls": {
+            "2": "https://upload.wikimedia.org/wikipedia/commons/2/2f/CB_61r_Morungen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/CB_61r_Morungen.jpg/500px-CB_61r_Morungen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 176,
+            "srcset": "https://upload.wikimedia.org/wikipedia/commons/2/2f/CB_61r_Morungen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/CB_61r_Morungen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:CB_61r_Morungen.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=139032909",
+          "sha1": "9884df1995526e99e3c96e377701627300a3c0cb",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2023-10-16 13:52:19",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "CB 61r Morungen",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Minnesang|PD-old-100-expired|PD-Art (PD-old-100-expired)|CC-PD-Mark|PD-Art missing SDC copyright status|PD-old missing SDC copyright status",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "An extract from the page (folio 61r) in the Carmina Burana showing a strophe by Heinrich von Morungen marked with neumes",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1230",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://daten.digitale-sammlungen.de/~db/0008/bsb00085130/images/index.html?id=00085130&amp;nativeno=61\">https://daten.digitale-sammlungen.de/~db/0008/bsb00085130/images/index.html?id=00085130&amp;nativeno=61</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<span lang=\"en\">Anonymous</span><span style=\"display:none\">Unknown author</span>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 29693144,
+      "ns": 6,
+      "title": "File:DSC 1759 (4683064610).jpg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 83701,
+          "width": 1024,
+          "height": 681,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/DSC_1759_%284683064610%29.jpg/500px-DSC_1759_%284683064610%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 319,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/DSC_1759_%284683064610%29.jpg/960px-DSC_1759_%284683064610%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/DSC_1759_%284683064610%29.jpg/500px-DSC_1759_%284683064610%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 319,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/DSC_1759_%284683064610%29.jpg/960px-DSC_1759_%284683064610%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/DSC_1759_%284683064610%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:DSC_1759_(4683064610).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=29693144",
+          "sha1": "03784766bb83992a7b22c4457e1b0f43e665f916",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2013-11-17 21:54:48",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "DSC 1759 (4683064610)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Taken with Nikon D3|Carmina Burana by Carl Orff|United States Army Band|Flickr images reviewed by File Upload Bot (Magnus Manske)|Files with coordinates missing SDC location of creation|Photographs by the United States Army Band with bad file names",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "36.830790",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "-76.297967",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "CPT Scott McKenzie conducting Carl Orff's classic \"Carmina Burana\"",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2010-06-06 16:21",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/usarmyband/4683064610/\">DSC_1759</a>\n</p>\n<ul><li>Uploaded by <a href=\"//commons.wikimedia.org/wiki/User:AlbertHerring\" class=\"mw-redirect\" title=\"User:AlbertHerring\">AlbertHerring</a></li></ul>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/23690396@N02\">The United States Army Band</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 79461782,
+      "ns": 6,
+      "title": "File:Karmina Burana, scenska kantata, Opera SNP, Danijela Jovanović, Vasa Stajkić, foto M. Polzović.jpg",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 330977,
+          "width": 1280,
+          "height": 857,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_Danijela_Jovanovi%C4%87%2C_Vasa_Stajki%C4%87%2C_foto_M._Polzovi%C4%87.jpg/500px-Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_Danijela_Jovanovi%C4%87%2C_Vasa_Stajki%C4%87%2C_foto_M._Polzovi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 321,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_Danijela_Jovanovi%C4%87%2C_Vasa_Stajki%C4%87%2C_foto_M._Polzovi%C4%87.jpg/960px-Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_Danijela_Jovanovi%C4%87%2C_Vasa_Stajki%C4%87%2C_foto_M._Polzovi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_Danijela_Jovanovi%C4%87%2C_Vasa_Stajki%C4%87%2C_foto_M._Polzovi%C4%87.jpg/500px-Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_Danijela_Jovanovi%C4%87%2C_Vasa_Stajki%C4%87%2C_foto_M._Polzovi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 321,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_Danijela_Jovanovi%C4%87%2C_Vasa_Stajki%C4%87%2C_foto_M._Polzovi%C4%87.jpg/960px-Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_Danijela_Jovanovi%C4%87%2C_Vasa_Stajki%C4%87%2C_foto_M._Polzovi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_Danijela_Jovanovi%C4%87%2C_Vasa_Stajki%C4%87%2C_foto_M._Polzovi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Karmina_Burana,_scenska_kantata,_Opera_SNP,_Danijela_Jovanovi%C4%87,_Vasa_Stajki%C4%87,_foto_M._Polzovi%C4%87.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=79461782",
+          "sha1": "f55f2285a2925c50a42472fa7e1a3039285198e7",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2019-06-04 09:55:11",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Karmina Burana, scenska kantata, Opera SNP, Danijela Jovanović, Vasa Stajkić, foto M. Polzović",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Carmina Burana by Carl Orff|Theatre of Serbia|Opera houses in Serbia|Opera vocalists from Serbia|Serbian National Theatre|Items with VRTS permission confirmed|Content donations by Serbian National Theatre|Wikipedian in Residence at Serbian National Theatre",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "\"Carmina Burana\", the scenic cantata by Carl Orff, based on 24 poems from the medieval collection Carmina Burana, directed by Sonja Vukićević, Opera of the SNP, Novi Sad, 2009/10;  Danijela Jovanović, Vasa Stajkić",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2010-06-24 21:10:47",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.snp.org.rs\">Serbian National Theatre</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Miomir Polzović",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=PermissionTicket 1%3Dhttps%3A%2F%2Fticket.wikimedia.org%2Fotrs%2Findex.pl%3FAction%3DAgentTicketZoom%26TicketNumber%3D2019062610006981 2%3D2019062610006981\"> </span>\n</p>\n<style data-mw-deduplicate=\"TemplateStyles:r1254222110\">.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}</style><table class=\"plainlinks messagebox mbox-notice layouttemplate\" role=\"presentation\" style=\"margin:0.3em 0;width:100%;\"><tbody><tr><td class=\"mbox-image\"><span typeof=\"mw:File\"><span title=\"VRT Wikimedia\"><img alt=\"VRT Wikimedia\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/120px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"75\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/250px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"935\" data-file-height=\"600\"></span></span></td><td class=\"mbox-text\">This work is <a href=\"https://freedomdefined.org/Definition\" class=\"extiw\" title=\"freedomdefined:Definition\">free</a> and may be used by anyone for any purpose. If you wish to <b><a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">use this content</a></b>, you do not need to request permission as long as you follow any licensing requirements mentioned on this page.\n<p>The Wikimedia Foundation has received an e-mail confirming that the copyright holder has approved publication under the terms mentioned on this page. This correspondence has been <b><span style=\"background:transparent;color:#0f7f1f;font-weight:400;\" title=\"transparent\">reviewed</span></b> by a <a href=\"//commons.wikimedia.org/wiki/Template:PermissionTicket/Users\" title=\"Template:PermissionTicket/Users\">Volunteer Response Team (VRT) member</a> and stored in our <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team\" title=\"Commons:Volunteer Response Team\">permission archive</a>. The correspondence is available to trusted volunteers as <b><a href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2019062610006981\" class=\"extiw\" title=\"ticket:2019062610006981\">ticket #2019062610006981</a></b>.\n</p><p><small>If you have questions about the archived correspondence, please use the <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team/Noticeboard\" title=\"Commons:Volunteer Response Team/Noticeboard\">VRT noticeboard</a>.</small>\n<small>Ticket link: <a class=\"external free\" href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2019062610006981\">https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2019062610006981</a></small>\n<br><small>Find other files from the same ticket:</small> <span typeof=\"mw:File\"><a href=\"https://wcqs-beta.wmflabs.org/#%23defaultView%3AImageGrid%09%0ASELECT%20%3Fimage%20%20%20%7B%0A%20%20%3Ffile%20wdt%3AP6305%20%222019062610006981%22%20.%0A%20%20%3Ffile%20schema%3Aurl%20%3Fimage.%0A%7D%20%0A\" title=\"SDC query (SPARQL)\" rel=\"nofollow\"><img alt=\"SDC query (SPARQL)\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/20px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"15\" height=\"20\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/40px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"688\"></a></span>\n</p>\n<span id=\"field-otrs\" title=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2019062610006981\"></span></td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 79461785,
+      "ns": 6,
+      "title": "File:Karmina Burana, scenska kantata, Opera SNP, ansambl Baleta SNP-a, 2009-2010, foto M. Polzović.jpg",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 378692,
+          "width": 1280,
+          "height": 857,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_ansambl_Baleta_SNP-a%2C_2009-2010%2C_foto_M._Polzovi%C4%87.jpg/500px-Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_ansambl_Baleta_SNP-a%2C_2009-2010%2C_foto_M._Polzovi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 321,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_ansambl_Baleta_SNP-a%2C_2009-2010%2C_foto_M._Polzovi%C4%87.jpg/960px-Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_ansambl_Baleta_SNP-a%2C_2009-2010%2C_foto_M._Polzovi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_ansambl_Baleta_SNP-a%2C_2009-2010%2C_foto_M._Polzovi%C4%87.jpg/500px-Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_ansambl_Baleta_SNP-a%2C_2009-2010%2C_foto_M._Polzovi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 321,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_ansambl_Baleta_SNP-a%2C_2009-2010%2C_foto_M._Polzovi%C4%87.jpg/960px-Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_ansambl_Baleta_SNP-a%2C_2009-2010%2C_foto_M._Polzovi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Karmina_Burana%2C_scenska_kantata%2C_Opera_SNP%2C_ansambl_Baleta_SNP-a%2C_2009-2010%2C_foto_M._Polzovi%C4%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Karmina_Burana,_scenska_kantata,_Opera_SNP,_ansambl_Baleta_SNP-a,_2009-2010,_foto_M._Polzovi%C4%87.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=79461785",
+          "sha1": "46de09b47895be467b51bb7526435671b89af803",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2019-06-04 09:55:13",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Karmina Burana, scenska kantata, Opera SNP, ansambl Baleta SNP-a, 2009-2010, foto M. Polzović",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Carmina Burana by Carl Orff|Theatre of Serbia|Opera houses in Serbia|Ballet in Serbia|National theatres of Serbia|Serbian National Theatre|Items with VRTS permission confirmed|Content donations by Serbian National Theatre|Wikipedian in Residence at Serbian National Theatre",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "\"Carmina Burana\", the scenic cantata by Carl Orff, based on 24 poems from the medieval collection Carmina Burana, directed by Sonja Vukićević, Opera of the SNP, Novi Sad, 2009/10; Ballet ensemble of SNT",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2010-10-28 20:16:01",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.snp.org.rs\">Serbian National Theatre</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "Miomir Polzović",
+              "source": "commons-desc-page"
+            },
+            "Permission": {
+              "value": "<p><span class=\"layouttemplateargs\" style=\"display:none;speak:none;\" title=\"template=PermissionTicket 1%3Dhttps%3A%2F%2Fticket.wikimedia.org%2Fotrs%2Findex.pl%3FAction%3DAgentTicketZoom%26TicketNumber%3D2019062610006981 2%3D2019062610006981\"> </span>\n</p>\n<style data-mw-deduplicate=\"TemplateStyles:r1254222110\">.mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbox-stop{border:2px solid var(--border-color-error,#b22222);border-inline-start-width:8px}.mw-parser-output .mbox-issue,.mw-parser-output .mbox-content{border:2px solid #f28500;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-query,.mw-parser-output .mbox-style{border:2px solid #f4c430;background:var(--background-color-warning-subtle,#ffe);border-inline-start-width:8px}.mw-parser-output .mbox-shit{border:2px solid #960;border-inline-start-width:8px}.mw-parser-output .mbox-license{border:2px solid #88a;border-inline-start-width:initial}.mw-parser-output .mbox-legal{border:2px solid var(--border-color-notice,#666);background:var(--background-color-base,#fff);border-inline-start-width:8px}.mw-parser-output .mbox-honor{border:2px solid #ca3;background:var(--background-color-warning-subtle,#fcf4db);border-inline-start-width:8px}.mw-parser-output .mbox-growth{border:2px solid #8d4;background:var(--background-color-success-subtle,#d5fdf4);border-inline-start-width:8px}.mw-parser-output .mbox-move{border:2px solid #93c;border-inline-start-width:8px}.mw-parser-output .mbox-protection,.mw-parser-output .mbox-message{border:2px solid var(--border-color-base,#aaa);border-inline-start-width:8px}.mw-parser-output .messagebox .mbox-text{border:none;padding:0.25em 0.9em;width:100%}.mw-parser-output .messagebox .mbox-image{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0.9em;padding-inline-end:0;text-align:center}.mw-parser-output .messagebox .mbox-imageright{border:none;padding-top:2px;padding-bottom:2px;padding-inline-start:0;padding-inline-end:0.9em;text-align:center}.mw-parser-output .messagebox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .messagebox .mbox-invalid-type{text-align:center}@media(min-width:720px){.mw-parser-output .messagebox{margin:4px 10%}.mw-parser-output .messagebox.mbox-small{clear:right;float:right;margin:4px 0 4px 1em;width:238px}}body.skin--responsive .mw-parser-output table.messagebox img{max-width:none!important}</style><table class=\"plainlinks messagebox mbox-notice layouttemplate\" role=\"presentation\" style=\"margin:0.3em 0;width:100%;\"><tbody><tr><td class=\"mbox-image\"><span typeof=\"mw:File\"><span title=\"VRT Wikimedia\"><img alt=\"VRT Wikimedia\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/120px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"75\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Permission_logo_2021.svg/250px-Permission_logo_2021.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"935\" data-file-height=\"600\"></span></span></td><td class=\"mbox-text\">This work is <a href=\"https://freedomdefined.org/Definition\" class=\"extiw\" title=\"freedomdefined:Definition\">free</a> and may be used by anyone for any purpose. If you wish to <b><a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">use this content</a></b>, you do not need to request permission as long as you follow any licensing requirements mentioned on this page.\n<p>The Wikimedia Foundation has received an e-mail confirming that the copyright holder has approved publication under the terms mentioned on this page. This correspondence has been <b><span style=\"background:transparent;color:#0f7f1f;font-weight:400;\" title=\"transparent\">reviewed</span></b> by a <a href=\"//commons.wikimedia.org/wiki/Template:PermissionTicket/Users\" title=\"Template:PermissionTicket/Users\">Volunteer Response Team (VRT) member</a> and stored in our <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team\" title=\"Commons:Volunteer Response Team\">permission archive</a>. The correspondence is available to trusted volunteers as <b><a href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2019062610006981\" class=\"extiw\" title=\"ticket:2019062610006981\">ticket #2019062610006981</a></b>.\n</p><p><small>If you have questions about the archived correspondence, please use the <a href=\"//commons.wikimedia.org/wiki/Commons:Volunteer_Response_Team/Noticeboard\" title=\"Commons:Volunteer Response Team/Noticeboard\">VRT noticeboard</a>.</small>\n<small>Ticket link: <a class=\"external free\" href=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2019062610006981\">https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2019062610006981</a></small>\n<br><small>Find other files from the same ticket:</small> <span typeof=\"mw:File\"><a href=\"https://wcqs-beta.wmflabs.org/#%23defaultView%3AImageGrid%09%0ASELECT%20%3Fimage%20%20%20%7B%0A%20%20%3Ffile%20wdt%3AP6305%20%222019062610006981%22%20.%0A%20%20%3Ffile%20schema%3Aurl%20%3Fimage.%0A%7D%20%0A\" title=\"SDC query (SPARQL)\" rel=\"nofollow\"><img alt=\"SDC query (SPARQL)\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/20px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"15\" height=\"20\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Wikimedia_Commons_Query_Service_Logo.svg/40px-Wikimedia_Commons_Query_Service_Logo.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"688\"></a></span>\n</p>\n<span id=\"field-otrs\" title=\"https://ticket.wikimedia.org/otrs/index.pl?Action=AgentTicketZoom&amp;TicketNumber=2019062610006981\"></span></td></tr></tbody></table>",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 3.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 3.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/3.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-3.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 37220754,
+      "ns": 6,
+      "title": "File:Oratorienchor Wue Ruegheim 01.JPG",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 4444389,
+          "width": 5184,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Oratorienchor_Wue_Ruegheim_01.JPG/500px-Oratorienchor_Wue_Ruegheim_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Oratorienchor_Wue_Ruegheim_01.JPG/960px-Oratorienchor_Wue_Ruegheim_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Oratorienchor_Wue_Ruegheim_01.JPG/500px-Oratorienchor_Wue_Ruegheim_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Oratorienchor_Wue_Ruegheim_01.JPG/960px-Oratorienchor_Wue_Ruegheim_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Oratorienchor_Wue_Ruegheim_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Oratorienchor_Wue_Ruegheim_01.JPG",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=37220754",
+          "sha1": "706ad4c29cde574f5d291314a832ea55476435ec",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2014-12-09 21:02:44",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Oratorienchor Wue Ruegheim 01",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Carmina Burana by Carl Orff|Personality rights warning|Self-published work|Oratorienchor Würzburg in 2014",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Der <i>Oratorienchor Würzburg</i> und die <i>Kantorei Hassberge</i> unter der Leitung von Matthias Göttemann bei der Aufführung der <i>Carmina Burana</i> von Carl Orff auf dem Unterfränkischen Kirchentag in Rügheim, 2014.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2014-05-31 20:01:38",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Schorle\" title=\"User:Schorle\">Schorle</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "personality",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 37220752,
+      "ns": 6,
+      "title": "File:Oratorienchor Wue Ruegheim 02.JPG",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 3988261,
+          "width": 5184,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Oratorienchor_Wue_Ruegheim_02.JPG/500px-Oratorienchor_Wue_Ruegheim_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Oratorienchor_Wue_Ruegheim_02.JPG/960px-Oratorienchor_Wue_Ruegheim_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Oratorienchor_Wue_Ruegheim_02.JPG/500px-Oratorienchor_Wue_Ruegheim_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Oratorienchor_Wue_Ruegheim_02.JPG/960px-Oratorienchor_Wue_Ruegheim_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Oratorienchor_Wue_Ruegheim_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Oratorienchor_Wue_Ruegheim_02.JPG",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=37220752",
+          "sha1": "108cff250c74343641def6db2f09dc4868b9ec5b",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2014-12-09 21:02:43",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Oratorienchor Wue Ruegheim 02",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Carmina Burana by Carl Orff|Personality rights warning|Self-published work|Oratorienchor Würzburg in 2014",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Der <i>Oratorienchor Würzburg</i> und die <i>Kantorei Hassberge</i> unter der Leitung von Matthias Göttemann bei der Aufführung der <i>Carmina Burana</i> von Carl Orff auf dem Unterfränkischen Kirchentag in Rügheim, 2014.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2014-05-31 20:02:00",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Schorle\" title=\"User:Schorle\">Schorle</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "personality",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 37220760,
+      "ns": 6,
+      "title": "File:Oratorienchor Wue Ruegheim 06.JPG",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6155886,
+          "width": 5184,
+          "height": 3456,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Oratorienchor_Wue_Ruegheim_06.JPG/500px-Oratorienchor_Wue_Ruegheim_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Oratorienchor_Wue_Ruegheim_06.JPG/960px-Oratorienchor_Wue_Ruegheim_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Oratorienchor_Wue_Ruegheim_06.JPG/500px-Oratorienchor_Wue_Ruegheim_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Oratorienchor_Wue_Ruegheim_06.JPG/960px-Oratorienchor_Wue_Ruegheim_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Oratorienchor_Wue_Ruegheim_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Oratorienchor_Wue_Ruegheim_06.JPG",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=37220760",
+          "sha1": "974ae4ce6340a9f07ad1897dfd0a520172ba560f",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2014-12-09 21:02:47",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Oratorienchor Wue Ruegheim 06",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Carmina Burana by Carl Orff|Personality rights warning|Self-published work|Oratorienchor Würzburg in 2014",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Der <i>Oratorienchor Würzburg</i> und die <i>Kantorei Hassberge</i> unter der Leitung von Matthias Göttemann bei der Aufführung der <i>Carmina Burana</i> von Carl Orff auf dem Unterfränkischen Kirchentag in Rügheim, 2014.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2014-05-31 20:03:39",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/wiki/User:Schorle\" title=\"User:Schorle\">Schorle</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "personality",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74992316,
+      "ns": 6,
+      "title": "File:Théâtre Jean Deschamps.jpg",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 2215674,
+          "width": 4032,
+          "height": 3024,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Th%C3%A9%C3%A2tre_Jean_Deschamps.jpg/500px-Th%C3%A9%C3%A2tre_Jean_Deschamps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Th%C3%A9%C3%A2tre_Jean_Deschamps.jpg/960px-Th%C3%A9%C3%A2tre_Jean_Deschamps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Th%C3%A9%C3%A2tre_Jean_Deschamps.jpg/500px-Th%C3%A9%C3%A2tre_Jean_Deschamps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Th%C3%A9%C3%A2tre_Jean_Deschamps.jpg/960px-Th%C3%A9%C3%A2tre_Jean_Deschamps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Th%C3%A9%C3%A2tre_Jean_Deschamps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Th%C3%A9%C3%A2tre_Jean_Deschamps.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74992316",
+          "sha1": "e81120973added41e0f197adb776707e5ae94d6a",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-12-11 14:44:24",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Théâtre Jean Deschamps",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Carmina Burana by Carl Orff|Théâtre Jean-Deschamps (Carcassonne)|Self-published work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Théâtre Jean Deschamps représentation Carmina Burana",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-05",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Flora1907&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Flora1907 (page does not exist)\">Flora1907</a>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY-SA 4.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution-Share Alike 4.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by-sa/4.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-sa-4.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

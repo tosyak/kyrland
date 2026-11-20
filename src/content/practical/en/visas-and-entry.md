@@ -36,7 +36,7 @@ moreQuestions:
       Inylchek. We apply for it on your behalf and need your passport scan at least
       twenty-one days ahead.
     faqGroup: before-you-travel
-author: anastasia
+authorName: Anastasia Yahno
 publishDate: 2026-09-16
 updatedDate: 2026-09-16
 alwaysRelevant: true

@@ -120,7 +120,7 @@ Kel-Suu sits at 3 514 m at the end of the Ak-Say valley, about 15 km from the Ch
 
 **Crowds.** Song-Kul in the first three weeks of August has a great many camps on it and a steady traffic of vehicles. It is still a working pasture and the herding is real, but if your image is of an empty plateau, come in the third week of June or the first week of September instead. Kel-Suu is genuinely quiet in any month, which is the main thing it sells.
 
-**Altitude.** Kel-Suu puts you at 3 500 m to sleep with no gradual approach. Song-Kul at 3 016 m is high enough to spoil a night's sleep but rarely more. If altitude is a known problem for you, read [altitude and acclimatisation](/practical/altitude-and-acclimatisation/) before choosing Kel-Suu.
+**Altitude.** Kel-Suu puts you at 3 500 m to sleep with no gradual approach. Song-Kul at 3 016 m is high enough to spoil a night's sleep but rarely more.
 
 ## What we know first-hand
 

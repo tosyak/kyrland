@@ -1,0 +1,107 @@
+{
+  "checkedAt": "2026-09-27",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tash_Rabat.JPG",
+  "pageId": 27795731,
+  "title": "File:Tash Rabat.JPG",
+  "metadata": {
+    "size": 1998058,
+    "width": 3568,
+    "height": 2376,
+    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Tash_Rabat.JPG/500px-Tash_Rabat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbwidth": 480,
+    "thumbheight": 320,
+    "responsiveUrls": {
+      "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Tash_Rabat.JPG/960px-Tash_Rabat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "thumbattribs": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Tash_Rabat.JPG/500px-Tash_Rabat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "decoding": "async",
+      "loading": "lazy",
+      "width": 480,
+      "height": 320,
+      "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Tash_Rabat.JPG/960px-Tash_Rabat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+    },
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Tash_Rabat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tash_Rabat.JPG",
+    "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=27795731",
+    "sha1": "ce351a3474cd438528bf948ea2f0b757eefc9c7d",
+    "extmetadata": {
+      "DateTime": {
+        "value": "2013-09-08 16:13:00",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Tash Rabat",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Taken with Panasonic Lumix DMC-LX2|Tash Rabat",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Tash Rabat (Außenansicht)",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2009-06-30",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"https://de.wikipedia.org/wiki/Benutzer:WikiTofu\" class=\"extiw\" title=\"de:Benutzer:WikiTofu\">WikiTofu</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 3.0 de",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 3.0 de",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-3.0-de",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    }
+  },
+  "filePageLicenseExcerpt": "id=\"Summary\">Summary [ edit ] Description Tash Rabat.JPG Deutsch: Tash Rabat (Außenansicht) Русский: Таш-Рабат Date 30 June 2009 Source Own work Author WikiTofu Licensing [ edit ] This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Germany license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. https://creativecommons.org/licenses/by-sa/3.0/de/deed.en CC BY-SA 3.0 de Creative Commons Attribution-Share Alike 3.0 de true true Original upload log [ edit ] The original description page was here . All following user names refer to de.wikipedia. 2009-07-11 18:18 WikiTofu 3568×2376× (1998058 bytes) {{Information |Beschreibung = Tash Rabat (Außenansicht) |Quelle = Eigenes Werk |Urheber = ~~~ |Datum = 30.06.2009 |Genehmigung = siehe unten |Andere Versionen = |Anmerkungen = }} <h2",
+  "originalPath": "photos/verified/tash-rabat/commons-27795731.jpg",
+  "sha256": "c2d833e64a3358b83d93d343de7df9965934c5ce90f43190fbd654324f55cbed"
+}

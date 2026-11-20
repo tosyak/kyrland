@@ -71,7 +71,6 @@ sources:
     confirms: >-
       Диапазон высот прогулки примерно 1622–1765 м, около 143 м набора, два-три часа
     retrieved: 2026-09-15
-heroImage: ../../../assets/felt.jpg
 featured: false
 order: 13
 seo:

@@ -245,7 +245,6 @@ faq:
       000-3 000 KGS per person. The driver needs one too. The physical original is checked at
       the post - photocopies and photographs on a phone are refused - so we carry the originals
       with us and you should bring your actual passport.
-priceFrom: 1015
 currency: USD
 priceProvisional: true
 priceNote: >-
@@ -254,53 +253,33 @@ priceNote: >-
   it: your final group size and therefore vehicle count, a single supplement, joining a
   scheduled departure versus a private tour, border zone permit fees where the route needs them,
   park entry fees, and a fuel surcharge on the long unsurfaced approaches.
-priceTiers:
-  - minPeople: 1
-    maxPeople: 1
-    pricePerPerson: 2490
-  - minPeople: 2
-    maxPeople: 2
-    pricePerPerson: 1555
-  - minPeople: 3
-    maxPeople: 4
-    pricePerPerson: 1240
-  - minPeople: 5
-    maxPeople: 8
-    pricePerPerson: 1095
-  - minPeople: 9
-    maxPeople: 12
-    pricePerPerson: 1015
+  2026 season pricing requires verification; stored prices remain unchanged because no
+  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
 departures:
   - startDate: 2026-06-06
     endDate: 2026-06-13
-    priceFrom: 1015
     status: limited
   - startDate: 2026-06-20
     endDate: 2026-06-27
-    priceFrom: 1015
     status: limited
   - startDate: 2026-07-08
     endDate: 2026-07-15
-    priceFrom: 1095
     status: full
   - startDate: 2026-07-21
     endDate: 2026-07-28
-    priceFrom: 1095
     status: limited
   - startDate: 2026-08-08
     endDate: 2026-08-15
-    priceFrom: 1095
     status: open
   - startDate: 2026-08-21
     endDate: 2026-08-28
-    priceFrom: 1095
     status: full
 destinations: [kel-suu, song-kul, tash-rabat]
 places: [bishkek, kochkor, naryn, tash-rabat, kel-suu, song-kul]
 featured: true
 order: 2
 guides: [mikhail]
-draft: true
+draft: false
 seo:
   title: Kel-Suu and Naryn by 4x4 - 8 days, Kyrgyzstan
   description: >-

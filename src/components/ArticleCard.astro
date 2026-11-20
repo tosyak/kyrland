@@ -1,11 +1,12 @@
 ---
+import { usablePhoto } from '../lib/photography';
 import type { ImageMetadata } from 'astro';
 import Picture from './Picture.astro';
 import Tag from './Tag.astro';
 import { t, localeTags, type Locale } from '../i18n';
 
 /**
- * Journal card. The metadata line is mono so that a column of cards has its
+ * Article card. The metadata line is mono so that a column of cards has its
  * dates and reading times aligned; the archive variant swaps the modern image
  * treatment for the square-cornered analogue one.
  */
@@ -20,6 +21,7 @@ export interface Props {
   locale: Locale;
   href: string;
   title: string;
+  authorName?: string;
   excerpt: string;
   date: string;
   readingMinutes: number;
@@ -34,6 +36,7 @@ const {
   locale,
   href,
   title,
+  authorName,
   excerpt,
   date,
   readingMinutes,
@@ -59,7 +62,7 @@ const formattedDate = new Intl.DateTimeFormat(localeTags[locale], {
     className,
   ]}
 >
-  {image && (
+  {image && usablePhoto(image) && (
     <div
       class:list={['bg-sunk aspect-[3/2] overflow-hidden', fromArchive && 'bg-archive-ground']}
     >
@@ -79,7 +82,9 @@ const formattedDate = new Intl.DateTimeFormat(localeTags[locale], {
       <time datetime={date}>{formattedDate}</time>
       <span aria-hidden="true">·</span>
       <span>
-        {nf.format(readingMinutes)} {t(locale, 'blog.readingTime')}
+        {readingMinutes === 0
+          ? t(locale, 'blog.readingUnderMinute')
+          : `${nf.format(readingMinutes)} ${t(locale, 'blog.readingTime')}`}
       </span>
     </p>
 
@@ -92,6 +97,11 @@ const formattedDate = new Intl.DateTimeFormat(localeTags[locale], {
       </a>
     </Heading>
 
+    {authorName && (
+      <p class="text-ink-muted text-sm">
+        {t(locale, 'blog.author')}: <span lang={locale}>{authorName}</span>
+      </p>
+    )}
     <p class="text-ink-muted flex-1 text-sm leading-relaxed">{excerpt}</p>
 
     <div class="flex flex-wrap items-center gap-2">

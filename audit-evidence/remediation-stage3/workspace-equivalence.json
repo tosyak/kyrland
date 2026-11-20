@@ -1,0 +1,5 @@
+{
+  "htmlCompared": 287,
+  "byteEqualityNotExpected": "Inline Tailwind CSS differs because the workspace includes audit artifacts; Shyrdak SVG pattern IDs are generated randomly per build. Semantic checks are run against both outputs.",
+  "validatedWorkspaceDist": "/Users/tosyak/Desktop/land copy/dist"
+}

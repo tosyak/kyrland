@@ -67,7 +67,10 @@ sources:
     confirms: >-
       Surrounding Terskey Ala-Too summits above 5 000 m
     retrieved: 2026-09-15
-heroImage: ../../../assets/pass.jpg
+  - label: Przhevalsky Museum — Wikipedia
+    url: https://en.wikipedia.org/wiki/Przhevalsky_Museum
+    confirms: Museum and memorial site at Pristan-Przhevalsk
+    retrieved: 2026-11-04
 featured: true
 order: 2
 seo:
@@ -140,3 +143,5 @@ Central Asian interior is buried, facing the lake he asked to be buried beside.
 Karakol valley is the Ala-Kul approach and carries most of the traffic. The Arashan valley to
 the east leads to the hot springs and is driveable if roughly. The Jeti-Oguz valley to the west
 is the gentlest, the lowest and the only one that works as a day out without a pass in it.
+
+The same memorial is often indexed in English as the Przewalski Museum. It sits outside the urban grid, in Pristan-Przhevalsk by the lake, and works best as a separate short excursion rather than a stop between town monuments. Opening arrangements can change, so check locally before setting off; the place is a memorial as well as a museum, and the grounds deserve a quieter visit than the bazaar or the town centre.

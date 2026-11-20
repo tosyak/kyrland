@@ -1,0 +1,14 @@
+$ eslint .
+
+/Users/tosyak/Desktop/land copy/audit-evidence/browser-audit.mjs
+  2:25  error  'readFileSync' is defined but never used. Allowed unused vars must match /^_/u  @typescript-eslint/no-unused-vars
+
+/Users/tosyak/Desktop/land copy/audit-evidence/final-browser-checks.mjs
+  11:167  error  'axe' is not defined  no-undef
+
+/Users/tosyak/Desktop/land copy/audit-evidence/journeys.mjs
+  2:23  error  'readFileSync' is defined but never used. Allowed unused vars must match /^_/u  @typescript-eslint/no-unused-vars
+
+✖ 3 problems (3 errors, 0 warnings)
+
+[ELIFECYCLE] Command failed with exit code 1.

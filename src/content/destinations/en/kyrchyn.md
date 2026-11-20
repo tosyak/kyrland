@@ -62,7 +62,6 @@ sources:
     confirms: >-
       Kyrchyn Gorge as the World Nomad Games' cultural venue, about 45 minutes from Cholpon-Ata
     retrieved: 2026-09-19
-heroImage: ../../../assets/jailoo.jpg
 featured: false
 order: 31
 seo:

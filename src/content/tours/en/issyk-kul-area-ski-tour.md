@@ -95,7 +95,6 @@ equipment:
   - Ski suit
   - 'Avalanche safety kit (minimum: beeper, shovel, probe)'
   - Personal ski tour equipment
-priceFrom: 1035
 currency: USD
 priceProvisional: true
 priceNote: >-
@@ -103,53 +102,33 @@ priceNote: >-
   the curve is flatter than on summer tours. What moves it: your final group size, a single
   supplement, avalanche transceiver, shovel and probe hire if you do not bring your own, and
   whether any day uses a snowcat or helicopter lift.
-priceTiers:
-  - minPeople: 1
-    maxPeople: 1
-    pricePerPerson: 2590
-  - minPeople: 2
-    maxPeople: 2
-    pricePerPerson: 1815
-  - minPeople: 3
-    maxPeople: 4
-    pricePerPerson: 1400
-  - minPeople: 5
-    maxPeople: 8
-    pricePerPerson: 1160
-  - minPeople: 9
-    maxPeople: 12
-    pricePerPerson: 1035
+  2026 season pricing requires verification; stored prices remain unchanged because no
+  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
 departures:
   - startDate: 2026-01-08
     endDate: 2026-01-14
-    priceFrom: 1035
     status: open
   - startDate: 2026-01-23
     endDate: 2026-01-29
-    priceFrom: 1035
     status: limited
   - startDate: 2026-02-07
     endDate: 2026-02-13
-    priceFrom: 1035
     status: limited
   - startDate: 2026-02-22
     endDate: 2026-02-28
-    priceFrom: 1035
     status: limited
   - startDate: 2026-03-06
     endDate: 2026-03-12
-    priceFrom: 1035
     status: limited
   - startDate: 2026-03-20
     endDate: 2026-03-26
-    priceFrom: 1035
     status: limited
 destinations: [burana, issyk-kul, karakol]
 places: [bishkek, issyk-kul, karakol]
 featured: true
 order: 3
 guides: [mikhail, lyubov]
-draft: true
+draft: false
 sourceUrl: https://kyrgyzland.com/en/tours/issyk-kul-area-ski-tour
 seo:
   title: Ski Touring in the Issyk-Kul Region

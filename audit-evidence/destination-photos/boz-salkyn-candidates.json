@@ -1,0 +1,16 @@
+{
+  "slug": "boz-salkyn",
+  "searches": [
+    {
+      "query": "\"Boz Salkyn\"",
+      "resultCount": 0,
+      "error": null
+    },
+    {
+      "query": "\"Shatyly\" OR \"Боз-Салкын\" OR \"Boz-Salkyn\" filetype:bitmap",
+      "resultCount": 0,
+      "error": null
+    }
+  ],
+  "pages": []
+}

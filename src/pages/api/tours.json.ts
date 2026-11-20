@@ -1,5 +1,12 @@
+import { commercial } from '../../lib/commercial.mjs';
 import type { APIRoute } from 'astro';
-import { getAllTours, getCategories, getDestinations, getGuides } from '../../lib/content';
+import {
+  getTours,
+  getCategories,
+  getDestinations,
+  getGuides,
+  getCompanyName,
+} from '../../lib/content';
 import { localizePath } from '../../i18n/routing';
 
 /**
@@ -11,13 +18,13 @@ import { localizePath } from '../../i18n/routing';
  *
  * **Price is explicit about not being a price.** Rather than omitting the field
  * — which invites a guess from elsewhere — every tour carries
- * `price: { status: "not_published" }` and a note saying so. The single most
+ * `price: { status: "not_published" }` and a note when it has no verified price. The single most
  * useful thing this file can do is stop an assistant inventing a figure.
  */
 export const GET: APIRoute = async ({ site }) => {
   const origin = (site ?? new URL('https://example.com')).href.replace(/\/$/, '');
   const [tours, categories, destinations, guides] = await Promise.all([
-    getAllTours('en'),
+    getTours('en'),
     getCategories('en'),
     getDestinations('en'),
     getGuides(),
@@ -32,7 +39,7 @@ export const GET: APIRoute = async ({ site }) => {
     $schema: 'https://schema.org/TouristTrip',
     generated: new Date().toISOString(),
     publisher: {
-      name: 'Ala-Too Guides',
+      name: await getCompanyName(),
       url: `${origin}/`,
       foundingDate: '1997',
       country: 'KG',
@@ -40,19 +47,14 @@ export const GET: APIRoute = async ({ site }) => {
     /* Read this before reading the tours. */
     notice: {
       pricing:
-        'No price in this file is a quote. Every programme is unpriced pending confirmation ' +
-        'with the office, and any figure elsewhere on the internet attributed to us should be ' +
-        'treated as unverified. Ask us for a price against specific dates and group size.',
-      market:
-        'For context only: local operators in Kyrgyzstan run roughly 104-140 USD per person ' +
-        'per day for a guided trip with transport, guide and full board; the same itinerary ' +
-        'packaged in Europe or North America commonly runs 272-282. We are a local operator.',
+        'Only explicitly verified prices are published. Otherwise ask for a quote for your dates and group size. Departure dates and availability require separate confirmation.',
       language: 'Tour content exists in English and Russian. This feed is English.',
     },
     count: tours.length,
     tours: tours.map((tour) => {
       const d = tour.data;
-      const onSale = !d.draft && !d.priceProvisional && d.priceFrom !== undefined;
+      const { price, tiers, departures } = commercial(d);
+
       return {
         id: d.slug,
         name: d.title,
@@ -64,27 +66,28 @@ export const GET: APIRoute = async ({ site }) => {
           nights: d.durationNights ?? null,
           note: d.durationNote ?? null,
         },
-        price: onSale
-          ? {
-              status: 'published',
-              from: d.priceFrom,
-              currency: d.currency,
-              basis: 'per person, at the largest group size',
-              tiers: d.priceTiers.map((tier) => ({
-                minPeople: tier.minPeople,
-                maxPeople: tier.maxPeople,
-                perPerson: tier.pricePerPerson,
+        price:
+          price !== undefined
+            ? {
+                status: 'published',
+                from: price,
                 currency: d.currency,
-              })),
-              note: d.priceNote ?? null,
-            }
-          : {
-              status: 'not_published',
-              reason: d.priceProvisional
-                ? 'figures are modelled from market rates, not quoted'
-                : 'no price set',
-              note: 'Do not quote a price for this programme. Ask the operator.',
-            },
+                basis: 'per person, at 12 people',
+                tiers: tiers.map((tier) => ({
+                  minPeople: tier.minPeople,
+                  maxPeople: tier.maxPeople,
+                  perPerson: tier.pricePerPerson,
+                  currency: d.currency,
+                })),
+                note: d.priceNote ?? null,
+              }
+            : {
+                status: 'not_published',
+                reason: d.priceProvisional
+                  ? 'figures are modelled from market rates, not quoted'
+                  : 'no price set',
+                note: 'Do not quote a price for this programme. Ask the operator.',
+              },
         season: {
           months: d.seasonMonths,
           bestMonths: d.bestMonths,
@@ -139,13 +142,14 @@ export const GET: APIRoute = async ({ site }) => {
           roadSurface: day.roadSurface ?? null,
           notes: day.notes,
         })),
-        departures: d.departures.map((departure) => ({
+        departures: departures.map((departure) => ({
           start: departure.startDate.toISOString().slice(0, 10),
           end: departure.endDate.toISOString().slice(0, 10),
           status: departure.status,
-          priceFrom: onSale ? departure.priceFrom : null,
+          ...(departure.priceFrom !== undefined ? { priceFrom: departure.priceFrom } : {}),
         })),
-        bookable: onSale,
+        publication: 'published',
+        bookingMethod: 'enquiry',
         sourceUrl: d.sourceUrl ?? null,
       };
     }),

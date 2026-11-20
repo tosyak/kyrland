@@ -37,7 +37,7 @@ moreQuestions:
       tell you which sources we use; anything below a grazing camp is not. Bottled water
       is available in every town.
     faqGroup: on-tour
-author: anastasia
+authorName: Anastasia Yahno
 publishDate: 2026-09-16
 updatedDate: 2026-09-16
 alwaysRelevant: true

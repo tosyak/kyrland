@@ -3,6 +3,10 @@
 Written for whoever does the deploy. It assumes you can edit DNS and have admin
 on the hosting account, and nothing else.
 
+For origin precedence, required production configuration and preview headers,
+see [Build environments](build-environment.md). Set the approved production origin and hostname before using the cutover
+commands below; no business domain is inferred from the brand Kyrgyzland.
+
 ## What the build produces
 
 `pnpm build` writes `dist/`, which is the whole site: static HTML, hashed
@@ -31,28 +35,30 @@ Either host, same answers:
 
 ### Environment variables
 
-| Variable                                               | Production                 | Previews                 | Why                                                                                                                                                                                                                                  |
-| ------------------------------------------------------ | -------------------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `SITE_URL`                                             | `https://alatooguides.com` | the preview's own origin | Every canonical, hreflang and sitemap URL is built from it. Left unset it defaults to `https://example.com` and the whole site points at a domain we do not own — `scripts/check-launch.mjs` fails the build output if it sees that. |
-| `PUBLIC_ENQUIRY_ENDPOINT`                              | the real form endpoint     | anything non-empty       | Without it the enquiry form renders its "not connected" state and the contact page is a dead end.                                                                                                                                    |
-| `PUBLIC_ANALYTICS_PROVIDER`                            | `plausible` or `umami`     | leave unset              | Analytics off on previews; no point counting ourselves.                                                                                                                                                                              |
-| `PUBLIC_ANALYTICS_SRC`                                 | the provider script URL    | —                        | Also widens the CSP to that origin, and only that origin.                                                                                                                                                                            |
-| `PUBLIC_ANALYTICS_DOMAIN` / `PUBLIC_ANALYTICS_SITE_ID` | per provider               | —                        | See `docs/analytics.md`.                                                                                                                                                                                                             |
-| `PUBLIC_GSC_VERIFICATION`                              | the Search Console token   | leave unset              | Emits the verification meta tag.                                                                                                                                                                                                     |
+| Variable                                               | Production                     | Previews                      | Why                                                                                                                                   |
+| ------------------------------------------------------ | ------------------------------ | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `SITE_URL`                                             | Required approved HTTPS origin | Ignored; uses deployment URL  | Resolved at build time for canonical, hreflang, Open Graph and sitemap URLs. Production rejects missing or placeholder configuration. |
+| `PUBLIC_ENQUIRY_ENDPOINT`                              | the real form endpoint         | test-only compatible endpoint | Without it, confirmed direct contacts are shown; if none exist, an honest unavailable state is shown. See enquiry-setup.md.           |
+| `PUBLIC_ANALYTICS_PROVIDER`                            | `plausible` or `umami`         | leave unset                   | Analytics off on previews; no point counting ourselves.                                                                               |
+| `PUBLIC_ANALYTICS_SRC`                                 | the provider script URL        | —                             | Also widens the CSP to that origin, and only that origin.                                                                             |
+| `PUBLIC_ANALYTICS_DOMAIN` / `PUBLIC_ANALYTICS_SITE_ID` | per provider                   | —                             | See `docs/analytics.md`.                                                                                                              |
+| `PUBLIC_GSC_VERIFICATION`                              | the Search Console token       | leave unset                   | Emits the verification meta tag.                                                                                                      |
 
-`netlify.toml` already sets `SITE_URL` per context, including pointing previews
-at `$DEPLOY_PRIME_URL`. On Cloudflare Pages there is no equivalent file, so set
-the preview value in the dashboard under _Settings → Environment variables →
-Preview_.
+Set production `SITE_URL` in the host build environment; `netlify.toml` supplies
+no business domain. Netlify supplies `CONTEXT` and deployment URLs. Other hosts
+must set those variables explicitly; see [Build environments](build-environment.md).
+The exact pnpm version comes from `package.json#packageManager`.
 
 ### Previews must not be indexed
 
-`netlify.toml` sends `X-Robots-Tag: noindex, nofollow` on every preview and
-branch deploy. A `robots.txt` alone is not enough: a page can be indexed from an
+The build generates `X-Robots-Tag: noindex, nofollow` in `dist/_headers` for
+`CONTEXT=deploy-preview` and `CONTEXT=branch-deploy`. Production has no blanket
+preview noindex header. A `robots.txt` alone is not enough: a page can be indexed from an
 external link without ever being crawled.
 
-On Cloudflare Pages, add the same header for preview deployments, or enable
-_Access_ on previews so they need a login.
+On Cloudflare Pages, set the same build context and deployment URL variables
+to generate the preview policy. Verify actual HTTP headers on either host after
+a separately authorized deployment; local artifact tests do not prove host behavior.
 
 ## Headers
 
@@ -105,7 +111,7 @@ Both hosts negotiate Brotli automatically for text responses; there is nothing
 to configure and nothing to commit. Verify after cutover:
 
 ```sh
-curl -sI -H 'Accept-Encoding: br' https://alatooguides.com/ | grep -i content-encoding
+curl -sI -H 'Accept-Encoding: br' ${SITE_URL}/ | grep -i content-encoding
 # content-encoding: br
 ```
 
@@ -121,13 +127,18 @@ Cache policy, from `_headers`:
 
 ## DNS cutover
 
+`SITE_URL` is the approved HTTPS origin. Set `PRODUCTION_HOST` to its hostname
+(without scheme or path) and use the actual project hostname assigned by the
+host. Neither the legal name nor the production domain follows from the public
+brand Kyrgyzland. Do not execute these commands until those values are approved.
+
 The old site is Drupal 7 on its own hosting. The new one is static. Do the
 cutover in this order; each step is reversible until the last.
 
 ### Before you touch DNS
 
 1. Deploy to the host and confirm the site works on its own domain
-   (`alatooguides.pages.dev` or `.netlify.app`).
+   (`<assigned-project>.pages.dev` or `.netlify.app`).
 2. Run the checks against that URL: `pnpm check:redirects`, `pnpm check:seo`,
    `pnpm check:a11y <url>`, `node scripts/check-launch.mjs`.
 3. **Lower the TTL on the existing records to 300 seconds and wait for the old
@@ -148,10 +159,10 @@ website.
 
 **Cloudflare Pages** (domain on Cloudflare DNS):
 
-| Type  | Name  | Value                    | Proxy   | TTL  |
-| ----- | ----- | ------------------------ | ------- | ---- |
-| CNAME | `@`   | `alatooguides.pages.dev` | Proxied | Auto |
-| CNAME | `www` | `alatooguides.pages.dev` | Proxied | Auto |
+| Type  | Name  | Value                          | Proxy   | TTL  |
+| ----- | ----- | ------------------------------ | ------- | ---- |
+| CNAME | `@`   | `<assigned-project>.pages.dev` | Proxied | Auto |
+| CNAME | `www` | `<assigned-project>.pages.dev` | Proxied | Auto |
 
 Cloudflare flattens the apex CNAME, so no `A` record is needed. If DNS stays
 elsewhere, use the `A`/`AAAA` values the Pages dashboard shows for a custom
@@ -174,22 +185,22 @@ so `www` redirects to it; both hosts do this from the domain settings.
 ### After the records change
 
 ```sh
-dig +short alatooguides.com
-dig +short www.alatooguides.com
+dig +short ${PRODUCTION_HOST}
+dig +short www.${PRODUCTION_HOST}
 
-curl -sI https://alatooguides.com/ | head -1
-curl -sI http://alatooguides.com/ | head -1            # must be a 301 to https
-curl -sI https://www.alatooguides.com/ | head -1       # must be a 301 to the apex
-curl -sI https://alatooguides.com/ | grep -i strict-transport-security
+curl -sI ${SITE_URL}/ | head -1
+curl -sI http://${PRODUCTION_HOST}/ | head -1            # must be a 301 to https
+curl -sI https://www.${PRODUCTION_HOST}/ | head -1       # must be a 301 to the apex
+curl -sI ${SITE_URL}/ | grep -i strict-transport-security
 
 # Spot-check redirects on the live origin, one hop each:
-curl -sI https://alatooguides.com/en/tours/aksuu-traverse | head -2
-curl -sI https://alatooguides.com/ru/catalog/trekking | head -2
-curl -sI https://alatooguides.com/en/gallery | head -2
+curl -sI ${SITE_URL}/en/tours/aksuu-traverse | head -2
+curl -sI ${SITE_URL}/ru/catalog/trekking | head -2
+curl -sI ${SITE_URL}/en/gallery | head -2
 ```
 
 Then, in Search Console: confirm the domain property, submit
-`https://alatooguides.com/sitemap-index.xml`, and use _URL Inspection_ on two or
+`${SITE_URL}/sitemap-index.xml`, and use _URL Inspection_ on two or
 three of the redirected old URLs to confirm Google sees the 301.
 
 Keep the old hosting running for **at least 90 days**. The redirects are on the

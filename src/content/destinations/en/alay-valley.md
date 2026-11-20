@@ -73,7 +73,6 @@ sources:
     confirms: >-
       Sary-Mogol and Sary-Tash as the valley's bases; Tulpar-Kul yurt camps below Lenin Peak
     retrieved: 2026-09-15
-heroImage: ../../../assets/ridge-now.jpg
 featured: true
 order: 11
 seo:

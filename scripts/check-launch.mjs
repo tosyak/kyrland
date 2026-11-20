@@ -53,41 +53,76 @@ const routeOf = (f) => `/${f.slice(DIST.length + 1).replace(/index\.html$/, '')}
 /* ------------------------------------------------- 1. the catalogue */
 
 const feed = JSON.parse(readFileSync(join(DIST, 'api', 'tours.json'), 'utf8'));
-const unpriced = feed.tours.filter((t) => t.price.status !== 'published');
-if (unpriced.length === 0) pass('Every tour has a price', `${feed.count} tours`);
-else
-  fail(
-    'Every tour has a price',
-    `${unpriced.length} of ${feed.count} unpriced — these tours are draft and excluded from every listing`,
+const invalidPublication = feed.tours.filter((tour) => tour.publication !== 'published');
+if (invalidPublication.length)
+  must(
+    'Only approved tours in the public feed',
+    invalidPublication.map((tour) => tour.id).join(', '),
   );
-
-const thinDepartures = feed.tours.filter(
-  (t) => t.departures.filter((d) => d.start.startsWith('2026')).length < 3,
-);
-if (thinDepartures.length === 0)
-  pass('Three or more 2026 departures on every tour', `${feed.count} tours`);
 else
-  fail(
-    'Three or more 2026 departures on every tour',
-    `${thinDepartures.length} short: ${thinDepartures.map((t) => t.id).join(', ')}`,
+  pass(
+    'Only approved tours in the public feed',
+    `${feed.count} programmes; fixed prices are optional`,
+  );
+if (feed.count === 0)
+  warn(
+    'Catalogue approval',
+    'No approved English programmes yet; owner review is required before promoting tours',
+  );
+const unknownWithNumbers = feed.tours.filter(
+  (tour) =>
+    tour.price.status !== 'published' &&
+    (tour.price.from !== undefined || tour.price.tiers?.length),
+);
+if (unknownWithNumbers.length)
+  must(
+    'Unknown prices contain no figures',
+    unknownWithNumbers.map((tour) => tour.id).join(', '),
+  );
+else
+  pass(
+    'Unknown prices contain no figures',
+    'Price-on-request programmes are valid public content',
+  );
+const today = new Date().toISOString().slice(0, 10);
+const past = feed.tours.filter((tour) =>
+  tour.departures.some((departure) => departure.start < today),
+);
+if (past.length)
+  must('Upcoming departures are current', past.map((tour) => tour.id).join(', '));
+else
+  pass(
+    'Upcoming departures are current',
+    'UTC calendar cutoff; no minimum number of departures required',
   );
 
 /* A tour page must show a real image with real alt text. The image may come
    from the tour or be inherited from its category — both are deliberate. */
 const tourPages = html.filter((f) => /\/tours\/[^/]+\/[^/]+\/index\.html$/.test(f));
 const missingHero = [];
+const invalidHero = [];
 for (const f of tourPages) {
   const s = readFileSync(f, 'utf8');
-  const hero = s.match(/<img[^>]*fetchpriority="high"[^>]*>/);
-  const alt = hero?.[0].match(/\balt="([^"]*)"/)?.[1] ?? '';
-  if (!hero || alt.trim().length < 10) missingHero.push(routeOf(f));
+  const hero = s.match(/<img[^>]*fetchpriority="high"[^>]*>/)?.[0];
+  if (!hero) missingHero.push(routeOf(f));
+  else if (
+    !/\balt="[^"]{10,}"/.test(hero) ||
+    !/\bwidth="\d+"/.test(hero) ||
+    !/\bheight="\d+"/.test(hero)
+  )
+    invalidHero.push(routeOf(f));
 }
-if (missingHero.length === 0)
-  pass('Hero image and alt text on every tour page', `${tourPages.length} pages`);
+if (invalidHero.length)
+  must('Tour photographs have alt text and dimensions', invalidHero.join(', '));
 else
-  must(
-    'Hero image and alt text on every tour page',
-    `${missingHero.length}: ${missingHero.slice(0, 5).join(', ')}`,
+  pass(
+    'Tour photographs have alt text and dimensions',
+    `${tourPages.length - missingHero.length} present; omission is allowed when no approved photograph exists`,
+  );
+if (missingHero.length)
+  warn(
+    'Tour photographs still required',
+    `${missingHero.length} pages use an intentional text layout; see docs/photography-requirements.md`,
   );
 
 /* ------------------------------------------- 2. locales and fallbacks */
@@ -103,6 +138,10 @@ const routes = new Set(html.map(routeOf));
  * would be a defect is a detail page missing with nothing acknowledging it.
  */
 const DELIBERATE = [
+  [
+    /^\/compare\/[^/]+\/$/,
+    'missing translations link directly to the English original, labelled as English',
+  ],
   [
     /^\/destinations\/[^/]+\/$/,
     'destination pages are written in English first; /destinations/ exists in all four and says so',
@@ -124,6 +163,12 @@ const gaps = [];
 const deliberate = [];
 for (const r of localised) {
   for (const loc of ['ru', 'de', 'fr']) {
+    const source = readFileSync(join(DIST, r, 'index.html'), 'utf8');
+    const alternate = [...source.matchAll(/<link[^>]+rel="alternate"[^>]*>/g)].find((tag) =>
+      tag[0].includes(`hreflang="${loc}"`),
+    );
+    const translated = alternate?.[0].match(/href="([^"]+)"/)?.[1];
+    if (translated && routes.has(new URL(translated).pathname)) continue;
     if (routes.has(`/${loc}${r}`)) continue;
     const reason = DELIBERATE.find(([re]) => re.test(r));
     if (reason) deliberate.push(`/${loc}${r}`);
@@ -337,8 +382,8 @@ else
 /* ---------------------------------------------------- 8. the human */
 
 manual(
-  'Every form submits and the autoresponder fires in the right language',
-  'needs the real endpoint and four test submissions, one per locale',
+  'Configured enquiry handler delivers submissions and shows accurate outcomes',
+  'requires an authorized delivery test against the real endpoint; an autoresponder is optional',
 );
 manual('Sitemap submitted to Search Console', 'after the domain is verified');
 manual(

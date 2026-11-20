@@ -1,0 +1,1622 @@
+{
+  "slug": "kyzyl-oi",
+  "searches": [
+    {
+      "query": "Kyzyl-Oi",
+      "resultCount": 15,
+      "error": null
+    },
+    {
+      "query": "\"Kyzyl-Oy\" OR \"Кызыл-Ой\" filetype:bitmap",
+      "resultCount": 0,
+      "error": null
+    }
+  ],
+  "pages": [
+    {
+      "pageid": 96983683,
+      "ns": 6,
+      "title": "File:\"Union of the Siberian creamery and other co-operative associations\" and the country served by this organization (IA unionofsiberianc00uniorich).pdf",
+      "index": 14,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5457032,
+          "width": 1079,
+          "height": 1525,
+          "pagecount": 102,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%22Union_of_the_Siberian_creamery_and_other_co-operative_associations%22_and_the_country_served_by_this_organization_%28IA_unionofsiberianc00uniorich%29.pdf/page1-500px-%22Union_of_the_Siberian_creamery_and_other_co-operative_associations%22_and_the_country_served_by_this_organization_%28IA_unionofsiberianc00uniorich%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 678,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%22Union_of_the_Siberian_creamery_and_other_co-operative_associations%22_and_the_country_served_by_this_organization_%28IA_unionofsiberianc00uniorich%29.pdf/page1-960px-%22Union_of_the_Siberian_creamery_and_other_co-operative_associations%22_and_the_country_served_by_this_organization_%28IA_unionofsiberianc00uniorich%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%22Union_of_the_Siberian_creamery_and_other_co-operative_associations%22_and_the_country_served_by_this_organization_%28IA_unionofsiberianc00uniorich%29.pdf/page1-500px-%22Union_of_the_Siberian_creamery_and_other_co-operative_associations%22_and_the_country_served_by_this_organization_%28IA_unionofsiberianc00uniorich%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 678,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%22Union_of_the_Siberian_creamery_and_other_co-operative_associations%22_and_the_country_served_by_this_organization_%28IA_unionofsiberianc00uniorich%29.pdf/page1-960px-%22Union_of_the_Siberian_creamery_and_other_co-operative_associations%22_and_the_country_served_by_this_organization_%28IA_unionofsiberianc00uniorich%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/%22Union_of_the_Siberian_creamery_and_other_co-operative_associations%22_and_the_country_served_by_this_organization_%28IA_unionofsiberianc00uniorich%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:%22Union_of_the_Siberian_creamery_and_other_co-operative_associations%22_and_the_country_served_by_this_organization_(IA_unionofsiberianc00uniorich).pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=96983683",
+          "sha1": "925cbe9d2ee7931c6f5ff934c47ba4dc7df1ef4c",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2020-11-26 21:16:48",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\n\"Union of the Siberian creamery and other co-operative associations\" and the country served by this organization</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|California Digital Library|Books published in Boston|Books from the United States PDF files",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\n<dl><dd>Union of the Siberian creamery and other cooperative associations. Section of economical statistics</dd>\n<dd>Logofet, Alexander</dd></dl></div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\nSubjects: Cooperation -- Societies, etc; Cooperation -- Russia (Federation) Siberia; Creameries</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<dl><dd><a href=\"//archive.org/details/unionofsiberianc00uniorich\" class=\"extiw\" title=\"iarchive:unionofsiberianc00uniorich\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier</bdi>: unionofsiberianc00uniorich</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/unionofsiberianc00uniorich/unionofsiberianc00uniorich.pdf\">https://archive.org/download/unionofsiberianc00uniorich/unionofsiberianc00uniorich.pdf</a></dd></dl>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 105027062,
+      "ns": 6,
+      "title": "File:AC3-3 Melitaea didyma (3431670744).jpg",
+      "index": 7,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 274648,
+          "width": 2272,
+          "height": 1704,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/AC3-3_Melitaea_didyma_%283431670744%29.jpg/500px-AC3-3_Melitaea_didyma_%283431670744%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 360,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/AC3-3_Melitaea_didyma_%283431670744%29.jpg/960px-AC3-3_Melitaea_didyma_%283431670744%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/AC3-3_Melitaea_didyma_%283431670744%29.jpg/500px-AC3-3_Melitaea_didyma_%283431670744%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 360,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/AC3-3_Melitaea_didyma_%283431670744%29.jpg/960px-AC3-3_Melitaea_didyma_%283431670744%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/AC3-3_Melitaea_didyma_%283431670744%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:AC3-3_Melitaea_didyma_(3431670744).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=105027062",
+          "sha1": "24e248faf3e1b423f720a42b16d0574647a8e411",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-05-08 02:20:45",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "AC3-3 Melitaea didyma (3431670744)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "CC-Zero|Melitaea didyma specimens|Flickr images reviewed by FlickreviewR 2",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "M-1-1, Kyzyl-Oi, Suusamyk Range,  BJLS 2009,   &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"http://nymphalidae.utu.fi/story.php?code=AC3-3\">http://nymphalidae.utu.fi/story.php?code=AC3-3</a>\" rel=\"nofollow\"&gt;see in our database&lt;/a&gt;",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2008-08-31 16:57",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/nsg_db/3431670744/\">AC3-3 Melitaea didyma</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37256239@N03\">NSG group</a> from Lund, Sweden",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 105027060,
+      "ns": 6,
+      "title": "File:AC3-9 Melitaea cassandra (3430858071).jpg",
+      "index": 8,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 858900,
+          "width": 1792,
+          "height": 1200,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/AC3-9_Melitaea_cassandra_%283430858071%29.jpg/500px-AC3-9_Melitaea_cassandra_%283430858071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 321,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/AC3-9_Melitaea_cassandra_%283430858071%29.jpg/960px-AC3-9_Melitaea_cassandra_%283430858071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/AC3-9_Melitaea_cassandra_%283430858071%29.jpg/500px-AC3-9_Melitaea_cassandra_%283430858071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 321,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/AC3-9_Melitaea_cassandra_%283430858071%29.jpg/960px-AC3-9_Melitaea_cassandra_%283430858071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/AC3-9_Melitaea_cassandra_%283430858071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:AC3-9_Melitaea_cassandra_(3430858071).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=105027060",
+          "sha1": "0984990ea7e54ea3817a2d727cccffedf240f173",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-05-08 02:20:42",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "AC3-9 Melitaea cassandra (3430858071)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "CC-Zero|Flickr images reviewed by FlickreviewR 2|Melitaea specimens|Melitaea cassandra",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "M4-2, Kyzyl-Oi, Suusamyk Range,  BJLS 2009,  Exemplar,  &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"http://nymphalidae.utu.fi/story.php?code=AC3-9\">http://nymphalidae.utu.fi/story.php?code=AC3-9</a>\" rel=\"nofollow\"&gt;see in our database&lt;/a&gt;",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2003-03-23 09:31",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/nsg_db/3430858071/\">AC3-9 Melitaea cassandra</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37256239@N03\">NSG group</a> from Lund, Sweden",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Zero, Public Domain Dedication",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 106403991,
+      "ns": 6,
+      "title": "File:Djungaria and the Celestial Mountains (IA dli.pahar.0581).pdf",
+      "index": 11,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1200662,
+          "width": 758,
+          "height": 1187,
+          "pagecount": 19,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Djungaria_and_the_Celestial_Mountains_%28IA_dli.pahar.0581%29.pdf/page1-500px-Djungaria_and_the_Celestial_Mountains_%28IA_dli.pahar.0581%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 752,
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Djungaria_and_the_Celestial_Mountains_%28IA_dli.pahar.0581%29.pdf/page1-500px-Djungaria_and_the_Celestial_Mountains_%28IA_dli.pahar.0581%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 752
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Djungaria_and_the_Celestial_Mountains_%28IA_dli.pahar.0581%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Djungaria_and_the_Celestial_Mountains_(IA_dli.pahar.0581).pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=106403991",
+          "sha1": "3ad82968a2f1ae0ff9aa08b47d43672761d592f3",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-06-09 01:16:57",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nDjungaria and the Celestial Mountains</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD-old-100-expired|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Bharat Ek Khoj|PD-old missing SDC copyright status",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\nSemenof from JRGSv35</div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\n<p>This book was copied from the amazing and wonderful &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"http://pahar.in\">http://pahar.in</a>\" rel=\"nofollow\"&gt;PAHAR: Mountains of Central Asia Digital Dataset,&lt;/a&gt; a labor of love by two dedicated and talented historians. We encourage you to visit them, and subscribe to their list for updates on new books as they are uploaded.\n</p>\n<br>Subjects: pahar.in</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<dl><dd><a href=\"//archive.org/details/dli.pahar.0581\" class=\"extiw\" title=\"iarchive:dli.pahar.0581\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier</bdi>: dli.pahar.0581</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/dli.pahar.0581/1865%20Djungaria%20and%20the%20Celestial%20Mountains%20by%20Semenof%20from%20JRGSv35%20s.pdf\">https://archive.org/download/dli.pahar.0581/1865%20Djungaria%20and%20the%20Celestial%20Mountains%20by%20Semenof%20from%20JRGSv35%20s.pdf</a></dd></dl>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 101290097,
+      "ns": 6,
+      "title": "File:First Ascent of the Tian-Shan or Celestial Mountains, and Visit to the Upper Course of the Jaxartes or Syr-Daria, in 1857 (IA jstor-1798270).pdf",
+      "index": 13,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5655377,
+          "width": 810,
+          "height": 1256,
+          "pagecount": 17,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/First_Ascent_of_the_Tian-Shan_or_Celestial_Mountains%2C_and_Visit_to_the_Upper_Course_of_the_Jaxartes_or_Syr-Daria%2C_in_1857_%28IA_jstor-1798270%29.pdf/page1-500px-First_Ascent_of_the_Tian-Shan_or_Celestial_Mountains%2C_and_Visit_to_the_Upper_Course_of_the_Jaxartes_or_Syr-Daria%2C_in_1857_%28IA_jstor-1798270%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 744,
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/First_Ascent_of_the_Tian-Shan_or_Celestial_Mountains%2C_and_Visit_to_the_Upper_Course_of_the_Jaxartes_or_Syr-Daria%2C_in_1857_%28IA_jstor-1798270%29.pdf/page1-500px-First_Ascent_of_the_Tian-Shan_or_Celestial_Mountains%2C_and_Visit_to_the_Upper_Course_of_the_Jaxartes_or_Syr-Daria%2C_in_1857_%28IA_jstor-1798270%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 744
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/First_Ascent_of_the_Tian-Shan_or_Celestial_Mountains%2C_and_Visit_to_the_Upper_Course_of_the_Jaxartes_or_Syr-Daria%2C_in_1857_%28IA_jstor-1798270%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:First_Ascent_of_the_Tian-Shan_or_Celestial_Mountains,_and_Visit_to_the_Upper_Course_of_the_Jaxartes_or_Syr-Daria,_in_1857_(IA_jstor-1798270).pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101290097",
+          "sha1": "b522c69d76423fbe104832413a254394f4aba45a",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2021-03-12 07:55:03",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nFirst Ascent of the Tian-Shan or Celestial Mountains, and Visit to the Upper Course of the Jaxartes or Syr-Daria, in 1857</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD-old-100-expired|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Internet Archive (JSTOR cover page removed)|Old books in Internet Archive additional collections|PD-old missing SDC copyright status",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\nMichell, John</div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\n<p>\"First Ascent of the Tian-Shan or Celestial Mountains, and Visit to the Upper Course of the Jaxartes or Syr-Daria, in 1857\" is an article from &lt;a href=\"/search.php?query=collection%3Ajstor_jroyageogsocilon%20AND%20volume%3A31\" rel=\"nofollow\"&gt;Journal of the Royal Geographical Society of London, Volume 31&lt;/a&gt;.</p> <p>View more articles from &lt;a href=\"/search.php?query=collection%3Ajstor_jroyageogsocilon\" rel=\"nofollow\"&gt;Journal of the Royal Geographical Society of London&lt;/a&gt;.<br>View &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"http://www.jstor.org/stable/10.2307/1798270\">http://www.jstor.org/stable/10.2307/1798270</a>\" rel=\"nofollow\"&gt;this article on JSTOR&lt;/a&gt;.<br>View &lt;a href=\"/download/jstor-1798270/10.2307_1798270.xml\" rel=\"nofollow\"&gt;this article's JSTOR metadata&lt;/a&gt;.<br></p><p>You may also retrieve all of this items metadata in JSON at the following URL: &lt;a href=\"<a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/metadata/jstor-1798270\">https://archive.org/metadata/jstor-1798270</a>\" rel=\"nofollow\"&gt;<a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/metadata/jstor-1798270\">https://archive.org/metadata/jstor-1798270</a>&lt;/a&gt;</p>\n<br>Subjects:</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<dl><dd><a href=\"//archive.org/details/jstor-1798270\" class=\"extiw\" title=\"iarchive:jstor-1798270\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier</bdi>: jstor-1798270</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/jstor-1798270/1798270.pdf\">https://archive.org/download/jstor-1798270/1798270.pdf</a></dd></dl>\n<ul><li>IA contributor: JSTOR</li></ul>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 71072127,
+      "ns": 6,
+      "title": "File:Karaj Awazy. 1933 №01.pdf",
+      "index": 10,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1671408,
+          "width": 870,
+          "height": 1279,
+          "pagecount": 25,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Karaj_Awazy._1933_%E2%84%9601.pdf/page1-500px-Karaj_Awazy._1933_%E2%84%9601.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 706,
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Karaj_Awazy._1933_%E2%84%9601.pdf/page1-500px-Karaj_Awazy._1933_%E2%84%9601.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 706
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Karaj_Awazy._1933_%E2%84%9601.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Karaj_Awazy._1933_%E2%84%9601.pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=71072127",
+          "sha1": "eab5c859a8537c8a6273cb85042cea65b5f7695e",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-07-23 14:36:55",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Karaj Awazy. 1933 №01",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD-Ukraine|Karaj Awazy, 1933",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Журнал «Karaj Awazy» був створений у 1931 році в польському Луцьку з ініціативи Олександра Мардковича — поета, письменника і діяча культури, по професії нотаріуса, великого патріота караїмського народу. Журнал виходив караїмською мовою.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1933",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://jazyszlar.karaimi.org/journal/Jo.1/numbers\">https://jazyszlar.karaimi.org/journal/Jo.1/numbers</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q4281283\" class=\"extiw\" title=\"d:Q4281283\"><span title=\"Polish poet (1875–1944)\">Aleksander Mardkowicz</span></a></bdi>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 71072134,
+      "ns": 6,
+      "title": "File:Karaj Awazy. 1934 №01.pdf",
+      "index": 9,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 1454656,
+          "width": 895,
+          "height": 1341,
+          "pagecount": 27,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Karaj_Awazy._1934_%E2%84%9601.pdf/page1-500px-Karaj_Awazy._1934_%E2%84%9601.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 719,
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Karaj_Awazy._1934_%E2%84%9601.pdf/page1-500px-Karaj_Awazy._1934_%E2%84%9601.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 719
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Karaj_Awazy._1934_%E2%84%9601.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Karaj_Awazy._1934_%E2%84%9601.pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=71072134",
+          "sha1": "be18a0c4706a99cdb0d41310f9849ffa7b28d744",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-07-23 14:37:01",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Karaj Awazy. 1934 №01",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD-Ukraine|Karaj Awazy, 1934",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Журнал «Karaj Awazy» був створений у 1931 році в польському Луцьку з ініціативи Олександра Мардковича — поета, письменника і діяча культури, по професії нотаріуса, великого патріота караїмського народу. Журнал виходив караїмською мовою.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "1934",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://jazyszlar.karaimi.org/journal/Jo.1/numbers\">https://jazyszlar.karaimi.org/journal/Jo.1/numbers</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q4281283\" class=\"extiw\" title=\"d:Q4281283\"><span title=\"Polish poet (1875–1944)\">Aleksander Mardkowicz</span></a></bdi>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 92250386,
+      "ns": 6,
+      "title": "File:Katalog der in der Paläarctischen Region lebenden Binnenconchylien (IA katalogderinderp00west).pdf",
+      "index": 15,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 20046510,
+          "width": 745,
+          "height": 1225,
+          "pagecount": 378,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Katalog_der_in_der_Pal%C3%A4arctischen_Region_lebenden_Binnenconchylien_%28IA_katalogderinderp00west%29.pdf/page1-500px-Katalog_der_in_der_Pal%C3%A4arctischen_Region_lebenden_Binnenconchylien_%28IA_katalogderinderp00west%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 789,
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Katalog_der_in_der_Pal%C3%A4arctischen_Region_lebenden_Binnenconchylien_%28IA_katalogderinderp00west%29.pdf/page1-500px-Katalog_der_in_der_Pal%C3%A4arctischen_Region_lebenden_Binnenconchylien_%28IA_katalogderinderp00west%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 789
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Katalog_der_in_der_Pal%C3%A4arctischen_Region_lebenden_Binnenconchylien_%28IA_katalogderinderp00west%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Katalog_der_in_der_Pal%C3%A4arctischen_Region_lebenden_Binnenconchylien_(IA_katalogderinderp00west).pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=92250386",
+          "sha1": "bca06de5fc1999e304cb87c75401224a2c4771ce",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2020-07-14 22:26:35",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nKatalog der in der Paläarctischen Region lebenden Binnenconchylien</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Books with Wikidata item|Scans from the Internet Archive/unverified|PD US expired|Files from the Biodiversity Heritage Library|Scans from the Internet Archive|Books uploaded by Fæ|Books from the Biodiversity Heritage Library|PD-US missing SDC copyright status|Books with Wikidata item missing accession number|Artworks digital representation of unclassified work",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\nWesterlund, Carl Agardh</div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\n<p>extracted\n</p>\n<br>Subjects: Mollusks</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<dl><dd><a href=\"//archive.org/details/katalogderinderp00west\" class=\"extiw\" title=\"iarchive:katalogderinderp00west\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier</bdi>: katalogderinderp00west</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/katalogderinderp00west/katalogderinderp00west.pdf\">https://archive.org/download/katalogderinderp00west/katalogderinderp00west.pdf</a></dd></dl>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74266953,
+      "ns": 6,
+      "title": "File:Kyzyl-Oy to Son-Kul (30668112368).jpg",
+      "index": 5,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5088615,
+          "width": 3240,
+          "height": 2160,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Kyzyl-Oy_to_Son-Kul_%2830668112368%29.jpg/500px-Kyzyl-Oy_to_Son-Kul_%2830668112368%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Kyzyl-Oy_to_Son-Kul_%2830668112368%29.jpg/960px-Kyzyl-Oy_to_Son-Kul_%2830668112368%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Kyzyl-Oy_to_Son-Kul_%2830668112368%29.jpg/500px-Kyzyl-Oy_to_Son-Kul_%2830668112368%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Kyzyl-Oy_to_Son-Kul_%2830668112368%29.jpg/960px-Kyzyl-Oy_to_Son-Kul_%2830668112368%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Kyzyl-Oy_to_Son-Kul_%2830668112368%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kyzyl-Oy_to_Son-Kul_(30668112368).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74266953",
+          "sha1": "45a4b966481d4505daa0299f670aa30f02123fd0",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:53:59",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kyzyl-Oy to Son-Kul (30668112368)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Buildings in Kyrgyzstan|Images by Ninara|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Flickr images missing SDC published in",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "41.944712",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "74.160482",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Gest House in Kyzyl-Oi",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-16 05:59",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/30668112368/\">Kyzyl-Oy to Son-Kul</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74266957,
+      "ns": 6,
+      "title": "File:Kyzyl-Oy to Son-Kul (42729011610).jpg",
+      "index": 1,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5000912,
+          "width": 3263,
+          "height": 2145,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kyzyl-Oy_to_Son-Kul_%2842729011610%29.jpg/500px-Kyzyl-Oy_to_Son-Kul_%2842729011610%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 316,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kyzyl-Oy_to_Son-Kul_%2842729011610%29.jpg/960px-Kyzyl-Oy_to_Son-Kul_%2842729011610%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kyzyl-Oy_to_Son-Kul_%2842729011610%29.jpg/500px-Kyzyl-Oy_to_Son-Kul_%2842729011610%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 316,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Kyzyl-Oy_to_Son-Kul_%2842729011610%29.jpg/960px-Kyzyl-Oy_to_Son-Kul_%2842729011610%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Kyzyl-Oy_to_Son-Kul_%2842729011610%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kyzyl-Oy_to_Son-Kul_(42729011610).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74266957",
+          "sha1": "45a5b30746afea1a17f2c4b8aa43bd24bf858546",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:54:07",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kyzyl-Oy to Son-Kul (42729011610)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Yurts|Images by Ninara|Yurts in Kyrgyzstan|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Kyrgyz yurts",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "41.945207",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "74.160718",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Gest House in Kyzyl-Oi",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-16 06:00",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/42729011610/\">Kyzyl-Oy to Son-Kul</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74266984,
+      "ns": 6,
+      "title": "File:Kyzyl-Oy to Son-Kul (42729155540).jpg",
+      "index": 6,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5352369,
+          "width": 3240,
+          "height": 2160,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kyzyl-Oy_to_Son-Kul_%2842729155540%29.jpg/500px-Kyzyl-Oy_to_Son-Kul_%2842729155540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kyzyl-Oy_to_Son-Kul_%2842729155540%29.jpg/960px-Kyzyl-Oy_to_Son-Kul_%2842729155540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kyzyl-Oy_to_Son-Kul_%2842729155540%29.jpg/500px-Kyzyl-Oy_to_Son-Kul_%2842729155540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kyzyl-Oy_to_Son-Kul_%2842729155540%29.jpg/960px-Kyzyl-Oy_to_Son-Kul_%2842729155540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Kyzyl-Oy_to_Son-Kul_%2842729155540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kyzyl-Oy_to_Son-Kul_(42729155540).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74266984",
+          "sha1": "c6ee4ab5e6088e4003655efeb178cbd66c8c61b2",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:54:45",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kyzyl-Oy to Son-Kul (42729155540)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Roads in Kyrgyzstan|Images by Ninara|Flickr images reviewed by FlickreviewR 2",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Kyrgyzstan",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-16 09:19",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/42729155540/\">Kyzyl-Oy to Son-Kul</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74266946,
+      "ns": 6,
+      "title": "File:Kyzyl-Oy to Son-Kul (43820106504).jpg",
+      "index": 3,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 6410265,
+          "width": 3240,
+          "height": 2160,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Kyzyl-Oy_to_Son-Kul_%2843820106504%29.jpg/500px-Kyzyl-Oy_to_Son-Kul_%2843820106504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Kyzyl-Oy_to_Son-Kul_%2843820106504%29.jpg/960px-Kyzyl-Oy_to_Son-Kul_%2843820106504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Kyzyl-Oy_to_Son-Kul_%2843820106504%29.jpg/500px-Kyzyl-Oy_to_Son-Kul_%2843820106504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Kyzyl-Oy_to_Son-Kul_%2843820106504%29.jpg/960px-Kyzyl-Oy_to_Son-Kul_%2843820106504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Kyzyl-Oy_to_Son-Kul_%2843820106504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kyzyl-Oy_to_Son-Kul_(43820106504).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74266946",
+          "sha1": "0139c204fbeae8693ef3192b26a7ca20fb1d7a29",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:53:51",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kyzyl-Oy to Son-Kul (43820106504)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Kyrgyzstan|Images by Ninara|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "41.946292",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "74.159452",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "<p>Mosque in Kyzyl-Oi\n</p>\nThere is in every village a mosque, usually funded by Saudi Arabia, but not so many schools.",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-15 13:32",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/43820106504/\">Kyzyl-Oy to Son-Kul</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74266950,
+      "ns": 6,
+      "title": "File:Kyzyl-Oy to Son-Kul (43820107364).jpg",
+      "index": 2,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 4075539,
+          "width": 3240,
+          "height": 2160,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Kyzyl-Oy_to_Son-Kul_%2843820107364%29.jpg/500px-Kyzyl-Oy_to_Son-Kul_%2843820107364%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Kyzyl-Oy_to_Son-Kul_%2843820107364%29.jpg/960px-Kyzyl-Oy_to_Son-Kul_%2843820107364%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Kyzyl-Oy_to_Son-Kul_%2843820107364%29.jpg/500px-Kyzyl-Oy_to_Son-Kul_%2843820107364%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Kyzyl-Oy_to_Son-Kul_%2843820107364%29.jpg/960px-Kyzyl-Oy_to_Son-Kul_%2843820107364%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Kyzyl-Oy_to_Son-Kul_%2843820107364%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kyzyl-Oy_to_Son-Kul_(43820107364).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74266950",
+          "sha1": "910ae464e871792167ee6f2a1afd456fe8293ce9",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:53:55",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kyzyl-Oy to Son-Kul (43820107364)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "People of Kyrgyzstan|Images by Ninara|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "41.947649",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "74.159946",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "Shop in Kyzyl-Oi",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-15 13:48",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/43820107364/\">Kyzyl-Oy to Son-Kul</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 74266943,
+      "ns": 6,
+      "title": "File:Kyzyl-Oy to Son-Kul (44537936051).jpg",
+      "index": 4,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 5025429,
+          "width": 3240,
+          "height": 2160,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Kyzyl-Oy_to_Son-Kul_%2844537936051%29.jpg/500px-Kyzyl-Oy_to_Son-Kul_%2844537936051%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 320,
+          "responsiveUrls": {
+            "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Kyzyl-Oy_to_Son-Kul_%2844537936051%29.jpg/960px-Kyzyl-Oy_to_Son-Kul_%2844537936051%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+          },
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Kyzyl-Oy_to_Son-Kul_%2844537936051%29.jpg/500px-Kyzyl-Oy_to_Son-Kul_%2844537936051%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 320,
+            "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Kyzyl-Oy_to_Son-Kul_%2844537936051%29.jpg/960px-Kyzyl-Oy_to_Son-Kul_%2844537936051%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Kyzyl-Oy_to_Son-Kul_%2844537936051%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kyzyl-Oy_to_Son-Kul_(44537936051).jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=74266943",
+          "sha1": "09d954c4c5677f6b363eba0b15bbd548726b81ec",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2018-11-09 15:53:48",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "Kyzyl-Oy to Son-Kul (44537936051)",
+              "source": "mediawiki-metadata"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "Buildings in Kyrgyzstan|Images by Ninara|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "GPSLatitude": {
+              "value": "41.947042",
+              "source": "commons-desc-page"
+            },
+            "GPSLongitude": {
+              "value": "74.159731",
+              "source": "commons-desc-page"
+            },
+            "GPSMapDatum": {
+              "value": "WGS-84",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "ImageDescription": {
+              "value": "House in Kyzyl-Oi",
+              "source": "commons-desc-page"
+            },
+            "DateTimeOriginal": {
+              "value": "2018-07-15 13:20",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/ninara/44537936051/\">Kyzyl-Oy to Son-Kul</a>",
+              "source": "commons-desc-page"
+            },
+            "Artist": {
+              "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/37583176@N00\">Ninara</a> from Helsinki, Finland",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "CC BY 2.0",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Creative Commons Attribution 2.0",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "true",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "LicenseUrl": {
+              "value": "https://creativecommons.org/licenses/by/2.0",
+              "source": "commons-desc-page"
+            },
+            "Copyrighted": {
+              "value": "True",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "cc-by-2.0",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "pageid": 91543250,
+      "ns": 6,
+      "title": "File:Majmuʻ-i lughāt, oder, Sammlung der zum Sprechen nöthigsten Wörter u. Redensarten der türkischen, neugriechischen und deutschen Sprache (IA majmuilughatoder00hind).pdf",
+      "index": 12,
+      "imagerepository": "local",
+      "imageinfo": [
+        {
+          "size": 25417668,
+          "width": 720,
+          "height": 881,
+          "pagecount": 302,
+          "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Majmu%CA%BB-i_lugh%C4%81t%2C_oder%2C_Sammlung_der_zum_Sprechen_n%C3%B6thigsten_W%C3%B6rter_u._Redensarten_der_t%C3%BCrkischen%2C_neugriechischen_und_deutschen_Sprache_%28IA_majmuilughatoder00hind%29.pdf/page1-500px-thumbnail.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbwidth": 480,
+          "thumbheight": 587,
+          "thumbattribs": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Majmu%CA%BB-i_lugh%C4%81t%2C_oder%2C_Sammlung_der_zum_Sprechen_n%C3%B6thigsten_W%C3%B6rter_u._Redensarten_der_t%C3%BCrkischen%2C_neugriechischen_und_deutschen_Sprache_%28IA_majmuilughatoder00hind%29.pdf/page1-500px-thumbnail.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "decoding": "async",
+            "loading": "lazy",
+            "width": 480,
+            "height": 587
+          },
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Majmu%CA%BB-i_lugh%C4%81t%2C_oder%2C_Sammlung_der_zum_Sprechen_n%C3%B6thigsten_W%C3%B6rter_u._Redensarten_der_t%C3%BCrkischen%2C_neugriechischen_und_deutschen_Sprache_%28IA_majmuilughatoder00hind%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Majmu%CA%BB-i_lugh%C4%81t,_oder,_Sammlung_der_zum_Sprechen_n%C3%B6thigsten_W%C3%B6rter_u._Redensarten_der_t%C3%BCrkischen,_neugriechischen_und_deutschen_Sprache_(IA_majmuilughatoder00hind).pdf",
+          "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=91543250",
+          "sha1": "78224278e1743e0ff1dc05746fa3745c57992bda",
+          "extmetadata": {
+            "DateTime": {
+              "value": "2020-06-25 04:36:56",
+              "source": "mediawiki-metadata",
+              "hidden": ""
+            },
+            "ObjectName": {
+              "value": "<div class=\"fn\">\nMajmuʻ-i lughāt, oder, Sammlung der zum Sprechen nöthigsten Wörter u. Redensarten der türkischen, neugriechischen und deutschen Sprache</div>",
+              "source": "commons-desc-page"
+            },
+            "CommonsMetadataExtension": {
+              "value": 1.2,
+              "source": "extension",
+              "hidden": ""
+            },
+            "Categories": {
+              "value": "PD US expired|Books uploaded by Fæ|Books without Wikidata item|Books in the Library of Congress|PD-US missing SDC copyright status",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Assessments": {
+              "value": "",
+              "source": "commons-categories",
+              "hidden": ""
+            },
+            "Artist": {
+              "value": "<div class=\"fn value\">\nHindoglu, Artin</div>",
+              "source": "commons-desc-page"
+            },
+            "ImageDescription": {
+              "value": "<div class=\"description\">\n<p>In Persian, German, Greek and Turkish\n</p>\n<br>Subjects:</div>",
+              "source": "commons-desc-page"
+            },
+            "Credit": {
+              "value": "<dl><dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/details/majmuilughatoder00hind\">https://archive.org/details/majmuilughatoder00hind</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/majmuilughatoder00hind/majmuilughatoder00hind.pdf\">https://archive.org/download/majmuilughatoder00hind/majmuilughatoder00hind.pdf</a></dd></dl>",
+              "source": "commons-desc-page"
+            },
+            "LicenseShortName": {
+              "value": "Public domain",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "UsageTerms": {
+              "value": "Public domain",
+              "source": "commons-desc-page"
+            },
+            "AttributionRequired": {
+              "value": "false",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Copyrighted": {
+              "value": "False",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "Restrictions": {
+              "value": "",
+              "source": "commons-desc-page",
+              "hidden": ""
+            },
+            "License": {
+              "value": "pd",
+              "source": "commons-templates",
+              "hidden": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

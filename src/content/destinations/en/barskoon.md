@@ -72,7 +72,6 @@ sources:
     confirms: >-
       Named waterfalls, the Gagarin monument, and access from the south-shore road
     retrieved: 2026-09-15
-heroImage: ../../../assets/pass.jpg
 featured: false
 order: 15
 seo:

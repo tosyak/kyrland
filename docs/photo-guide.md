@@ -9,7 +9,69 @@ folder, name them, run one command, and write two sentences per picture.
 
 ---
 
+## Supplied archive preparation — November 2026
+
+Destination galleries now use the folder-based local archive selection in
+`src/data/archive-photo-selection.json`, applied by
+`src/lib/archive-destination-photos.ts`. The old external-photo registry is retained
+for provenance and the homepage photograph; it is not assigned to destinations.
+After changing the selection, run `pnpm photos:sync-selection` to update the static
+asset allowlist. Unassigned photographs are excluded from public build assets.
+See [the assignment review and clarification list](archive-photo-assignment-review.md).
+
+Prepare the supplied local archive with:
+
+```bash
+pnpm photos:prepare-archive
+# Optional alternate source directory, or rebuild every master:
+pnpm photos:prepare-archive --source=/absolute/path --force
+```
+
+The default source is `/Users/tosyak/Documents/kyrland_web`. Originals are read
+only. Optimized JPEG masters go to `src/assets/archive/<source-folder>/`, capped
+at 1600 px on the long edge without upscaling, at quality 82. EXIF orientation is
+baked into pixels, full framing is retained, and output is converted to sRGB.
+Only supplied EXIF Artist and Copyright notices are carried forward; GPS and
+camera metadata are omitted. The originals retain all their metadata.
+
+`src/data/archive-photos.json` inventories every source and master, including
+SHA-256 hashes, dimensions, byte counts and existing copyright notices. Output
+names use normalized source names and a content hash to avoid collisions. These
+are technical filenames, not approved subject descriptions. The preparation inventory keeps destination mapping,
+alt text, captions, credit and licence unset; reviewed publication decisions live
+separately in `src/data/archive-photo-selection.json`.
+No photo is published by this preparation command.
+
+The command verifies unchanged outputs before skipping them. Changed sources get
+new hashed paths; old masters are not deleted automatically. When publishing,
+import the master through `Picture.astro` for responsive AVIF/WebP/JPEG variants,
+explicit dimensions and lazy loading. Do not serve the camera originals or load
+all 424 masters on one page.
+
+The earlier external registry remains at `src/data/destination-photos.json`.
+`pnpm photos:prepare-destinations` operates on that older registry, not this archive.
+
 ## The short version
+
+### Tour category cards
+
+The supplied artwork in root `categories/` is used on the homepage and tour
+catalogue cards in every locale. Run `pnpm photos:prepare-categories` after
+replacing a source PNG. It preserves the originals and writes 1200 px JPEG
+masters to `src/assets/categories/`; only the masters are committed.
+`src/data/category-images.ts` maps category slugs to those assets (`bike_tours`
+is motorcycle touring, while `cycling` is bicycle touring). `CategoryCard.astro`
+uses the shared Picture wrapper for lazy AVIF/WebP/JPEG images at
+360/560/760/1200 px, with sizes matched to each grid. The artwork is decorative
+alongside each linked category name and is separate from tour and category
+hero photographs.
+
+Tour cards also use this artwork as a fallback, selected by their `categorySlug`.
+A usable tour or category photograph passed as `image` takes precedence. Both
+card components share the same responsive derivatives, so browsers can reuse
+an image already loaded for that category.
+
+### Destination photographs
 
 ```bash
 # 1. put the originals somewhere the repository ignores
@@ -168,8 +230,8 @@ gallery:
     yearTaken: 2013
     photographer: Baktybek Sarybaev
     source: archive # archive | guide | client | wikimedia | unsplash
-    credit: Ala-Too Guides archive # required, always
-    licence: © Ala-Too Guides # required, always
+    credit: Kyrgyzland archive # required, always
+    licence: © Confirmed rights holder # required, always
     tourSlug: kel-suu-and-naryn-4x4 # optional; links the photo to the tour
 ```
 

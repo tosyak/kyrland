@@ -73,7 +73,6 @@ sources:
     confirms: >-
       Kok-Jayik meadow yurt camp at about 2 300 m; distance of roughly 25 km from Karakol
     retrieved: 2026-09-15
-heroImage: ../../../assets/hero.jpg
 featured: false
 order: 8
 seo:

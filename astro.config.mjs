@@ -5,13 +5,13 @@ import tailwindcss from '@tailwindcss/vite';
 import imageSitemap from './src/integrations/image-sitemap.mjs';
 import audit from './src/integrations/audit.mjs';
 import redirects from './src/integrations/redirects.mjs';
+import { resolveBuildEnvironment } from './src/lib/build-environment.mjs';
 
 /**
- * Canonical origin. Required by @astrojs/sitemap and by the absolute URLs the
- * <Head> component emits for canonical/hreflang/OpenGraph tags.
- * Override per environment with SITE_URL.
+ * Resolve once for page metadata, sitemaps and deployment-specific headers.
+ * Variables come from the build process environment; see docs/build-environment.md.
  */
-const site = process.env.SITE_URL ?? 'https://example.com';
+const { site, preview } = resolveBuildEnvironment();
 
 export default defineConfig({
   site,
@@ -58,9 +58,8 @@ export default defineConfig({
     // which our own getStaticPaths then expanded into /ru/ru/tours/,
     // /ru/de/tours/, /fr/ru/tours/ and so on — 243 junk pages out of 355.
     //
-    // It is also redundant here: every route is generated with
-    // `locales.flatMap(...)`, so all four locales exist for every page by
-    // construction and there is never a gap for a fallback to fill.
+    // Missing translations are resolved through actual content relationships
+    // and labelled English links; detail pages are not generated from UI alone.
     //
     // If you ever restructure into per-locale page folders (src/pages/ru/, ...),
     // re-enable the map — `fallbackType` above is already set for it.
@@ -78,13 +77,13 @@ export default defineConfig({
   integrations: [
     // Split by content type and locale, with lastmod from the content files
     // rather than from the moment of the build. See the integration for why.
-    sitemap({ locales: ['en', 'ru', 'de', 'fr'], defaultLocale: 'en' }),
+    sitemap({ site, locales: ['en', 'ru', 'de', 'fr'], defaultLocale: 'en' }),
     // Must run after sitemap(): it edits the index that integration writes.
     imageSitemap(),
     // _redirects and _headers, both from docs/redirects.csv and the policy in
     // the integration. Before audit(), so a broken redirect file fails the
     // build alongside everything else rather than after it.
-    redirects(),
+    redirects({ preview }),
     // Last, so it sees the finished output including both sitemaps. Fails the
     // build on anything that would silently cost traffic.
     audit(),

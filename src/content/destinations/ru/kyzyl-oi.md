@@ -74,7 +74,6 @@ sources:
     confirms: >-
       Гостевые дома общинного туризма и конные маршруты из села
     retrieved: 2026-09-15
-heroImage: ../../../assets/hero.jpg
 featured: false
 order: 22
 seo:

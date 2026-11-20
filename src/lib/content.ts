@@ -1,8 +1,12 @@
+import { withArchiveDestinationPhotos } from './archive-destination-photos';
+import { isPublished, translationKey } from './publication.mjs';
+import { planningEntries } from './editorial.mjs';
+import { commercial } from './commercial.mjs';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { locales as uiLocales, type Locale } from '../i18n';
-import { localizePath } from '../i18n/routing';
+import { localizePath, stripLocale, localeFromPath } from '../i18n/routing';
 import {
   CONTENT_LOCALES,
   type Category,
@@ -32,7 +36,7 @@ export type ReviewEntry = CollectionEntry<'reviews'>;
 export type GuesthouseEntry = CollectionEntry<'guesthouse'>;
 export type CompanyEntry = CollectionEntry<'company'>;
 
-export type Departure = TourEntry['data']['departures'][number];
+export type Departure = ReturnType<typeof commercial>['departures'][number];
 
 /**
  * One gallery photograph, as the schema validated it. Taken from the
@@ -145,7 +149,7 @@ function assertReferentialIntegrity(store: ContentStore): void {
      that points nowhere. */
   for (const entry of store.compare) {
     const where = `compare/${entry.data.locale}/${entry.data.slug}`;
-    if (!guideSlugs.has(entry.data.author)) {
+    if (entry.data.author && !guideSlugs.has(entry.data.author)) {
       problems.push(`${where}: author "${entry.data.author}" is not a guide`);
     }
     for (const slug of entry.data.relatedDestinations) {
@@ -235,6 +239,34 @@ function assertReferentialIntegrity(store: ContentStore): void {
     }
   }
 
+  for (const name of [
+    'tours',
+    'categories',
+    'destinations',
+    'practical',
+    'compare',
+    'articles',
+    'guesthouse',
+    'films',
+    'guides',
+  ] as const) {
+    const keys = new Set<string>();
+    for (const entry of store[name]) {
+      const key = `${entry.data.locale}/${translationKey(entry.data)}`;
+      if (keys.has(key)) problems.push(`${name}: duplicate translation relationship ${key}`);
+      keys.add(key);
+    }
+  }
+
+  for (const company of store.company) {
+    for (const slug of company.data.founders) {
+      if (!guideSlugs.has(slug))
+        problems.push(`company/${company.data.slug}: founder "${slug}" is not a guide`);
+    }
+  }
+
+  planningEntries(store.practical, 'en');
+
   if (problems.length > 0) {
     throw new Error(
       `content: ${problems.length} broken reference(s).\n  ${problems.join('\n  ')}`,
@@ -255,6 +287,10 @@ function assertFilesMatchFrontmatter(store: ContentStore): void {
       ['destinations', store.destinations],
       ['articles', store.articles],
       ['practical', store.practical],
+      ['compare', store.compare],
+      ['guesthouse', store.guesthouse],
+      ['films', store.films],
+      ['guides', store.guides],
     ];
 
   for (const [name, entries] of localized) {
@@ -282,9 +318,9 @@ function assertFilesMatchFrontmatter(store: ContentStore): void {
 
 let cached: Promise<ContentStore> | undefined;
 
-/** Reads every collection once per build, then validates across entries. */
+/** Cache validated content during builds; dev must see live collection updates. */
 export function load(): Promise<ContentStore> {
-  cached ??= (async () => {
+  const read = async () => {
     assertLocalesInSync();
 
     const [
@@ -316,7 +352,7 @@ export function load(): Promise<ContentStore> {
     const store: ContentStore = {
       tours,
       categories,
-      destinations,
+      destinations: destinations.map(withArchiveDestinationPhotos),
       films,
       guides,
       articles,
@@ -330,9 +366,9 @@ export function load(): Promise<ContentStore> {
     assertFilesMatchFrontmatter(store);
     assertReferentialIntegrity(store);
     return store;
-  })();
+  };
 
-  return cached;
+  return import.meta.env.DEV ? read() : (cached ??= read());
 }
 
 const byOrderThenTitle = <T extends { data: { order: number } }>(a: T, b: T) =>
@@ -340,17 +376,18 @@ const byOrderThenTitle = <T extends { data: { order: number } }>(a: T, b: T) =>
 
 /* ----------------------------------------------------- cross-locale resolve */
 
-type LocalizedCollection = 'tours' | 'categories' | 'destinations' | 'articles' | 'practical';
+type LocalizedCollection =
+  | 'tours'
+  | 'categories'
+  | 'destinations'
+  | 'articles'
+  | 'practical'
+  | 'compare'
+  | 'guesthouse'
+  | 'films'
+  | 'guides';
 
-type LocalizedEntry<C extends LocalizedCollection> = C extends 'tours'
-  ? TourEntry
-  : C extends 'categories'
-    ? CategoryEntry
-    : C extends 'destinations'
-      ? DestinationEntry
-      : C extends 'articles'
-        ? ArticleEntry
-        : PracticalEntry;
+type LocalizedEntry<C extends LocalizedCollection> = CollectionEntry<C>;
 
 /**
  * Every translation of one thing, keyed by locale.
@@ -370,9 +407,10 @@ export async function getTranslations<C extends LocalizedCollection>(
   const entries = store[collection] as unknown as LocalizedEntry<C>[];
   const found: Partial<Record<Locale, LocalizedEntry<C>>> = {};
 
+  const key = entries.find((item) => item.data.slug === slug)?.data;
   for (const entry of entries) {
-    const data = entry.data as { slug: string; locale: Locale };
-    if (data.slug === slug) found[data.locale] = entry;
+    const data = entry.data as { slug: string; locale: Locale; translationKey?: string };
+    if (translationKey(data) === (key ? translationKey(key) : slug)) found[data.locale] = entry;
   }
   return found;
 }
@@ -383,7 +421,10 @@ export async function getAvailableLocales(
   slug: string,
 ): Promise<Locale[]> {
   const translations = await getTranslations(collection, slug);
-  return uiLocales.filter((locale) => translations[locale] !== undefined);
+  return uiLocales.filter((locale) => {
+    const entry = translations[locale];
+    return entry !== undefined && (!('draft' in entry.data) || isPublished(entry.data));
+  });
 }
 
 /* ------------------------------------------------------------ collections */
@@ -391,11 +432,8 @@ export async function getAvailableLocales(
 /**
  * Tours for a locale, **drafts excluded by default**.
  *
- * A draft is a tour without pricing. The schema refuses to let one be marked
- * published, and this is the other half of that guarantee: nothing that reaches
- * a listing, a related-tours rail or a departure board can be unpriced. Pass
- * `includeDrafts` only where showing unfinished entries is the point — the
- * editorial views at /content-check and /styleguide.
+ * Only explicit `draft: false` permits public promotion. Prices and translations
+ * never grant permission. `includeDrafts` is for diagnostic/preview pages only.
  */
 export async function getTours(
   locale: Locale,
@@ -404,7 +442,7 @@ export async function getTours(
   const { tours } = await load();
   return tours
     .filter((tour) => tour.data.locale === locale)
-    .filter((tour) => options.includeDrafts === true || tour.data.draft !== true)
+    .filter((tour) => options.includeDrafts === true || isPublished(tour.data))
     .sort(byOrderThenTitle);
 }
 
@@ -415,7 +453,7 @@ export async function getAllTours(locale: Locale): Promise<TourEntry[]> {
 
 /**
  * One tour by slug. Returns drafts too — a draft still needs to be viewable at
- * its own URL so it can be checked before pricing goes in; it is listings that
+ * its own URL so it can be checked before editorial approval; it is listings that
  * must exclude it.
  */
 export async function getTour(slug: string, locale: Locale): Promise<TourEntry | undefined> {
@@ -449,31 +487,48 @@ export async function getDestination(
   return destinations.find((entry) => entry.data.slug === slug && entry.data.locale === locale);
 }
 
-export async function getGuides(): Promise<GuideEntry[]> {
+export async function getGuides(locale: Locale = 'en'): Promise<GuideEntry[]> {
   const { guides } = await load();
-  return [...guides].sort(byOrderThenTitle);
+  return guides.filter((guide) => guide.data.locale === locale).sort(byOrderThenTitle);
 }
 
-export async function getGuide(slug: string): Promise<GuideEntry | undefined> {
+export async function getGuide(
+  slug: string,
+  locale: Locale = 'en',
+): Promise<GuideEntry | undefined> {
   const { guides } = await load();
-  return guides.find((guide) => guide.data.slug === slug);
+  return guides.find((guide) => guide.data.slug === slug && guide.data.locale === locale);
 }
 
-export async function getFilms(): Promise<FilmEntry[]> {
+export async function getFilms(locale: Locale = 'en'): Promise<FilmEntry[]> {
   const { films } = await load();
-  return [...films].sort((a, b) => b.data.year - a.data.year);
+  return films
+    .filter((film) => film.data.locale === locale)
+    .sort((a, b) => b.data.year - a.data.year);
 }
 
-export async function getArticles(locale: Locale): Promise<ArticleEntry[]> {
+export async function getAllArticles(locale: Locale): Promise<ArticleEntry[]> {
   const { articles } = await load();
   return articles
     .filter((entry) => entry.data.locale === locale)
     .sort((a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime());
 }
 
-export async function getPractical(locale: Locale): Promise<PracticalEntry[]> {
+export async function getArticles(locale: Locale): Promise<ArticleEntry[]> {
+  return (await getAllArticles(locale)).filter((entry) => isPublished(entry.data));
+}
+
+export async function getPlanningEntries(locale: Locale): Promise<PracticalEntry[]> {
+  return planningEntries((await load()).practical, locale);
+}
+
+export async function getAllPractical(locale: Locale): Promise<PracticalEntry[]> {
   const { practical } = await load();
   return practical.filter((entry) => entry.data.locale === locale).sort(byOrderThenTitle);
+}
+
+export async function getPractical(locale: Locale): Promise<PracticalEntry[]> {
+  return (await getAllPractical(locale)).filter((entry) => isPublished(entry.data));
 }
 
 /**
@@ -500,42 +555,61 @@ export async function getCompareEntry(
 /**
  * A link to a content page, in the best locale that actually exists.
  *
- * Not every collection is translated, and the routes reflect that. Destination
- * and tour-category detail pages are generated only for the locales that have
- * the content — English for destinations, English and Russian for categories —
- * while practical pages, guides, tours and every hand-written page exist in all
- * four. `localizePath()` cannot know the difference: it happily produces
- * `/de/destinations/song-kul/`, which has never been built.
- *
- * That has broken the site four separate times, each caught by the link crawler
- * rather than by a type, so it is now one function. Anything building an href
- * from a content slug goes through here; anything building an href to a fixed
- * page can keep using `localizePath` directly.
- *
- * Falls back to English rather than to the section hub, because a reader
- * following a link to Song-Kul wants Song-Kul, and on these pages they are
- * already reading English prose.
+ * Missing translations resolve to a real English equivalent. Content-based
+ * paths come from relationship keys and the target entry's own slug/category.
+ * Callers label English fallback links and any embedded English content.
  */
-export async function contentHref(path: string, locale: Locale): Promise<string> {
+/** Routes are derived from actual records, including translated slugs/categories. */
+export async function getPageTranslations(
+  pathname: string,
+  available: readonly Locale[] = uiLocales,
+  includeDrafts = false,
+): Promise<Partial<Record<Locale, string>>> {
   const store = await load();
-
-  const has = (entries: { data: { slug: string; locale: string } }[], slug: string) =>
-    entries.some((entry) => entry.data.locale === locale && entry.data.slug === slug);
-
-  const destination = /^\/destinations\/([^/]+)\/$/.exec(path);
-  if (destination) {
-    return localizePath(path, has(store.destinations, destination[1]!) ? locale : 'en');
+  const locale = localeFromPath(pathname);
+  const path = stripLocale(pathname);
+  const routes: Partial<Record<Locale, string>> = {};
+  const match = /^\/(tours|destinations|compare)\/(.+)\/$/.exec(path);
+  if (match) {
+    const parts = match[2]!.split('/');
+    const collection =
+      match[1] === 'tours'
+        ? parts.length === 2
+          ? 'tours'
+          : 'categories'
+        : (match[1] as 'destinations' | 'compare');
+    const entries = store[collection];
+    const current = entries.find(
+      (entry) => entry.data.locale === locale && entry.data.slug === parts.at(-1),
+    );
+    if (!current) return {};
+    if (!includeDrafts && 'draft' in current.data && !isPublished(current.data))
+      return { [locale]: pathname };
+    for (const entry of entries) {
+      if (translationKey(entry.data) !== translationKey(current.data)) continue;
+      if (!includeDrafts && 'draft' in entry.data && !isPublished(entry.data)) continue;
+      const route =
+        collection === 'tours'
+          ? `/tours/${(entry as TourEntry).data.category}/${entry.data.slug}/`
+          : collection === 'categories'
+            ? `/tours/${entry.data.slug}/`
+            : `/${collection}/${entry.data.slug}/`;
+      routes[entry.data.locale] = localizePath(route, entry.data.locale);
+    }
+    return routes;
   }
-
-  /* /tours/<category>/ is a category page; /tours/<category>/<slug>/ is a tour,
-     and tours are translated everywhere the category is, so both cases are
-     answered by the category. */
-  const category = /^\/tours\/([^/]+)\//.exec(path);
-  if (category) {
-    return localizePath(path, has(store.categories, category[1]!) ? locale : 'en');
+  if (path === '/guesthouse/') {
+    for (const entry of store.guesthouse)
+      routes[entry.data.locale] = localizePath(path, entry.data.locale);
+    return routes;
   }
+  for (const language of available) routes[language] = localizePath(path, language);
+  return routes;
+}
 
-  return localizePath(path, locale);
+export async function contentHref(path: string, locale: Locale): Promise<string> {
+  const routes = await getPageTranslations(path);
+  return routes[locale] ?? routes.en ?? Object.values(routes)[0] ?? localizePath(path, locale);
 }
 
 export async function getReviews(tourSlug?: string): Promise<ReviewEntry[]> {
@@ -550,10 +624,8 @@ export async function getReviews(tourSlug?: string): Promise<ReviewEntry[]> {
 /**
  * Tours marked for the homepage.
  *
- * Deliberately built on `getTours`, which excludes drafts — so the publish gate
- * applies here too. While the catalogue is unpriced this returns nothing and
- * the homepage section does not render at all, which is the correct behaviour:
- * a featured slot is a sales position, and an unpriced tour is not for sale.
+ * Built on `getTours`: an approved price-on-request route is eligible;
+ * an unapproved route is not, regardless of how complete its pricing looks.
  */
 export async function getFeaturedTours(locale: Locale, limit = 6): Promise<TourEntry[]> {
   const tours = await getTours(locale);
@@ -589,6 +661,13 @@ export async function getGuesthouse(locale: Locale): Promise<GuesthouseEntry | u
 export async function getCompany(): Promise<CompanyEntry | undefined> {
   const store = await load();
   return store.company[0];
+}
+
+/** Public trading name comes from the company record, never a guessed legal name/domain. */
+export async function getCompanyName(): Promise<string> {
+  const name = (await getCompany())?.data.tradingName;
+  if (!name) throw new Error('company.tradingName is required for public identity.');
+  return name;
 }
 
 /** One practical page by slug. */
@@ -629,7 +708,7 @@ export async function getToursForPractical(
   locale: Locale,
 ): Promise<TourEntry[]> {
   if (entry.data.alwaysRelevant && entry.data.relatedCategories.length === 0) return [];
-  const tours = await getAllTours(locale);
+  const tours = await getTours(locale);
   return tours.filter(
     (tour) =>
       entry.data.relatedTours.includes(tour.data.slug) ||
@@ -664,7 +743,9 @@ export async function getDestinationsByRegion(
   locale: Locale,
 ): Promise<DestinationEntry[]> {
   const destinations = await getDestinations(locale);
-  return destinations.filter((entry) => entry.data.region === region);
+  return destinations.filter(
+    (entry) => entry.data.region === region || entry.data.additionalRegions.includes(region),
+  );
 }
 
 /**
@@ -677,10 +758,10 @@ export async function getDestinationsByRegion(
 export async function getRelatedTours(
   tour: TourEntry,
   locale: Locale,
-  options: { limit?: number; includeDrafts?: boolean } = {},
+  options: { limit?: number } = {},
 ): Promise<TourEntry[]> {
-  const { limit = 3, includeDrafts = false } = options;
-  const tours = await getTours(locale, { includeDrafts });
+  const { limit = 3 } = options;
+  const tours = await getTours(locale);
   const shared = new Set(tour.data.destinations);
 
   return tours
@@ -714,14 +795,14 @@ export async function getUpcomingDepartures(
   const tours = await getTours(locale);
 
   const upcoming = tours
-    .flatMap((tour) => tour.data.departures.map((departure) => ({ tour, departure })))
-    .filter((entry) => entry.departure.startDate >= from)
+    .flatMap((tour) =>
+      commercial(tour.data, from).departures.map((departure) => ({ tour, departure })),
+    )
     .sort((a, b) => a.departure.startDate.getTime() - b.departure.startDate.getTime());
 
   return limit === undefined ? upcoming : upcoming.slice(0, limit);
 }
 
-/** Archive films shot at a given place. Films carry no locale. */
 /**
  * Films whose route overlaps a tour's.
  *
@@ -734,14 +815,18 @@ export async function getFilmsForTour(tour: TourEntry): Promise<FilmEntry[]> {
   const store = await load();
   if (tour.data.destinations.length === 0) return [];
   return store.films
+    .filter((film) => film.data.locale === tour.data.locale)
     .filter((film) =>
       film.data.destinations.some((slug) => tour.data.destinations.includes(slug)),
     )
     .sort((a, b) => a.data.year - b.data.year);
 }
 
-export async function getFilmsByDestination(destinationSlug: string): Promise<FilmEntry[]> {
-  const films = await getFilms();
+export async function getFilmsByDestination(
+  destinationSlug: string,
+  locale: Locale = 'en',
+): Promise<FilmEntry[]> {
+  const films = await getFilms(locale);
   return films.filter((film) => film.data.destinations.includes(destinationSlug));
 }
 
@@ -769,12 +854,14 @@ export interface CoverageReport {
 export async function getCoverageReport(): Promise<CoverageReport> {
   const store = await load();
 
-  const build = (entries: { data: { slug: string; locale: string } }[]): CoverageRow[] => {
+  const build = (
+    entries: { data: { slug: string; locale: string; translationKey?: string } }[],
+  ): CoverageRow[] => {
     const seen = new Map<string, Set<string>>();
     for (const entry of entries) {
-      const set = seen.get(entry.data.slug) ?? new Set<string>();
+      const set = seen.get(translationKey(entry.data)) ?? new Set<string>();
       set.add(entry.data.locale);
-      seen.set(entry.data.slug, set);
+      seen.set(translationKey(entry.data), set);
     }
     return [...seen.entries()]
       .map(([slug, present]) => ({
@@ -794,6 +881,8 @@ export async function getCoverageReport(): Promise<CoverageReport> {
       guides: store.guides.length,
       articles: store.articles.length,
       practical: store.practical.length,
+      compare: store.compare.length,
+      guesthouse: store.guesthouse.length,
       reviews: store.reviews.length,
     },
     localized: {
@@ -802,6 +891,10 @@ export async function getCoverageReport(): Promise<CoverageReport> {
       destinations: build(store.destinations),
       articles: build(store.articles),
       practical: build(store.practical),
+      compare: build(store.compare),
+      guesthouse: build(store.guesthouse),
+      films: build(store.films),
+      guides: build(store.guides),
     },
   };
 }

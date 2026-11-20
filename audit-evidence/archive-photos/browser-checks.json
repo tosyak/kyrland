@@ -1,0 +1,42 @@
+[
+  {
+    "locale": "en",
+    "width": 360,
+    "javascript": true,
+    "overflow": false,
+    "figures": 13,
+    "caption": "Aflatun Lake and Gorge — A mountain lake surrounded by rocky slopes.     Photograph:  Kyrgyzland photo collection  ·  Supplied for publication on this website",
+    "visibleSlides": 1,
+    "firstLoaded": false
+  },
+  {
+    "locale": "en",
+    "width": 1440,
+    "javascript": true,
+    "overflow": false,
+    "figures": 13,
+    "caption": "Aflatun Lake and Gorge — A mountain lake surrounded by rocky slopes.     Photograph:  Kyrgyzland photo collection  ·  Supplied for publication on this website",
+    "visibleSlides": 1,
+    "firstLoaded": false
+  },
+  {
+    "locale": "en",
+    "width": 360,
+    "javascript": false,
+    "overflow": false,
+    "figures": 13,
+    "caption": "Aflatun Lake and Gorge — A mountain lake surrounded by rocky slopes.     Photograph:  Kyrgyzland photo collection  ·  Supplied for publication on this website",
+    "visibleSlides": 13,
+    "firstLoaded": false
+  },
+  {
+    "locale": "en",
+    "width": 1440,
+    "javascript": false,
+    "overflow": false,
+    "figures": 13,
+    "caption": "Aflatun Lake and Gorge — A mountain lake surrounded by rocky slopes.     Photograph:  Kyrgyzland photo collection  ·  Supplied for publication on this website",
+    "visibleSlides": 13,
+    "firstLoaded": false
+  }
+]

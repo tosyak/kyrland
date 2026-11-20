@@ -109,6 +109,12 @@ for (const line of csv) {
   if (oldUrl && newUrl) rows.push({ oldUrl, newUrl });
 }
 
+// Generated language-fallback redirects also need a real, single-hop target.
+const csvSources = new Set(rows.map((row) => row.oldUrl));
+for (const [oldUrl, rule] of rules) {
+  if (!csvSources.has(oldUrl)) rows.push({ oldUrl, newUrl: rule.to });
+}
+
 await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
 const port = server.address().port;
 const base = `http://127.0.0.1:${port}`;
@@ -117,10 +123,15 @@ const failures = [];
 let checked = 0;
 
 for (const { oldUrl, newUrl } of rows) {
+  // CSV destinations may now have an explicit translation/fallback alias.
+  // The old source itself must still reach the final equivalent in one hop.
+  let expected = newUrl;
+  for (let i = 0; i < 6 && rules.has(expected); i++) expected = rules.get(expected).to;
   let url = oldUrl;
   let hops = 0;
   let status = 0;
   const chain = [];
+  let body = '';
   /* Follow manually so the hop count is observed rather than assumed. */
   for (let i = 0; i < 6; i++) {
     const r = await fetch(base + url, { redirect: 'manual' });
@@ -132,6 +143,7 @@ for (const { oldUrl, newUrl } of rows) {
       url = location;
       continue;
     }
+    body = await r.text();
     break;
   }
   checked++;
@@ -139,8 +151,17 @@ for (const { oldUrl, newUrl } of rows) {
   if (status !== 200) failures.push({ oldUrl, why: `ends in ${status}`, chain });
   else if (hops !== 1)
     failures.push({ oldUrl, why: `${hops} hop(s), expected exactly 1`, chain });
-  else if (url !== newUrl)
-    failures.push({ oldUrl, why: `landed on ${url}, expected ${newUrl}`, chain });
+  else if (url !== expected)
+    failures.push({ oldUrl, why: `landed on ${url}, expected ${expected}`, chain });
+  else {
+    const fragment = new URL(expected, base).hash.slice(1);
+    if (fragment) {
+      const ids = [...body.matchAll(/\bid=["']([^"']+)["']/g)].map((match) => match[1]);
+      if (!ids.includes(decodeURIComponent(fragment))) {
+        failures.push({ oldUrl, why: `missing anchor #${fragment} at ${expected}`, chain });
+      }
+    }
+  }
 }
 
 /* A redirect that shadows a real page makes it unreachable, and nothing else

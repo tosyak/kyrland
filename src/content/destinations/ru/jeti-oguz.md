@@ -74,7 +74,6 @@ sources:
       Юрточный лагерь на лугу Кок-Джайык на высоте около 2300 м; расстояние около 25 км от
       Каракола
     retrieved: 2026-09-15
-heroImage: ../../../assets/hero.jpg
 featured: false
 order: 8
 seo:

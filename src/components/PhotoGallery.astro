@@ -1,6 +1,6 @@
 ---
 import { getImage } from 'astro:assets';
-import { langOf } from '../lib/lang';
+import PhotoCredit from './PhotoCredit.astro';
 import Icon from './Icon.astro';
 import { t, localeTags, type Locale } from '../i18n';
 import type { GalleryImage } from '../lib/content';
@@ -32,6 +32,12 @@ export interface Props {
   images: GalleryImage[];
   /** Used in the lightbox label and to name the tour links. */
   placeName: string;
+  /** A single navigable frame, with the same credits and full-screen viewer. */
+  slideshow?: boolean;
+  /** Only for a gallery used as the page's above-the-fold hero. */
+  priority?: boolean;
+  /** Hide inline captions and photo details; retain them in the full-screen viewer. */
+  hideCaptions?: boolean;
   /**
    * Resolved tour links, keyed by slug. A photograph that records the tour it
    * was taken on links back to it — the same bidirectional graph the rest of
@@ -64,7 +70,16 @@ const EAGER = 0;
 /** Shown without asking. Beyond this the weight goes behind a native control. */
 const VISIBLE = 12;
 
-const { locale, images, placeName, tourLinks = {}, class: className } = Astro.props;
+const {
+  locale,
+  images,
+  placeName,
+  tourLinks = {},
+  class: className,
+  slideshow = false,
+  priority = false,
+  hideCaptions = false,
+} = Astro.props;
 const tag = localeTags[locale];
 const nf = new Intl.NumberFormat(tag);
 const monthFormat = new Intl.DateTimeFormat(tag, { month: 'long' });
@@ -107,11 +122,13 @@ const items = await Promise.all(
   }),
 );
 
-const shown = items.slice(0, VISIBLE);
-const held = items.slice(VISIBLE);
+const shown = slideshow ? items : items.slice(0, VISIBLE);
+const held = slideshow ? [] : items.slice(VISIBLE);
 
 /* A phone never needs a 1600px file for a grid cell two-up on a 390px screen. */
-const SIZES = '(min-width: 64rem) 20rem, (min-width: 40rem) 45vw, 92vw';
+const SIZES = slideshow
+  ? '(min-width: 64rem) 64rem, 100vw'
+  : '(min-width: 64rem) 20rem, (min-width: 40rem) 45vw, 92vw';
 
 const meta = (image: GalleryImage) =>
   [
@@ -131,12 +148,50 @@ const galleryId = `gallery-${Math.abs(
 ).toString(36)}`;
 ---
 
-<section aria-labelledby={`${galleryId}-heading`} class={className} data-gallery id={galleryId}>
+<section
+  aria-labelledby={`${galleryId}-heading`}
+  class={className}
+  data-gallery
+  data-slideshow={slideshow || undefined}
+  id={galleryId}
+>
   <h2 id={`${galleryId}-heading`} class="text-2xl mb-6">
     {t(locale, 'gallery.heading')}
   </h2>
 
-  <ul role="list" class="grid items-start gap-6 sm:grid-cols-2 lg:grid-cols-3">
+  {slideshow && items.length > 1 && (
+    <div data-slide-controls hidden class="mb-3 flex items-center justify-end gap-3">
+      <p class="text-ink-muted font-mono text-sm" aria-live="polite" aria-atomic="true">
+        <span data-slide-counter>1</span> {t(locale, 'gallery.counter')}{' '}
+        {nf.format(items.length)}
+      </p>
+      <button
+        type="button"
+        data-slide-prev
+        aria-controls={`${galleryId}-slides`}
+        aria-label={t(locale, 'gallery.previous')}
+        class="border-rule hover:border-rule-strong hover:text-accent-text min-h-11 min-w-11 rounded-sm border p-3"
+      >
+        <Icon name="arrow-left" size={18} />
+      </button>
+      <button
+        type="button"
+        data-slide-next
+        aria-controls={`${galleryId}-slides`}
+        aria-label={t(locale, 'gallery.next')}
+        class="border-rule hover:border-rule-strong hover:text-accent-text min-h-11 min-w-11 rounded-sm border p-3"
+      >
+        <Icon name="arrow-right" size={18} />
+      </button>
+    </div>
+  )}
+
+  <ul
+    role="list"
+    data-slide-list
+    id={`${galleryId}-slides`}
+    class="grid items-start gap-6 sm:grid-cols-2 lg:grid-cols-3"
+  >
     {shown.map((item) => (
       <li>
         <figure class="border-rule horn m-0 overflow-hidden border">
@@ -163,14 +218,16 @@ const galleryId = `gallery-${Math.abs(
                 width={item.image.src.width}
                 height={item.image.src.height}
                 alt={item.image.alt}
-                loading={item.index < EAGER ? 'eager' : 'lazy'}
+                loading={
+                  (priority && item.index === 0) || item.index < EAGER ? 'eager' : 'lazy'
+                }
                 decoding="async"
-                fetchpriority="low"
+                fetchpriority={priority && item.index === 0 ? 'high' : 'low'}
                 class="h-full w-full object-cover"
               />
             </picture>
           </a>
-          <figcaption class="px-3 py-3">
+          <figcaption class="px-3 py-3" hidden={hideCaptions}>
             <p class="text-ink text-sm leading-relaxed" data-cap>
               {item.image.caption}
             </p>
@@ -179,22 +236,7 @@ const galleryId = `gallery-${Math.abs(
                 {meta(item.image)}
               </p>
             )}
-            <p class="text-ink-faint mt-1 text-xs" data-credit>
-              {t(locale, 'gallery.credit')}:{' '}
-              <span lang={langOf(item.image.credit, locale)}>{item.image.credit}</span>
-              <span aria-hidden="true"> · </span>
-              {item.image.licenceUrl ? (
-                <a
-                  href={item.image.licenceUrl}
-                  rel="license nofollow noopener"
-                  class="text-ink-faint"
-                >
-                  {item.image.licence}
-                </a>
-              ) : (
-                <span>{item.image.licence}</span>
-              )}
-            </p>
+            <PhotoCredit image={item.image} locale={locale} />
             {item.image.tourSlug && tourLinks[item.image.tourSlug] && (
               <p class="mt-1 text-xs">
                 {t(locale, 'gallery.takenOn')}:{' '}
@@ -248,7 +290,7 @@ const galleryId = `gallery-${Math.abs(
                   />
                 </picture>
               </a>
-              <figcaption class="px-3 py-3">
+              <figcaption class="px-3 py-3" hidden={hideCaptions}>
                 <p class="text-ink text-sm leading-relaxed" data-cap>
                   {item.image.caption}
                 </p>
@@ -257,22 +299,7 @@ const galleryId = `gallery-${Math.abs(
                     {meta(item.image)}
                   </p>
                 )}
-                <p class="text-ink-faint mt-1 text-xs" data-credit>
-                  {t(locale, 'gallery.credit')}:{' '}
-                  <span lang={langOf(item.image.credit, locale)}>{item.image.credit}</span>
-                  <span aria-hidden="true"> · </span>
-                  {item.image.licenceUrl ? (
-                    <a
-                      href={item.image.licenceUrl}
-                      rel="license nofollow noopener"
-                      class="text-ink-faint"
-                    >
-                      {item.image.licence}
-                    </a>
-                  ) : (
-                    <span>{item.image.licence}</span>
-                  )}
-                </p>
+                <PhotoCredit image={item.image} locale={locale} />
                 {item.image.tourSlug && tourLinks[item.image.tourSlug] && (
                   <p class="mt-1 text-xs">
                     {t(locale, 'gallery.takenOn')}:{' '}
@@ -295,7 +322,7 @@ const galleryId = `gallery-${Math.abs(
     aria-label={`${t(locale, 'gallery.viewer')} — ${placeName}`}
     class="bg-canvas text-ink border-rule-strong m-auto max-h-[92dvh] w-[min(96vw,80rem)] border p-0 backdrop:bg-black/80"
   >
-    <div class="flex max-h-[92dvh] flex-col">
+    <div class="flex max-h-[92dvh] flex-col overflow-y-auto">
       <div class="border-rule flex items-center justify-between gap-3 border-b px-3 py-2">
         <p class="text-ink-faint font-mono text-xs">
           <span data-lightbox-index>1</span> {t(locale, 'gallery.counter')}
@@ -305,7 +332,7 @@ const galleryId = `gallery-${Math.abs(
           <button
             type="button"
             data-lightbox-prev
-            class="border-rule text-ink hover:border-rule-strong hover:text-accent-text rounded-sm border p-2 transition-colors"
+            class="border-rule text-ink hover:border-rule-strong hover:text-accent-text min-h-11 min-w-11 rounded-sm border p-2 transition-colors"
             aria-label={t(locale, 'gallery.previous')}
           >
             <Icon name="arrow-left" size={16} />
@@ -313,7 +340,7 @@ const galleryId = `gallery-${Math.abs(
           <button
             type="button"
             data-lightbox-next
-            class="border-rule text-ink hover:border-rule-strong hover:text-accent-text rounded-sm border p-2 transition-colors"
+            class="border-rule text-ink hover:border-rule-strong hover:text-accent-text min-h-11 min-w-11 rounded-sm border p-2 transition-colors"
             aria-label={t(locale, 'gallery.next')}
           >
             <Icon name="arrow-right" size={16} />
@@ -321,7 +348,7 @@ const galleryId = `gallery-${Math.abs(
           <button
             type="button"
             data-lightbox-close
-            class="border-rule text-ink hover:border-rule-strong hover:text-accent-text ml-2 rounded-sm border p-2 transition-colors"
+            class="border-rule text-ink hover:border-rule-strong hover:text-accent-text ml-2 min-h-11 min-w-11 rounded-sm border p-2 transition-colors"
             aria-label={t(locale, 'gallery.close')}
           >
             <Icon name="close" size={16} />
@@ -336,21 +363,42 @@ const galleryId = `gallery-${Math.abs(
           <img
             data-lightbox-img
             alt=""
-            class="max-h-[68dvh] w-auto max-w-full object-contain"
+            class="max-h-[58dvh] w-auto max-w-full object-contain"
           />
         </picture>
       </div>
 
-      <figcaption class="border-rule border-t px-4 py-3">
+      <div
+        class="border-rule shrink-0 border-t px-4 py-3"
+        aria-live="polite"
+        aria-atomic="true"
+      >
         <p class="text-ink measure text-sm leading-relaxed" data-lightbox-caption></p>
         <p class="text-ink-faint mt-1 font-mono text-xs" data-lightbox-meta></p>
-        <p class="text-ink-faint mt-1 text-xs" data-lightbox-credit></p>
-      </figcaption>
+        <div data-lightbox-credit></div>
+      </div>
     </div>
   </dialog>
 </section>
 
 <style>
+  [data-slide-controls][hidden] {
+    display: none;
+  }
+  [data-slideshow][data-enhanced] [data-slide-list] {
+    display: block;
+  }
+  [data-slideshow][data-enhanced] [data-slide-list] > li[hidden] {
+    display: none;
+  }
+  [data-slideshow][data-enhanced] [data-slide-list] a[data-lightbox] {
+    aspect-ratio: 16 / 10 !important;
+    max-height: 70vh;
+    touch-action: pan-y pinch-zoom;
+  }
+  [data-slideshow][data-enhanced] [data-slide-list] img {
+    object-fit: contain;
+  }
   /* The dialog is the only thing here that animates, and only when the reader
      has not asked us not to. */
   dialog[data-lightbox-dialog] {
@@ -362,6 +410,9 @@ const galleryId = `gallery-${Math.abs(
   }
   dialog[data-lightbox-dialog][open] {
     opacity: 1;
+  }
+  [data-lightbox-img] {
+    touch-action: pan-y pinch-zoom;
   }
   @starting-style {
     dialog[data-lightbox-dialog][open] {
@@ -378,10 +429,10 @@ const galleryId = `gallery-${Math.abs(
   /* Nothing in the grid transitions on load; only the hover affordance does. */
   @media (prefers-reduced-motion: no-preference) {
     [data-gallery] a[data-lightbox] img {
-      transition: transform 200ms ease-out;
+      transition: filter 200ms ease-out;
     }
     [data-gallery] a[data-lightbox]:hover img {
-      transform: scale(1.02);
+      filter: brightness(1.04);
     }
   }
 </style>
@@ -393,6 +444,72 @@ const galleryId = `gallery-${Math.abs(
   for (const gallery of document.querySelectorAll<HTMLElement>('[data-gallery]')) {
     const dialog = gallery.querySelector<HTMLDialogElement>('[data-lightbox-dialog]');
     const links = [...gallery.querySelectorAll<HTMLAnchorElement>('a[data-lightbox]')];
+    let inlineIndex = 0;
+    let suppressClickUntil = 0;
+    const slides = [...gallery.querySelectorAll<HTMLElement>('[data-slide-list] > li')];
+    const slideCounter = gallery.querySelector<HTMLElement>('[data-slide-counter]');
+    const showSlide = (index: number) => {
+      if (!gallery.hasAttribute('data-slideshow') || slides.length === 0) return;
+      inlineIndex = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => {
+        slide.hidden = i !== inlineIndex;
+      });
+      if (slideCounter) slideCounter.textContent = String(inlineIndex + 1);
+    };
+    if (gallery.hasAttribute('data-slideshow') && slides.length > 0) {
+      showSlide(0);
+      gallery.dataset.enhanced = '';
+      const controls = gallery.querySelector<HTMLElement>('[data-slide-controls]');
+      if (controls) controls.hidden = false;
+      gallery
+        .querySelector('[data-slide-prev]')
+        ?.addEventListener('click', () => showSlide(inlineIndex - 1));
+      gallery
+        .querySelector('[data-slide-next]')
+        ?.addEventListener('click', () => showSlide(inlineIndex + 1));
+      gallery.addEventListener('keydown', (event) => {
+        if (dialog?.open || event.altKey || event.ctrlKey || event.metaKey) return;
+        if (
+          !(event.target instanceof Element) ||
+          !event.target.closest('[data-slide-controls], a[data-lightbox]')
+        )
+          return;
+        if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+          event.preventDefault();
+          const wasImageFocused = links.includes(document.activeElement as HTMLAnchorElement);
+          showSlide(inlineIndex + (event.key === 'ArrowRight' ? 1 : -1));
+          if (wasImageFocused) links[inlineIndex]?.focus({ preventScroll: true });
+        }
+      });
+      let start: { x: number; y: number } | undefined;
+      for (const link of links) {
+        link.addEventListener('pointerdown', (event) => {
+          start =
+            event.pointerType === 'touch' && event.isPrimary
+              ? { x: event.clientX, y: event.clientY }
+              : undefined;
+        });
+        link.addEventListener('pointercancel', () => {
+          start = undefined;
+        });
+        link.addEventListener('pointerup', (event) => {
+          if (!start) return;
+          const dx = event.clientX - start.x;
+          const dy = event.clientY - start.y;
+          start = undefined;
+          if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+            suppressClickUntil = Date.now() + 400;
+            showSlide(inlineIndex + (dx < 0 ? 1 : -1));
+          }
+        });
+        link.addEventListener('click', (event) => {
+          if (Date.now() < suppressClickUntil) {
+            event.preventDefault();
+            event.stopImmediatePropagation();
+          }
+        });
+      }
+    }
     if (!dialog || typeof dialog.showModal !== 'function' || links.length === 0) continue;
 
     const img = dialog.querySelector<HTMLImageElement>('[data-lightbox-img]');
@@ -419,11 +536,12 @@ const galleryId = `gallery-${Math.abs(
         alt: link.querySelector('img')?.alt ?? '',
         caption: text('[data-cap]'),
         meta: text('[data-meta]'),
-        credit: text('[data-credit]'),
+        credit: figure?.querySelector('[data-credit]'),
       };
     };
 
     let current = 0;
+    let opener: HTMLAnchorElement | undefined;
 
     const show = (index: number) => {
       current = (index + links.length) % links.length;
@@ -441,7 +559,8 @@ const galleryId = `gallery-${Math.abs(
       caption.textContent = data.caption;
       metaLine.textContent = data.meta;
       metaLine.hidden = data.meta === '';
-      credit.textContent = data.credit;
+      credit.replaceChildren(...(data.credit ? [data.credit.cloneNode(true)] : []));
+      credit.querySelector('details')?.setAttribute('open', '');
       counter.textContent = String(current + 1);
     };
 
@@ -459,8 +578,10 @@ const galleryId = `gallery-${Math.abs(
           return;
         }
         event.preventDefault();
+        opener = link;
         show(index);
         dialog.showModal();
+        dialog.querySelector<HTMLButtonElement>('[data-lightbox-close]')?.focus();
       });
     }
 
@@ -475,6 +596,20 @@ const galleryId = `gallery-${Math.abs(
       ?.addEventListener('click', () => dialog.close());
 
     dialog.addEventListener('keydown', (event) => {
+      if (event.key === 'Tab') {
+        const controls = [
+          ...dialog.querySelectorAll<HTMLElement>('button:not([disabled]), a[href], summary'),
+        ].filter((control) => control.getClientRects().length > 0);
+        const first = controls[0];
+        const last = controls.at(-1);
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last?.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first?.focus();
+        }
+      }
       if (event.key === 'ArrowRight') {
         event.preventDefault();
         show(current + 1);
@@ -485,6 +620,25 @@ const galleryId = `gallery-${Math.abs(
       /* Escape is the dialog's own; do not reimplement it. */
     });
 
+    let touchStart: { x: number; y: number } | undefined;
+    img.addEventListener('pointerdown', (event) => {
+      if (event.pointerType === 'touch' && event.isPrimary) {
+        touchStart = { x: event.clientX, y: event.clientY };
+      }
+    });
+    img.addEventListener('pointercancel', () => {
+      touchStart = undefined;
+    });
+    img.addEventListener('pointerup', (event) => {
+      if (!touchStart) return;
+      const dx = event.clientX - touchStart.x;
+      const dy = event.clientY - touchStart.y;
+      touchStart = undefined;
+      if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+        show(current + (dx < 0 ? 1 : -1));
+      }
+    });
+
     /* Clicking the backdrop closes. The dialog's box is the whole element, so
        a click that lands on the element itself rather than its contents is a
        backdrop click. */
@@ -492,11 +646,10 @@ const galleryId = `gallery-${Math.abs(
       if (event.target === dialog) dialog.close();
     });
 
-    /* Returning focus to the thumbnail that opened the viewer is native, but
-       only if that thumbnail is still focusable — if the reader arrowed into
-       the held-back set, open the <details> so focus has somewhere to land. */
+    /* Restore the original opener, including thumbnails in the expanded set. */
     dialog.addEventListener('close', () => {
-      const link = links[current];
+      showSlide(current);
+      const link = gallery.hasAttribute('data-slideshow') ? links[current] : opener;
       link?.closest('details')?.setAttribute('open', '');
       link?.focus({ preventScroll: false });
     });

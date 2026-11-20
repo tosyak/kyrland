@@ -110,7 +110,10 @@ equipment:
   - Evacuation insurance is required, not optional
 destinations: [alay-valley, inylchek]
 places: [bishkek, osh, karakol]
-draft: true
+draft: false
+priceNote: >-
+  2026 season pricing requires verification; stored prices remain unchanged because no
+  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
 faq:
   - question: Why is there no price listed for these expeditions?
     answer: >-

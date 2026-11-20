@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-09-27",
+  "destinationSlug": "sary-chelek",
+  "sourceUrl": "https://unsplash.com/photos/green-trees-near-river-during-daytime-3oUdMjZjPfo",
+  "downloadUrl": "https://unsplash.com/photos/3oUdMjZjPfo/download?force=true",
+  "fileMetadata": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "creator": {
+      "@type": "Person",
+      "name": "Syrgakbek Abdyrasov"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Syrgakbek Abdyrasov"
+    },
+    "creditText": "Syrgakbek Abdyrasov",
+    "copyrightNotice": "Syrgakbek Abdyrasov",
+    "license": "https://unsplash.com/license",
+    "acquireLicensePage": "https://unsplash.com/photos/green-trees-near-river-during-daytime-3oUdMjZjPfo",
+    "contentLocation": {
+      "@type": "Place",
+      "name": "Sary-Chelek, Киргизия"
+    },
+    "contentUrl": "https://images.unsplash.com/photo-1592221499388-7a044154da02?auto=format&fit=crop&q=60&crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NDYzfA&ixlib=rb-4.1.0",
+    "thumbnail": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1592221499388-7a044154da02?auto=format&fit=crop&q=60&crop=entropy&cs=tinysrgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg5NDYzfA&ixlib=rb-4.1.0&w=200"
+    },
+    "datePublished": "2020-06-15T11:48:07.000Z",
+    "description": "green trees near river during daytime",
+    "name": "green trees near river during daytime",
+    "width": "3456px",
+    "height": "2304px",
+    "isAccessibleForFree": true,
+    "isFamilyFriendly": true,
+    "caption": "Кыргызстан Kyrgyzstan",
+    "representativeOfPage": true
+  },
+  "originalPath": "photos/verified/sary-chelek/unsplash-3oUdMjZjPfo.jpg",
+  "locationEvidence": "Кыргызстан Kyrgyzstan"
+}

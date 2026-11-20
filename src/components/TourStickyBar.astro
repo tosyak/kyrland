@@ -1,4 +1,5 @@
 ---
+import { commercial } from '../lib/commercial.mjs';
 import Button from './Button.astro';
 import { t, localeTags, type Locale } from '../i18n';
 import { localizePath } from '../i18n/routing';
@@ -19,6 +20,7 @@ export interface Props {
 
 const { tour, locale } = Astro.props;
 const d = tour.data;
+const { price } = commercial(d);
 const money = new Intl.NumberFormat(localeTags[locale], {
   style: 'currency',
   currency: d.currency,
@@ -32,16 +34,16 @@ const money = new Intl.NumberFormat(localeTags[locale], {
 >
   <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2">
     <p class="min-w-0">
-      {d.priceFrom !== undefined ? (
+      {price !== undefined ? (
         <>
           <span class="caps text-ink-faint block leading-none">{t(locale, 'price.from')}</span>
           <span class="text-accent-text font-mono text-lg font-semibold tabular-nums">
-            {money.format(d.priceFrom)}
+            {money.format(price)}
           </span>
           <span class="text-ink-faint text-xs"> {t(locale, 'price.perPerson')}</span>
         </>
       ) : (
-        <span class="text-ink-muted text-sm">{t(locale, 'tour.draftNotice')}</span>
+        <span class="text-ink-muted text-sm">{t(locale, 'price.onRequest')}</span>
       )}
     </p>
     <Button

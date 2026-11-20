@@ -9,7 +9,8 @@ import Icon from '../../components/Icon.astro';
 import { t } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
 import { contentHref, getDestinations } from '../../lib/content';
-import { GLOSSARY_GROUPS, TERMS } from '../../data/glossary';
+import { GLOSSARY_GROUPS, TERMS as ENGLISH_TERMS } from '../../data/glossary';
+import translatedGlossary from '../../data/glossary-translations.json';
 import { breadcrumbList } from '../../lib/schema-org';
 
 /**
@@ -28,13 +29,27 @@ export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale } = Astro.props;
+const vocabulary =
+  locale === 'en'
+    ? { groups: GLOSSARY_GROUPS, terms: ENGLISH_TERMS }
+    : translatedGlossary[locale];
+const TERMS = ENGLISH_TERMS.map((source) => {
+  const translated = vocabulary.terms.find((term) => term.term === source.term);
+  if (!translated) throw new Error(`Missing ${locale} glossary definition: ${source.term}`);
+  return {
+    ...translated,
+    label: 'label' in translated ? translated.label : source.term,
+    group: source.group,
+  };
+});
+const groups = vocabulary.groups;
 
 /* Place names live on the destinations, not in a second list that could drift. */
 const destinations = await getDestinations(locale);
 const fallback = destinations.length === 0 ? await getDestinations('en') : [];
 const places = (destinations.length > 0 ? destinations : fallback)
   .filter((entry) => entry.data.altNames.length > 0)
-  .sort((a, b) => a.data.name.localeCompare(b.data.name, 'en'));
+  .sort((a, b) => a.data.name.localeCompare(b.data.name, locale));
 const isFallback = destinations.length === 0 && fallback.length > 0;
 /* Every outward link is resolved through contentHref: destination and category
    pages exist only in the locales that have the content, and a glossary that
@@ -48,10 +63,12 @@ const termHrefs = await Promise.all(
   ),
 );
 
-const grouped = GLOSSARY_GROUPS.map((group) => ({
-  ...group,
-  terms: TERMS.filter((term) => term.group === group.id),
-})).filter((group) => group.terms.length > 0);
+const grouped = groups
+  .map((group) => ({
+    ...group,
+    terms: TERMS.filter((term) => term.group === group.id),
+  }))
+  .filter((group) => group.terms.length > 0);
 
 const anchor = (term: string) => term.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
@@ -72,7 +89,7 @@ const jsonLd = [
     hasDefinedTerm: [
       ...TERMS.map((term) => ({
         '@type': 'DefinedTerm',
-        name: term.term,
+        name: term.label,
         ...(term.altNames ? { alternateName: term.altNames } : {}),
         description: term.definition,
       })),
@@ -141,7 +158,7 @@ const jsonLd = [
                 </a>
                 {entry.data.elevationM && (
                   <span class="text-ink-faint ml-2 font-mono text-xs">
-                    {entry.data.elevationM.toLocaleString('en-GB')} m
+                    {entry.data.elevationM.toLocaleString(locale)} m
                   </span>
                 )}
               </th>
@@ -168,7 +185,7 @@ const jsonLd = [
         {group.terms.map((term) => (
           <div id={anchor(term.term)}>
             <dt class="text-lg">
-              <strong>{term.term}</strong>
+              <strong>{term.label}</strong>
               {term.altNames && (
                 <span class="text-ink-faint ml-3 text-sm font-normal">
                   {t(locale, 'glossary.alsoWritten')}:{' '}
@@ -204,11 +221,7 @@ const jsonLd = [
       {t(locale, 'glossary.consistency')}
     </h2>
     <p class="text-ink-muted measure mt-3 leading-relaxed">
-      A place spelled three ways is three places to a search engine and to anything reading this
-      site automatically. We picked one spelling for each and wrote the alternatives down here,
-      and the build fails if a variant reaches a page. The choice is not a claim that the others
-      are wrong — Song-Köl is the better Kyrgyz transliteration than the Song-Kul we use. It is
-      only a claim that we use one.
+      {t(locale, 'glossary.consistencyBody')}
     </p>
   </section>
 </BaseLayout>

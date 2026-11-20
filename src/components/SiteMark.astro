@@ -1,5 +1,6 @@
 ---
-import { t, type Locale } from '../i18n';
+import { getCompanyName } from '../lib/content';
+import type { Locale } from '../i18n';
 
 /**
  * The Kyrgyzland mark — the yurt and wordmark, wherever the site names itself.
@@ -8,16 +9,13 @@ import { t, type Locale } from '../i18n';
  * it, and the mask rule below is the kind of thing that rots when it is copied
  * into two files and only one of them gets the next fix.
  *
- * The mark is *drawn*, not placed. The supplied artwork (`brand/header_logo.png`)
- * is white line work on transparency, which is invisible against
- * `--color-canvas` in the light theme and correct only in the dark one.
- * Painting its alpha channel with `currentColor` instead makes the shape the
- * file's contribution and the colour the theme's, so one asset reads as ink on
- * canvas in the light theme and canvas on ink in the dark, with nothing here
- * aware of which theme is live. An `<img>` would need either a second
- * dark-mode file or a `filter` rule mirrored across all three theme states.
+ * The mark is *drawn*, not placed. The selected artwork (`logo_0.png`) is
+ * white line work on transparency. Painting its alpha channel with
+ * `currentColor` makes the shape the file's contribution and the colour the
+ * site's, so the same mark reads as ink on canvas in the light palette.
  *
- * `pnpm brand:prepare` derives the file this masks from; see CLAUDE.md.
+ * The image's alpha channel supplies the shape; `currentColor` supplies its
+ * colour.
  */
 export interface Props {
   locale: Locale;
@@ -30,8 +28,9 @@ export interface Props {
   class?: string;
 }
 
-const { locale, href, class: extra } = Astro.props;
+const { href, class: extra } = Astro.props;
 const Tag = href ? 'a' : 'p';
+const companyName = await getCompanyName();
 ---
 
 <Tag
@@ -43,7 +42,7 @@ const Tag = href ? 'a' : 'p';
     extra,
   ]}
 >
-  <span class="site-mark__word">{t(locale, 'site.name')}</span>
+  <span class="site-mark__word">{companyName}</span>
 </Tag>
 
 <style>
@@ -60,10 +59,10 @@ const Tag = href ? 'a' : 'p';
     .site-mark {
       display: block;
       width: 8rem;
-      height: 2.09rem; /* 8rem ÷ the artwork's 3.827 ratio */
+      height: 3.35rem; /* 8rem ÷ the artwork's 2.388 ratio */
       background-color: currentColor;
-      -webkit-mask: url('../assets/brand/header-mark.png') no-repeat left center / contain;
-      mask: url('../assets/brand/header-mark.png') no-repeat left center / contain;
+      -webkit-mask: url('../assets/brand/logo_0.png') no-repeat left center / contain;
+      mask: url('../assets/brand/logo_0.png') no-repeat left center / contain;
     }
 
     /*

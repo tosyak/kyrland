@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "baselinePages": 233,
+    "approvedEnglishTours": 3,
+    "approvedWithoutPrice": true,
+    "verifiedOffer": true,
+    "draftExcluded": true,
+    "reciprocalLocalizedSlugs": true,
+    "productionAndPreviewPolicies": true
+  },
+  "browser": {
+    "mobileAndDesktop": true,
+    "catalogueFiltersAndSort": true,
+    "existingAndMissingAnchors": true,
+    "localizedTourSlug": true,
+    "englishFallback": true,
+    "contactContext": true,
+    "noJavaScriptNavigation": true,
+    "errors": []
+  }
+}

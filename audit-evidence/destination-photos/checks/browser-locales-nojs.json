@@ -1,0 +1,55 @@
+[
+  {
+    "locale": "en",
+    "theme": "light",
+    "overflow": false,
+    "galleryAxeViolations": 0
+  },
+  {
+    "locale": "en",
+    "theme": "dark",
+    "overflow": false,
+    "galleryAxeViolations": 0
+  },
+  {
+    "locale": "ru",
+    "theme": "light",
+    "overflow": false,
+    "galleryAxeViolations": 0
+  },
+  {
+    "locale": "ru",
+    "theme": "dark",
+    "overflow": false,
+    "galleryAxeViolations": 0
+  },
+  {
+    "locale": "de",
+    "theme": "light",
+    "overflow": false,
+    "galleryAxeViolations": 0
+  },
+  {
+    "locale": "de",
+    "theme": "dark",
+    "overflow": false,
+    "galleryAxeViolations": 0
+  },
+  {
+    "locale": "fr",
+    "theme": "light",
+    "overflow": false,
+    "galleryAxeViolations": 0
+  },
+  {
+    "locale": "fr",
+    "theme": "dark",
+    "overflow": false,
+    "galleryAxeViolations": 0
+  },
+  {
+    "javascript": false,
+    "attributionDisclosure": true,
+    "fullImageLink": true
+  }
+]

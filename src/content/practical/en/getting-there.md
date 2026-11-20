@@ -38,7 +38,7 @@ moreQuestions:
       hoping to walk or hitch through are turned back, and the nearest bed is three hours
       behind them.
     faqGroup: before-you-travel
-author: anastasia
+authorName: Anastasia Yahno
 publishDate: 2026-09-16
 updatedDate: 2026-09-16
 alwaysRelevant: true

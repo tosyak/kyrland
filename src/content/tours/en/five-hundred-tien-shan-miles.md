@@ -27,7 +27,7 @@ itinerary:
     description: >-
       Morning arrival in the airport of Bishkek and transfer to the guesthouse. After short rest
       in a guest house, drive out of town take a short ride in mountains near Bishkek, for
-      acclimatization. As options, we offer to ride to Ala Archa National Park. Or along the
+      acclimatisation. As options, we offer to ride to Ala Archa National Park. Or along the
       mountain road, towards Issyk Ata valley. Return to Bishkek. (LD) Bishkek – 700m, during
       the ride – up to 2000m.
     overnight: guesthouse
@@ -148,7 +148,6 @@ equipment:
   - Warm fleece hat or light balaclava
   - Hiking boots
   - Footwear for around camp
-priceFrom: 1750
 currency: USD
 priceProvisional: true
 priceNote: >-
@@ -156,51 +155,31 @@ priceNote: >-
   fixed costs. What moves it: your final group size, a single supplement, joining a scheduled
   departure versus a private trip, bicycle hire if you do not bring your own, and national park
   entry fees.
-priceTiers:
-  - minPeople: 1
-    maxPeople: 1
-    pricePerPerson: 4375
-  - minPeople: 2
-    maxPeople: 2
-    pricePerPerson: 3060
-  - minPeople: 3
-    maxPeople: 4
-    pricePerPerson: 2360
-  - minPeople: 5
-    maxPeople: 8
-    pricePerPerson: 1960
-  - minPeople: 9
-    maxPeople: 12
-    pricePerPerson: 1750
+  2026 season pricing requires verification; stored prices remain unchanged because no
+  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
 departures:
   - startDate: 2026-06-07
     endDate: 2026-06-20
-    priceFrom: 1750
     status: limited
   - startDate: 2026-06-22
     endDate: 2026-07-05
-    priceFrom: 1750
     status: limited
   - startDate: 2026-07-07
     endDate: 2026-07-20
-    priceFrom: 1890
     status: open
   - startDate: 2026-07-22
     endDate: 2026-08-04
-    priceFrom: 1890
     status: full
   - startDate: 2026-08-06
     endDate: 2026-08-19
-    priceFrom: 1890
     status: open
   - startDate: 2026-08-22
     endDate: 2026-09-04
-    priceFrom: 1890
     status: open
 destinations: [issyk-kul, jeti-oguz, karakol, song-kul, suusamyr, tamga]
 places: [bishkek, suusamyr, song-kul, tosor, issyk-kul, tamga, jeti-oguz, karakol]
-guides: [anastasia]
-draft: true
+guides: []
+draft: false
 sourceUrl: https://kyrgyzland.com/en/tours/five-hundred-tien-shan-miles
 seo:
   title: Five Hundred Tien Shan Miles
@@ -209,6 +188,4 @@ seo:
     Tosor pass down to Issyk-Kul, with a support vehicle carrying luggage t
 ---
 
-Cycling in Kyrgyzstan is a nice opportunity to make acquaintance with the countryside nomad’s life and to make great cycling training at the same time. There are plenty of mountain roads and passes. This tour suggests auto support. Due to long distances, it’s the best way to see more sightseeing.
-
-During 14 days you will visit: Suusamyr valley with endless pastures, which connects North and South of Kyrgyzstan. Follow strong Kokomeren river, reaches Son Kul Lake. It’s high altitude Lake (3016m) situated on a flat and open valley, surrounded by smooth hills. It is unforgettable landscape symbolizing Kyrgyz Nomad’s life. Further drive by dirt mountain road towards Issyk Kul Lake via Djalpak Bel and Tosor passes. Stop at Djili Suu hot springs. All the way looks untouched. Unspoiled landscapes, wild yaks, marmots greet you. Also, you see many glaciers and transparent lakes. After Tosor pass you go down to Issyk Kul Lake. Returning back to civilization slowly. Take sun bathes at the Issyk Kul Lake. Visit famous Jety Oguz valley. Drive to Karakol town. Returning back to Bishkek along the North cost of Issyk Kul Lake.
+This 14-day ride starts with an acclimatisation trip near Bishkek, then follows the Kokomeren gorge through Suusamyr to Chaek and Son-Kul. From the lake, the route crosses Kalmak Ashuu, Jalpak Bel and Tosor passes, with a ride to Chunkur Kel and a stop at the Dzhyluu Suu hot springs. It continues to Issyk-Kul, Tamga, Jety-Oguz and Karakol. Vehicle transfers cover some sections, and a support vehicle carries the luggage.

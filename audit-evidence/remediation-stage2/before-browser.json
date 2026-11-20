@@ -1,0 +1,62 @@
+{
+  "languageLink": "/ru/contact/",
+  "replyFields": [
+    {
+      "name": "_redirect"
+    },
+    {
+      "name": "locale"
+    },
+    {
+      "name": "source_page"
+    },
+    {
+      "name": "company_website"
+    },
+    {
+      "name": "started_at"
+    },
+    {
+      "name": "when"
+    },
+    {
+      "name": "travellers"
+    },
+    {
+      "name": "name"
+    },
+    {
+      "name": "email"
+    },
+    {
+      "name": "country"
+    },
+    {
+      "name": "channel",
+      "value": "email"
+    },
+    {
+      "name": "channel",
+      "value": "whatsapp"
+    },
+    {
+      "name": "channel",
+      "value": "telegram"
+    }
+  ],
+  "zeroTravellers": {
+    "wouldSubmit": true,
+    "invalid": null
+  },
+  "fastSummary": "That was submitted unusually quickly. Please check the form and send it again.",
+  "staleSummary": "That was submitted unusually quickly. Please check the form and send it again.",
+  "describedByAfterClear": "err-message",
+  "backAfter200": {
+    "disabled": true,
+    "text": "Sending…"
+  },
+  "backAfter503": {
+    "disabled": true,
+    "text": "Sending…"
+  }
+}

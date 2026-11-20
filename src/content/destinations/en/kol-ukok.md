@@ -70,7 +70,6 @@ sources:
     confirms: >-
       Three small yurt camps at the lake, three to five yurts each, operating in the warm season
     retrieved: 2026-09-15
-heroImage: ../../../assets/lake.jpg
 featured: false
 order: 19
 seo:

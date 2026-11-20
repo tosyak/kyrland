@@ -22,9 +22,14 @@ const { locale, destinations, class: className } = Astro.props;
 const tag = localeTags[locale];
 const nf = new Intl.NumberFormat(tag);
 const monthFormat = new Intl.DateTimeFormat(tag, { month: 'long' });
+const initialVisible = 24;
 
 /* Only offer a value some destination actually has. */
-const regions = [...new Set(destinations.map((entry) => entry.data.region))].sort();
+const regions = [
+  ...new Set(
+    destinations.flatMap((entry) => [entry.data.region, ...entry.data.additionalRegions]),
+  ),
+].sort();
 const months = Array.from({ length: 12 }, (_, i) => i + 1).filter((m) =>
   destinations.some((entry) => entry.data.bestMonths.includes(m)),
 );
@@ -39,6 +44,7 @@ const labelClass = 'caps text-ink-faint mb-1 block';
   <form
     class="border-rule bg-sunk border p-4"
     data-place-filters
+    data-number-locale={tag}
     aria-label={t(locale, 'filter.legend')}
     hidden
   >
@@ -71,13 +77,15 @@ const labelClass = 'caps text-ink-faint mb-1 block';
     </div>
 
     <div class="border-rule mt-4 flex flex-wrap items-center justify-between gap-3 border-t pt-3">
-      <p class="text-ink-muted text-sm">
+      <p class="text-ink-muted text-sm" aria-live="polite" aria-atomic="true">
         {t(locale, 'filter.showing')}
         <span class="text-ink font-mono font-semibold tabular-nums" data-place-shown>
-          {nf.format(destinations.length)}
+          {nf.format(Math.min(initialVisible, destinations.length))}
         </span>
         {t(locale, 'filter.of')}
-        <span class="font-mono tabular-nums">{nf.format(destinations.length)}</span>
+        <span class="font-mono tabular-nums" data-place-total>
+          {nf.format(destinations.length)}
+        </span>
         <span data-place-active-wrap hidden>
           {' · '}
           <span class="font-mono tabular-nums" data-place-active>
@@ -92,16 +100,40 @@ const labelClass = 'caps text-ink-faint mb-1 block';
     </div>
   </form>
 
-  {/* Unhide at once so the controls never appear and then jump in. */}
+  <ul
+    role="list"
+    id="destination-grid"
+    class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+    data-place-grid
+    data-initial-visible={initialVisible}
+  >
+    <slot />
+  </ul>
+
+  <div class="mt-8 flex justify-center" data-place-more-wrap hidden>
+    <Button variant="secondary" aria-controls="destination-grid" data-place-more>
+      {t(locale, 'dest.loadMore')}
+    </Button>
+  </div>
+
+  {/* No-JS users get the complete list; enhancement reveals the first batch. */}
   <script is:inline>
     (function () {
       const f = document.querySelector('[data-place-filters]');
       if (f) f.hidden = false;
+
+      const grid = document.querySelector('[data-place-grid]');
+      const more = document.querySelector('[data-place-more-wrap]');
+      if (!grid || !more) return;
+
+      const rows = Array.from(grid.querySelectorAll('[data-place]'));
+      const initial = Number(grid.dataset.initialVisible) || 24;
+      rows.forEach((row, index) => {
+        if (index >= initial) row.hidden = true;
+      });
+      more.hidden = rows.length <= initial;
     })();
   </script>
-  <ul role="list" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-place-grid>
-    <slot />
-  </ul>
 
   <div class="border-rule bg-sunk measure mt-8 border p-6" data-place-empty hidden>
     <p class="text-ink font-medium">{t(locale, 'filter.noResults')}</p>
@@ -121,17 +153,23 @@ const labelClass = 'caps text-ink-faint mb-1 block';
   const grid = document.querySelector<HTMLElement>('[data-place-grid]');
   const empty = document.querySelector<HTMLElement>('[data-place-empty]');
   const emptyText = document.querySelector<HTMLElement>('[data-place-empty-text]');
+  const moreWrap = document.querySelector<HTMLElement>('[data-place-more-wrap]');
+  const moreButton = document.querySelector<HTMLButtonElement>('[data-place-more]');
 
   if (form && grid && empty && emptyText) {
     const rows = [...grid.querySelectorAll<HTMLElement>('[data-place]')];
     const selects = [...form.querySelectorAll<HTMLSelectElement>('select[data-filter]')];
     const shown = form.querySelector<HTMLElement>('[data-place-shown]');
+    const total = form.querySelector<HTMLElement>('[data-place-total]');
     const activeWrap = form.querySelector<HTMLElement>('[data-place-active-wrap]');
     const activeCount = form.querySelector<HTMLElement>('[data-place-active]');
+    const initialVisible = Number(grid.dataset.initialVisible) || 24;
+    const formatCount = new Intl.NumberFormat(form.dataset.numberLocale).format;
+    let visibleLimit = initialVisible;
 
     const matches = (row: HTMLElement, axis: string, value: string): boolean => {
       if (!value) return true;
-      if (axis === 'region') return row.dataset.region === value;
+      if (axis === 'region') return (row.dataset.region ?? '').split(',').includes(value);
       return (row.dataset.months ?? '').split(',').includes(value);
     };
 
@@ -141,24 +179,31 @@ const labelClass = 'caps text-ink-faint mb-1 block';
         string
       >;
 
-    const apply = () => {
+    const apply = (resetVisibleLimit = false) => {
+      if (resetVisibleLimit) visibleLimit = initialVisible;
       const values = state();
       const active = Object.entries(values).filter(([, v]) => v !== '');
-      let count = 0;
+      let matchCount = 0;
+      let visibleCount = 0;
 
       for (const row of rows) {
         const hit = active.every(([axis, value]) => matches(row, axis, value));
-        row.hidden = !hit;
-        if (hit) count += 1;
+        row.hidden = !hit || matchCount >= visibleLimit;
+        if (hit) {
+          matchCount += 1;
+          if (!row.hidden) visibleCount += 1;
+        }
       }
 
-      if (shown) shown.textContent = String(count);
+      if (shown) shown.textContent = formatCount(visibleCount);
+      if (total) total.textContent = formatCount(matchCount);
+      if (moreWrap) moreWrap.hidden = matchCount <= visibleLimit;
       if (activeWrap) activeWrap.hidden = active.length === 0;
-      if (activeCount) activeCount.textContent = String(active.length);
+      if (activeCount) activeCount.textContent = formatCount(active.length);
 
       /* An empty box tells a reader nothing. Say which control to widen — the
          one whose removal would bring results back. */
-      if (count === 0 && active.length > 0) {
+      if (matchCount === 0 && active.length > 0) {
         const culprit = active.find(([axis, value]) =>
           rows.some(
             (row) =>
@@ -189,8 +234,12 @@ const labelClass = 'caps text-ink-faint mb-1 block';
       if (value && [...select.options].some((o) => o.value === value)) select.value = value;
     }
 
-    form.addEventListener('change', apply);
-    form.addEventListener('reset', () => window.setTimeout(apply, 0));
+    form.addEventListener('change', () => apply(true));
+    form.addEventListener('reset', () => window.setTimeout(() => apply(true), 0));
+    moreButton?.addEventListener('click', () => {
+      visibleLimit += initialVisible;
+      apply();
+    });
     apply();
   }
 </script>

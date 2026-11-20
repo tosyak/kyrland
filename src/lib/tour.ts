@@ -1,3 +1,5 @@
+import { usablePhoto } from './photography';
+import { commercial } from './commercial.mjs';
 import type { ImageMetadata } from 'astro';
 import type { ElevationDay } from '../components/ElevationProfile.astro';
 import type { CategoryEntry, TourEntry } from './content';
@@ -95,14 +97,12 @@ export function heroImage(
   tour: TourEntry,
   category: CategoryEntry | undefined,
 ): ImageMetadata | undefined {
-  return tour.data.heroImage ?? category?.data.heroImage;
+  return usablePhoto(tour.data.heroImage) ?? usablePhoto(category?.data.heroImage);
 }
 
 /** Departures still ahead of `from`, soonest first. Sold-out dates are kept. */
 export function upcomingDepartures(tour: TourEntry, from: Date = new Date()) {
-  return [...tour.data.departures]
-    .filter((departure) => departure.startDate >= from)
-    .sort((a, b) => a.startDate.getTime() - b.startDate.getTime());
+  return commercial(tour.data, from).departures;
 }
 
 /**

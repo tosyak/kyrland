@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-09-27",
+  "destinationSlug": "burana",
+  "sourceUrl": "https://unsplash.com/photos/a-tall-brick-tower-sitting-on-top-of-a-lush-green-field-b9BWLFonvwo",
+  "downloadUrl": "https://unsplash.com/photos/b9BWLFonvwo/download?force=true",
+  "fileMetadata": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "creator": {
+      "@type": "Person",
+      "name": "Etienne Dayer"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Etienne Dayer"
+    },
+    "creditText": "Etienne Dayer",
+    "copyrightNotice": "Etienne Dayer",
+    "license": "https://unsplash.com/license",
+    "acquireLicensePage": "https://unsplash.com/photos/a-tall-brick-tower-sitting-on-top-of-a-lush-green-field-b9BWLFonvwo",
+    "contentLocation": {
+      "@type": "Place",
+      "name": "Burana, Kyrgyzstan"
+    },
+    "contentUrl": "https://images.unsplash.com/photo-1689027614175-f96522c98ac0?auto=format&fit=crop&q=60&crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg4MDMyfA&ixlib=rb-4.1.0",
+    "thumbnail": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1689027614175-f96522c98ac0?auto=format&fit=crop&q=60&crop=entropy&cs=tinysrgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDg4MDMyfA&ixlib=rb-4.1.0&w=200"
+    },
+    "datePublished": "2023-07-10T22:21:00.000Z",
+    "description": "a tall brick tower sitting on top of a lush green field",
+    "name": "a tall brick tower sitting on top of a lush green field",
+    "width": "4992px",
+    "height": "2808px",
+    "isAccessibleForFree": true,
+    "isFamilyFriendly": true,
+    "caption": "a tall brick tower sitting on top of a lush green field",
+    "representativeOfPage": true
+  },
+  "originalPath": "photos/verified/burana/unsplash-b9BWLFonvwo.jpg",
+  "locationEvidence": "a tall brick tower sitting on top of a lush green field"
+}

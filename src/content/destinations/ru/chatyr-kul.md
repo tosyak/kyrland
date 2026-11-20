@@ -90,7 +90,6 @@ sources:
     confirms: >-
       Пограничный пропуск по Нарынской области покрывает Чатыр-Куль и КПП Торугарт
     retrieved: 2026-09-15
-heroImage: ../../../assets/lake.jpg
 featured: false
 order: 20
 seo:

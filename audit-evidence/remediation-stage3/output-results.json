@@ -1,0 +1,73 @@
+{
+  "pages": 287,
+  "tourPages": 62,
+  "staleBrandFiles": [],
+  "amountContexts": [
+    {
+      "path": "styleguide/index.html",
+      "context": "span class=\"font-mono font-semibold text-accent-text text-base\"> €690 </span>  </p> <p class=\"flex flex-wrap items-baseline gap-1\"> <span class=\"caps text-"
+    },
+    {
+      "path": "styleguide/index.html",
+      "context": " <span class=\"font-mono font-semibold text-accent-text text-lg\"> €690 </span> <span class=\"text-sm text-ink-faint\">per person</span> </p> <p class=\"flex fl"
+    },
+    {
+      "path": "styleguide/index.html",
+      "context": "<span class=\"font-mono font-semibold text-accent-text text-2xl\"> €1,180 </span> <span class=\"text-sm text-ink-faint\">per person</span> </p> </div> <div cla"
+    },
+    {
+      "path": "styleguide/index.html",
+      "context": " <span class=\"font-mono font-semibold text-accent-text text-lg\"> €1,180 </span>  </p> </li><li lang=\"ru\"> <p class=\"text-ink-faint font-mono text-xs upperc"
+    },
+    {
+      "path": "styleguide/index.html",
+      "context": " <span class=\"font-mono font-semibold text-accent-text text-lg\"> 1.180 € </span>  </p> </li><li lang=\"fr\"> <p class=\"text-ink-faint font-mono text-xs upper"
+    }
+  ],
+  "locales": [
+    {
+      "locale": "en",
+      "title": "Guided treks in the Kyrgyz Tien Shan · Kyrgyzland",
+      "logo": "Kyrgyzland",
+      "og": "Kyrgyzland",
+      "footer": true
+    },
+    {
+      "locale": "ru",
+      "title": "Походы с гидом по кыргызскому Тянь-Шаню · Kyrgyzland",
+      "logo": "Kyrgyzland",
+      "og": "Kyrgyzland",
+      "footer": true
+    },
+    {
+      "locale": "de",
+      "title": "Geführte Touren im kirgisischen Tienschan · Kyrgyzland",
+      "logo": "Kyrgyzland",
+      "og": "Kyrgyzland",
+      "footer": true
+    },
+    {
+      "locale": "fr",
+      "title": "Treks guidés dans le Tien Shan kirghize · Kyrgyzland",
+      "logo": "Kyrgyzland",
+      "og": "Kyrgyzland",
+      "footer": true
+    }
+  ],
+  "fixture": {
+    "price": 54321,
+    "tier": 54322,
+    "upcomingDepartures": 5,
+    "draftNoindex": true,
+    "offerOmitted": true,
+    "explicitFounder": [
+      {
+        "@type": "Person",
+        "@id": "https://stage3-check.invalid/about/#alexander",
+        "name": "Alexander Danichkin"
+      }
+    ],
+    "browserSorting": "verified first, unknown last in both directions"
+  },
+  "feedTours": 31
+}

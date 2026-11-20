@@ -60,7 +60,6 @@ sources:
     confirms: >-
       Endorheic basin, no outflow
     retrieved: 2026-09-15
-heroImage: ../../../assets/lake.jpg
 featured: true
 order: 1
 seo:

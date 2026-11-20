@@ -1,0 +1,107 @@
+{
+  "checkedAt": "2026-09-27",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fluss_Sarydschas.jpg",
+  "pageId": 138280995,
+  "title": "File:Fluss Sarydschas.jpg",
+  "metadata": {
+    "size": 3392695,
+    "width": 3936,
+    "height": 2624,
+    "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Fluss_Sarydschas.jpg/500px-Fluss_Sarydschas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbwidth": 480,
+    "thumbheight": 320,
+    "responsiveUrls": {
+      "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Fluss_Sarydschas.jpg/960px-Fluss_Sarydschas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    "thumbattribs": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Fluss_Sarydschas.jpg/500px-Fluss_Sarydschas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "decoding": "async",
+      "loading": "lazy",
+      "width": 480,
+      "height": 320,
+      "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Fluss_Sarydschas.jpg/960px-Fluss_Sarydschas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+    },
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Fluss_Sarydschas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "descriptionurl": "https://commons.wikimedia.org/wiki/File:Fluss_Sarydschas.jpg",
+    "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=138280995",
+    "sha1": "b623be1f0a96dcc205411943225c5c1f9ae7a4e4",
+    "extmetadata": {
+      "DateTime": {
+        "value": "2023-09-29 19:04:28",
+        "source": "mediawiki-metadata",
+        "hidden": ""
+      },
+      "ObjectName": {
+        "value": "Fluss Sarydschas",
+        "source": "mediawiki-metadata"
+      },
+      "CommonsMetadataExtension": {
+        "value": 1.2,
+        "source": "extension",
+        "hidden": ""
+      },
+      "Categories": {
+        "value": "Rivers of Kyrgyzstan|Self-published work",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "Assessments": {
+        "value": "",
+        "source": "commons-categories",
+        "hidden": ""
+      },
+      "ImageDescription": {
+        "value": "Section of the Sary Jaz River photographed from a pass road in super weather conditions with a clear view of the snow mountains in the background.",
+        "source": "commons-desc-page"
+      },
+      "DateTimeOriginal": {
+        "value": "2023-08-30 10:54:05",
+        "source": "commons-desc-page"
+      },
+      "Credit": {
+        "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "source": "commons-desc-page"
+      },
+      "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Nadine_Hitz&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Nadine Hitz (page does not exist)\">Nadine Hitz</a>",
+        "source": "commons-desc-page"
+      },
+      "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "UsageTerms": {
+        "value": "Creative Commons Attribution-Share Alike 4.0",
+        "source": "commons-desc-page"
+      },
+      "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+      },
+      "Copyrighted": {
+        "value": "True",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "Restrictions": {
+        "value": "",
+        "source": "commons-desc-page",
+        "hidden": ""
+      },
+      "License": {
+        "value": "cc-by-sa-4.0",
+        "source": "commons-templates",
+        "hidden": ""
+      }
+    }
+  },
+  "filePageLicenseExcerpt": "id=\"Summary\">Summary [ edit ] Description Fluss Sarydschas.jpg Deutsch: Abschnitt des Flusses Sarydschas, fotografiert von einer Passstrasse bei super Wetterlage mit klarer Sicht auf die Schneeberge im Hintergrund. English: Section of the Sary Jaz River photographed from a pass road in super weather conditions with a clear view of the snow mountains in the background. Date 30 August 2023, 10:54:05 Source Own work Author Nadine Hitz Licensing [ edit ] I, the copyright holder of this work, hereby publish it under the following license: This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. https://creativecommons.org/licenses/by-sa/4.0 CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 true true <h2",
+  "originalPath": "photos/verified/sary-jaz/commons-138280995.jpg",
+  "sha256": "bab2b27d186b0a36e4e130ffa04d7a7c08555984b59c08fb9fce7bb77d45fd87"
+}

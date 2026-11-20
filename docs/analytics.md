@@ -24,19 +24,18 @@ not something a plugin turns on.
 **Enquiries per week.** Everything else on this page exists to explain a change
 in that number.
 
-There is no online payment, so an enquiry is the sale. It is counted twice, and
-the two counts mean different things:
+Form events describe browser actions, not delivery:
 
-| Event               | What it means                      |
-| ------------------- | ---------------------------------- |
-| `enquiry_submitted` | Somebody pressed Send              |
-| `enquiry_completed` | The thank-you page actually loaded |
+| Event                         | Meaning                                     |
+| ----------------------------- | ------------------------------------------- |
+| `enquiry_submitted`           | A valid native POST attempt started         |
+| `enquiry_confirmation_viewed` | The static page after submission was opened |
 
-**Count `enquiry_completed`.** A form post navigates away from the page, and the
-browser does not always finish reporting the first event before it goes. If
-`submitted` is consistently higher than `completed` by more than a few per cent,
-that gap is not measurement noise — something is failing between the two, and
-it is worth an hour of somebody's time.
+The confirmation page can also be opened directly. Neither event proves handler
+acceptance, mailbox delivery or a company reply. The former `enquiry_completed`
+page-load event was renamed to avoid treating it as a confirmed conversion.
+Use handler-side acceptance/delivery evidence when a compatible handler is
+configured and verified. See [enquiry-setup.md](enquiry-setup.md).
 
 ## The second number, which is easy to miss
 

@@ -1,0 +1,60 @@
+{
+  "requiredAndFocus": true,
+  "constraintsAndHints": true,
+  "summaryReset": {
+    "timing": "Please review the form, then send it again.",
+    "validation": "Please correct the fields below."
+  },
+  "back-success": {
+    "pageshow": [
+      false,
+      true
+    ],
+    "label": "Send enquiry"
+  },
+  "back-400": {
+    "pageshow": [
+      false,
+      true,
+      true
+    ],
+    "label": "Send enquiry"
+  },
+  "back-503": {
+    "pageshow": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "label": "Send enquiry"
+  },
+  "networkTransportAttempts": 4,
+  "back-network": {
+    "pageshow": [
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    "label": "Send enquiry"
+  },
+  "nativePosts": 7,
+  "explicitBfCacheRestore": true,
+  "languageContext": true,
+  "keyboardOrder": [
+    "enq-when",
+    "enq-travellers",
+    "enq-name",
+    "enq-email",
+    "enq-country",
+    "enq-message",
+    "BUTTON"
+  ],
+  "formReflow": true,
+  "formAxe": [],
+  "noJavaScript": true,
+  "contactState-unavailable": "4 locales, fixture contacts only",
+  "contactState-direct": "4 locales, fixture contacts only"
+}

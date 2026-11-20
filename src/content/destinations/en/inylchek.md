@@ -106,7 +106,6 @@ sources:
       The Kegen–Tyup road was fully reconstructed by September 2025, substantially shortening the
       route between the Kazakh border at Karkara and the Kyrgyz side
     retrieved: 2026-09-21
-heroImage: ../../../assets/ridge-now.jpg
 featured: false
 order: 29
 seo:

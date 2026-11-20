@@ -1,0 +1,42 @@
+---
+import Picture from './Picture.astro';
+import { categoryImages } from '../data/category-images';
+import type { CategoryEntry } from '../lib/content';
+import type { Locale } from '../i18n';
+import { localizePath } from '../i18n/routing';
+
+export interface Props {
+  category: CategoryEntry;
+  locale: Locale;
+  sizes: string;
+  headingClass?: string;
+}
+
+const { category, locale, sizes, headingClass = 'text-xl' } = Astro.props;
+const { slug, name, intro } = category.data;
+---
+
+<article class="group border-rule bg-surface horn hover:border-rule-strong hover:shadow-raised focus-within:border-rule-strong relative flex flex-col overflow-hidden border transition-[box-shadow,border-color]">
+  <div class="bg-sunk aspect-[3/2] overflow-hidden">
+    {/* The linked category heading supplies the accessible name for this artwork. */}
+    <Picture
+      src={categoryImages[slug]}
+      alt=""
+      widths={[360, 560, 760, 1200]}
+      sizes={sizes}
+      class="h-full w-full object-cover"
+      pictureClass="block h-full"
+    />
+  </div>
+  <div class="flex flex-1 flex-col p-5">
+    <h3 class={headingClass}>
+      <a
+        href={localizePath(`/tours/${slug}/`, locale)}
+        class="hover:text-accent-text no-underline transition-colors after:absolute after:inset-0 after:content-['']"
+      >
+        {name}
+      </a>
+    </h3>
+    <p class="text-ink-muted mt-2 flex-1 text-sm leading-relaxed">{intro}</p>
+  </div>
+</article>

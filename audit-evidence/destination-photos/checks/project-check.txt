@@ -1,0 +1,43 @@
+$ pnpm run format:check && pnpm run lint && pnpm run check:build-config && pnpm run check:commercial && pnpm run check:publication && pnpm run check:editorial && pnpm run check:destination-photos && pnpm run typecheck && pnpm run build
+$ prettier --check .
+Checking formatting...
+[warn] audit-evidence/asset-sizes.json
+[warn] audit-evidence/browser-audit.mjs
+[warn] audit-evidence/browser-results.json
+[warn] audit-evidence/extra-visual.json
+[warn] audit-evidence/extra-visual.mjs
+[warn] audit-evidence/final-browser-checks.json
+[warn] audit-evidence/final-browser-checks.mjs
+[warn] audit-evidence/headers-server.mjs
+[warn] audit-evidence/journeys.json
+[warn] audit-evidence/journeys.mjs
+[warn] audit-evidence/lighthouse-audit.mjs
+[warn] audit-evidence/lighthouse/catalogue.html
+[warn] audit-evidence/lighthouse/catalogue.json
+[warn] audit-evidence/lighthouse/contact.html
+[warn] audit-evidence/lighthouse/contact.json
+[warn] audit-evidence/lighthouse/destination.html
+[warn] audit-evidence/lighthouse/destination.json
+[warn] audit-evidence/lighthouse/home.html
+[warn] audit-evidence/lighthouse/home.json
+[warn] audit-evidence/lighthouse/summary.json
+[warn] audit-evidence/lighthouse/tour.html
+[warn] audit-evidence/lighthouse/tour.json
+[warn] audit-evidence/live-home.html
+[warn] audit-evidence/live-limited.json
+[warn] audit-evidence/live-missing.html
+[warn] audit-evidence/logs/a11y.json
+[warn] audit-evidence/logs/dependencies-audit.json
+[warn] audit-evidence/page-inventory.json
+[warn] audit-evidence/remediation-stage1/workspaces.json
+[warn] audit-evidence/remediation-stage2/before-browser.json
+[warn] audit-evidence/remediation-stage2/browser-results.json
+[warn] audit-evidence/remediation-stage2/workspaces.json
+[warn] audit-evidence/secret-pattern-scan.json
+[warn] audit-evidence/sharp-resolution.json
+[warn] audit-evidence/visa-official.html
+[warn] src/content/destinations/en/karkara.md
+[warn] src/content/destinations/ru/karkara.md
+[warn] Code style issues found in 37 files. Run Prettier with --write to fix.
+[ELIFECYCLE] Command failed with exit code 1.
+[ELIFECYCLE] Command failed with exit code 1.

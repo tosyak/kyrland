@@ -29,17 +29,18 @@ export const localeSchema = z.enum(CONTENT_LOCALES);
 
 /**
  * Tour categories. Seven come from the live kyrgyzland.com catalogue; the
- * eighth, `jeep-tours`, is a new product line with no equivalent on the old
- * site, so nothing migrated into it.
+ * additional `jeep-tours` and `moto-tours` categories are new product lines
+ * with no equivalent on the old site, so nothing migrated into them.
  */
 export const CATEGORIES = [
-  'classic',
+  'roadtrip',
   'trekking',
   'horse-riding',
   'cycling',
   'ski-touring',
   'mountaineering',
   'jeep-tours',
+  'moto-tours',
   'day-trips',
 ] as const;
 export type Category = (typeof CATEGORIES)[number];
@@ -57,6 +58,7 @@ export const REGIONS = [
 export type Region = (typeof REGIONS)[number];
 
 export const ACTIVITIES = [
+  'motorcycle-riding',
   'trekking',
   'horse-riding',
   'ski-touring',
@@ -177,7 +179,7 @@ const EXTERNAL_SOURCES: readonly PhotoSource[] = ['wikimedia', 'unsplash'];
  *
  * `credit` and `licence` are required on every entry, including our own, so
  * provenance can never be lost by omission. An archive photograph records
- * "Ala-Too Guides archive" and our own terms exactly as an external one records
+ * "Kyrgyzland archive" and our own terms exactly as an external one records
  * its author and CC licence.
  */
 export const galleryEntrySchema = ({ image }: SchemaContext) =>
@@ -235,11 +237,17 @@ export const galleryEntrySchema = ({ image }: SchemaContext) =>
       source: z.enum(PHOTO_SOURCES).default('archive'),
       /** Attribution line, rendered wherever the image is. Always required. */
       credit: z.string().min(1, 'credit is required so provenance is never lost'),
-      /** Licence name, e.g. "CC BY-SA 4.0" or "© Ala-Too Guides, all rights reserved". */
+      /** Licence name, e.g. "CC BY-SA 4.0" or "© Confirmed rights holder, all rights reserved". */
       licence: z.string().min(1, 'licence is required so provenance is never lost'),
       licenceUrl: z.string().url().optional(),
       /** The page the file came from, so the licence can be re-checked. */
       sourceUrl: z.string().url().optional(),
+
+      /** Original work title and visible notices for licensed derivatives. */
+      title: z.string().optional(),
+      changes: z.string().optional(),
+      rightsNotice: z.string().optional(),
+      attributionRequired: z.boolean().optional(),
 
       /** Links the image back to the tour it was taken on. */
       tourSlug: slugSchema.optional(),

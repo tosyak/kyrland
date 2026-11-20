@@ -13,9 +13,8 @@
    point: madder and indigo carry structure, ochre is the single accent, pine
    and glacier are functional only.
 
-   Both neutral ramps carry a deliberate hue bias — `wool` runs warm (h≈80,
-   undyed felt) and `dusk` runs cold (h≈258, night at altitude). Neither is
-   ever pure grey.
+   The neutral ramp carries a deliberate hue bias — `wool` runs warm (h≈80,
+   undyed felt). It is never pure grey.
    ======================================================================== */
 /*
  * Metric-matched fallbacks.
@@ -84,19 +83,6 @@
   --wool-900: oklch(0.248 0.011 72);
   --wool-950: oklch(0.19 0.01 70);
 
-  /* -- Neutral: dusk (cold, h≈258) — dark theme surfaces ------------------ */
-  --dusk-50: oklch(0.975 0.006 255);
-  --dusk-100: oklch(0.945 0.009 255);
-  --dusk-200: oklch(0.895 0.013 256);
-  --dusk-300: oklch(0.815 0.017 257);
-  --dusk-400: oklch(0.69 0.02 258);
-  --dusk-500: oklch(0.57 0.022 258);
-  --dusk-600: oklch(0.465 0.022 258);
-  --dusk-700: oklch(0.372 0.021 258);
-  --dusk-800: oklch(0.288 0.02 258);
-  --dusk-900: oklch(0.218 0.018 258);
-  --dusk-950: oklch(0.152 0.016 258);
-
   /* -- Madder red — shyrdak dye no.1, structural ------------------------- */
   --madder-100: oklch(0.92 0.045 30);
   --madder-300: oklch(0.75 0.115 30);
@@ -159,10 +145,10 @@
 }
 
 /* ===========================================================================
-   SEMANTIC TOKENS  (light theme = the default)
+   SEMANTIC TOKENS
    Components reference only these. Tailwind generates utilities from the
    --color-* namespace, so `bg-surface`, `text-ink-muted`, `border-rule` all
-   exist and all follow the active theme automatically.
+   use the site's single light palette.
    ======================================================================== */
 @theme {
   /* -- Surfaces ---------------------------------------------------------- */
@@ -182,9 +168,9 @@
   --color-rule-strong: var(--wool-950);
 
   /* -- Accent (ochre). `accent` fills, `accent-text` is accent-as-text.
-        `accent-text-inverse` is accent-as-text on `inverse-surface`, which is
-        the opposite polarity of canvas in every theme — `accent-text` itself
-        is tuned for canvas and fails contrast there. --------------------- */
+        `accent-text-inverse` is accent-as-text on `inverse-surface`; it is
+        tuned for that dark survey strip, while `accent-text` is tuned for
+        canvas. ---------------------------------------------------------- */
   --color-accent: var(--ochre-500);
   --color-accent-ink: var(--wool-950);
   --color-accent-text: var(--ochre-900);
@@ -264,152 +250,10 @@
 }
 
 /* ===========================================================================
-   DARK THEME
-   Only the semantic tokens are remapped; every primitive stays put. The
-   explicit [data-theme] selectors win in both directions so the toggle can
-   override the system preference either way.
-   ======================================================================== */
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
-    --color-canvas: var(--dusk-950);
-    --color-surface: var(--dusk-900);
-    --color-sunk: var(--dusk-800);
-    --color-inverse-surface: var(--dusk-50);
-
-    --color-ink: var(--dusk-50);
-    --color-ink-muted: var(--dusk-300);
-    --color-ink-faint: var(--dusk-400);
-    --color-ink-inverse: var(--dusk-950);
-
-    --color-rule: var(--dusk-700);
-    --color-rule-strong: var(--dusk-300);
-
-    --color-accent: var(--ochre-500);
-    --color-accent-ink: var(--dusk-950);
-    --color-accent-text: var(--ochre-300);
-    --color-accent-text-inverse: var(--ochre-900);
-    --color-accent-soft: oklch(0.445 0.095 66 / 0.28);
-
-    --color-primary: var(--madder-300);
-    --color-primary-ink: var(--dusk-950);
-    --color-primary-soft: oklch(0.435 0.15 28 / 0.3);
-    --color-secondary: var(--indigo-300);
-    --color-secondary-ink: var(--dusk-950);
-    --color-secondary-soft: oklch(0.395 0.12 262 / 0.34);
-
-    --color-success: var(--pine-300);
-    --color-success-soft: oklch(0.445 0.08 163 / 0.32);
-    --color-danger: var(--madder-300);
-    --color-danger-soft: oklch(0.435 0.15 28 / 0.3);
-    --color-info: var(--indigo-300);
-    --color-info-soft: oklch(0.395 0.12 262 / 0.34);
-    --color-cold: var(--glacier-300);
-    --color-cold-soft: oklch(0.615 0.075 232 / 0.28);
-
-    --color-archive-ground: var(--dusk-950);
-    --color-archive-frame: var(--dusk-600);
-    --color-archive-ink: var(--dusk-100);
-    --color-archive-tab: var(--ochre-500);
-
-    --color-focus: var(--glacier-300);
-
-    --shadow-raised: 3px 3px 0 0 var(--color-rule-strong);
-    --shadow-overlay:
-      6px 6px 0 0 var(--color-rule-strong), 0 12px 32px -12px oklch(0 0 0 / 0.75);
-  }
-}
-
-[data-theme='dark'] {
-  --color-canvas: var(--dusk-950);
-  --color-surface: var(--dusk-900);
-  --color-sunk: var(--dusk-800);
-  --color-inverse-surface: var(--dusk-50);
-
-  --color-ink: var(--dusk-50);
-  --color-ink-muted: var(--dusk-300);
-  --color-ink-faint: var(--dusk-400);
-  --color-ink-inverse: var(--dusk-950);
-
-  --color-rule: var(--dusk-700);
-  --color-rule-strong: var(--dusk-300);
-
-  --color-accent: var(--ochre-500);
-  --color-accent-ink: var(--dusk-950);
-  --color-accent-text: var(--ochre-300);
-  --color-accent-text-inverse: var(--ochre-900);
-  --color-accent-soft: oklch(0.445 0.095 66 / 0.28);
-
-  --color-primary: var(--madder-300);
-  --color-primary-ink: var(--dusk-950);
-  --color-primary-soft: oklch(0.435 0.15 28 / 0.3);
-  --color-secondary: var(--indigo-300);
-  --color-secondary-ink: var(--dusk-950);
-  --color-secondary-soft: oklch(0.395 0.12 262 / 0.34);
-
-  --color-success: var(--pine-300);
-  --color-success-soft: oklch(0.445 0.08 163 / 0.32);
-  --color-danger: var(--madder-300);
-  --color-danger-soft: oklch(0.435 0.15 28 / 0.3);
-  --color-info: var(--indigo-300);
-  --color-info-soft: oklch(0.395 0.12 262 / 0.34);
-  --color-cold: var(--glacier-300);
-  --color-cold-soft: oklch(0.615 0.075 232 / 0.28);
-
-  --color-archive-ground: var(--dusk-950);
-  --color-archive-frame: var(--dusk-600);
-  --color-archive-ink: var(--dusk-100);
-  --color-archive-tab: var(--ochre-500);
-
-  --color-focus: var(--glacier-300);
-
-  --shadow-raised: 3px 3px 0 0 var(--color-rule-strong);
-  --shadow-overlay: 6px 6px 0 0 var(--color-rule-strong), 0 12px 32px -12px oklch(0 0 0 / 0.75);
-
-  /* `color` and `background-color` are re-applied here, not just the tokens.
-     `body { color: var(--color-ink) }` computes once and is then *inherited*
-     as a resolved colour, so redefining --color-ink inside a subtree does not
-     recolour text that merely inherited it. Restating them makes any
-     [data-theme] element a self-contained theme scope — which is what lets
-     /styleguide render a dark panel beside a light one. */
-  color: var(--color-ink);
-  background-color: var(--color-canvas);
-}
-
-/* ===========================================================================
-   VARIANTS
-   The built-in `dark:` variant only reads prefers-color-scheme, which would
-   ignore an explicit toggle. This one honours both, in both directions.
-   ======================================================================== */
-@custom-variant dark {
-  &:where([data-theme='dark'], [data-theme='dark'] *) {
-    @slot;
-  }
-  @media (prefers-color-scheme: dark) {
-    &:where(:root:not([data-theme='light']), :root:not([data-theme='light']) *) {
-      @slot;
-    }
-  }
-}
-
-/* ===========================================================================
    BASE
    ======================================================================== */
 @layer base {
   :root {
-    color-scheme: light;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme='light']) {
-      color-scheme: dark;
-    }
-  }
-
-  :root[data-theme='dark'] {
-    color-scheme: dark;
-  }
-
-  :root[data-theme='light'] {
     color-scheme: light;
   }
 
@@ -490,7 +334,6 @@
     border-radius: var(--radius-sm);
   }
 
-  /* The toggle swaps themes instantly; nothing should cross-fade. */
   ::selection {
     background-color: var(--color-accent);
     color: var(--color-accent-ink);
@@ -526,14 +369,6 @@
     }
   }
 
-  /* `color` and `background-color` are re-applied here, not just the tokens.
-     `body { color: var(--color-ink) }` computes once and is then *inherited*
-     as a resolved colour, so redefining --color-ink inside a subtree does not
-     recolour text that merely inherited it. Restating them makes any
-     [data-theme] element a self-contained theme scope — which is what lets
-     /styleguide render a dark panel beside a light one. */
-  color: var(--color-ink);
-  background-color: var(--color-canvas);
 }
 
 /* ===========================================================================
@@ -631,47 +466,4 @@
 
 @utility measure-tight {
   max-width: 54ch;
-}
-
-/* Explicit light pack. Generated from the @theme block above and kept
-   byte-identical to it. Needed only so that a [data-theme='light'] subtree can
-   override a dark ancestor — which is what lets /styleguide show both themes
-   on one page. */
-[data-theme='light'] {
-  --color-canvas: var(--wool-100);
-  --color-surface: var(--wool-50);
-  --color-sunk: var(--wool-200);
-  --color-inverse-surface: var(--wool-950);
-  --color-ink: var(--wool-950);
-  --color-ink-muted: var(--wool-700);
-  --color-ink-faint: var(--wool-600);
-  --color-ink-inverse: var(--wool-50);
-  --color-rule: var(--wool-400);
-  --color-rule-strong: var(--wool-950);
-  --color-accent: var(--ochre-500);
-  --color-accent-ink: var(--wool-950);
-  --color-accent-text: var(--ochre-900);
-  --color-accent-text-inverse: var(--ochre-300);
-  --color-accent-soft: var(--ochre-100);
-  --color-primary: var(--madder-700);
-  --color-primary-ink: var(--wool-50);
-  --color-primary-soft: var(--madder-100);
-  --color-secondary: var(--indigo-700);
-  --color-secondary-ink: var(--wool-50);
-  --color-secondary-soft: var(--indigo-100);
-  --color-success: var(--pine-700);
-  --color-success-soft: var(--pine-100);
-  --color-danger: var(--madder-700);
-  --color-danger-soft: var(--madder-100);
-  --color-info: var(--indigo-700);
-  --color-info-soft: var(--indigo-100);
-  --color-cold: var(--glacier-900);
-  --color-cold-soft: var(--glacier-100);
-  --color-archive-ground: var(--wool-900);
-  --color-archive-frame: var(--wool-800);
-  --color-archive-ink: var(--wool-100);
-  --color-archive-tab: var(--ochre-300);
-  --color-focus: var(--indigo-500);
-  --shadow-raised: 3px 3px 0 0 var(--color-rule-strong);
-  --shadow-overlay: 6px 6px 0 0 var(--color-rule-strong), 0 12px 32px -12px oklch(0 0 0 / 0.4);
 }

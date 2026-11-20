@@ -25,10 +25,7 @@ import { join } from 'node:path';
 const GROUPS = [
   { name: 'tours', test: (route) => route.startsWith('tours/') },
   { name: 'destinations', test: (route) => route.startsWith('destinations/') },
-  { name: 'practical', test: (route) => route.startsWith('practical/') },
   { name: 'compare', test: (route) => route.startsWith('compare/') },
-  { name: 'heritage', test: (route) => route.startsWith('heritage/') },
-  { name: 'blog', test: (route) => route.startsWith('blog/') },
   { name: 'pages', test: () => true },
 ];
 
@@ -36,20 +33,14 @@ const GROUPS = [
 const FREQUENCY = {
   tours: 'monthly',
   destinations: 'monthly',
-  practical: 'monthly',
   compare: 'monthly',
-  heritage: 'yearly',
-  blog: 'weekly',
   pages: 'monthly',
 };
 
 const PRIORITY = {
   tours: '0.9',
   destinations: '0.8',
-  practical: '0.7',
   compare: '0.7',
-  heritage: '0.5',
-  blog: '0.5',
   pages: '0.6',
 };
 
@@ -60,13 +51,12 @@ const xml = (value) =>
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
 
-export default function sitemap({ locales, defaultLocale }) {
+export default function sitemap({ site, locales, defaultLocale }) {
   return {
     name: 'ala-too:sitemap',
     hooks: {
       'astro:build:done': async ({ dir, pages, logger }) => {
         const out = fileURLToPath(dir);
-        const site = process.env.SITE_URL ?? 'https://example.com';
         const origin = site.replace(/\/$/, '');
 
         /*
@@ -90,7 +80,7 @@ export default function sitemap({ locales, defaultLocale }) {
         };
 
         const contentDates = Object.fromEntries(
-          ['tours', 'destinations', 'practical', 'compare', 'films', 'articles'].map((name) => [
+          ['tours', 'destinations', 'compare'].map((name) => [
             name,
             newestIn(join(process.cwd(), 'src', 'content', name)),
           ]),
@@ -99,10 +89,7 @@ export default function sitemap({ locales, defaultLocale }) {
           ({
             tours: contentDates.tours,
             destinations: contentDates.destinations,
-            practical: contentDates.practical,
             compare: contentDates.compare,
-            heritage: contentDates.films,
-            blog: contentDates.articles,
           })[group];
 
         /* Which pages exist, and which of them asked not to be indexed. */

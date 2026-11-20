@@ -1,6 +1,8 @@
 ---
 slug: ala-too-guides
-tradingName: Ala-Too Guides
+tradingName: Kyrgyzland
+# Founder claims conflict between existing profiles and FAQ. Await explicit confirmation.
+founders: []
 
 # ---------------------------------------------------------------------------
 # NOT YET SUPPLIED.
@@ -29,7 +31,7 @@ tradingName: Ala-Too Guides
 # phoneNote: Office hours only; use WhatsApp outside them.
 # email: office@example.com
 # whatsapp: '996700000000'         # digits only, country code first, no +
-# telegram: alatooguides           # username without the @
+# telegram: confirmed_username    # replace with approved username, without @
 
 # Every profile of ours elsewhere. Search engines use this to connect them to
 # us rather than treating each as a separate business, so list all of them:
@@ -72,7 +74,6 @@ timeZone: Asia/Bishkek
 utcOffset: UTC+6
 
 # --- What we promise -------------------------------------------------------
-respondingGuide: anastasia
 responseHours: 24
 replyLanguages:
   - English
@@ -91,5 +92,5 @@ replyLanguages:
 #     since: 2003
 ---
 
-Registered details and contact channels for Ala-Too Guides. Everything
+Registered details and contact channels for Kyrgyzland. Everything
 commented out above is outstanding — see `docs/content-todo.md`.

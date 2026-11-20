@@ -52,6 +52,18 @@ jobs:
       - name: Typecheck
         run: pnpm typecheck
 
+      - name: Build configuration regressions
+        run: pnpm run check:build-config
+
+      - name: Commercial data regressions
+        run: pnpm run check:commercial
+
+      - name: Publication and navigation regressions
+        run: pnpm run check:publication
+
+      - name: Editorial approval and content references
+        run: pnpm run check:editorial
+
       # The build runs the SEO crawler and the hreflang test through
       # src/integrations/audit.mjs, and fails on either. Running them again as
       # named steps below is not redundant — it is what makes a failure legible

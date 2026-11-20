@@ -4,27 +4,16 @@ Target: WCAG 2.2 AA.
 
 ## What runs
 
-`axe-core` over **every page template in all four locales, in three theme
-states** — the browser's own preference, forced light, forced dark. 79
-page/locale combinations per theme, 237 runs in total.
+`axe-core` over **every page template in all four locales** in the site's fixed
+light colour scheme. The current checker covers 54 page/locale combinations.
 
-Current result: **zero violations in all three theme states.**
+Results from earlier runs across three appearance modes are historical; use the
+latest checker output for the current result.
 
 Lighthouse's accessibility category runs over the same templates and scores 100
 everywhere; axe is the stricter of the two and is the one to believe.
 
-## Two traps in running it
-
-**Set the theme before the document paints.** The design system declares colour
-transitions on buttons and cards. Toggling `data-theme` on a rendered page
-starts those transitions, and axe then samples a foreground and a background
-from different points in the fade — which reported a serious contrast failure on
-all 79 pages that did not exist. The harness now injects the theme with
-`Page.addScriptToEvaluateOnNewDocument` and emulates `prefers-color-scheme` to
-match, so the page only ever renders in one theme.
-
-The tell was that only the theme which _changed_ produced failures. If a result
-appears in one theme and not the other, suspect the harness first.
+## One trap in running it
 
 **Confirm the build succeeded.** A failed Astro build leaves `dist/` empty and
 the crawl then reports zero violations against zero pages.
@@ -39,7 +28,6 @@ the crawl then reports zero violations against zero pages.
 | Two `<section>` landmarks with the same accessible name                     | `/de/about/`                    | a German translation reused the story heading verbatim for the timeline                                       |
 | Three `<nav>` landmarks all called "Language"                               | every page                      | header, drawer and footer switchers now announce distinct labels                                              |
 | Touch targets 16.5 px tall and touching                                     | `/styleguide/` contents list    | `min-h-6` and more row gap                                                                                    |
-| Card title white on white in the forced-light panel                         | `/styleguide/`                  | restate `text-ink` alongside `bg-canvas`, which is what makes a `[data-theme]` element a self-contained scope |
 
 The first one is the one that mattered. Every cross-link written into a Markdown
 body over the previous tasks rendered in exactly the body colour with no

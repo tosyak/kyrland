@@ -19,7 +19,6 @@ import {
   gallerySchema,
   localeSchema,
   monthListOrEmptySchema,
-  monthListSchema,
   monthSchema,
   seoSchema,
   slugSchema,
@@ -49,6 +48,8 @@ const localizedId = ({ data }: { data: Record<string, unknown> }) =>
 
 const flatId = ({ data }: { data: Record<string, unknown> }) => String(data.slug);
 
+const TOUR_PRICE_GROUP_SIZES = [1, 2, 4, 8, 12] as const;
+
 /* ------------------------------------------------------------------ tours */
 
 const tours = defineCollection({
@@ -58,6 +59,8 @@ const tours = defineCollection({
       .object({
         slug: slugSchema,
         locale: localeSchema,
+        /** Shared identity when translated URL slugs differ; defaults to slug. */
+        translationKey: slugSchema.optional(),
 
         title: z.string().min(1).max(120),
         tagline: z.string().min(1).max(160).optional(),
@@ -80,7 +83,7 @@ const tours = defineCollection({
         durationNights: z.number().int().min(0).max(40).optional(),
         durationNote: z.string().min(1).optional(),
 
-        /* Pricing is filled in separately; see the publish gate at the bottom. */
+        /* Pricing verification is separate from editorial permission. */
         priceFrom: z.number().nonnegative().optional(),
         currency: z.enum(['EUR', 'USD', 'KGS']).default('EUR'),
         priceNote: z.string().min(1).optional(),
@@ -92,10 +95,26 @@ const tours = defineCollection({
                 maxPeople: z.number().int().min(1),
                 pricePerPerson: z.number().nonnegative(),
               })
-              .refine((tier) => tier.maxPeople >= tier.minPeople, {
-                message: 'maxPeople must be greater than or equal to minPeople',
+              .refine((tier) => tier.minPeople === tier.maxPeople, {
+                message: 'price tiers must use one exact group size',
                 path: ['maxPeople'],
-              }),
+              })
+              .refine(
+                (tier) => TOUR_PRICE_GROUP_SIZES.some((size) => size === tier.minPeople),
+                {
+                  message: 'group size must be 1, 2, 4, 8, or 12 people',
+                  path: ['minPeople'],
+                },
+              ),
+          )
+          .refine(
+            (tiers) =>
+              tiers.length === 0 ||
+              (tiers.length === TOUR_PRICE_GROUP_SIZES.length &&
+                TOUR_PRICE_GROUP_SIZES.every((size, index) => tiers[index]?.minPeople === size)),
+            {
+              message: 'price tiers must list 1, 2, 4, 8, and 12 people in that order',
+            },
           )
           .default([]),
 
@@ -171,7 +190,7 @@ const tours = defineCollection({
               .object({
                 startDate: z.coerce.date(),
                 endDate: z.coerce.date(),
-                priceFrom: z.number().nonnegative(),
+                priceFrom: z.number().nonnegative().optional(),
                 status: z.enum(DEPARTURE_STATUS),
               })
               .refine((departure) => departure.endDate >= departure.startDate, {
@@ -190,18 +209,15 @@ const tours = defineCollection({
         order: z.number().int().default(0),
 
         /**
-         * Keeps an unfinished tour out of every listing. Migrated tours land
-         * here with no price, so they are all drafts until pricing is added.
+         * Explicit permission to publish after editorial review. Defaults closed.
+         * A complete record, price, or translation does not constitute approval.
          */
-        draft: z.boolean().default(false),
+        draft: z.boolean().default(true),
 
-        /**
-         * The figures in `priceFrom`, `priceTiers` and `departures` are
-         * modelled placeholders awaiting confirmation, not quoted prices.
-         * A tour carrying this cannot be published — see the gate below — so a
-         * placeholder cannot reach a customer by accident.
-         */
-        priceProvisional: z.boolean().default(false),
+        /** Explicit approval of the complete price set; defaults to provisional. */
+        priceProvisional: z.boolean().default(true),
+        /** Explicit office confirmation of departure dates and availability, independent of prices. */
+        departuresVerified: z.boolean().default(false),
 
         /** Provenance: the page this entry was migrated from. */
         sourceUrl: z.string().url().optional(),
@@ -264,31 +280,7 @@ const tours = defineCollection({
           message: 'maxElevationM must be at least the highest itinerary elevationM',
           path: ['maxElevationM'],
         },
-      )
-      /**
-       * The publish gate. A tour without a price must never reach a listing, so
-       * it has to be marked draft; conversely, clearing the draft flag without
-       * adding pricing fails the build rather than shipping a blank price.
-       */
-      .refine(
-        (tour) => tour.draft || (tour.priceFrom !== undefined && tour.priceTiers.length > 0),
-        {
-          message:
-            'A published tour needs priceFrom and at least one price tier. Set draft: true until pricing is filled in.',
-          path: ['priceFrom'],
-        },
-      )
-      /**
-       * Provisional pricing must never reach a customer. These figures are
-       * modelled from published market rates, not quoted, so clearing `draft`
-       * while `priceProvisional` is still set fails the build — the only
-       * reliable way to stop a placeholder being read as a quote.
-       */
-      .refine((tour) => tour.draft || !tour.priceProvisional, {
-        message:
-          'priceProvisional is still true — these figures are modelled placeholders, not quoted prices. Confirm them with the office and set priceProvisional: false before publishing.',
-        path: ['priceProvisional'],
-      }),
+      ),
 });
 
 /* ------------------------------------------------------------- categories */
@@ -303,6 +295,8 @@ const categories = defineCollection({
     z.object({
       slug: z.enum(CATEGORIES),
       locale: localeSchema,
+      /** Shared identity when translated URL slugs differ; defaults to slug. */
+      translationKey: slugSchema.optional(),
       name: z.string().min(1).max(60),
       intro: z.string().min(1).max(200),
       longDescription: z.string().min(1),
@@ -320,7 +314,8 @@ const categories = defineCollection({
 
 const destinations = defineCollection({
   loader: glob({
-    pattern: '**/*.md',
+    // Only locale/slug records are live; nested import folders are source material.
+    pattern: '*/*.md',
     base: './src/content/destinations',
     generateId: localizedId,
   }),
@@ -329,6 +324,8 @@ const destinations = defineCollection({
       .object({
         slug: slugSchema,
         locale: localeSchema,
+        /** Shared identity when translated URL slugs differ; defaults to slug. */
+        translationKey: slugSchema.optional(),
         name: z.string().min(1).max(60),
 
         /**
@@ -349,16 +346,20 @@ const destinations = defineCollection({
          */
         altNames: z.array(z.string().min(1).max(60)).default([]),
         region: z.enum(REGIONS),
-        elevationM: z.number().int().min(0).max(9000),
-        coordinates: coordinatesSchema,
+        additionalRegions: z.array(z.enum(REGIONS)).default([]),
+        // Broad areas and unverified facts must not require invented numbers.
+        elevationM: z.number().int().min(0).max(9000).optional(),
+        elevationNote: z.string().min(1).optional(),
+        coordinates: coordinatesSchema.optional(),
+        coordinateNote: z.string().min(1).optional(),
 
-        accessDifficulty: z.number().int().min(1).max(5),
-        requiresPermit: z.boolean().default(false),
+        accessDifficulty: z.number().int().min(1).max(5).optional(),
+        requiresPermit: z.boolean().optional(),
         permitNote: z.string().min(1).optional(),
 
-        seasonOpen: monthSchema,
-        seasonClose: monthSchema,
-        bestMonths: monthListSchema,
+        seasonOpen: monthSchema.optional(),
+        seasonClose: monthSchema.optional(),
+        bestMonths: monthListOrEmptySchema,
 
         intro: z.string().min(1).max(200),
         longDescription: z.string().min(1),
@@ -367,9 +368,10 @@ const destinations = defineCollection({
           .array(
             z.object({
               from: z.string().min(1),
-              hours: z.number().positive(),
-              roadSurface: z.enum(ROAD_SURFACES),
-              vehicle: z.enum(VEHICLES),
+              hours: z.number().positive().optional(),
+              roadSurface: z.enum(ROAD_SURFACES).optional(),
+              vehicle: z.enum(VEHICLES).optional(),
+              note: z.string().min(1).optional(),
             }),
           )
           .min(1),
@@ -418,7 +420,7 @@ const destinations = defineCollection({
         sleepingNote: z.string().min(1).optional(),
 
         gallery: gallerySchema(context).default([]),
-        heroImage: context.image(),
+        heroImage: context.image().optional(),
         featured: z.boolean().default(false),
         order: z.number().int().default(0),
         seo: seoSchema,
@@ -436,11 +438,13 @@ const destinations = defineCollection({
 /* ------------------------------------------------------------------ films */
 
 const films = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/films', generateId: flatId }),
+  loader: glob({ pattern: '**/*.md', base: './src/content/films', generateId: localizedId }),
   schema: ({ image }) =>
     z
       .object({
         slug: slugSchema,
+        locale: localeSchema,
+        translationKey: slugSchema.optional(),
         title: z.string().min(1).max(80),
         year: yearSchema,
         description: z.string().min(1).max(300),
@@ -584,11 +588,13 @@ const films = defineCollection({
 /* ----------------------------------------------------------------- guides */
 
 const guides = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/guides', generateId: flatId }),
+  loader: glob({ pattern: '**/*.md', base: './src/content/guides', generateId: localizedId }),
   schema: ({ image }) =>
     z
       .object({
         slug: slugSchema,
+        locale: localeSchema,
+        translationKey: slugSchema.optional(),
         name: z.string().min(1).max(60),
         role: z.string().min(1).max(80),
         /**
@@ -659,6 +665,10 @@ const articles = defineCollection({
       .object({
         slug: slugSchema,
         locale: localeSchema,
+        /** Shared identity when translated URL slugs differ; defaults to slug. */
+        translationKey: slugSchema.optional(),
+        /** Explicit editorial permission; file presence does not approve publication. */
+        draft: z.boolean().default(true),
         title: z.string().min(1).max(90),
         excerpt: z.string().min(1).max(200),
         publishDate: z.coerce.date(),
@@ -689,6 +699,10 @@ const practical = defineCollection({
     z.object({
       slug: slugSchema,
       locale: localeSchema,
+      /** Shared identity when translated URL slugs differ; defaults to slug. */
+      translationKey: slugSchema.optional(),
+      /** Explicit editorial permission; file presence does not approve publication. */
+      draft: z.boolean().default(true),
       title: z.string().min(1).max(90),
 
       /** The question as somebody would actually type it. */
@@ -731,7 +745,9 @@ const practical = defineCollection({
 
       /* Article JSON-LD needs all three, and a reader deserves to know who
          wrote it and when it was last checked. */
-      author: slugSchema,
+      author: slugSchema.optional(),
+      /** Keep a named byline when the author is not in the guide roster. */
+      authorName: z.string().min(1).max(80).optional(),
       publishDate: z.coerce.date(),
       updatedDate: z.coerce.date().optional(),
 
@@ -746,6 +762,9 @@ const practical = defineCollection({
 
       order: z.number().int().default(0),
       seo: seoSchema,
+    }).refine((entry) => Boolean(entry.author || entry.authorName), {
+      message: 'author or authorName is required',
+      path: ['author'],
     }),
 });
 
@@ -770,6 +789,8 @@ const guesthouse = defineCollection({
       .object({
         slug: slugSchema,
         locale: localeSchema,
+        /** Shared identity when translated URL slugs differ; defaults to slug. */
+        translationKey: slugSchema.optional(),
         name: z.string().min(1).max(80),
         /** The place it stands in, as a destination slug, so the two link up. */
         destination: slugSchema,
@@ -839,7 +860,8 @@ const guesthouse = defineCollection({
  * Registered company details, licences and memberships. One entry, no locale —
  * a registration number is the same in every language.
  *
- * Every field is optional and the About page renders only what is filled in.
+ * Legal/contact fields are optional; public chrome requires tradingName.
+ * The About details block renders only the confirmed fields that are filled in.
  * An invented registration number on a real trading company is a fabricated
  * business record, so the schema is built to let the block ship empty and be
  * completed later rather than to invite a placeholder.
@@ -854,6 +876,8 @@ const company = defineCollection({
       /** Registered legal name, which is not the trading name. */
       legalName: z.string().min(1).optional(),
       tradingName: z.string().min(1).optional(),
+      /** Approved founder guide slugs only; an empty list emits no founder claim. */
+      founders: z.array(slugSchema).default([]),
       registrationNumber: z.string().min(1).optional(),
       registeredIn: z.string().min(1).optional(),
       vatNumber: z.string().min(1).optional(),
@@ -1010,6 +1034,8 @@ const compare = defineCollection({
     z.object({
       slug: slugSchema,
       locale: localeSchema,
+      /** Shared identity when translated URL slugs differ; defaults to slug. */
+      translationKey: slugSchema.optional(),
       title: z.string().min(1).max(90),
 
       /** The question as somebody would type it into a search box. */
@@ -1067,7 +1093,9 @@ const compare = defineCollection({
         )
         .default([]),
 
-      author: slugSchema,
+      author: slugSchema.optional(),
+      /** Keep a named byline when the author is not in the guide roster. */
+      authorName: z.string().min(1).max(80).optional(),
       publishDate: z.coerce.date(),
       updatedDate: z.coerce.date().optional(),
       /** When the figures on this page were last verified against a source. */
@@ -1079,6 +1107,9 @@ const compare = defineCollection({
 
       order: z.number().int().default(0),
       seo: seoSchema,
+    }).refine((entry) => Boolean(entry.author || entry.authorName), {
+      message: 'author or authorName is required',
+      path: ['author'],
     }),
 });
 

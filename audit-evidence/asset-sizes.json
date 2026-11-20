@@ -1,0 +1,52 @@
+[
+  {
+    "path": "index.html",
+    "htmlBytes": 109517,
+    "htmlGzip": 20670,
+    "inlineCssBytes": 51500,
+    "inlineCssGzip": 10057,
+    "inlineJsBytes": 4408,
+    "inlineJsGzip": 1561,
+    "externalScripts": []
+  },
+  {
+    "path": "tours/index.html",
+    "htmlBytes": 225361,
+    "htmlGzip": 27321,
+    "inlineCssBytes": 51500,
+    "inlineCssGzip": 10057,
+    "inlineJsBytes": 4850,
+    "inlineJsGzip": 1935,
+    "externalScripts": []
+  },
+  {
+    "path": "tours/trekking/aksuu-traverse/index.html",
+    "htmlBytes": 150516,
+    "htmlGzip": 26387,
+    "inlineCssBytes": 51500,
+    "inlineCssGzip": 10057,
+    "inlineJsBytes": 2190,
+    "inlineJsGzip": 880,
+    "externalScripts": []
+  },
+  {
+    "path": "destinations/kel-suu/index.html",
+    "htmlBytes": 138081,
+    "htmlGzip": 27158,
+    "inlineCssBytes": 52320,
+    "inlineCssGzip": 10233,
+    "inlineJsBytes": 3669,
+    "inlineJsGzip": 1334,
+    "externalScripts": []
+  },
+  {
+    "path": "contact/index.html",
+    "htmlBytes": 80270,
+    "htmlGzip": 17184,
+    "inlineCssBytes": 51500,
+    "inlineCssGzip": 10057,
+    "inlineJsBytes": 4844,
+    "inlineJsGzip": 1930,
+    "externalScripts": []
+  }
+]

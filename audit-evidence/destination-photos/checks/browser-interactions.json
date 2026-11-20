@@ -1,0 +1,29 @@
+[
+  {
+    "width": 1440,
+    "overflow": false,
+    "keyboard": true,
+    "focusRestored": true,
+    "attributionLinks": true,
+    "axeViolations": 0,
+    "touch": false
+  },
+  {
+    "width": 390,
+    "overflow": false,
+    "keyboard": true,
+    "focusRestored": true,
+    "attributionLinks": true,
+    "axeViolations": 0,
+    "touch": true
+  },
+  {
+    "width": 360,
+    "overflow": false,
+    "keyboard": true,
+    "focusRestored": true,
+    "attributionLinks": true,
+    "axeViolations": 0,
+    "touch": true
+  }
+]

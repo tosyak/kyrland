@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-09-27",
+  "destinationSlug": "ala-archa",
+  "sourceUrl": "https://unsplash.com/photos/snow-covered-mountain-A3AMRHgC9PY",
+  "downloadUrl": "https://unsplash.com/photos/A3AMRHgC9PY/download?force=true",
+  "fileMetadata": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "creator": {
+      "@type": "Person",
+      "name": "Curioso Photography"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Curioso Photography"
+    },
+    "creditText": "Curioso Photography",
+    "copyrightNotice": "Curioso Photography",
+    "license": "https://unsplash.com/license",
+    "acquireLicensePage": "https://unsplash.com/photos/snow-covered-mountain-A3AMRHgC9PY",
+    "contentUrl": "https://images.unsplash.com/photo-1484507842654-d54de2d07723?auto=format&fit=crop&q=60&crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDc0MzIzfA&ixlib=rb-4.1.0",
+    "thumbnail": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1484507842654-d54de2d07723?auto=format&fit=crop&q=60&crop=entropy&cs=tinysrgb&fm=jpg&ixid=M3wxMjA3fDB8MXxhbGx8fHx8fHx8fHwxNzkwNDc0MzIzfA&ixlib=rb-4.1.0&w=200"
+    },
+    "datePublished": "2017-01-15T19:19:55.000Z",
+    "description": "snow covered mountain",
+    "name": "snow covered mountain",
+    "width": "2800px",
+    "height": "2800px",
+    "isAccessibleForFree": true,
+    "isFamilyFriendly": true,
+    "caption": "The panorama of mountain landscape of Ala-Archa gorge in the summer’s day, Kyrgyzstan.",
+    "representativeOfPage": true
+  },
+  "originalPath": "photos/verified/ala-archa/unsplash-A3AMRHgC9PY.jpg",
+  "locationEvidence": "The panorama of mountain landscape of Ala-Archa gorge in the summer’s day, Kyrgyzstan."
+}

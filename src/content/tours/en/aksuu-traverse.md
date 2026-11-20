@@ -157,61 +157,57 @@ equipment:
   - Warm fleece hat or light balaclava
   - Trekking/Hiking boots
   - Footwear for around camp
-priceFrom: 920
 currency: USD
-priceProvisional: true
-priceNote: >-
-  Per-person price falls sharply with group size, because pack horses, the horseman and the
-  guide are fixed costs. What moves it: your final group size, a single tent or single room
-  supplement, joining a scheduled departure versus a private trek, the number of pack horses the
-  route needs, and national park entry fees.
+priceFrom: 800
 priceTiers:
   - minPeople: 1
     maxPeople: 1
-    pricePerPerson: 2300
+    pricePerPerson: 1675
   - minPeople: 2
     maxPeople: 2
-    pricePerPerson: 1610
-  - minPeople: 3
+    pricePerPerson: 1175
+  - minPeople: 4
     maxPeople: 4
-    pricePerPerson: 1240
-  - minPeople: 5
+    pricePerPerson: 900
+  - minPeople: 8
     maxPeople: 8
-    pricePerPerson: 1030
-  - minPeople: 9
+    pricePerPerson: 875
+  - minPeople: 12
     maxPeople: 12
-    pricePerPerson: 920
+    pricePerPerson: 800
+priceProvisional: false
+priceNote: >-
+  Per-person price falls sharply with group size, because pack horses, the horseman and the guide
+  are fixed costs. What moves it: your final group size, a single tent or single room supplement,
+  joining a scheduled departure versus a private trek, the number of pack horses the route needs,
+  and national park entry fees. Indicative 2026 planning estimate: USD per person, rounded to $25,
+  based on proxy supplier costs plus 30% markup. Final prices depend on the confirmed services,
+  group size, and current supplier rates.
 departures:
   - startDate: 2026-06-07
     endDate: 2026-06-14
-    priceFrom: 920
     status: limited
   - startDate: 2026-06-22
     endDate: 2026-06-29
-    priceFrom: 920
     status: limited
   - startDate: 2026-07-08
     endDate: 2026-07-15
-    priceFrom: 995
     status: full
   - startDate: 2026-07-21
     endDate: 2026-07-28
-    priceFrom: 995
     status: open
   - startDate: 2026-08-06
     endDate: 2026-08-13
-    priceFrom: 995
     status: open
   - startDate: 2026-08-22
     endDate: 2026-08-29
-    priceFrom: 995
     status: open
 destinations: [altyn-arashan, jyrgalan, karakol]
 places: [karakol, bishkek, jyrgalan, altyn-arashan, turkestan-range]
 featured: true
 order: 6
 guides: [mikhail, lyubov]
-draft: true
+draft: false
 sourceUrl: https://kyrgyzland.com/en/tours/aksuu-traverse
 seo:
   title: Aksuu Traverse

@@ -1,8 +1,33 @@
 import type { UIStrings } from './types';
 
 const de: UIStrings = {
+  'og.country': 'Kirgisistan',
+  'og.since': 'Seit',
+  'site.established': 'Gegründet',
+  'lang.englishFallback': 'Übersetzung fehlt — englische Version öffnen',
+  'lang.contextAdjusted':
+    'Einige ausgewählte Optionen oder der Abschnitt sind auf dieser Seite nicht verfügbar. Bitte prüfen Sie Ihre Auswahl.',
+  'lang.englishContent':
+    'Der folgende Inhalt ist auf Englisch; eine Übersetzung ist noch nicht verfügbar.',
+  'tour.catalogueEmpty':
+    'In dieser Sprache sind noch keine freigegebenen Programme veröffentlicht. Kontaktieren Sie uns, um eine Reise zu besprechen.',
+  'tour.cataloguePartial':
+    'In dieser Sprache fehlen noch veröffentlichte Programme. Sie können die verfügbaren englischen Reisen ansehen oder uns kontaktieren.',
+  'tour.englishCatalogue': 'Reisen auf Englisch ansehen',
+  'lang.noScriptContext':
+    'Ohne JavaScript funktionieren die Sprachlinks; Filter, Reise und Abschnitt müssen erneut ausgewählt werden.',
+  'home.planningPending':
+    'Unsere Planungshilfen werden geprüft. Kontaktieren Sie uns, um Ihre Reise zu besprechen.',
+  'article.draftNotice':
+    'Entwurf zur redaktionellen Prüfung. Dieser Artikel ist noch nicht zur Veröffentlichung freigegeben.',
+  'article.empty':
+    'Die Artikel werden vorbereitet. In dieser Sprache sind noch keine Artikel veröffentlicht.',
+  'blog.readingUnderMinute': 'Weniger als 1 Min. Lesezeit',
+  'blog.author': 'Verfasst von',
+  'article.recordedDate': 'Datum des Manuskripts',
+  'home.photoAlt':
+    'Eine wandernde Person am felsigen Hang über dem türkisfarbenen Ala-Kul, dahinter schneebedeckte Berge.',
   // Site
-  'site.name': 'Ala-Too Guides',
   'site.tagline': 'Auf den hohen Pässen seit 1997',
   'site.description':
     'Ein Familienbetrieb im kirgisischen Tienschan. Hohe Pässe, Sommerweiden und Filzwerkstätten, geführt von Einheimischen. Seit 1997.',
@@ -12,12 +37,8 @@ const de: UIStrings = {
   'nav.tours': 'Reisen',
   'nav.destinations': 'Reiseziele',
   'nav.about': 'Über uns',
-  'nav.heritage': 'Kulturerbe',
-  'nav.practical': 'Praktische Hinweise',
   'nav.faq': 'Häufige Fragen',
-  'nav.reviews': 'Bewertungen',
   'nav.contact': 'Kontakt',
-  'nav.blog': 'Journal',
   'nav.primary': 'Hauptnavigation',
   'nav.menu': 'Menü',
   'nav.close': 'Schließen',
@@ -49,14 +70,13 @@ const de: UIStrings = {
     'Eine Guide-Familie aus Karakol. Kleine Gruppen, Packpferde und Routen, die wir zu jeder Jahreszeit kennen.',
   'home.featuredTours': 'Ausgewählte Reisen',
   'home.popularDestinations': 'Beliebte Reiseziele',
-  'home.fromTheJournal': 'Aus dem Journal',
 
   // Page: tours
   'tours.title': 'Alle Reisen',
   'tours.description':
     'Alle geführten Reisen nach Thema — Kulturerbe, Kulinarik, Landschaft und Stadtspaziergänge.',
   'tours.heading': 'Reisen',
-  'tours.lead': 'Nach Thema stöbern oder direkt zum Reiseziel springen.',
+  'tours.lead': 'Finden Sie Ihre Reise nach Kategorie und Jahreszeit.',
   'tours.categories': 'Kategorien',
   'tours.duration': 'Dauer',
   'tours.days': 'Tage',
@@ -83,22 +103,7 @@ const de: UIStrings = {
   'about.lead':
     'Kirgistan ist unsere Heimat. Reisen ist die Geschichte unserer Familie. Wir teilen sie mit Ihnen seit 1997.',
 
-  // Page: heritage
-  'heritage.title': 'Kulturerbe',
-  'heritage.description':
-    'Die Geschichte, Architektur und Handwerkstraditionen der Orte, die wir besuchen.',
-  'heritage.heading': 'Kulturerbe',
-  'heritage.lead':
-    'Filz, Farbe und der ineinandergreifende Schnitt — was die Muster festhalten.',
-
   // Page: guides
-
-  // Page: practical
-  'practical.title': 'Praktische Hinweise',
-  'practical.description':
-    'Visa, Anreise, Währung, Wetter und was Sie vor der Reise einpacken sollten.',
-  'practical.heading': 'Praktische Hinweise',
-  'practical.lead': 'Die Formalitäten — erledigt, bevor Sie ankommen.',
 
   // Page: FAQ
   'faq.title': 'Häufig gestellte Fragen',
@@ -106,11 +111,8 @@ const de: UIStrings = {
   'faq.heading': 'Häufig gestellte Fragen',
   'faq.lead': 'Wenn Ihre Frage fehlt, schreiben Sie uns.',
 
-  // Page: reviews
-  'reviews.title': 'Bewertungen',
-  'reviews.description': 'Was Reisende sagen, die diese Routen mit uns gegangen sind.',
+  // Tour reviews
   'reviews.heading': 'Bewertungen',
-  'reviews.lead': 'Unbearbeitet und gelegentlich wenig schmeichelhaft.',
 
   // Page: contact
   'contact.title': 'Kontakt',
@@ -119,12 +121,7 @@ const de: UIStrings = {
   'contact.heading': 'Kontakt',
   'contact.lead': 'Wir antworten innerhalb eines Werktags.',
 
-  // Page: blog
-  'blog.title': 'Journal',
-  'blog.description': 'Feldnotizen, Routenberichte und Leselisten von unseren Guides.',
-  'blog.heading': 'Journal',
-  'blog.lead': 'Notizen von unterwegs, geschrieben zwischen zwei Reisen.',
-  'blog.publishedOn': 'Veröffentlicht am',
+  // Article cards
   'blog.readingTime': 'Min. Lesezeit',
 
   // Contact form
@@ -153,14 +150,9 @@ const de: UIStrings = {
   'footer.explore': 'Entdecken',
   'footer.company': 'Unternehmen',
   'footer.support': 'Service',
-  'footer.rights': 'Alle Rechte vorbehalten.',
+  'footer.rights':
+    'Alle Rechte vorbehalten. Gesondert lizenzierte Fotografien bleiben unter den jeweils angegebenen Lizenzen verfügbar.',
   'footer.builtWith': 'Gemacht für langsames Reisen.',
-
-  // Theme toggle
-  'theme.label': 'Erscheinungsbild',
-  'theme.light': 'Hell',
-  'theme.dark': 'Dunkel',
-  'theme.system': 'Systemvorgabe',
 
   // Units, figures and statistics
   'units.m': 'm',
@@ -249,7 +241,6 @@ const de: UIStrings = {
   'archive.sectionLabel': 'Aus dem Archiv',
   'archive.sectionLead':
     'Seit 1997 filmen und fotografieren wir jede Saison. Das frühe Material ist 4:3, weich und farbverschoben — wir rahmen es als Dokument, statt es zuzuschneiden.',
-  'heritage.sameSlope': 'Derselbe Hang, 26 Jahre später',
 
   // Trust strip
   'trust.years': 'Jahre als Guides',
@@ -264,12 +255,14 @@ const de: UIStrings = {
   'tour.overview': 'Überblick',
   'tour.departures': 'Termine',
   'tour.nextDepartures': 'Nächste Termine',
-  'tour.noDepartures': 'Keine festen Termine — dieses Programm wird auf Anfrage organisiert.',
+  'tour.noDepartures':
+    'Besprechen Sie Ihre Wunschtermine mit uns; bestätigte Abfahrten sind noch nicht veröffentlicht.',
   'tour.excluded': 'Nicht inbegriffen',
   'tour.equipment': 'Was mitzubringen ist',
   'tour.guides': 'Ihre Guides',
   'tour.related': 'Ähnliche Reisen',
   'tour.priceTiers': 'Preis pro Person nach Gruppengröße',
+  'tour.person': 'Pers.',
   'tour.people': 'Pers.',
   'tour.route': 'Route',
   'tour.startEnd': 'Start / Ende',
@@ -278,9 +271,7 @@ const de: UIStrings = {
   'tour.driving': 'Fahrzeit',
   'tour.hiking': 'Zu Fuß',
   'tour.meals': 'Mahlzeiten',
-  'tour.draftNotice': 'Dieses Programm ist noch nicht buchbar. Die Preise werden bestätigt.',
-  'tour.catalogueEmpty':
-    'Unser Katalog wird gerade aktualisiert. Wählen Sie unten eine Kategorie oder schreiben Sie uns.',
+  'tour.draftNotice': 'Dieses Programm ist ein Entwurf und noch nicht buchbar.',
   'status.open': 'Plätze frei',
   'status.limited': 'Wenige Plätze',
   'status.full': 'Ausgebucht',
@@ -308,6 +299,13 @@ const de: UIStrings = {
   'filter.noResults': 'Nichts passt auf alle Kriterien zugleich.',
   'filter.relaxHint': 'Lockern Sie eines dieser Kriterien:',
   'filter.wouldShow': 'ergäbe',
+  'filter.categories': 'Kategorien',
+  'filter.seasons': 'Jahreszeiten',
+  'filter.winter': 'Winter',
+  'filter.spring': 'Frühling',
+  'filter.summer': 'Sommer',
+  'filter.autumn': 'Herbst',
+  'filter.toggleHint': 'Mehrfachauswahl möglich. Ohne Auswahl zeigt die Gruppe alle Optionen.',
   'filter.legend': 'Katalog eingrenzen',
   'duration.1-3': '1–3 Tage',
   'duration.4-7': '4–7 Tage',
@@ -342,6 +340,7 @@ const de: UIStrings = {
   'dest.indexLead':
     'Alle Orte, zu denen wir reisen, in einer Liste. Keine Kategorien, keine Aufteilung.',
   'dest.filterRegion': 'Region',
+  'dest.loadMore': 'Weitere Reiseziele anzeigen',
   'region.issyk-kul': 'Yssykköl',
   'region.naryn': 'Naryn',
   'region.chuy': 'Tschui',
@@ -360,6 +359,7 @@ const de: UIStrings = {
   'activity.horse-riding': 'Reiten',
   'activity.ski-touring': 'Skitouren',
   'activity.cycling': 'Radfahren',
+  'activity.motorcycle-riding': 'Motorradfahren',
   'activity.cultural-visit': 'Kulturbesuch',
   'activity.craft-workshop': 'Handwerks-Workshop',
   'activity.wildlife-watching': 'Tierbeobachtung',
@@ -397,6 +397,8 @@ const de: UIStrings = {
   'dest.onlyEnglishLink': 'Alle Reiseziele (English)',
 
   // Photo gallery
+  'gallery.creditDetails': 'Quelle und Bearbeitung',
+  'gallery.source': 'Originalaufnahme',
   'gallery.heading': 'Fotografien',
   'gallery.showRest': 'Weitere {n} Fotografien anzeigen',
   'gallery.restNote': 'Zurückgehalten, damit die Seite auf dem Handy schnell lädt.',
@@ -412,16 +414,16 @@ const de: UIStrings = {
   'gallery.fullSize': 'Volle Größe',
 
   // Homepage
-  'home.claim': 'Wir führen seit 1997 in die Berge',
+  'home.videoTitle': 'Kyrgyzland-Video',
+  'home.claim': 'Seit 1997 führen wir Sie durch Kirgisistan',
   'home.claimSub':
-    'Ein IFMGA-Bergführer, ein eigenes Gästehaus am Südufer des Issyk-Kul und neunundzwanzig Saisons auf denselben Pässen.',
+    '{brand} ist ein Familienunternehmen und organisiert seit 1997 Reisen in Kirgisistan.',
   'home.since': 'Wir führen seit',
   'home.seasons': 'Saisons',
   'home.planTrip': 'Reise planen',
   'home.archiveHeading': 'Wir haben es gefilmt',
   'home.archiveLead':
     'Jede Saison seit der ersten wurde gefilmt — erst auf VHS, dann Hi8, dann digital. Die Bänder werden katalogisiert und restauriert.',
-  'home.archiveLink': 'Das Archiv',
   'home.categoriesHeading': 'Was wir anbieten',
   'home.categoriesLead':
     'Acht Arten von Programmen. Drei davon sind der Grund, warum man zu uns kommt und nicht zu anderen.',
@@ -493,7 +495,7 @@ const de: UIStrings = {
   'house.minutes': 'Min.',
   'house.openAllYear': 'Ganzjährig geöffnet',
 
-  // Heritage and the archive
+  // Archive components
   'archive.noVideo': 'Ihr Browser kann diese Datei nicht abspielen.',
   'archive.download': 'MP4 herunterladen',
   'archive.captionsOn': 'Untertitelt. Nichts lädt, bevor Sie auf Wiedergabe drücken.',
@@ -537,14 +539,8 @@ const de: UIStrings = {
     'Wir beginnen, das Archiv Band für Band von den Originalen zu überspielen. Die Master liegen außer Haus; die Webfassungen werden daraus abgeleitet.',
 
   // Practical hub and FAQ
-  'practical.hubLead':
-    'Zwölf Fragen, ordentlich beantwortet. Jede Seite antwortet im ersten Satz und erklärt dann — so liest man es, und so zitiert es eine Suchmaschine.',
-  'practical.updated': 'Zuletzt geprüft',
   'practical.writtenBy': 'Geschrieben von',
-  'practical.readFull': 'Ganze Seite lesen',
   'practical.alsoAsked': 'Ebenfalls gefragt',
-  'practical.relevantTours': 'Betrifft diese Programme',
-  'practical.beforeYouGo': 'Vor dieser Reise lesenswert',
   'compare.title': 'Die richtige Reise in Kirgisistan wählen',
   'compare.description':
     'Ehrliche Vergleiche: Trekking oder Reiten, Song-Kul oder Kel-Suu, wann man kommen sollte und ob Kirgisistan für eine erste Zentralasienreise taugt.',
@@ -557,7 +553,6 @@ const de: UIStrings = {
   'compare.notFor': 'Nicht geeignet für',
   'compare.against': 'Wann wir abraten',
   'compare.places': 'Um welche Orte es geht',
-  'compare.reading': 'Als Nächstes lesenswert',
   'compare.englishOnly': 'Diese Vergleiche entstehen zuerst auf Englisch.',
   'compare.disclosure':
     'Wir führen Reisen in allen hier verglichenen Kategorien durch, haben also ein Interesse an Ihrer Buchung. Genau deshalb nennt jede Seite die Fälle, in denen wir eine Anfrage ablehnen würden — ein Vergleich, der nie gegen sich selbst rät, ist nicht lesenswert.',
@@ -575,9 +570,10 @@ const de: UIStrings = {
   'glossary.alsoWritten': 'Auch geschrieben',
   'glossary.seeAlso': 'Siehe',
   'glossary.consistency': 'Warum es diese Seite gibt',
+  'glossary.consistencyBody':
+    'Wir verwenden für jeden Ort eine einheitliche Schreibweise und nennen hier die Alternativen. So erkennen Sie dieselben Orte auf unterschiedlichen Karten und Wegweisern. Andere Schreibweisen sind nicht unbedingt falsch; Einheitlichkeit erleichtert die Reiseplanung.',
   'glossary.englishOnly': 'Das Glossar ist auf Englisch verfasst.',
   'nav.glossary': 'Glossar',
-  'practical.englishOnly': 'Die vollständigen Seiten entstehen zuerst auf Englisch.',
   'faq.lead2':
     'Kurze Antworten, gruppiert danach, wann Sie sie brauchen. Jede verweist auf die Seite, die es ausführlich behandelt.',
   'faq.booking': 'Buchung und Bezahlung',
@@ -594,7 +590,26 @@ const de: UIStrings = {
   'cat.accommodation': 'Übernachten',
   'cat.responsible-travel': 'Verantwortungsvoll reisen',
 
+  'price.onRequest': 'Preis auf Anfrage',
+
   // Enquiry form and contact
+  'thanks.lead': 'Diese Seite allein bestätigt keine Zustellung einer Nachricht.',
+  'enq.tourFallback':
+    'Reisen ohne Übersetzung in dieser Sprache werden unter ihrem englischen Namen aufgeführt.',
+  'enq.noScript':
+    'Wählen Sie ohne JavaScript Ihre Reise unten manuell aus. Wählen Sie sie nach einem Sprachwechsel erneut aus. Feldprüfung und Versand funktionieren weiterhin.',
+  'enq.retryNote':
+    'Nach dem Absenden öffnet sich die Antwort des Formulardienstes. Bei einem Fehler oder Verbindungsabbruch kehren Sie mit der Zurück-Taste des Browsers zurück und versuchen es erneut. Prüfen Sie bei unklarem Annahmestatus vor dem erneuten Senden, ob eine Bestätigung vorliegt.',
+  'enq.messageMinimum':
+    'Wenn Sie eine Nachricht hinzufügen, verwenden Sie bitte mindestens 10 Zeichen.',
+  'enq.emailReply':
+    'Antworten auf diese Anfrage gehen an die von Ihnen angegebene E-Mail-Adresse.',
+  'contact.unavailable':
+    'Online-Anfragen und bestätigte direkte Kontaktdaten sind derzeit nicht verfügbar. Von dieser Seite kann keine Nachricht gesendet werden. Bitte schauen Sie später wieder vorbei.',
+  'contact.directOnly':
+    'Online-Anfragen sind nicht verfügbar. Nutzen Sie bitte eine der unten aufgeführten Kontaktmöglichkeiten.',
+  'contact.formAvailable':
+    'Fragen Sie über das folgende Formular nach einer Reise. Ihre Anfrage wird an den Formulardienst gesendet.',
   'enq.legend': 'Fragen Sie uns zu einer Reise',
   'enq.tour': 'Welche Reise',
   'enq.notSure': 'Noch unsicher — helfen Sie mir zu wählen',
@@ -626,25 +641,21 @@ const de: UIStrings = {
   'enq.orMessageNote': 'Den meisten geht das schneller als ein Formular, uns auch.',
   'enq.prefill': 'Hallo — ich interessiere mich für',
   'enq.prefillGeneral': 'Hallo — ich habe eine Frage zu einer Reise in Kirgistan.',
-  'enq.notConfigured':
-    'Das Anfrageformular ist noch nicht verbunden. Bitte schreiben Sie uns direkt.',
+  'enq.notConfigured': 'Das Online-Anfrageformular ist nicht verfügbar.',
   'contact.office': 'Büro',
   'contact.hours': 'Öffnungszeiten',
   'contact.localTime': 'Ortszeit jetzt',
   'contact.guesthouse': 'Das Gästehaus',
   'contact.legal': 'Firmenangaben',
-  'contact.detailsPending':
-    'Firmenangaben, Büroadresse und Telefonnummer werden gerade ergänzt. Bis dahin erreicht uns das Formular oben.',
-  'thanks.title': 'Danke — Ihre Anfrage ist unterwegs',
-  'thanks.heading': 'Das ist bei uns angekommen',
+  'contact.detailsPending': 'Bestätigte Firmenangaben sind hier noch nicht veröffentlicht.',
+  'thanks.title': 'Status Ihrer Anfrage',
+  'thanks.heading': 'Nach dem Absenden Ihrer Anfrage',
   'thanks.body':
-    'Sie erhalten außerdem eine E-Mail mit dem, was Sie gesendet haben. Ist sie nach zehn Minuten nicht da, sehen Sie im Spam nach — fehlt sie weiterhin, schreiben Sie uns direkt, dann ist auch bei uns nichts angekommen.',
-  'thanks.whileYouWait': 'Während Sie warten',
-  'error.tooManyTravellers': 'Bitte geben Sie eine Zahl zwischen 1 und 30 ein.',
-  'error.tooFast':
-    'Das wurde ungewöhnlich schnell abgeschickt. Bitte prüfen Sie das Formular und senden Sie es erneut.',
+    'Wenn der Formulardienst Sie nach Annahme Ihrer Anfrage hierher weitergeleitet hat, wurde sie zur Bearbeitung angenommen. Die Zustellung an das Unternehmen und eine Antwort müssen noch vom Dienst oder vom Team bestätigt werden. Kehren Sie bei einem Fehler oder fehlender Bestätigung zur Kontaktseite zurück; senden Sie nicht erneut, solange die Annahme unklar ist.',
+  'error.tooManyTravellers': 'Geben Sie eine ganze Zahl zwischen 1 und 30 ein.',
+  'error.tooFast': 'Prüfen Sie das Formular und senden Sie es erneut.',
 
-  // Error pages and feeds
+  // Error pages
   'error.popular': 'Wohin die meisten gehen',
   'error.search': 'Diese Website durchsuchen',
   'error.searchHint':
@@ -653,8 +664,6 @@ const de: UIStrings = {
   'error.500.heading': 'Bei uns ist etwas schiefgelaufen',
   'error.500.lead':
     'Nicht Ihre Schuld und vermutlich vorübergehend. Versuchen Sie es in einer Minute erneut; wenn es bleibt, schreiben Sie uns, was Sie getan haben — das hilft wirklich.',
-  'feed.title': 'Journal',
-  'feed.description': 'Feldnotizen aus dem Tienschan, geschrieben von denen, die dort führen.',
 
   // Guesthouse description
   'house.description':

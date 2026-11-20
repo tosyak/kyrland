@@ -1,0 +1,1228 @@
+INTERNAL REFERENCE
+
+Design system
+
+Every token and every component state. Two source references run through the whole system: the interlocking cut of a shyrdak felt carpet, and the conventions of a topographic survey document. A third — our own archive, which runs back to 1997 — has its own vocabulary in Archive .
+
+CONTENTS
+
+01
+Colour
+02
+Typography
+03
+Spacing
+04
+Elevation
+05
+Shape and motif
+06
+Icons
+07
+Buttons, links, tags
+08
+Figures and data
+09
+Cards
+10
+Route components
+11
+Archive vocabulary
+12
+Forms and disclosure
+13
+Chrome
+14
+Accessibility rules
+
+Both themes are live on this page. Use the toggle to switch globally, or read the paired light/dark panels below.
+
+01 · Colour
+
+Five saturated values within a permitted six, plus two neutral ramps. Shyrdak felt uses two or three dyes on undyed wool, so the restraint is the point. Ochre is the single accent and is spent only on price, primary action and elevation figures. Both neutral ramps carry a hue bias — wool runs warm at h≈80, dusk runs cold at h≈258 — so nothing in the system is a pure grey.
+
+NEUTRAL — WOOL (WARM, LIGHT THEME SURFACES)
+
+--wool-50
+--wool-100
+--wool-200
+--wool-300
+--wool-400
+--wool-500
+--wool-600
+--wool-700
+--wool-800
+--wool-900
+--wool-950
+
+NEUTRAL — DUSK (COLD, DARK THEME SURFACES)
+
+--dusk-50
+--dusk-100
+--dusk-200
+--dusk-300
+--dusk-400
+--dusk-500
+--dusk-600
+--dusk-700
+--dusk-800
+--dusk-900
+--dusk-950
+
+MADDER
+
+Shyrdak dye no.1 — structural, and the danger role
+
+--madder-100
+--madder-300
+--madder-500
+--madder-700
+--madder-900
+
+INDIGO
+
+Shyrdak dye no.2 — structural, and the info role
+
+--indigo-100
+--indigo-300
+--indigo-500
+--indigo-700
+--indigo-900
+
+OCHRE
+
+THE ACCENT — price, primary action, elevation figures
+
+--ochre-100
+--ochre-300
+--ochre-500
+--ochre-700
+--ochre-900
+
+PINE
+
+Functional — success, in-season
+
+--pine-100
+--pine-300
+--pine-500
+--pine-700
+--pine-900
+
+GLACIER
+
+Functional — altitude, cold, high season
+
+--glacier-100
+--glacier-300
+--glacier-500
+--glacier-700
+--glacier-900
+Semantic tokens, both themes
+
+Components reference only these. Each panel below forces a theme, so the same token list is resolved twice — this is the check that nothing is legible in one theme only. All 34 foreground/background pairings were verified against WCAG AA before the components were built.
+
+LIGHT THEME
+
+Surfaces
+
+--color-canvas
+--color-surface
+--color-sunk
+--color-inverse-surface
+
+Text
+
+--color-ink
+--color-ink-muted
+--color-ink-faint
+--color-ink-inverse
+
+Rules
+
+--color-rule
+--color-rule-strong
+
+Accent (ochre)
+
+--color-accent
+--color-accent-ink
+--color-accent-text
+--color-accent-soft
+
+Brand structure
+
+--color-primary
+--color-primary-ink
+--color-primary-soft
+--color-secondary
+--color-secondary-ink
+--color-secondary-soft
+
+Functional
+
+--color-success
+--color-success-soft
+--color-danger
+--color-danger-soft
+--color-info
+--color-info-soft
+--color-cold
+--color-cold-soft
+
+Archive
+
+--color-archive-ground
+--color-archive-frame
+--color-archive-ink
+--color-archive-tab
+
+Focus
+
+--color-focus
+
+DARK THEME
+
+Surfaces
+
+--color-canvas
+--color-surface
+--color-sunk
+--color-inverse-surface
+
+Text
+
+--color-ink
+--color-ink-muted
+--color-ink-faint
+--color-ink-inverse
+
+Rules
+
+--color-rule
+--color-rule-strong
+
+Accent (ochre)
+
+--color-accent
+--color-accent-ink
+--color-accent-text
+--color-accent-soft
+
+Brand structure
+
+--color-primary
+--color-primary-ink
+--color-primary-soft
+--color-secondary
+--color-secondary-ink
+--color-secondary-soft
+
+Functional
+
+--color-success
+--color-success-soft
+--color-danger
+--color-danger-soft
+--color-info
+--color-info-soft
+--color-cold
+--color-cold-soft
+
+Archive
+
+--color-archive-ground
+--color-archive-frame
+--color-archive-ink
+--color-archive-tab
+
+Focus
+
+--color-focus
+02 · Typography
+
+Bitter for display, IBM Plex Sans for long itinerary text, IBM Plex Mono for every figure. All three were checked against the Google Fonts API for cyrillic AND cyrillic-ext coverage before being chosen — the latter carries Ө, Ү and Ң, which Kyrgyz place names need and the basic Cyrillic block does not have. Loaded with display=swap behind real fallback stacks.
+
+THE THREE FACES
+
+DISPLAY — BITTER · SLAB SERIF · 400–800 · --FONT-DISPLAY
+
+Ala-Kul pass, 3 860 m
+
+Fallback: Roboto Slab, Georgia, Cambria, Times New Roman, serif
+
+BODY — IBM PLEX SANS · 400/500/600 · --FONT-BODY
+
+Five days over the pass to the hot springs. We sleep the first night at 2 540 m, which the route does not strictly need, because the second day gains a thousand metres and the group that skipped it always regrets it.
+
+Fallback: ui-sans-serif, system-ui, Segoe UI, Roboto, Helvetica Neue, Arial
+
+MONO — IBM PLEX MONO · 400/500/600 · --FONT-MONO
+
+42.4083° N 78.5389° E · 3 860 m · 14 km
+
+Fallback: ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono
+
+CYRILLIC CHECK
+
+The requirement that ruled out most display faces: the Kyrgyz letters Ө, Ү and Ң live in cyrillic-ext, not in the basic Cyrillic block. The sample below sets them.
+
+Ысык-Көл · Соң-Көл · Үч-Кошкон
+
+Семейная команда гидов в кыргызском Тянь-Шане. Высокие перевалы, джайлоо и войлочные мастерские — с теми, кто здесь живёт.
+
+Ң ң · Ө ө · Ү ү · № 1997
+
+MODULAR SCALE — RATIO 1.25 (MAJOR THIRD), BASE 1REM
+
+Kel-Suu
+--text-5xl · clamp 2.4 → 3.815rem
+Kel-Suu
+--text-4xl · clamp 2.1 → 3.052rem
+Kel-Suu
+--text-3xl · clamp 1.8 → 2.441rem
+Kel-Suu
+--text-2xl · 1.953rem
+Kel-Suu
+--text-xl · 1.5625rem
+Kel-Suu
+--text-lg · 1.25rem
+Kel-Suu
+--text-base · 1rem
+Kel-Suu
+--text-sm · 0.8rem
+Kel-Suu
+--text-xs · 0.64rem
+
+TABULAR FIGURES
+
+font-variant-numeric: tabular-nums is applied to the mono face itself in the base layer, so no component can forget it. This is what makes a column of altitudes align.
+
+TABULAR (CORRECT)
+
+1 745 m
+3 016 m
+3 860 m
+11 111 m
+
+PROPORTIONAL (FOR CONTRAST ONLY)
+
+1 745 m
+3 016 m
+3 860 m
+11 111 m
+
+UTILITIES: .CAPS AND .MEASURE
+
+SMALL CAPS LABEL · --TRACKING-CAPS
+
+.measure caps the line length at 68ch for itinerary prose; .measure-tight uses 54ch.
+
+03 · Spacing
+
+A named scale sitting alongside Tailwind's numeric one. Named steps are used for layout rhythm (p-6, gap-8); numeric steps stay available for one-off nudges.
+
+SCALE
+
+--spacing-3xs · 0.25rem
+--spacing-2xs · 0.5rem
+--spacing-xs · 0.75rem
+--spacing-sm · 1rem
+--spacing-md · 1.5rem
+--spacing-lg · 2rem
+--spacing-xl · 3rem
+--spacing-2xl · 4rem
+--spacing-3xl · 6rem
+--spacing-4xl · 8rem
+04 · Elevation
+
+Exactly two levels, both hard-edged. This is a printed, stamped vocabulary — a card is a block of paper on a desk, not a pane of glass floating over one. No blurred drop shadows anywhere in the system.
+
+--SHADOW-RAISED · RESTING CARDS, HOVER
+
+3px 3px 0 0 var(--color-rule-strong)
+
+--SHADOW-OVERLAY · POPOVERS, PRESSED PRIMARY
+
+6px 6px 0 0, plus one soft ambient for depth
+
+05 · Shape and motif
+
+Where the two source references enter structurally. The shyrdak cut carves two opposite corners and leaves two square — never all four, because uniform rounding is exactly the look this system avoids. The survey grid and the contour rule come from the topographic side.
+
+.HORN — TL + BR CARVED
+
+--radius-horn 1.25rem
+
+.HORN-FLIP — TR + BL CARVED
+
+used on destinations
+
+SQUARE — THE ARCHIVE SHAPE
+
+--radius-none
+
+.GRID-REF — SURVEYOR'S PAPER, THE GROUND FOR PLOTTED FIGURES
+
+SHYRDAKRULE — SECTION DIVIDER
+
+The kochkor muyuz (ram's horn) motif that runs along the border of a shyrdak, used to separate sections the way the felt border separates fields. Hidden from assistive tech; the headings do the structural work.
+
+VARIANT="HORN"
+
+VARIANT="HORN" TONE="ACCENT"
+
+VARIANT="CONTOUR"
+
+06 · Icons
+
+Stroke-drawn on a 24×24 grid at 1.5px — a drafting mark, not a UI sticker. There is no emoji anywhere in this system. Icons are aria-hidden by default because an icon never carries meaning alone here; it always sits beside a text label.
+
+THE SET — 22 ICONS
+
+arrow-left
+arrow-right
+arrow-up-right
+calendar
+check
+chevron-down
+clock
+close
+filter
+globe
+message
+minus
+monitor
+moon
+peak
+pin
+play
+plus
+route
+star
+sun
+tape
+07 · Buttons, links, tags
+
+Hover, active and focus states are live — tab through this section to see the focus ring, and press a primary button to watch the hard shadow collapse under it. Every interactive element here is a native button or anchor.
+
+BUTTON — THREE VARIANTS
+
+primary carries the ochre accent, so there should be at most one on screen. Renders <a> when href is set and <button> otherwise, so navigation is never a button with an onclick.
+
+Primary
+Secondary
+Quiet
+
+SIZES
+
+Small
+Medium
+Small
+Medium
+
+WITH ICONS
+
+Continue
+Filter
+Clear
+
+DISABLED AND BLOCK
+
+A disabled <a> gets aria-disabled plus pointer-events-none, since the disabled attribute does nothing on an anchor.
+
+Disabled primary
+Disabled secondary
+Disabled link-button
+Block
+
+LINK
+
+Underlined by default — a link identified by colour alone fails WCAG 1.4.1. External links announce themselves in text as well as with the glyph.
+
+An inline link inside a sentence of body copy.
+
+Standalone link
+External link
+(opens in a new tab)
+
+TAG — CATEGORICAL, NEVER STATEFUL
+
+HIGH PASSES
+SMALL
+LINKED TAG
+LINKED, SMALL
+
+BADGE — STATEFUL, FIVE TONES
+
+Every tone ships with its own icon and its own word, so the meaning survives greyscale, low vision and every form of colour blindness. Colour is the third signal, never the only one.
+
+Neutral
+Departing
+Permit needed
+From the archive
+Sold out
+
+THE SAME BADGES, DESATURATED
+
+Neutral
+Departing
+Permit needed
+From the archive
+Sold out
+
+BREADCRUMB
+
+Home
+/
+Tours
+/
+High passes
+/
+The Ala-Kul traverse
+08 · Figures and data
+
+The expedition-document register: measured values under small-caps labels, set in mono so a row or column of them aligns digit for digit. Prices are formatted through Intl, so separators follow the locale.
+
+PRICE — ONE OF THE THREE PLACES OCHRE IS ALLOWED
+
+FROM
+€690
+
+FROM
+€690
+per person
+
+FROM
+€1,180
+per person
+
+SAME AMOUNT, ALL FOUR LOCALES
+
+EN
+
+FROM
+€1,180
+
+RU
+
+ОТ
+1 180 €
+
+DE
+
+AB
+1.180 €
+
+FR
+
+DÈS
+1 180 €
+
+STATPAIR
+
+ALTITUDE
+3 860 m
+DISTANCE
+14 km
+DURATION
+5 days
+COORDINATES
+42.41° N
+
+ORIENTATION="INLINE"
+
+ASCENT
++1 020 m
+DESCENT
+−960 m
+
+DIFFICULTYMETER — ALL FIVE LEVELS
+
+Encoded three times over, none of them hue: the number of filled bars, the rising staircase silhouette, and the word. Someone who cannot distinguish the fill still gets the level.
+
+Gentle 1/5
+Moderate 2/5
+Demanding 3/5
+Hard 4/5
+Severe 5/5
+
+SIZE="SM", LABEL SUPPRESSED — AS USED IN CARDS
+
+SEASONBAR — TWELVE MONTHS
+
+Running months get a filled cell, heavier weight and a solid rule beneath; closed months get a hairline. Texture, not hue. Month names come from Intl, so the strip localises itself; each cell carries its own hidden sentence for screen readers.
+
+SEASON
+
+J
+January: No departures
+F
+February: No departures
+M
+March: No departures
+A
+April: No departures
+M
+May: No departures
+J
+June: Departs
+J
+July: Departs
+A
+August: Departs
+S
+September: Departs
+O
+October: No departures
+N
+November: No departures
+D
+December: No departures
+
+Departs
+No departures
+
+SAME COMPONENT, RUSSIAN
+
+СЕЗОН
+
+Я
+январь: Нет выездов
+Ф
+февраль: Нет выездов
+М
+март: Нет выездов
+А
+апрель: Нет выездов
+М
+май: Нет выездов
+И
+июнь: Нет выездов
+И
+июль: Есть выезды
+А
+август: Есть выезды
+С
+сентябрь: Нет выездов
+О
+октябрь: Нет выездов
+Н
+ноябрь: Нет выездов
+Д
+декабрь: Нет выездов
+
+Есть выезды
+Нет выездов
+
+DESATURATED — STILL LEGIBLE
+
+SEASON
+
+J
+January: No departures
+F
+February: No departures
+M
+March: No departures
+A
+April: Departs
+M
+May: Departs
+J
+June: Departs
+J
+July: Departs
+A
+August: Departs
+S
+September: Departs
+O
+October: Departs
+N
+November: No departures
+D
+December: No departures
+
+Departs
+No departures
+
+ELEVATIONPROFILE
+
+Altitude against distance on survey paper, with day boundaries ticked along the base and the high point called out in the accent. Built entirely from the day-by-day array — a changed itinerary redraws itself. The same numbers are repeated in a visually hidden table, because a chart that exists only as vector paths is unreadable to a screen reader.
+
+ELEVATION PROFILE
+1,000
+2,000
+3,000
+4,000
+1
+2
+3
+4
+5
+0
+DAY
+3,860 m
+Elevation data
+Day	Distance	Altitude
+1. Karakol → Sirota	12 km	1,745–2,540 m
+2. Sirota → Ala-Kul lake	9 km	2,540–3,560 m
+3. Ala-Kul pass → Altyn-Arashan	14 km	3,560–2,600 m , Max altitude 3,860 m
+4. Altyn-Arashan → Ak-Suu	16 km	2,600–1,980 m
+5. Ak-Suu → Karakol	11 km	1,980–1,745 m
+
+TRUSTSTRIP
+
+YEARS GUIDING
+29
+GROUP SIZE
+6–12
+HIGHEST PASS
+3 860
+FAMILY GUIDES
+4
+09 · Cards
+
+Three shells, one shape language. The whole card is a single hit target via a stretched link on the title, so there is one tab stop and the accessible name is the tour name rather than 'read more'. Focus the title and the card's border and shadow respond.
+
+TOURCARD · DESTINATIONCARD · ARTICLECARD
+
+HIGH PASSES
+The Ala-Kul traverse
+
+Five days over the pass to the hot springs, the route the family has walked since 1997.
+
+DURATION
+5 days
+MAX ALTITUDE
+3,860 m
+
+FROM
+$690
+per person
+
+Song-Köl
+
+41.8383° N 75.1361° E
+
+A high lake ringed by summer pasture, empty for eight months of the year.
+
+TOURS
+2
+SEASON
+Late June to September
+
+Jun 18, 2026
+·
+8 min read
+
+How to read a shyrdak
+
+The border tells you the workshop, the horns tell you the family.
+
+HERITAGE
+
+ARTICLECARD, FROMARCHIVE
+
+Archive-sourced pieces swap the carved corner for the square archive frame and take the analogue grade. Shape, not colour, marks the difference — so it survives greyscale.
+
+Jul 2, 2026
+·
+11 min read
+
+The first season, 1997
+
+Four clients, one borrowed tent and a camcorder that ate batteries.
+
+FROM OUR ARCHIVE
+
+BOTH THEMES
+
+LIGHT
+
+HIGH PASSES
+The Ala-Kul traverse
+
+Five days over the pass to the hot springs, the route the family has walked since 1997.
+
+DURATION
+5 days
+MAX ALTITUDE
+3,860 m
+
+FROM
+$690
+per person
+
+DARK
+
+HIGH PASSES
+The Ala-Kul traverse
+
+Five days over the pass to the hot springs, the route the family has walked since 1997.
+
+DURATION
+5 days
+MAX ALTITUDE
+3,860 m
+
+FROM
+$690
+per person
+
+GUIDEBADGE — DEFAULT AND COMPACT
+
+Mikhail Danichkin
+
+Founder, IFMGA mountain guide
+
+GUIDING SINCE
+1997
+
+[OBJECT OBJECT]
+[OBJECT OBJECT]
+
+LANGUAGES Русский · English · Кыргызча
+
+COMPACT
+
+Mikhail Danichkin
+
+Founder, IFMGA mountain guide
+
+GUIDING SINCE
+1997
+
+10 · Route components
+
+FilterBar is live on this page — change a control and the cards below it filter and re-sort. It runs against data- attributes on the cards, so the markup stays static and degrades to 'all tours shown' without JavaScript.
+
+FILTERBAR
+
+FILTER TOURS
+
+CATEGORY
+Any
+High passes
+Lakes and jailoo
+Felt and craft
+DIFFICULTY
+Any
+1 · Gentle
+2 · Moderate
+3 · Demanding
+4 · Hard
+5 · Severe
+SEASON
+Any
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+November
+December
+SORT BY
+Recommended
+Price, lowest
+Price, highest
+Duration, shortest
+Altitude, highest
+
+6 tours match
+
+Clear filters
+HIGH PASSES
+The Ala-Kul traverse
+
+Five days over the pass to the hot springs, the route the family has walked since 1997.
+
+DURATION
+5 days
+MAX ALTITUDE
+3,860 m
+
+FROM
+$690
+per person
+
+HIGH PASSES
+Kel-Suu and the closed basin
+
+A week in the Naryn highlands, ending at a lake that drains underground.
+
+DURATION
+7 days
+MAX ALTITUDE
+3,930 m
+
+FROM
+$1,180
+per person
+
+LAKES AND JAILOO
+Song-Köl summer pasture
+
+Four days on the jailoo, sleeping in the yurts of families we have known for decades.
+
+DURATION
+4 days
+MAX ALTITUDE
+3,446 m
+
+FROM
+$460
+per person
+
+HIGH PASSES
+The Jyrgalan ridges
+
+Our hardest route: six days of ridge walking out of a former coal village.
+
+DURATION
+6 days
+MAX ALTITUDE
+3,800 m
+
+FROM
+$940
+per person
+
+FELT AND CRAFT
+Cutting a shyrdak
+
+Three days in Kochkor learning the interlocking cut, from wool to finished border.
+
+DURATION
+3 days
+MAX ALTITUDE
+1,840 m
+
+FROM
+$320
+per person
+
+LAKES AND JAILOO
+The south shore of Ysyk-Köl
+
+Petroglyphs, red canyons and a lake that has never frozen.
+
+DURATION
+5 days
+MAX ALTITUDE
+2,480 m
+
+FROM
+$580
+per person
+
+ITINERARYDAY
+
+An expedition log entry, not a card: the day number in a fixed mono gutter, a spine down the left of the text, and the day's figures stated before the prose. The gutter width is fixed so a run of days forms one aligned column of numbers — the alignment is the design.
+
+DAY
+01
+Karakol → Sirota
+ALTITUDE
+2,540 m
+DISTANCE
+12 km
+ASCENT
++795 m
+Placeholder prose for the day. The measure is capped so a long itinerary stays readable at any viewport width.
+
+OVERNIGHT
+Guesthouse
+
+DAY
+02
+Sirota → Ala-Kul lake
+ALTITUDE
+3,560 m
+DISTANCE
+9 km
+ASCENT
++1,020 m
+Placeholder prose for the day. The measure is capped so a long itinerary stays readable at any viewport width.
+
+OVERNIGHT
+Yurt camp
+
+DAY
+03
+Ala-Kul pass → Altyn-Arashan
+ALTITUDE
+2,600 m
+DISTANCE
+14 km
+Placeholder prose for the day. The measure is capped so a long itinerary stays readable at any viewport width.
+
+OVERNIGHT
+Guesthouse
+
+11 · Archive vocabulary
+
+The part of this system that exists because we have our own material going back to 1997, including VHS. A 4:3, soft, colour-shifted still dropped into a grid of modern photography reads as a broken image. The fix is not to hide the difference but to declare it, the way an archive declares a holding.
+
+THE FIVE CONVENTIONS
+
+A specimen header carrying ARCHIVE and a catalogue reference, so the item is visibly filed rather than merely old.
+Square corners and a heavy frame, deliberately opposite to the carved corner every modern card uses. Shape, not colour, separates the two eras.
+Letterboxing onto a dark archive ground at the material's true aspect ratio. Never cropped or stretched to match its neighbours — the pillarbox bars are part of the frame and carry the format tab.
+A format tab naming the capture medium: VHS, Hi8, 35 mm.
+A fixed caption convention: date and place in the body face, then coordinates and altitude in mono, exactly as a survey slip runs.
+
+ARCHIVEFRAME — ALL FOUR FORMATS
+
+Analogue sources take a colour grade; tape formats additionally take scanlines. Note the 4:3 material letterboxed inside a 16:9 slot in the first example — that is the intended behaviour, not a bug.
+
+ARCHIVE
+Ref. KG-1998-001
+VHS
+1998
+
+The second season on the pass. Shot on a Panasonic M9 the clients had brought.
+
+August 12, 1998
+·
+Ala-Kul pass
+·
+42.4083° N 78.5389° E
+·
+3,860 m
+
+ARCHIVE
+Ref. KG-1998-002
+Hi8
+1998
+
+The second season on the pass. Shot on a Panasonic M9 the clients had brought.
+
+August 12, 1998
+·
+Ala-Kul pass
+·
+42.4083° N 78.5389° E
+·
+3,860 m
+
+ARCHIVE
+Ref. KG-1998-003
+35 mm
+1998
+
+The second season on the pass. Shot on a Panasonic M9 the clients had brought.
+
+August 12, 1998
+·
+Ala-Kul pass
+·
+42.4083° N 78.5389° E
+·
+3,860 m
+
+ARCHIVE
+Ref. KG-1998-004
+Digital
+1998
+
+The second season on the pass. Shot on a Panasonic M9 the clients had brought.
+
+August 12, 1998
+·
+Ala-Kul pass
+·
+42.4083° N 78.5389° E
+·
+3,860 m
+
+THENANDNOW
+
+The pairing is explicit rather than implied: each panel is labelled, each carries its year in mono, and the marker between them states the interval in words. Stacked at narrow widths, the marker rotates to sit between the two.
+
+The same slope, 26 years apart
+
+THEN
+1998
+
+ARCHIVE
+Ref. KG-1998-014
+VHS
+1998
+
+The second season on the pass. Shot on a Panasonic M9 the clients had brought.
+
+August 12, 1998
+·
+Ala-Kul pass
+·
+42.4083° N 78.5389° E
+·
+3,860 m
+
++26
+years apart
+
+NOW
+2024
+
+The same slope, photographed in 2024.
+
+2024 · 42.4083° N 78.5389° E
+
+Then 1998, Now 2024 — 26 years apart.
+
+TIMELINEENTRY
+
+1997
+The first season
+Mikhail takes four Dutch clients over Ala-Kul with a borrowed tent.
+2003
+The felt workshops begin
+Gulnara apa agrees to teach the interlocking cut to visitors in Kochkor.
+2019
+The office takes over the planning
+Anastasia takes over the itineraries and the permits.
+
+GALLERY — ARCHIVE AND MODERN MATERIAL IN ONE GRID
+
+The grid deliberately does not normalise item heights. An ArchiveFrame is taller because it carries a header and a two-line caption, and forcing a match would undo the point.
+
+ARCHIVE
+Ref. KG-1998-014
+VHS
+1998
+
+The second season on the pass. Shot on a Panasonic M9 the clients had brought.
+
+August 12, 1998
+·
+Ala-Kul pass
+·
+42.4083° N 78.5389° E
+·
+3,860 m
+
+ARCHIVE
+Ref. KG-2003-062
+Hi8
+2003
+
+Gulnara apa cutting a border pattern, the year we started the felt workshops.
+
+May 4, 2003
+·
+Kochkor
+·
+42.2139° N 75.7500° E
+·
+1,800 m
+
+ARCHIVE
+Ref. KG-1999-031
+35 mm
+1999
+
+First night on the jailoo. The yurt belonged to the Osmonov family.
+
+July 21, 1999
+·
+Song-Köl
+·
+41.8383° N 75.1361° E
+·
+3,016 m
+
+Modern material, carved corner, no frame header.
+
+2026 · Jyrgalan
+
+12 · Forms and disclosure
+
+Both are live. Submit the form empty to see the error summary, the per-field messages and the focus move to the first bad field. Validation strings come from the dictionary via a data attribute, so the client script never hard-codes English.
+
+ACCORDION — NATIVE DETAILS/SUMMARY
+
+Why native details and summary?
+Because they are focusable, operable with Enter and Space, announced correctly as expanded or collapsed, and searchable by the browser's find-in-page — all things a div-and-ARIA reimplementation tends to get subtly wrong. Passing the same name to siblings makes the group exclusive, with no JavaScript.
+Is the group exclusive?
+What about keyboard use?
+
+ENQUIRYFORM
+
+Every control has a real label, never a placeholder standing in. Errors set aria-invalid and aria-describedby on the field itself, so the message is reachable from the control rather than only from a summary. A honeypot field catches bots without a CAPTCHA.
+
+The enquiry form is not connected yet. Please write to us directly.
+
+13 · Chrome
+
+Header and Footer are rendered by this page itself — scroll to the top and bottom to see them. The two segmented controls below are extracted here so their states are visible in isolation.
+
+LANGUAGESWITCHER
+
+Four locales shown inline rather than behind a dropdown; at four options a disclosure costs a click and buys nothing. Each option carries lang and hreflang, so a screen reader pronounces each language name in that language instead of reading it as mangled English. The current locale is marked with aria-current AND a filled surface AND a rule beneath.
+
+EN
+— ENGLISH
+RU
+— РУССКИЙ, NOT AVAILABLE IN THIS LANGUAGE
+DE
+— DEUTSCH, NOT AVAILABLE IN THIS LANGUAGE
+FR
+— FRANÇAIS, NOT AVAILABLE IN THIS LANGUAGE
+
+THEMETOGGLE
+
+Three states: light, dark, or follow the system. Real buttons in a labelled group, so every option is a tab stop and aria-pressed reports the state. The choice persists in localStorage and is applied before first paint by an inline script, so a dark-theme visitor never sees a flash of the light palette.
+
+HEADER SURVEY STRIP
+
+42.8766° N 74.6070° E
+·
+ALTITUDE 748 M
+·
+EST. 1997
+
+The strip states where the office actually is, in the grid-reference and altitude convention used throughout the site. It is the first thing a visitor reads, and it sets the register before any photograph does.
+
+14 · Accessibility rules
+
+These are constraints on the system, not aspirations. Each one is enforced by the components above rather than left to the page author.
+
+Nothing means anything by colour alone
+
+Badge pairs every tone with an icon and a word. DifficultyMeter encodes level as bar count, staircase height and text. SeasonBar separates running from closed by fill and rule weight, a texture difference. Links stay underlined. Try the greyscale specimens in sections 07 and 08.
+
+Visible focus everywhere
+
+A 2px focus ring in --color-focus with a 2px offset, set once in the base layer on :focus-visible. The token changes per theme — indigo on light, glacier on dark — so it clears 3:1 against both canvases.
+
+Native elements first
+
+Accordion is details/summary. FilterBar is native selects. Buttons are buttons and links are anchors. The only hand-rolled widget behaviour in the system is the mobile drawer, which implements aria-expanded, aria-controls and Escape-to-close.
+
+Charts have a text equivalent
+
+ElevationProfile carries an aria-label summary and repeats every figure in a visually hidden table. A chart that exists only as vector paths is unreadable to a screen reader.
+
+One tab stop per card
+
+Cards use a stretched link on the title rather than wrapping the whole card in an anchor, so the accessible name is the tour name and the image and metadata are not read as link text.
+
+Down to 360px
+
+Every component in this page reflows at 360px. Card grids collapse to one column, ThenAndNow stacks with its interval marker rotating between the panels, and the header navigation moves into the drawer.
+
+Localised, including the parts scripts touch
+
+Form validation messages, filter labels and month names all resolve through t() or Intl. No client script in this system contains an English string literal.
+
+Motion is optional
+
+prefers-reduced-motion: reduce collapses every transition and animation to 0.01ms and disables smooth scrolling, in the base layer.

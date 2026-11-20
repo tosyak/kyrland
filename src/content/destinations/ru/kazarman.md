@@ -72,7 +72,6 @@ sources:
     confirms: >-
       Общинные гостевые дома в Казармане и аренда лошадей для подхода к Саймалуу-Ташу
     retrieved: 2026-09-15
-heroImage: ../../../assets/archive-pass.jpg
 featured: false
 order: 24
 seo:

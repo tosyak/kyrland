@@ -1,0 +1,43 @@
+[
+  {
+    "locale": "en",
+    "cards": 35,
+    "photos": 143,
+    "switchingAndCredit": true,
+    "axeViolations": 0,
+    "overflow": false
+  },
+  {
+    "locale": "ru",
+    "cards": 35,
+    "photos": 143,
+    "switchingAndCredit": true,
+    "axeViolations": 0,
+    "overflow": false
+  },
+  {
+    "locale": "de",
+    "cards": 35,
+    "photos": 143,
+    "switchingAndCredit": true,
+    "axeViolations": 0,
+    "overflow": false
+  },
+  {
+    "locale": "fr",
+    "cards": 35,
+    "photos": 143,
+    "switchingAndCredit": true,
+    "axeViolations": 0,
+    "overflow": false
+  },
+  {
+    "swipe": "pass",
+    "keyboard": "pass",
+    "attributionFocus": "pass",
+    "titleNavigation": "pass"
+  },
+  {
+    "noJS": "first photo, credit and destination link work"
+  }
+]

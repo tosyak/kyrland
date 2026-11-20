@@ -1,0 +1,2011 @@
+[
+  {
+    "url": "/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 109517,
+    "h1": "We are guiding since 1997"
+  },
+  {
+    "url": "/500.html",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 71830,
+    "h1": "Something broke at our end"
+  },
+  {
+    "url": "/404.html",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 70824,
+    "h1": "We cannot find that page"
+  },
+  {
+    "url": "/practical/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 95934,
+    "h1": "Practical information"
+  },
+  {
+    "url": "/tours/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 225361,
+    "h1": "Tours"
+  },
+  {
+    "url": "/contact/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 80270,
+    "h1": "Contact"
+  },
+  {
+    "url": "/content-check/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 138339,
+    "h1": "Content check"
+  },
+  {
+    "url": "/faq/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 175224,
+    "h1": "Frequently asked questions"
+  },
+  {
+    "url": "/destinations/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 195098,
+    "h1": "Destinations"
+  },
+  {
+    "url": "/heritage/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 96993,
+    "h1": "Heritage"
+  },
+  {
+    "url": "/ru/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 113413,
+    "h1": "Мы водим в горы с 1997 года"
+  },
+  {
+    "url": "/about/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 91282,
+    "h1": "About us"
+  },
+  {
+    "url": "/blog/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 77745,
+    "h1": "Journal"
+  },
+  {
+    "url": "/styleguide/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 292625,
+    "h1": "Design system"
+  },
+  {
+    "url": "/compare/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 81773,
+    "h1": "Working out what to book"
+  },
+  {
+    "url": "/de/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 83256,
+    "h1": "Wir führen seit 1997 in die Berge"
+  },
+  {
+    "url": "/glossary/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 133275,
+    "h1": "Glossary"
+  },
+  {
+    "url": "/fr/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 83302,
+    "h1": "Nous guidons en montagne depuis 1997"
+  },
+  {
+    "url": "/guesthouse/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 104886,
+    "h1": "The house at Tamga"
+  },
+  {
+    "url": "/reviews/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 71919,
+    "h1": "Reviews"
+  },
+  {
+    "url": "/practical/visas-and-entry/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 86910,
+    "h1": "Do I need a visa to visit Kyrgyzstan?"
+  },
+  {
+    "url": "/practical/when-to-visit/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 86736,
+    "h1": "When is the best time to visit Kyrgyzstan?"
+  },
+  {
+    "url": "/practical/money-and-costs/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 86766,
+    "h1": "What does a trip cost, and how should I carry money?"
+  },
+  {
+    "url": "/practical/getting-there/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 86350,
+    "h1": "How do I get to Kyrgyzstan?"
+  },
+  {
+    "url": "/practical/altitude-and-acclimatisation/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 101196,
+    "h1": "How high do your trips go, and how do I acclimatise?"
+  },
+  {
+    "url": "/practical/connectivity-and-power/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 86023,
+    "h1": "Will I have phone signal and somewhere to charge?"
+  },
+  {
+    "url": "/practical/what-to-pack/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 101662,
+    "h1": "What should I pack for a trip in Kyrgyzstan?"
+  },
+  {
+    "url": "/practical/travelling-with-children/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 98863,
+    "h1": "Can I bring children, and what works at what age?"
+  },
+  {
+    "url": "/practical/safety-insurance-rescue/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 87868,
+    "h1": "Is Kyrgyzstan safe, and what insurance do I need?"
+  },
+  {
+    "url": "/practical/food-and-diets/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 86625,
+    "h1": "What is the food like, and can you cater for my diet?"
+  },
+  {
+    "url": "/practical/responsible-travel/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 101372,
+    "h1": "How should I behave in a yurt, and how do I travel here responsibly?"
+  },
+  {
+    "url": "/practical/solo-and-women-travellers/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 87481,
+    "h1": "Is Kyrgyzstan good for solo travellers and for women travelling alone?"
+  },
+  {
+    "url": "/tours/classic/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 105449,
+    "h1": "Classic tours"
+  },
+  {
+    "url": "/tours/jeep-tours/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 111287,
+    "h1": "Jeep tours"
+  },
+  {
+    "url": "/tours/ski-touring/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 104946,
+    "h1": "Ski touring and backcountry"
+  },
+  {
+    "url": "/tours/mountaineering/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 106287,
+    "h1": "Mountaineering"
+  },
+  {
+    "url": "/tours/horse-riding/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 92894,
+    "h1": "Horse riding"
+  },
+  {
+    "url": "/tours/cycling/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 89214,
+    "h1": "Cycling"
+  },
+  {
+    "url": "/tours/trekking/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 113993,
+    "h1": "Trekking"
+  },
+  {
+    "url": "/tours/day-trips/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 95016,
+    "h1": "Day trips and add-ons"
+  },
+  {
+    "url": "/tours/classic/snowy-mountains-and-golden-sands-issyk-kul-lake/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 151643,
+    "h1": "Snowy Mountains and Golden Sands of Issyk-Kul"
+  },
+  {
+    "url": "/tours/classic/oriental-flavor-kyrgyzstan/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 151496,
+    "h1": "Oriental Flavour of Kyrgyzstan"
+  },
+  {
+    "url": "/tours/classic/classic-program/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 157163,
+    "h1": "Classic Programme"
+  },
+  {
+    "url": "/tours/classic/kyrgyzstan-country-tien-shan/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 155168,
+    "h1": "Kyrgyzstan — Land of the Tien Shan"
+  },
+  {
+    "url": "/tours/jeep-tours/issyk-kul-high-passes-4x4/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 157181,
+    "h1": "Issyk-Kul High Passes by 4x4"
+  },
+  {
+    "url": "/tours/jeep-tours/bishkek-to-osh-southern-crossing-4x4/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 171991,
+    "h1": "Bishkek to Osh - the Southern Crossing by 4x4"
+  },
+  {
+    "url": "/tours/jeep-tours/winter-4x4-issyk-kul-and-chon-kemin/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 162357,
+    "h1": "Winter 4x4 - Chon-Kemin, Issyk-Kul and Altyn-Arashan"
+  },
+  {
+    "url": "/tours/jeep-tours/kel-suu-and-naryn-4x4/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 163804,
+    "h1": "Kel-Suu and Naryn by 4x4"
+  },
+  {
+    "url": "/tours/ski-touring/ski-tour-suusamyr-and-arslanbob/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 142618,
+    "h1": "Ski Touring in Suusamyr and Arslanbob"
+  },
+  {
+    "url": "/tours/ski-touring/issyk-kul-area-ski-tour/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 140626,
+    "h1": "Ski Touring in the Issyk-Kul Region"
+  },
+  {
+    "url": "/tours/ski-touring/ski-tour-ala-archa-and-arabel/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 151304,
+    "h1": "Ski Touring in Ala-Archa and the Arabel Valley"
+  },
+  {
+    "url": "/tours/ski-touring/issyk-kul-area-ski-tour-stay-yurt-camp/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 143980,
+    "h1": "Issyk-Kul Ski Touring with Yurt Camps"
+  },
+  {
+    "url": "/tours/mountaineering/7000m-peaks-expeditions/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 129547,
+    "h1": "7000m Peaks: Lenin Peak, Khan Tengri and Pobeda Peak Expeditions"
+  },
+  {
+    "url": "/tours/mountaineering/arabel-syrt-valley-ascent-it-tish/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 120568,
+    "h1": "Ascents in the Arabel Valley and It-Tish"
+  },
+  {
+    "url": "/tours/mountaineering/ala-kul-lake-trekking-and-ascent/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 137563,
+    "h1": "Ala-Kul Lake Trek and Ascent"
+  },
+  {
+    "url": "/tours/mountaineering/kuilu-range-mountaineering/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 140504,
+    "h1": "Mountaineering in the Kuilu Range"
+  },
+  {
+    "url": "/tours/mountaineering/mountaineering-ala-archa-national-park/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 138545,
+    "h1": "Mountaineering in Ala-Archa National Park"
+  },
+  {
+    "url": "/tours/horse-riding/acquaintance-kyrgyz-horse/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 143273,
+    "h1": "Getting to Know the Kyrgyz Horse"
+  },
+  {
+    "url": "/tours/horse-riding/horse-riding-son-kul-lake/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 145594,
+    "h1": "Horse Riding to Son-Kul Lake"
+  },
+  {
+    "url": "/tours/cycling/five-hundred-tien-shan-miles/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 152677,
+    "h1": "Five Hundred Tien Shan Miles"
+  },
+  {
+    "url": "/tours/trekking/trek-son-kul-lake/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 134373,
+    "h1": "Trek to Son-Kul Lake"
+  },
+  {
+    "url": "/tours/trekking/djany-korgon-trekking-and-ascent/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 141870,
+    "h1": "Djany-Korgon Trek and Ascent"
+  },
+  {
+    "url": "/tours/trekking/trek-sary-chelek-lake/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 159274,
+    "h1": "Trek to Sary-Chelek Lake"
+  },
+  {
+    "url": "/tours/trekking/aksuu-traverse/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 150516,
+    "h1": "Aksuu Traverse"
+  },
+  {
+    "url": "/tours/trekking/asian-patagonia/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 150547,
+    "h1": "Asian Patagonia"
+  },
+  {
+    "url": "/tours/trekking/altyn-kungey-trail/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 135842,
+    "h1": "Altyn-Kungey Trail"
+  },
+  {
+    "url": "/tours/day-trips/eagle-hunting-show/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 99172,
+    "h1": "Eagle Hunting Show"
+  },
+  {
+    "url": "/tours/day-trips/one-day-ascent-zelenkovoy-peak/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 98948,
+    "h1": "One-Day Ascent of Zelenkovoy Peak"
+  },
+  {
+    "url": "/tours/day-trips/ala-archa-national-park/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 126690,
+    "h1": "Ala-Archa National Park"
+  },
+  {
+    "url": "/tours/day-trips/rock-climbing-training/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 98276,
+    "h1": "Rock Climbing Training"
+  },
+  {
+    "url": "/tours/day-trips/felt-workshop/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 103416,
+    "h1": "Felt Workshop"
+  },
+  {
+    "url": "/contact/thank-you/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 78314,
+    "h1": "That reached us"
+  },
+  {
+    "url": "/destinations/karkara/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 92345,
+    "h1": "Karkara valley"
+  },
+  {
+    "url": "/destinations/skazka/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 92822,
+    "h1": "Skazka canyon"
+  },
+  {
+    "url": "/destinations/jyrgalan/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 93145,
+    "h1": "Jyrgalan"
+  },
+  {
+    "url": "/destinations/song-kul/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 139515,
+    "h1": "Song-Kul"
+  },
+  {
+    "url": "/destinations/kyrchyn/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 89205,
+    "h1": "Kyrchyn"
+  },
+  {
+    "url": "/destinations/tamga/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 94209,
+    "h1": "Tamga"
+  },
+  {
+    "url": "/destinations/chatyr-kul/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 94969,
+    "h1": "Chatyr-Kul and Torugart"
+  },
+  {
+    "url": "/destinations/barskoon/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 94423,
+    "h1": "Barskoon"
+  },
+  {
+    "url": "/destinations/cholpon-ata/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 93614,
+    "h1": "Cholpon-Ata"
+  },
+  {
+    "url": "/destinations/kyzyl-oi/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 93183,
+    "h1": "Kyzyl-Oi"
+  },
+  {
+    "url": "/destinations/arabel/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 93021,
+    "h1": "Arabel plateau"
+  },
+  {
+    "url": "/destinations/alay-valley/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 92558,
+    "h1": "Alay valley"
+  },
+  {
+    "url": "/destinations/boz-salkyn/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 87821,
+    "h1": "Boz-Salkyn valley"
+  },
+  {
+    "url": "/destinations/sary-jaz/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 89669,
+    "h1": "Sary-Jaz valley"
+  },
+  {
+    "url": "/destinations/saimaluu-tash/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 93417,
+    "h1": "Saimaluu-Tash"
+  },
+  {
+    "url": "/destinations/karakol/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 96306,
+    "h1": "Karakol"
+  },
+  {
+    "url": "/destinations/chon-kemin/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 93812,
+    "h1": "Chon-Kemin"
+  },
+  {
+    "url": "/destinations/ala-kul/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 129345,
+    "h1": "Ala-Kul"
+  },
+  {
+    "url": "/destinations/sary-chelek/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 93183,
+    "h1": "Sary-Chelek"
+  },
+  {
+    "url": "/destinations/kok-moinok/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 87872,
+    "h1": "Kok-Moinok canyons"
+  },
+  {
+    "url": "/destinations/issyk-kul/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 91544,
+    "h1": "Issyk-Kul"
+  },
+  {
+    "url": "/destinations/tash-rabat/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 103570,
+    "h1": "Tash-Rabat"
+  },
+  {
+    "url": "/destinations/osh/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 93509,
+    "h1": "Osh"
+  },
+  {
+    "url": "/destinations/bokonbayevo/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 94557,
+    "h1": "Bokonbayevo"
+  },
+  {
+    "url": "/destinations/kel-suu/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 138081,
+    "h1": "Kel-Suu"
+  },
+  {
+    "url": "/destinations/jeti-oguz/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 94306,
+    "h1": "Jeti-Oguz"
+  },
+  {
+    "url": "/destinations/kol-ukok/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 93048,
+    "h1": "Kol-Ukok"
+  },
+  {
+    "url": "/destinations/inylchek/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 97560,
+    "h1": "Inylchek and Lake Merzbacher"
+  },
+  {
+    "url": "/destinations/burana/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 92712,
+    "h1": "Burana"
+  },
+  {
+    "url": "/destinations/bishkek/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 88024,
+    "h1": "Bishkek"
+  },
+  {
+    "url": "/destinations/kazarman/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 92962,
+    "h1": "Kazarman"
+  },
+  {
+    "url": "/destinations/altyn-arashan/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 96316,
+    "h1": "Altyn-Arashan"
+  },
+  {
+    "url": "/destinations/arslanbob/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 93236,
+    "h1": "Arslanbob"
+  },
+  {
+    "url": "/destinations/ala-archa/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 93456,
+    "h1": "Ala-Archa"
+  },
+  {
+    "url": "/destinations/suusamyr/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 93116,
+    "h1": "Suusamyr"
+  },
+  {
+    "url": "/heritage/kochkor-2003/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 80178,
+    "h1": "Cutting a border, Kochkor"
+  },
+  {
+    "url": "/heritage/ala-kul-1998/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 86007,
+    "h1": "Ala-Kul, second season"
+  },
+  {
+    "url": "/ru/practical/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 97817,
+    "h1": "Полезная информация"
+  },
+  {
+    "url": "/ru/tours/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 236630,
+    "h1": "Туры"
+  },
+  {
+    "url": "/ru/contact/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 81395,
+    "h1": "Контакты"
+  },
+  {
+    "url": "/ru/faq/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 177099,
+    "h1": "Часто задаваемые вопросы"
+  },
+  {
+    "url": "/ru/destinations/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 188050,
+    "h1": "Направления"
+  },
+  {
+    "url": "/ru/heritage/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 99680,
+    "h1": "Наследие"
+  },
+  {
+    "url": "/ru/about/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 93275,
+    "h1": "О нас"
+  },
+  {
+    "url": "/ru/blog/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 79168,
+    "h1": "Журнал"
+  },
+  {
+    "url": "/ru/compare/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 83694,
+    "h1": "Как выбрать поездку"
+  },
+  {
+    "url": "/ru/glossary/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 133988,
+    "h1": "Словарь"
+  },
+  {
+    "url": "/ru/guesthouse/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 74496,
+    "h1": "Дом в Тамге"
+  },
+  {
+    "url": "/ru/reviews/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 73017,
+    "h1": "Отзывы"
+  },
+  {
+    "url": "/ru/practical/visas-and-entry/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 87836,
+    "h1": "Do I need a visa to visit Kyrgyzstan?"
+  },
+  {
+    "url": "/ru/practical/when-to-visit/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 87662,
+    "h1": "When is the best time to visit Kyrgyzstan?"
+  },
+  {
+    "url": "/ru/practical/money-and-costs/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 87692,
+    "h1": "What does a trip cost, and how should I carry money?"
+  },
+  {
+    "url": "/ru/practical/getting-there/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 87276,
+    "h1": "How do I get to Kyrgyzstan?"
+  },
+  {
+    "url": "/ru/practical/altitude-and-acclimatisation/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 102885,
+    "h1": "How high do your trips go, and how do I acclimatise?"
+  },
+  {
+    "url": "/ru/practical/connectivity-and-power/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 86949,
+    "h1": "Will I have phone signal and somewhere to charge?"
+  },
+  {
+    "url": "/ru/practical/what-to-pack/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 102327,
+    "h1": "What should I pack for a trip in Kyrgyzstan?"
+  },
+  {
+    "url": "/ru/practical/travelling-with-children/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 99498,
+    "h1": "Can I bring children, and what works at what age?"
+  },
+  {
+    "url": "/ru/practical/safety-insurance-rescue/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 88794,
+    "h1": "Is Kyrgyzstan safe, and what insurance do I need?"
+  },
+  {
+    "url": "/ru/practical/food-and-diets/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 87551,
+    "h1": "What is the food like, and can you cater for my diet?"
+  },
+  {
+    "url": "/ru/practical/responsible-travel/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 103114,
+    "h1": "How should I behave in a yurt, and how do I travel here responsibly?"
+  },
+  {
+    "url": "/ru/practical/solo-and-women-travellers/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 88407,
+    "h1": "Is Kyrgyzstan good for solo travellers and for women travelling alone?"
+  },
+  {
+    "url": "/ru/tours/classic/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 110975,
+    "h1": "Экскурсионные туры"
+  },
+  {
+    "url": "/ru/tours/jeep-tours/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 116662,
+    "h1": "Джип-туры"
+  },
+  {
+    "url": "/ru/tours/ski-touring/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 110048,
+    "h1": "Лыжные туры и бэккантри"
+  },
+  {
+    "url": "/ru/tours/mountaineering/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 111746,
+    "h1": "Восхождения"
+  },
+  {
+    "url": "/ru/tours/horse-riding/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 97088,
+    "h1": "Конные туры"
+  },
+  {
+    "url": "/ru/tours/cycling/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 93514,
+    "h1": "Велосипедные туры"
+  },
+  {
+    "url": "/ru/tours/trekking/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 119874,
+    "h1": "Треккинг"
+  },
+  {
+    "url": "/ru/tours/day-trips/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 98965,
+    "h1": "Туры выходного дня и дополнения"
+  },
+  {
+    "url": "/ru/tours/classic/snowy-mountains-and-golden-sands-issyk-kul-lake/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 153112,
+    "h1": "Снежные горы и золотые пески Иссык-Куля"
+  },
+  {
+    "url": "/ru/tours/classic/oriental-flavor-kyrgyzstan/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 154629,
+    "h1": "Восточный колорит Кыргызстана"
+  },
+  {
+    "url": "/ru/tours/classic/classic-program/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 156487,
+    "h1": "Классический тур"
+  },
+  {
+    "url": "/ru/tours/classic/kyrgyzstan-country-tien-shan/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 154515,
+    "h1": "Кыргызстан — страна Тянь-Шаня"
+  },
+  {
+    "url": "/ru/tours/jeep-tours/issyk-kul-high-passes-4x4/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 162423,
+    "h1": "Высокие перевалы Иссык-Куля на внедорожниках"
+  },
+  {
+    "url": "/ru/tours/jeep-tours/bishkek-to-osh-southern-crossing-4x4/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 180717,
+    "h1": "Бишкек - Ош: южный траверс на внедорожниках"
+  },
+  {
+    "url": "/ru/tours/jeep-tours/winter-4x4-issyk-kul-and-chon-kemin/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 165937,
+    "h1": "Зимний джип-тур: Чон-Кемин, Иссык-Куль и Алтын-Арашан"
+  },
+  {
+    "url": "/ru/tours/jeep-tours/kel-suu-and-naryn-4x4/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 172778,
+    "h1": "Кел-Суу и Нарын на внедорожниках"
+  },
+  {
+    "url": "/ru/tours/ski-touring/ski-tour-suusamyr-and-arslanbob/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 145744,
+    "h1": "Скитур в Суусамырской долине и Арсланбобе"
+  },
+  {
+    "url": "/ru/tours/ski-touring/issyk-kul-area-ski-tour/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 141579,
+    "h1": "Скитур в Иссык-Кульской области"
+  },
+  {
+    "url": "/ru/tours/ski-touring/ski-tour-ala-archa-and-arabel/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 152831,
+    "h1": "Скитур в Ала-Арче и долине Арабель"
+  },
+  {
+    "url": "/ru/tours/ski-touring/issyk-kul-area-ski-tour-stay-yurt-camp/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 142890,
+    "h1": "Скитур в районе Иссык-Куля с юрточными лагерями"
+  },
+  {
+    "url": "/ru/tours/mountaineering/7000m-peaks-expeditions/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 135513,
+    "h1": "Семитысячники: восхождения на пик Ленина, Хан-Тенгри и пик Победы"
+  },
+  {
+    "url": "/ru/tours/mountaineering/arabel-syrt-valley-ascent-it-tish/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 120864,
+    "h1": "Восхождения в долине Арабель и на Ит-Тиш"
+  },
+  {
+    "url": "/ru/tours/mountaineering/ala-kul-lake-trekking-and-ascent/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 134623,
+    "h1": "Озеро Ала-Куль: трек и восхождение"
+  },
+  {
+    "url": "/ru/tours/mountaineering/kuilu-range-mountaineering/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 140487,
+    "h1": "Восхождения в районе хребта Куйлю"
+  },
+  {
+    "url": "/ru/tours/mountaineering/mountaineering-ala-archa-national-park/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 140368,
+    "h1": "Восхождения в природном парке Ала-Арча"
+  },
+  {
+    "url": "/ru/tours/horse-riding/acquaintance-kyrgyz-horse/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 145868,
+    "h1": "Знакомство с киргизской лошадью"
+  },
+  {
+    "url": "/ru/tours/horse-riding/horse-riding-son-kul-lake/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 144764,
+    "h1": "Конный трек к озеру Сон-Куль"
+  },
+  {
+    "url": "/ru/tours/cycling/five-hundred-tien-shan-miles/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 156693,
+    "h1": "Пять сотен миль по Тянь-Шаню"
+  },
+  {
+    "url": "/ru/tours/trekking/trek-son-kul-lake/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 138579,
+    "h1": "Трек к озеру Сон-Куль"
+  },
+  {
+    "url": "/ru/tours/trekking/djany-korgon-trekking-and-ascent/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 144926,
+    "h1": "Джаны-Коргон: трек и восхождение"
+  },
+  {
+    "url": "/ru/tours/trekking/trek-sary-chelek-lake/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 165770,
+    "h1": "Трек к озеру Сары-Челек"
+  },
+  {
+    "url": "/ru/tours/trekking/aksuu-traverse/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 153086,
+    "h1": "Траверс Аксуу"
+  },
+  {
+    "url": "/ru/tours/trekking/asian-patagonia/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 155120,
+    "h1": "Азиатская Патагония"
+  },
+  {
+    "url": "/ru/tours/trekking/altyn-kungey-trail/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 147113,
+    "h1": "Алтын-Кюнгей"
+  },
+  {
+    "url": "/ru/tours/day-trips/eagle-hunting-show/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 99305,
+    "h1": "Шоу соколиной охоты"
+  },
+  {
+    "url": "/ru/tours/day-trips/one-day-ascent-zelenkovoy-peak/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 99224,
+    "h1": "Однодневное восхождение на пик Зеленковой"
+  },
+  {
+    "url": "/ru/tours/day-trips/ala-archa-national-park/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 108443,
+    "h1": "Природный парк Ала-Арча"
+  },
+  {
+    "url": "/ru/tours/day-trips/rock-climbing-training/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 98194,
+    "h1": "Скальные занятия"
+  },
+  {
+    "url": "/ru/tours/day-trips/felt-workshop/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 105695,
+    "h1": "Мастер-класс по валянию"
+  },
+  {
+    "url": "/ru/contact/thank-you/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 79487,
+    "h1": "Мы получили запрос"
+  },
+  {
+    "url": "/ru/destinations/karkara/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 99468,
+    "h1": "Долина Каркара"
+  },
+  {
+    "url": "/ru/destinations/skazka/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 98739,
+    "h1": "Сказка"
+  },
+  {
+    "url": "/ru/destinations/jyrgalan/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 99434,
+    "h1": "Жыргалан"
+  },
+  {
+    "url": "/ru/destinations/song-kul/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 151819,
+    "h1": "Сон-Куль"
+  },
+  {
+    "url": "/ru/destinations/tamga/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 100710,
+    "h1": "Тамга"
+  },
+  {
+    "url": "/ru/destinations/chatyr-kul/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 102232,
+    "h1": "Чатыр-Куль и Торугарт"
+  },
+  {
+    "url": "/ru/destinations/barskoon/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 100938,
+    "h1": "Барскоон"
+  },
+  {
+    "url": "/ru/destinations/cholpon-ata/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 100432,
+    "h1": "Чолпон-Ата"
+  },
+  {
+    "url": "/ru/destinations/kyzyl-oi/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 99860,
+    "h1": "Кызыл-Ой"
+  },
+  {
+    "url": "/ru/destinations/arabel/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 99251,
+    "h1": "Арабель"
+  },
+  {
+    "url": "/ru/destinations/alay-valley/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 99316,
+    "h1": "Алайская долина"
+  },
+  {
+    "url": "/ru/destinations/saimaluu-tash/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 100302,
+    "h1": "Саймалуу-Таш"
+  },
+  {
+    "url": "/ru/destinations/karakol/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 103177,
+    "h1": "Каракол"
+  },
+  {
+    "url": "/ru/destinations/chon-kemin/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 100109,
+    "h1": "Чон-Кемин"
+  },
+  {
+    "url": "/ru/destinations/ala-kul/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 139630,
+    "h1": "Ала-Куль"
+  },
+  {
+    "url": "/ru/destinations/sary-chelek/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 99710,
+    "h1": "Сары-Челек"
+  },
+  {
+    "url": "/ru/destinations/issyk-kul/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 98012,
+    "h1": "Иссык-Куль"
+  },
+  {
+    "url": "/ru/destinations/tash-rabat/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 110889,
+    "h1": "Таш-Рабат"
+  },
+  {
+    "url": "/ru/destinations/osh/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 100471,
+    "h1": "Ош"
+  },
+  {
+    "url": "/ru/destinations/bokonbayevo/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 101536,
+    "h1": "Боконбаево"
+  },
+  {
+    "url": "/ru/destinations/kel-suu/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 150470,
+    "h1": "Кель-Суу"
+  },
+  {
+    "url": "/ru/destinations/jeti-oguz/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 100751,
+    "h1": "Жети-Огуз"
+  },
+  {
+    "url": "/ru/destinations/kol-ukok/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 99116,
+    "h1": "Кёль-Укок"
+  },
+  {
+    "url": "/ru/destinations/inylchek/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 105859,
+    "h1": "Иныльчек и озеро Мерцбахера"
+  },
+  {
+    "url": "/ru/destinations/burana/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 98920,
+    "h1": "Бурана"
+  },
+  {
+    "url": "/ru/destinations/kazarman/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 99000,
+    "h1": "Казарман"
+  },
+  {
+    "url": "/ru/destinations/altyn-arashan/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 103231,
+    "h1": "Алтын-Арашан"
+  },
+  {
+    "url": "/ru/destinations/arslanbob/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 99410,
+    "h1": "Арсланбоб"
+  },
+  {
+    "url": "/ru/destinations/ala-archa/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 100055,
+    "h1": "Ала-Арча"
+  },
+  {
+    "url": "/ru/destinations/suusamyr/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 99581,
+    "h1": "Суусамыр"
+  },
+  {
+    "url": "/ru/heritage/kochkor-2003/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 81271,
+    "h1": "Cutting a border, Kochkor"
+  },
+  {
+    "url": "/ru/heritage/ala-kul-1998/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 87250,
+    "h1": "Ala-Kul, second season"
+  },
+  {
+    "url": "/ru/blog/reading-a-shyrdak/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 75286,
+    "h1": "Как читать ширдак"
+  },
+  {
+    "url": "/ru/blog/acclimatising-properly/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 75199,
+    "h1": "Как правильно акклиматизироваться"
+  },
+  {
+    "url": "/ru/blog/first-season-1997/",
+    "lang": "ru",
+    "noindex": true,
+    "bytes": 77171,
+    "h1": "Первый сезон, 1997"
+  },
+  {
+    "url": "/ru/compare/kyrgyzstan-first-central-asia-trip/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 115051,
+    "h1": "Is Kyrgyzstan a good country for a first trip to Central Asia?"
+  },
+  {
+    "url": "/ru/compare/song-kul-or-kel-suu/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 112665,
+    "h1": "Song-Kul or Kel-Suu — which high lake should I visit in Kyrgyzstan?"
+  },
+  {
+    "url": "/ru/compare/trekking-or-horse-riding/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 113710,
+    "h1": "Should I go trekking or horse riding in Kyrgyzstan?"
+  },
+  {
+    "url": "/ru/compare/when-to-visit-kyrgyzstan/",
+    "lang": "ru",
+    "noindex": false,
+    "bytes": 114501,
+    "h1": "What is the best month to visit Kyrgyzstan, and which months should I avoid?"
+  },
+  {
+    "url": "/blog/reading-a-shyrdak/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 73689,
+    "h1": "How to read a shyrdak"
+  },
+  {
+    "url": "/blog/acclimatising-properly/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 73856,
+    "h1": "Acclimatising properly"
+  },
+  {
+    "url": "/blog/first-season-1997/",
+    "lang": "en",
+    "noindex": true,
+    "bytes": 75843,
+    "h1": "The first season, 1997"
+  },
+  {
+    "url": "/compare/kyrgyzstan-first-central-asia-trip/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 113271,
+    "h1": "Is Kyrgyzstan a good country for a first trip to Central Asia?"
+  },
+  {
+    "url": "/compare/song-kul-or-kel-suu/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 111004,
+    "h1": "Song-Kul or Kel-Suu — which high lake should I visit in Kyrgyzstan?"
+  },
+  {
+    "url": "/compare/trekking-or-horse-riding/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 112054,
+    "h1": "Should I go trekking or horse riding in Kyrgyzstan?"
+  },
+  {
+    "url": "/compare/when-to-visit-kyrgyzstan/",
+    "lang": "en",
+    "noindex": false,
+    "bytes": 112686,
+    "h1": "What is the best month to visit Kyrgyzstan, and which months should I avoid?"
+  },
+  {
+    "url": "/de/practical/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 96350,
+    "h1": "Praktische Hinweise"
+  },
+  {
+    "url": "/de/tours/",
+    "lang": "de",
+    "noindex": true,
+    "bytes": 73403,
+    "h1": "Reisen"
+  },
+  {
+    "url": "/de/contact/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 80273,
+    "h1": "Kontakt"
+  },
+  {
+    "url": "/de/faq/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 175192,
+    "h1": "Häufig gestellte Fragen"
+  },
+  {
+    "url": "/de/destinations/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 78353,
+    "h1": "Reiseziele"
+  },
+  {
+    "url": "/de/heritage/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 94918,
+    "h1": "Kulturerbe"
+  },
+  {
+    "url": "/de/about/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 91727,
+    "h1": "Über uns"
+  },
+  {
+    "url": "/de/blog/",
+    "lang": "de",
+    "noindex": true,
+    "bytes": 77984,
+    "h1": "Journal"
+  },
+  {
+    "url": "/de/compare/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 82217,
+    "h1": "Die passende Reise finden"
+  },
+  {
+    "url": "/de/glossary/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 133866,
+    "h1": "Glossar"
+  },
+  {
+    "url": "/de/guesthouse/",
+    "lang": "de",
+    "noindex": true,
+    "bytes": 73443,
+    "h1": "Das Haus in Tamga"
+  },
+  {
+    "url": "/de/reviews/",
+    "lang": "de",
+    "noindex": true,
+    "bytes": 72159,
+    "h1": "Bewertungen"
+  },
+  {
+    "url": "/de/practical/visas-and-entry/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 87127,
+    "h1": "Do I need a visa to visit Kyrgyzstan?"
+  },
+  {
+    "url": "/de/practical/when-to-visit/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 86953,
+    "h1": "When is the best time to visit Kyrgyzstan?"
+  },
+  {
+    "url": "/de/practical/money-and-costs/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 86983,
+    "h1": "What does a trip cost, and how should I carry money?"
+  },
+  {
+    "url": "/de/practical/getting-there/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 86567,
+    "h1": "How do I get to Kyrgyzstan?"
+  },
+  {
+    "url": "/de/practical/altitude-and-acclimatisation/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 87810,
+    "h1": "How high do your trips go, and how do I acclimatise?"
+  },
+  {
+    "url": "/de/practical/connectivity-and-power/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 86240,
+    "h1": "Will I have phone signal and somewhere to charge?"
+  },
+  {
+    "url": "/de/practical/what-to-pack/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 87202,
+    "h1": "What should I pack for a trip in Kyrgyzstan?"
+  },
+  {
+    "url": "/de/practical/travelling-with-children/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 86938,
+    "h1": "Can I bring children, and what works at what age?"
+  },
+  {
+    "url": "/de/practical/safety-insurance-rescue/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 88085,
+    "h1": "Is Kyrgyzstan safe, and what insurance do I need?"
+  },
+  {
+    "url": "/de/practical/food-and-diets/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 86842,
+    "h1": "What is the food like, and can you cater for my diet?"
+  },
+  {
+    "url": "/de/practical/responsible-travel/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 86912,
+    "h1": "How should I behave in a yurt, and how do I travel here responsibly?"
+  },
+  {
+    "url": "/de/practical/solo-and-women-travellers/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 87698,
+    "h1": "Is Kyrgyzstan good for solo travellers and for women travelling alone?"
+  },
+  {
+    "url": "/de/contact/thank-you/",
+    "lang": "de",
+    "noindex": true,
+    "bytes": 78585,
+    "h1": "Das ist bei uns angekommen"
+  },
+  {
+    "url": "/de/heritage/kochkor-2003/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 79690,
+    "h1": "Cutting a border, Kochkor"
+  },
+  {
+    "url": "/de/heritage/ala-kul-1998/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 84426,
+    "h1": "Ala-Kul, second season"
+  },
+  {
+    "url": "/de/blog/reading-a-shyrdak/",
+    "lang": "de",
+    "noindex": true,
+    "bytes": 73909,
+    "h1": "Wie man einen Schyrdak liest"
+  },
+  {
+    "url": "/de/blog/acclimatising-properly/",
+    "lang": "de",
+    "noindex": true,
+    "bytes": 74104,
+    "h1": "Richtig akklimatisieren"
+  },
+  {
+    "url": "/de/blog/first-season-1997/",
+    "lang": "de",
+    "noindex": true,
+    "bytes": 76058,
+    "h1": "Die erste Saison, 1997"
+  },
+  {
+    "url": "/de/compare/kyrgyzstan-first-central-asia-trip/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 113652,
+    "h1": "Is Kyrgyzstan a good country for a first trip to Central Asia?"
+  },
+  {
+    "url": "/de/compare/song-kul-or-kel-suu/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 111262,
+    "h1": "Song-Kul or Kel-Suu — which high lake should I visit in Kyrgyzstan?"
+  },
+  {
+    "url": "/de/compare/trekking-or-horse-riding/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 112314,
+    "h1": "Should I go trekking or horse riding in Kyrgyzstan?"
+  },
+  {
+    "url": "/de/compare/when-to-visit-kyrgyzstan/",
+    "lang": "de",
+    "noindex": false,
+    "bytes": 113025,
+    "h1": "What is the best month to visit Kyrgyzstan, and which months should I avoid?"
+  },
+  {
+    "url": "/fr/practical/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 96369,
+    "h1": "Infos pratiques"
+  },
+  {
+    "url": "/fr/tours/",
+    "lang": "fr",
+    "noindex": true,
+    "bytes": 73431,
+    "h1": "Voyages"
+  },
+  {
+    "url": "/fr/contact/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 80245,
+    "h1": "Contact"
+  },
+  {
+    "url": "/fr/faq/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 175456,
+    "h1": "Questions fréquentes"
+  },
+  {
+    "url": "/fr/destinations/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 78630,
+    "h1": "Destinations"
+  },
+  {
+    "url": "/fr/heritage/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 95068,
+    "h1": "Patrimoine"
+  },
+  {
+    "url": "/fr/about/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 91948,
+    "h1": "À propos"
+  },
+  {
+    "url": "/fr/blog/",
+    "lang": "fr",
+    "noindex": true,
+    "bytes": 78020,
+    "h1": "Journal"
+  },
+  {
+    "url": "/fr/compare/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 82216,
+    "h1": "Choisir son voyage"
+  },
+  {
+    "url": "/fr/glossary/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 133711,
+    "h1": "Glossaire"
+  },
+  {
+    "url": "/fr/guesthouse/",
+    "lang": "fr",
+    "noindex": true,
+    "bytes": 73461,
+    "h1": "La maison de Tamga"
+  },
+  {
+    "url": "/fr/reviews/",
+    "lang": "fr",
+    "noindex": true,
+    "bytes": 72145,
+    "h1": "Avis"
+  },
+  {
+    "url": "/fr/practical/visas-and-entry/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 87092,
+    "h1": "Do I need a visa to visit Kyrgyzstan?"
+  },
+  {
+    "url": "/fr/practical/when-to-visit/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 86918,
+    "h1": "When is the best time to visit Kyrgyzstan?"
+  },
+  {
+    "url": "/fr/practical/money-and-costs/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 86948,
+    "h1": "What does a trip cost, and how should I carry money?"
+  },
+  {
+    "url": "/fr/practical/getting-there/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 86532,
+    "h1": "How do I get to Kyrgyzstan?"
+  },
+  {
+    "url": "/fr/practical/altitude-and-acclimatisation/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 87775,
+    "h1": "How high do your trips go, and how do I acclimatise?"
+  },
+  {
+    "url": "/fr/practical/connectivity-and-power/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 86205,
+    "h1": "Will I have phone signal and somewhere to charge?"
+  },
+  {
+    "url": "/fr/practical/what-to-pack/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 87167,
+    "h1": "What should I pack for a trip in Kyrgyzstan?"
+  },
+  {
+    "url": "/fr/practical/travelling-with-children/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 86903,
+    "h1": "Can I bring children, and what works at what age?"
+  },
+  {
+    "url": "/fr/practical/safety-insurance-rescue/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 88050,
+    "h1": "Is Kyrgyzstan safe, and what insurance do I need?"
+  },
+  {
+    "url": "/fr/practical/food-and-diets/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 86807,
+    "h1": "What is the food like, and can you cater for my diet?"
+  },
+  {
+    "url": "/fr/practical/responsible-travel/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 86877,
+    "h1": "How should I behave in a yurt, and how do I travel here responsibly?"
+  },
+  {
+    "url": "/fr/practical/solo-and-women-travellers/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 87663,
+    "h1": "Is Kyrgyzstan good for solo travellers and for women travelling alone?"
+  },
+  {
+    "url": "/fr/contact/thank-you/",
+    "lang": "fr",
+    "noindex": true,
+    "bytes": 78578,
+    "h1": "Nous l’avons bien reçue"
+  },
+  {
+    "url": "/fr/heritage/kochkor-2003/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 79691,
+    "h1": "Cutting a border, Kochkor"
+  },
+  {
+    "url": "/fr/heritage/ala-kul-1998/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 84438,
+    "h1": "Ala-Kul, second season"
+  },
+  {
+    "url": "/fr/blog/reading-a-shyrdak/",
+    "lang": "fr",
+    "noindex": true,
+    "bytes": 73832,
+    "h1": "Comment lire un shyrdak"
+  },
+  {
+    "url": "/fr/blog/acclimatising-properly/",
+    "lang": "fr",
+    "noindex": true,
+    "bytes": 74054,
+    "h1": "S’acclimater correctement"
+  },
+  {
+    "url": "/fr/blog/first-season-1997/",
+    "lang": "fr",
+    "noindex": true,
+    "bytes": 76039,
+    "h1": "La première saison, 1997"
+  },
+  {
+    "url": "/fr/compare/kyrgyzstan-first-central-asia-trip/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 113637,
+    "h1": "Is Kyrgyzstan a good country for a first trip to Central Asia?"
+  },
+  {
+    "url": "/fr/compare/song-kul-or-kel-suu/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 111252,
+    "h1": "Song-Kul or Kel-Suu — which high lake should I visit in Kyrgyzstan?"
+  },
+  {
+    "url": "/fr/compare/trekking-or-horse-riding/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 112305,
+    "h1": "Should I go trekking or horse riding in Kyrgyzstan?"
+  },
+  {
+    "url": "/fr/compare/when-to-visit-kyrgyzstan/",
+    "lang": "fr",
+    "noindex": false,
+    "bytes": 113008,
+    "h1": "What is the best month to visit Kyrgyzstan, and which months should I avoid?"
+  }
+]

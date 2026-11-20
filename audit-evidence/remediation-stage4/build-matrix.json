@@ -1,0 +1,22 @@
+[
+  {
+    "name": "baseline",
+    "passed": true,
+    "seconds": 15
+  },
+  {
+    "name": "production",
+    "passed": true,
+    "seconds": 19
+  },
+  {
+    "name": "preview",
+    "passed": true,
+    "seconds": 17
+  },
+  {
+    "name": "browser",
+    "passed": true,
+    "seconds": 17
+  }
+]

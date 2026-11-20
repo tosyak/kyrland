@@ -426,7 +426,7 @@ const en = {
     '{brand} is a family-run company organizing travel in Kyrgyzstan since 1997.',
   'home.since': 'Guiding since',
   'home.seasons': 'seasons',
-  'home.planTrip': 'Plan a trip',
+  'home.planTrip': 'Plan a Trip',
   'home.archiveHeading': 'We filmed it',
   'home.archiveLead':
     'Every season since the first has been filmed — on VHS, then Hi8, then digitally. The tapes are being catalogued and restored.',

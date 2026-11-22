@@ -313,6 +313,34 @@ function assertReferentialIntegrity(store: ContentStore): void {
 }
 
 /**
+ * Destination templates own the page title and render it as the one h1. A
+ * level-one heading in the Markdown body would therefore create an invalid
+ * document outline that is easy to miss in editorial review but visible to
+ * crawlers and assistive technology.
+ */
+function assertDestinationHeadingHierarchy(destinations: DestinationEntry[]): void {
+  const problems: string[] = [];
+
+  for (const destination of destinations) {
+    const lines = destination.body?.split('\n') ?? [];
+    for (const [index, line] of lines.entries()) {
+      if (/^#\s+/.test(line)) {
+        problems.push(
+          `destinations/${destination.data.locale}/${destination.data.slug}:${index + 1} ` +
+            'uses a level-one Markdown heading; start body sections with ## because the page template owns h1',
+        );
+      }
+    }
+  }
+
+  if (problems.length > 0) {
+    throw new Error(
+      `content: ${problems.length} destination body heading error(s).\n  ${problems.join('\n  ')}`,
+    );
+  }
+}
+
+/**
  * Ids are built from frontmatter, so a file filed under the wrong locale folder
  * would still load — it would just be wrong. This catches that.
  */
@@ -406,6 +434,7 @@ export function load(): Promise<ContentStore> {
     };
 
     assertFilesMatchFrontmatter(store);
+    assertDestinationHeadingHierarchy(store.destinations);
     assertReferentialIntegrity(store);
     return store;
   };

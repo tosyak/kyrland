@@ -11,9 +11,17 @@ export interface Props {
   sizes: string;
   headingClass?: string;
   compact?: boolean;
+  descriptionOnDesktop?: boolean;
 }
 
-const { category, locale, sizes, headingClass = 'text-xl', compact = false } = Astro.props;
+const {
+  category,
+  locale,
+  sizes,
+  headingClass = 'text-xl',
+  compact = false,
+  descriptionOnDesktop = false,
+} = Astro.props;
 const { slug, name, intro } = category.data;
 ---
 
@@ -38,6 +46,15 @@ const { slug, name, intro } = category.data;
         {name}
       </a>
     </h3>
-    {!compact && <p class="text-ink-muted mt-2 flex-1 text-sm leading-relaxed">{intro}</p>}
+    {(!compact || descriptionOnDesktop) && (
+      <p
+        class:list={[
+          'text-ink-muted mt-2 flex-1 text-sm leading-relaxed',
+          compact && descriptionOnDesktop && 'hidden lg:block',
+        ]}
+      >
+        {intro}
+      </p>
+    )}
   </div>
 </article>

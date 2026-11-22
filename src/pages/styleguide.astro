@@ -786,7 +786,7 @@ const contents = [
 
     <Specimen
       label="CategoryCard — default and compact"
-      note="The catalogue keeps the descriptive card. The homepage uses eight equal compact cards: the image and title are enough to choose a category, while the category page carries the description."
+      note="The catalogue keeps the descriptive card. The homepage uses eight equal responsive cards: image and title stay compact below lg; the category description returns in the four-column desktop grid."
       bare
     >
       <div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
@@ -808,6 +808,7 @@ const contents = [
                   locale={locale}
                   sizes="(min-width: 64rem) 16rem, calc((100vw - 3rem) / 2)"
                   compact
+                  descriptionOnDesktop
                 />
               </li>
             ))}

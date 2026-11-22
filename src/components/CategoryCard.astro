@@ -10,9 +10,10 @@ export interface Props {
   locale: Locale;
   sizes: string;
   headingClass?: string;
+  compact?: boolean;
 }
 
-const { category, locale, sizes, headingClass = 'text-xl' } = Astro.props;
+const { category, locale, sizes, headingClass = 'text-xl', compact = false } = Astro.props;
 const { slug, name, intro } = category.data;
 ---
 
@@ -28,8 +29,8 @@ const { slug, name, intro } = category.data;
       pictureClass="block h-full"
     />
   </div>
-  <div class="flex flex-1 flex-col p-5">
-    <h3 class={headingClass}>
+  <div class:list={['flex flex-1 flex-col', compact ? 'p-3 sm:p-4' : 'p-5']}>
+    <h3 class={compact ? 'text-base leading-snug sm:text-lg' : headingClass}>
       <a
         href={localizePath(`/tours/${slug}/`, locale)}
         class="hover:text-accent-text no-underline transition-colors after:absolute after:inset-0 after:content-['']"
@@ -37,6 +38,6 @@ const { slug, name, intro } = category.data;
         {name}
       </a>
     </h3>
-    <p class="text-ink-muted mt-2 flex-1 text-sm leading-relaxed">{intro}</p>
+    {!compact && <p class="text-ink-muted mt-2 flex-1 text-sm leading-relaxed">{intro}</p>}
   </div>
 </article>

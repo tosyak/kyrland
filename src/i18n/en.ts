@@ -463,7 +463,7 @@ const en = {
     'Every season since the first has been filmed — on VHS, then Hi8, then digitally. The tapes are being catalogued and restored.',
   'home.categoriesHeading': 'What we run',
   'home.categoriesLead':
-    'Eight kinds of programme. Three of them are the reason people come to us rather than to somebody else.',
+    'Eight ways to travel in Kyrgyzstan, from day trips to multi-day journeys.',
   'home.whyHeading': 'Four things you can check',
   'home.why1': '29 years, one family',
   'home.why1Body':

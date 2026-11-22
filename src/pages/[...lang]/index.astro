@@ -115,9 +115,9 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
     ></iframe>
   </section>
 
-  {/* 2 — What we run. Three weighted, five compact. */}
+  {/* 2 — What we run. Eight equal, compact entry points. */}
   <section aria-labelledby="categories-heading" class="border-rule bg-sunk border-y">
-    <div class="mx-auto max-w-6xl px-4 py-12">
+    <div class="mx-auto max-w-6xl px-4 py-8 sm:py-10">
       <h2 id="categories-heading" class="text-2xl">
         {t(locale, 'home.categoriesHeading')}
       </h2>
@@ -125,13 +125,14 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
         {t(locale, 'home.categoriesLead')}
       </p>
 
-      <ul role="list" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <ul role="list" class="mt-6 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
         {categories.map((category) => (
           <li class="contents">
             <CategoryCard
               category={category}
               locale={locale}
-              sizes="(min-width: 72rem) 16.375rem, (min-width: 64rem) calc((100vw - 6.5rem) / 4), (min-width: 40rem) calc((100vw - 3.5rem) / 2), calc(100vw - 2rem)"
+              sizes="(min-width: 72rem) 16.75rem, (min-width: 64rem) calc((100vw - 5rem) / 4), (min-width: 40rem) calc((100vw - 3rem) / 2), calc((100vw - 2.75rem) / 2)"
+              compact
             />
           </li>
         ))}

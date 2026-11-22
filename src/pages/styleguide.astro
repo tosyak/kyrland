@@ -12,6 +12,7 @@ import Price from '../components/Price.astro';
 import StatPair from '../components/StatPair.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import TourCard from '../components/TourCard.astro';
+import CategoryCard from '../components/CategoryCard.astro';
 import DestinationCard from '../components/DestinationCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import FilterBar from '../components/FilterBar.astro';
@@ -36,6 +37,7 @@ import Picture from '../components/Picture.astro';
 import { iconPaths, type IconName } from '../components/icons';
 import { defaultLocale, locales, localeTags } from '../i18n';
 import { archive, guides, tourCategories, tours } from '../data/catalog';
+import { getCategories } from '../lib/content';
 import {
   archiveImages,
   guidePortraits,
@@ -60,6 +62,7 @@ const locale = defaultLocale;
 const tour = tours[0]!;
 const guide = guides[0]!;
 const holding = archive[0]!;
+const categories = await getCategories(locale);
 
 const neutrals = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950];
 const hues = [100, 300, 500, 700, 900];
@@ -779,6 +782,38 @@ const contents = [
           />
         </li>
       </ul>
+    </Specimen>
+
+    <Specimen
+      label="CategoryCard — default and compact"
+      note="The catalogue keeps the descriptive card. The homepage uses eight equal compact cards: the image and title are enough to choose a category, while the category page carries the description."
+      bare
+    >
+      <div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
+        <div>
+          <p class="caps text-ink-faint mb-3">default</p>
+          <CategoryCard
+            category={categories[0]!}
+            locale={locale}
+            sizes="(min-width: 64rem) 21rem, calc(100vw - 3rem)"
+          />
+        </div>
+        <div>
+          <p class="caps text-ink-faint mb-3">compact</p>
+          <ul role="list" class="grid grid-cols-2 gap-3 sm:gap-4">
+            {categories.slice(1, 5).map((category) => (
+              <li class="contents">
+                <CategoryCard
+                  category={category}
+                  locale={locale}
+                  sizes="(min-width: 64rem) 16rem, calc((100vw - 3rem) / 2)"
+                  compact
+                />
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
     </Specimen>
 
     <Specimen

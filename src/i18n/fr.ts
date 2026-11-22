@@ -428,7 +428,7 @@ const fr: UIStrings = {
     'Chaque saison depuis la première a été filmée — en VHS, puis en Hi8, puis en numérique. Les bandes sont en cours de catalogage et de restauration.',
   'home.categoriesHeading': 'Ce que nous proposons',
   'home.categoriesLead':
-    'Huit types de programmes. Trois d’entre eux sont la raison pour laquelle on vient chez nous plutôt qu’ailleurs.',
+    'Huit façons de voyager au Kirghizistan, des excursions à la journée aux itinéraires de plusieurs jours.',
   'home.whyHeading': 'Quatre choses vérifiables',
   'home.why1': '29 ans, une famille',
   'home.why1Body':

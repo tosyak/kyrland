@@ -427,7 +427,7 @@ const de: UIStrings = {
     'Jede Saison seit der ersten wurde gefilmt — erst auf VHS, dann Hi8, dann digital. Die Bänder werden katalogisiert und restauriert.',
   'home.categoriesHeading': 'Was wir anbieten',
   'home.categoriesLead':
-    'Acht Arten von Programmen. Drei davon sind der Grund, warum man zu uns kommt und nicht zu anderen.',
+    'Acht Arten, Kirgisistan zu bereisen — von Tagesausflügen bis zu mehrtägigen Routen.',
   'home.whyHeading': 'Vier Dinge, die Sie prüfen können',
   'home.why1': '29 Jahre, eine Familie',
   'home.why1Body':

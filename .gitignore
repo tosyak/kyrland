@@ -46,3 +46,6 @@ pnpm-debug.log*
 # woff2 files in public/fonts are committed; these masters are not.
 fontsrc/
 .lighthouseci/
+
+# Local Netlify folder
+.netlify

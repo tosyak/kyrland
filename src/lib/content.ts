@@ -9,6 +9,7 @@ import { locales as uiLocales, type Locale } from '../i18n';
 import { localizePath, stripLocale, localeFromPath } from '../i18n/routing';
 import {
   CONTENT_LOCALES,
+  FAQ_TOPICS,
   type Category,
   type ContentLocale,
   type Region,
@@ -31,6 +32,7 @@ export type FilmEntry = CollectionEntry<'films'>;
 export type GuideEntry = CollectionEntry<'guides'>;
 export type ArticleEntry = CollectionEntry<'articles'>;
 export type PracticalEntry = CollectionEntry<'practical'>;
+export type FaqEntry = CollectionEntry<'faqs'>;
 export type CompareEntry = CollectionEntry<'compare'>;
 export type ReviewEntry = CollectionEntry<'reviews'>;
 export type GuesthouseEntry = CollectionEntry<'guesthouse'>;
@@ -59,6 +61,7 @@ interface ContentStore {
   guides: GuideEntry[];
   articles: ArticleEntry[];
   practical: PracticalEntry[];
+  faqs: FaqEntry[];
   compare: CompareEntry[];
   reviews: ReviewEntry[];
   guesthouse: GuesthouseEntry[];
@@ -244,6 +247,7 @@ function assertReferentialIntegrity(store: ContentStore): void {
     'categories',
     'destinations',
     'practical',
+    'faqs',
     'compare',
     'articles',
     'guesthouse',
@@ -267,6 +271,40 @@ function assertReferentialIntegrity(store: ContentStore): void {
 
   planningEntries(store.practical, 'en');
 
+  // Fixed FAQ hubs have fully translated content and stable question anchors.
+  for (const topic of FAQ_TOPICS) {
+    const versions = store.faqs.filter(
+      (entry) => entry.data.slug === topic && isPublished(entry.data),
+    );
+    const english = versions.find((entry) => entry.data.locale === 'en');
+    const expected = english?.data.questions
+      .map((item) => item.id)
+      .sort()
+      .join(',');
+    for (const locale of uiLocales) {
+      const local = versions.find((entry) => entry.data.locale === locale);
+      if (
+        !local ||
+        local.data.questions
+          .map((item) => item.id)
+          .sort()
+          .join(',') !== expected
+      ) {
+        problems.push(`faqs/${locale}/${topic}: missing topic or translated question identity`);
+      }
+    }
+  }
+  for (const locale of uiLocales) {
+    const ids = new Set<string>();
+    for (const entry of store.faqs.filter((entry) => entry.data.locale === locale)) {
+      for (const item of entry.data.questions) {
+        if (ids.has(item.id))
+          problems.push(`faqs/${locale}: duplicate question id "${item.id}"`);
+        ids.add(item.id);
+      }
+    }
+  }
+
   if (problems.length > 0) {
     throw new Error(
       `content: ${problems.length} broken reference(s).\n  ${problems.join('\n  ')}`,
@@ -287,6 +325,7 @@ function assertFilesMatchFrontmatter(store: ContentStore): void {
       ['destinations', store.destinations],
       ['articles', store.articles],
       ['practical', store.practical],
+      ['faqs', store.faqs],
       ['compare', store.compare],
       ['guesthouse', store.guesthouse],
       ['films', store.films],
@@ -331,6 +370,7 @@ export function load(): Promise<ContentStore> {
       guides,
       articles,
       practical,
+      faqs,
       compare,
       reviews,
       guesthouse,
@@ -343,6 +383,7 @@ export function load(): Promise<ContentStore> {
       getCollection('guides'),
       getCollection('articles'),
       getCollection('practical'),
+      getCollection('faqs'),
       getCollection('compare'),
       getCollection('reviews'),
       getCollection('guesthouse'),
@@ -357,6 +398,7 @@ export function load(): Promise<ContentStore> {
       guides,
       articles,
       practical,
+      faqs,
       compare,
       reviews,
       guesthouse,
@@ -382,6 +424,7 @@ type LocalizedCollection =
   | 'destinations'
   | 'articles'
   | 'practical'
+  | 'faqs'
   | 'compare'
   | 'guesthouse'
   | 'films'
@@ -529,6 +572,12 @@ export async function getAllPractical(locale: Locale): Promise<PracticalEntry[]>
 
 export async function getPractical(locale: Locale): Promise<PracticalEntry[]> {
   return (await getAllPractical(locale)).filter((entry) => isPublished(entry.data));
+}
+
+export async function getFaqs(locale: Locale): Promise<FaqEntry[]> {
+  return (await load()).faqs
+    .filter((entry) => entry.data.locale === locale && isPublished(entry.data))
+    .sort((a, b) => FAQ_TOPICS.indexOf(a.data.slug) - FAQ_TOPICS.indexOf(b.data.slug));
 }
 
 /**
@@ -881,6 +930,7 @@ export async function getCoverageReport(): Promise<CoverageReport> {
       guides: store.guides.length,
       articles: store.articles.length,
       practical: store.practical.length,
+      faqs: store.faqs.length,
       compare: store.compare.length,
       guesthouse: store.guesthouse.length,
       reviews: store.reviews.length,
@@ -891,6 +941,7 @@ export async function getCoverageReport(): Promise<CoverageReport> {
       destinations: build(store.destinations),
       articles: build(store.articles),
       practical: build(store.practical),
+      faqs: build(store.faqs),
       compare: build(store.compare),
       guesthouse: build(store.guesthouse),
       films: build(store.films),

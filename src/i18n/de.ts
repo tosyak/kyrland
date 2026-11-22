@@ -106,9 +106,10 @@ const de: UIStrings = {
   // Page: guides
 
   // Page: FAQ
-  'faq.title': 'Häufig gestellte Fragen',
-  'faq.description': 'Antworten auf die Fragen, die uns am häufigsten erreichen.',
-  'faq.heading': 'Häufig gestellte Fragen',
+  'faq.title': 'Kirgisistan FAQ: Reiseplanung und Buchung',
+  'faq.description':
+    'Antworten für Ihre Kirgisistanreise: Tourenwahl, Buchung, Visa, Grenzgebiete, Versicherung, Höhe, Unterkünfte, Verpflegung, Geld und Mobilfunk.',
+  'faq.heading': 'Fragen zur Reise nach Kirgisistan',
   'faq.lead': 'Wenn Ihre Frage fehlt, schreiben Sie uns.',
 
   // Tour reviews
@@ -575,11 +576,11 @@ const de: UIStrings = {
   'glossary.englishOnly': 'Das Glossar ist auf Englisch verfasst.',
   'nav.glossary': 'Glossar',
   'faq.lead2':
-    'Kurze Antworten, gruppiert danach, wann Sie sie brauchen. Jede verweist auf die Seite, die es ausführlich behandelt.',
-  'faq.booking': 'Buchung und Bezahlung',
-  'faq.beforeYouTravel': 'Vor der Reise',
-  'faq.onTour': 'Unterwegs',
-  'faq.ourCompany': 'Über uns',
+    'Von der Routenwahl bis zur ersten Nacht in einer Jurte. Hier finden Sie praktische Antworten; die Einzelheiten Ihrer Reise besprechen wir gemeinsam.',
+  'faq.booking': 'Buchung und Kosten',
+  'faq.beforeYouTravel': 'Einreise und Ankunft',
+  'faq.onTour': 'Unterkunft und Verpflegung',
+  'faq.ourCompany': 'Über Kyrgyzland',
   'faq.more': 'Mehr dazu',
   'cat.before-you-go': 'Vor der Reise',
   'cat.visas-and-permits': 'Visa und Genehmigungen',
@@ -668,6 +669,37 @@ const de: UIStrings = {
   // Guesthouse description
   'house.description':
     'Unser eigenes Gästehaus mit acht Zimmern am Südufer des Issyk-Kul, 2004 von Alexander gebaut. Barskoon, Arabel und Skazka sind Tagesausflüge ab dem Tor.',
+  'faq.tripFit': 'Die passende Reise',
+  'faq.healthAndSafety': 'Gesundheit und Sicherheit',
+  'faq.moneyAndConnection': 'Geld und Verbindung',
+  'faq.eyebrow': 'Reiseplanung',
+  'faq.topics': 'Nach Thema suchen',
+  'faq.searchLabel': 'Fragen und Antworten durchsuchen',
+  'faq.searchPlaceholder': 'Zum Beispiel „Visum“, „vegetarisch“ oder „Pferd“',
+  'faq.searchHint': 'Alle Antworten durchsuchen oder unten ein Thema wählen.',
+  'faq.clearSearch': 'Suche zurücksetzen',
+  'faq.resultsOne': '{count} Antwort gefunden',
+  'faq.resultsMany': '{count} Antworten gefunden',
+  'faq.noResults': 'Keine passenden Antworten',
+  'faq.noResultsHint':
+    'Versuchen Sie einen kürzeren Begriff oder setzen Sie die Suche zurück, um alle Themen zu sehen.',
+  'faq.expandAll': 'Antworten öffnen',
+  'faq.collapseAll': 'Antworten schließen',
+  'faq.questionLink': 'Link zu dieser Antwort',
+  'faq.sources': 'Quelle',
+  'faq.reviewed': 'Inhalte geprüft',
+  'faq.stillQuestions': 'Noch eine Frage?',
+  'faq.contactLead':
+    'Nennen Sie Reisedaten, Gruppengröße und Ihre Vorstellungen. Wir besprechen die Einzelheiten Ihrer Route.',
+  'faq.contactAction': 'Reise besprechen',
+  'faq.browseTours': 'Programme vergleichen',
+  'faq.tripFitLead': 'Jahreszeit, Erfahrung und die richtige Route.',
+  'faq.bookingLead': 'Von der ersten Anfrage bis zur schriftlichen Reisevereinbarung.',
+  'faq.entryLead': 'Dokumente, Genehmigungen und die Anreise zum Startpunkt.',
+  'faq.healthLead': 'Vorbereitung auf Höhe und abgelegene Regionen.',
+  'faq.onTourLead': 'Unterkünfte und Alltag unterwegs.',
+  'faq.moneyLead': 'Bargeld, Empfang und praktische Grundlagen.',
+  'faq.companyLead': 'Die Menschen hinter der Reise und respektvolles Reisen.',
 };
 
 export default de;

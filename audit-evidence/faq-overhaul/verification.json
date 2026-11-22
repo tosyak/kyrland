@@ -1,0 +1,473 @@
+{
+  "sourceReviewDate": "2026-11-21",
+  "faqRoutes": ["/faq/", "/ru/faq/", "/de/faq/", "/fr/faq/"],
+  "faqErrors": [],
+  "faqWarnings": [],
+  "fullAuditPages": 1040,
+  "fullAuditErrors": [
+    {
+      "page": "/ru/destinations/batken-region/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/belogorka-gorge/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/besh-aral-reserve/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/besh-tash-lake/",
+      "rule": "h1-multiple",
+      "detail": "3 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/besh-tash-national-park/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/boom-gorge/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/burial-mound-complex-san-tash/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/chon-ak-suu-gorge/",
+      "rule": "h1-multiple",
+      "detail": "3 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/chunkurchak-gorge/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/chuy-region/",
+      "rule": "h1-multiple",
+      "detail": "3 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/chuy-valley/",
+      "rule": "h1-multiple",
+      "detail": "3 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/cultural-center-ruh-ordo/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/dolon-pass/",
+      "rule": "h1-multiple",
+      "detail": "2 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/dungan-mosque/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/eki-naryn-valley/",
+      "rule": "h1-multiple",
+      "detail": "3 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/fergana-valley/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/gulcha/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/gumbez-manas/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/hot-springs-juuku/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/irkeshtam-pass/",
+      "rule": "h1-multiple",
+      "detail": "3 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/issyk-ata-gorge/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/issyk-kul-region/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/issyk-kul-reserve/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/jailoo-sarala-saz/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/jalal-abad/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/jalal-abad-region/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kalmak-ashuu-pass/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kara-bulak-gorge/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kara-keche-pass/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kara-shoro-national-park/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/karakol-gorge/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/karatal-japyryk-reserve/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/karavshin-gorge/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kegety-gorge/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kegety-waterfall/",
+      "rule": "h1-multiple",
+      "detail": "2 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kel-tor-gorge/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/khan-tengri-peak/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kichi-alay-valley/",
+      "rule": "h1-multiple",
+      "detail": "3 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kilemche-jailoo/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kirov-reservoir/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kojomkul-museum/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kok-jaiyk-valley/",
+      "rule": "h1-multiple",
+      "detail": "2 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kok-kiya-valley/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/korona-crown-peak/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kulunatin-reserve/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kyrgyz-ata-national-park/",
+      "rule": "h1-multiple",
+      "detail": "3 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kyzart-pass/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kyzyl-kiya/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kyzyl-korgon-canyons/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/kyzyl-tuu/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/maiden-tears-waterfall/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/manas-peak/",
+      "rule": "h1-multiple",
+      "detail": "3 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/manjyly-ata-valley/",
+      "rule": "h1-multiple",
+      "detail": "3 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/mars-canyons/",
+      "rule": "h1-multiple",
+      "detail": "3 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/moldo-ashu-pass/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/museum-przewalski/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/naryn/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/naryn-canyon/",
+      "rule": "h1-multiple",
+      "detail": "3 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/naryn-region/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/naryn-reserve/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/oguz-bashi-peak/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/ornok/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/orto-tokoy-water-reservoir/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/osh-region/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/padysh-ata-reserve/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/petroglyph-gallery-cholpon-ata/",
+      "rule": "h1-multiple",
+      "detail": "2 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/pobeda-peak/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/pyramidalniy-peak/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/ratsek-cabin/",
+      "rule": "h1-multiple",
+      "detail": "3 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/rescue-mountain-tashtar-ata/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/russian-orthodox-holy-trinity-cathedral/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/salkyn-tor-national-park/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/sarkent-national-park/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/sary-tash/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/sarychat-ertash-reserve/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/semenov-gorge/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/shaar-waterfall/",
+      "rule": "h1-multiple",
+      "detail": "2 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/shah-fazil/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/shamsi-gorge/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/sulaiman-too/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/talas/",
+      "rule": "h1-multiple",
+      "detail": "3 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/talas-region/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/taldyk-pass/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/toktogul/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/toktogul-water-reservoir/",
+      "rule": "h1-multiple",
+      "detail": "4 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/too-ashu-pass/",
+      "rule": "h1-multiple",
+      "detail": "3 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/tuz-kol-dead-lake/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/uzgen/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/west-karakol/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    },
+    {
+      "page": "/ru/destinations/zhashyl-kel-lake/",
+      "rule": "h1-multiple",
+      "detail": "5 <h1> elements"
+    }
+  ],
+  "limitations": [
+    "Browser access host unavailable: no rendered mobile/desktop, native keyboard, screen-reader, CLS or live accessibility verification.",
+    "Full build audit fails on 90 existing multiple-H1 errors in unchanged Russian destination pages.",
+    "Full lint fails on 3 existing errors in unchanged audit-evidence scripts."
+  ],
+  "passed": [
+    "Astro typecheck (0 errors, 0 warnings, 1 existing hint)",
+    "ESLint on changed source files",
+    "Prettier on changed files",
+    "Publication tests: 8",
+    "Editorial tests: 4",
+    "Localization tests: 4",
+    "Generated FAQ HTML and DOM behaviour: all four locales"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "method": "Generated HTML and jsdom DOM behaviour; no browser layout, native keyboard, screen reader or real network testing.",
+  "results": [
+    {
+      "locale": "en",
+      "questions": 39,
+      "topics": 7,
+      "staticHtml": true,
+      "jsonLdMatches": true,
+      "linksResolve": true,
+      "search": true,
+      "accentSearch": "not applicable",
+      "zeroResults": true,
+      "clearAndFocus": true,
+      "anchorReveal": true,
+      "bulkDisclosure": true,
+      "printState": true,
+      "noScriptMarkup": true
+    },
+    {
+      "locale": "ru",
+      "questions": 39,
+      "topics": 7,
+      "staticHtml": true,
+      "jsonLdMatches": true,
+      "linksResolve": true,
+      "search": true,
+      "accentSearch": "not applicable",
+      "zeroResults": true,
+      "clearAndFocus": true,
+      "anchorReveal": true,
+      "bulkDisclosure": true,
+      "printState": true,
+      "noScriptMarkup": true
+    },
+    {
+      "locale": "de",
+      "questions": 39,
+      "topics": 7,
+      "staticHtml": true,
+      "jsonLdMatches": true,
+      "linksResolve": true,
+      "search": true,
+      "accentSearch": "not applicable",
+      "zeroResults": true,
+      "clearAndFocus": true,
+      "anchorReveal": true,
+      "bulkDisclosure": true,
+      "printState": true,
+      "noScriptMarkup": true
+    },
+    {
+      "locale": "fr",
+      "questions": 39,
+      "topics": 7,
+      "staticHtml": true,
+      "jsonLdMatches": true,
+      "linksResolve": true,
+      "search": true,
+      "accentSearch": "passed",
+      "zeroResults": true,
+      "clearAndFocus": true,
+      "anchorReveal": true,
+      "bulkDisclosure": true,
+      "printState": true,
+      "noScriptMarkup": true
+    }
+  ]
+}

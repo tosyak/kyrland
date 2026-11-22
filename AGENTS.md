@@ -105,8 +105,8 @@ shared vocabulary in `src/content/_schemas.ts`, and all typed access in
 `src/lib/content.ts`. **`docs/content-guide.md` is the editor-facing reference** —
 send that to anyone writing Markdown, not this file.
 
-Eight collections: `tours`, `categories`, `destinations`, `films`, `guides`,
-`articles`, `practical`, `reviews`.
+Collections include `tours`, `categories`, `destinations`, `films`, `guides`,
+`articles`, `practical`, `faqs`, `reviews`, `compare`, `guesthouse` and `company`.
 
 The tour catalogue was migrated from kyrgyzland.com — 26 tours in English and
 Russian. On 24 September 2026 the user approved all 35 current programmes (70 EN/RU
@@ -457,32 +457,25 @@ archive all use it, always paired with the season count so the figure does work
 rather than decorating a corner. Years print through `String()`, never Intl,
 which groups them into "1,997".
 
-### Practical pages and the FAQ
+### The FAQ and retained practical material
 
-Each practical entry is a page, and the field that matters is `answer`: two to
-four sentences that stand completely on their own. The schema caps it between
-120 and 600 characters for that reason — this is the text a search result quotes
-and an assistant lifts, and an answer that only makes sense after the paragraph
-above it is useless in that position.
+`/faq/` reads `getFaqs(locale)` from the dedicated `faqs` collection. One file
+per topic per locale holds explicit publication state, a source-review date and
+questions with stable IDs, answer-first prose, descriptive internal links and
+primary source URLs. Seven closed-enum topics cover choosing a trip, booking,
+entry, health, stays/meals, money/connection and the company. Question identities
+must match across all four locales and cannot repeat within a locale.
 
-**The format rule is answer first, explain second.** No throat-clearing context
-before the answer. There is a check for this in the scratchpad; 55 of 55 answers
-currently open with an answer rather than with scene-setting.
+The same answers supply visible HTML and `FAQPage` JSON-LD. Native disclosures
+and topic links work without JavaScript; local search, result counts, bulk
+controls and opening a linked answer are enhancements. Question anchors are
+shared across languages. Search text stays in the browser.
 
-The `answer` appears in full in three places — the hub, the page itself and the
-FAQ — and is written once. `moreQuestions` carries the shorter follow-ups that
-do not deserve a page.
-
-`/faq` is built entirely from the practical collection plus seven questions
-about the company, so the two can never disagree. Grouped by `faqGroup`, which
-orders by _when_ a reader needs the answer rather than by subject.
-
-Cross-links between tours and practical pages are derived: an entry declares
-`relatedCategories`, or `alwaysRelevant` for the ones that apply to every trip.
-A new tour picks up the right reading with nobody editing a list.
-
-JSON-LD: `article()` per page with author, `datePublished` and `dateModified`;
-`faqPage()` on the page, the hub and `/faq`.
+The old `practical` records are retained as drafts; they no longer supply FAQ
+answers or generate public pages. Do not approve their unreviewed bodies merely
+to publish an FAQ excerpt. The new FAQ review does not resolve their historical
+medical/legal audit findings. See `docs/content-guide.md` for FAQ editing and
+`reports/Kyrgyzstan travel FAQ redesign.md` for the competitor research.
 
 ### The enquiry system
 
@@ -1091,8 +1084,8 @@ The articles collection remains internal; changing its publication state does
 not create public pages. Demo `posts` are only styleguide examples.
 
 The homepage Planning section and Practical information pages have been removed
-in all locales. Practical source records remain for approved FAQ answers; they
-do not generate standalone pages, related reading links or text exports. Source
+in all locales. Practical source records remain as unpublished editorial material;
+they do not supply the FAQ or generate standalone pages, related reading links or text exports. Source
 validation retains the practical reference identities in `src/lib/editorial.mjs`.
 See `docs/publication-and-languages.md`.
 

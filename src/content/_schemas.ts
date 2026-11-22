@@ -118,6 +118,18 @@ export const REVIEW_SOURCES = ['direct', 'google', 'tripadvisor', 'email'] as co
 export const FAQ_GROUPS = ['booking', 'before-you-travel', 'on-tour', 'our-company'] as const;
 export type FaqGroup = (typeof FAQ_GROUPS)[number];
 
+/** Public FAQ topics; legacy practical records retain their own grouping. */
+export const FAQ_TOPICS = [
+  'trip-fit',
+  'booking',
+  'before-you-travel',
+  'health-and-safety',
+  'on-tour',
+  'money-and-connection',
+  'our-company',
+] as const;
+export type FaqTopic = (typeof FAQ_TOPICS)[number];
+
 /* --------------------------------------------------------- shared pieces */
 
 /** Lowercase kebab-case, the shape every slug and cross-reference takes. */

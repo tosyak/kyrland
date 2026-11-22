@@ -107,9 +107,10 @@ const fr: UIStrings = {
   // Page: guides
 
   // Page: FAQ
-  'faq.title': 'Questions fréquentes',
-  'faq.description': 'Les réponses aux questions qu’on nous pose le plus souvent.',
-  'faq.heading': 'Questions fréquentes',
+  'faq.title': 'FAQ Kirghizistan : préparer et réserver son voyage',
+  'faq.description':
+    'Préparez votre voyage au Kirghizistan : choix du circuit, réservation, visas, permis, assurance, altitude, hébergement, repas, argent et réseau.',
+  'faq.heading': 'Questions sur le voyage au Kirghizistan',
   'faq.lead': 'Si votre question n’y figure pas, écrivez-nous.',
 
   // Tour reviews
@@ -574,11 +575,11 @@ const fr: UIStrings = {
   'glossary.englishOnly': 'Le glossaire est rédigé en anglais.',
   'nav.glossary': 'Glossaire',
   'faq.lead2':
-    'Des réponses courtes, groupées selon le moment où vous en avez besoin. Chacune renvoie à la page détaillée.',
-  'faq.booking': 'Réservation et paiement',
-  'faq.beforeYouTravel': 'Avant de partir',
-  'faq.onTour': 'Pendant le voyage',
-  'faq.ourCompany': 'Notre entreprise',
+    'Du choix du parcours à votre première nuit en yourte. Trouvez les réponses pratiques, puis discutons des détails propres à votre voyage.',
+  'faq.booking': 'Réservation et prix',
+  'faq.beforeYouTravel': 'Entrée et arrivée',
+  'faq.onTour': 'Hébergement et repas',
+  'faq.ourCompany': 'À propos de Kyrgyzland',
   'faq.more': 'En savoir plus',
   'cat.before-you-go': 'Avant de partir',
   'cat.visas-and-permits': 'Visas et permis',
@@ -668,6 +669,37 @@ const fr: UIStrings = {
   // Guesthouse description
   'house.description':
     'Notre maison d’hôtes de huit chambres sur la rive sud de l’Issyk-Koul, bâtie par Alexander en 2004. Barskoon, Arabel et Skazka sont à une journée du portail.',
+  'faq.tripFit': 'Choisir son voyage',
+  'faq.healthAndSafety': 'Santé et sécurité',
+  'faq.moneyAndConnection': 'Argent et connexion',
+  'faq.eyebrow': 'Préparer son voyage',
+  'faq.topics': 'Parcourir les thèmes',
+  'faq.searchLabel': 'Rechercher dans les questions et réponses',
+  'faq.searchPlaceholder': 'Par exemple « visa », « végétarien » ou « cheval »',
+  'faq.searchHint': 'Recherchez dans toutes les réponses ou choisissez un thème ci-dessous.',
+  'faq.clearSearch': 'Effacer la recherche',
+  'faq.resultsOne': '{count} réponse trouvée',
+  'faq.resultsMany': '{count} réponses trouvées',
+  'faq.noResults': 'Aucune réponse correspondante',
+  'faq.noResultsHint':
+    'Essayez un terme plus court ou effacez la recherche pour voir tous les thèmes.',
+  'faq.expandAll': 'Ouvrir les réponses',
+  'faq.collapseAll': 'Fermer les réponses',
+  'faq.questionLink': 'Lien vers cette réponse',
+  'faq.sources': 'Source',
+  'faq.reviewed': 'Contenu vérifié',
+  'faq.stillQuestions': 'Une autre question ?',
+  'faq.contactLead':
+    'Indiquez vos dates, le nombre de voyageurs et vos envies. Nous discuterons des détails de votre parcours.',
+  'faq.contactAction': 'Discuter du voyage',
+  'faq.browseTours': 'Comparer les programmes',
+  'faq.tripFitLead': 'Saison, expérience et choix du bon parcours.',
+  'faq.bookingLead': 'De la première demande à l’accord écrit sur le voyage.',
+  'faq.entryLead': 'Documents, permis et trajet jusqu’au point de départ.',
+  'faq.healthLead': 'Préparer l’altitude et les étapes en zone isolée.',
+  'faq.onTourLead': 'Les nuitées et la vie quotidienne sur le parcours.',
+  'faq.moneyLead': 'Espèces, réseau et détails pratiques.',
+  'faq.companyLead': 'Les personnes derrière le voyage et le respect des lieux.',
 };
 
 export default fr;

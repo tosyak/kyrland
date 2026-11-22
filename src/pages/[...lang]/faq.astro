@@ -4,108 +4,30 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import Accordion from '../../components/Accordion.astro';
 import AccordionItem from '../../components/AccordionItem.astro';
+import Button from '../../components/Button.astro';
 import JsonLd from '../../components/JsonLd.astro';
-import Icon from '../../components/Icon.astro';
-import { t, type UIKey } from '../../i18n';
+import { t, localeTags, type UIKey } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
-import { getPractical } from '../../lib/content';
-import { FAQ_GROUPS, type FaqGroup } from '../../content/_schemas';
+import { getFaqs } from '../../lib/content';
+import type { FaqTopic } from '../../content/_schemas';
 import { faqPage } from '../../lib/schema-org';
 
-/**
- * The FAQ.
- *
- * Travel answers come from approved practical records and their follow-ups.
- * These records no longer have standalone pages.
- * Grouped by when a reader needs the answer rather than by
- * subject, because that is the order people actually ask them in.
- *
- * A handful of questions are about us rather than about the country, and those
- * are the only ones written here.
- */
 export const getStaticPaths = localePaths;
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
-
 const { locale } = Astro.props;
-
-const entries = await getPractical(locale);
-const source = entries.length > 0 ? entries : await getPractical('en');
-
-interface Item {
-  question: string;
-  answer: string;
-  group: FaqGroup;
-  href?: string;
-  lang?: string;
-}
-
-const fromPages: Item[] = source.flatMap((entry) => [
-  {
-    lang: entry.data.locale,
-    question: entry.data.question,
-    answer: entry.data.answer,
-    group: entry.data.faqGroup,
-  },
-  ...entry.data.moreQuestions.map((q) => ({
-    lang: entry.data.locale,
-    question: q.question,
-    answer: q.answer,
-    group: q.faqGroup ?? entry.data.faqGroup,
-  })),
-]);
-
-/* Questions about the company, which have no practical page behind them. */
-const seasons = new Date().getFullYear() - 1997;
-const aboutUs: Item[] = [
-  {
-    group: 'our-company',
-    question: 'Who are you?',
-    answer: `A family company based in Kyrgyzstan, guiding since 1997 — ${seasons} seasons. Four of us: Mikhail, an IFMGA mountain guide and company head; Alexander, a former USSR champion in climbing; Lyubov, Candidate Master of Sport in mountaineering; and Anastasia, who writes the itineraries and files the permits. We run our own vehicles and own a guesthouse at Tamga on the Issyk-Kul south shore.`,
-    href: localizePath('/about/', locale),
-  },
-  {
-    group: 'our-company',
-    question: 'Are your guides qualified?',
-    answer: `Mikhail holds an IFMGA carnet, earned in 1997 — the international mountain guide qualification that covers glaciated and technical ground. Alexander holds Master of Sports in climbing and Lyubov is Candidate Master of Sport in mountaineering. Everyone carries a current Wilderness First Responder certificate. Each certification is named against the guide who holds it on the About page, so you can check it rather than take our word for it.`,
-    href: localizePath('/about/', locale),
-  },
-  {
-    group: 'our-company',
-    question: 'Do you run the trips yourselves or subcontract them?',
-    answer: `Ourselves. One of the four of us leads every trip, we use our own drivers and vehicles, and we book and pay the yurt camps, horsemen and craft families directly rather than through an agency in the capital. The felt programme has used the same two households in Bokonbayevo since 2003.`,
-    href: localizePath('/about/', locale),
-  },
-  {
-    group: 'booking',
-    question: 'How do I book, and when do I pay?',
-    answer: `Write to us with your dates, group size and what you want to do, and we will come back with an itinerary and a price for that specific trip rather than a headline rate. Nothing is charged until the itinerary is agreed. We will tell you at that point what deposit applies and when the balance is due.`,
-    href: localizePath('/contact/', locale),
-  },
-  {
-    group: 'booking',
-    question: 'How quickly do you reply?',
-    answer: `Within one working day. Anastasia answers most enquiries and she is the person who will write your itinerary, so the reply comes from somebody who will still be involved when you arrive rather than from a sales desk.`,
-    href: localizePath('/contact/', locale),
-  },
-  {
-    group: 'booking',
-    question: 'How big are your groups?',
-    answer: `Small, and the number depends on the programme — a technical route is smaller than a jeep tour. Group size is also what moves the price most, because the vehicle and the guide cost the same whether two people or eight share them, so joining an existing departure is much cheaper than a private trip.`,
-    href: localizePath('/tours/', locale),
-  },
-];
-
-const all = [...fromPages, ...aboutUs];
-const grouped = FAQ_GROUPS.map((group) => ({
-  group,
-  items: all.filter((item) => item.group === group),
-})).filter((section) => section.items.length > 0);
-
-const heading: Record<FaqGroup, UIKey> = {
-  booking: 'faq.booking',
-  'before-you-travel': 'faq.beforeYouTravel',
-  'on-tour': 'faq.onTour',
-  'our-company': 'faq.ourCompany',
+const sections = await getFaqs(locale);
+const questions = sections.flatMap((section) => section.data.questions);
+const reviewed = new Date(
+  Math.min(...sections.map((section) => section.data.reviewedDate.getTime())),
+);
+const topicText: Record<FaqTopic, [UIKey, UIKey]> = {
+  'trip-fit': ['faq.tripFit', 'faq.tripFitLead'],
+  booking: ['faq.booking', 'faq.bookingLead'],
+  'before-you-travel': ['faq.beforeYouTravel', 'faq.entryLead'],
+  'health-and-safety': ['faq.healthAndSafety', 'faq.healthLead'],
+  'on-tour': ['faq.onTour', 'faq.onTourLead'],
+  'money-and-connection': ['faq.moneyAndConnection', 'faq.moneyLead'],
+  'our-company': ['faq.ourCompany', 'faq.companyLead'],
 };
 ---
 
@@ -114,51 +36,317 @@ const heading: Record<FaqGroup, UIKey> = {
   title={t(locale, 'faq.title')}
   description={t(locale, 'faq.description')}
 >
-  <JsonLd
-    data={faqPage(all.map((item) => ({ question: item.question, answer: item.answer })))}
-  />
-
+  <JsonLd data={faqPage(questions)} />
   <PageHeader
     locale={locale}
     heading={t(locale, 'faq.heading')}
+    eyebrow={t(locale, 'faq.eyebrow')}
     lead={t(locale, 'faq.lead2')}
     breadcrumb={[
       { label: t(locale, 'nav.home'), href: localizePath('/', locale) },
       { label: t(locale, 'faq.heading') },
     ]}
-  />
+    class="mb-8"
+  >
+    <p class="text-ink-muted mt-4 text-[0.875rem]">
+      {t(locale, 'faq.reviewed')}
+      <time datetime={reviewed.toISOString().slice(0, 10)} class="font-mono">
+        {new Intl.DateTimeFormat(localeTags[locale], {
+          day: 'numeric',
+          month: 'long',
+          year: 'numeric',
+          timeZone: 'UTC',
+        }).format(reviewed)}
+      </time>
+    </p>
+  </PageHeader>
 
-  {locale !== 'en' && (
-    <p class="text-ink-muted mb-6 text-sm">{t(locale, 'lang.englishContent')}</p>
-  )}
-  <div class="space-y-12">
-    {grouped.map((section) => (
-      <section aria-labelledby={`faq-${section.group}`}>
-        <h2
-          id={`faq-${section.group}`}
-          class="caps text-accent-text border-rule mb-4 border-b pb-2"
+  <div data-faq-root>
+    <!-- Only useful when enhanced; the topic links and every answer work without JS. -->
+    <form
+      role="search"
+      hidden
+      data-faq-search
+      class="border-rule bg-sunk mb-10 border p-4 sm:p-6"
+    >
+      <label for="faq-search" class="mb-2 block font-medium">
+        {t(locale, 'faq.searchLabel')}
+      </label>
+      <div class="flex flex-wrap gap-3">
+        <input
+          id="faq-search"
+          type="search"
+          maxlength="120"
+          aria-describedby="faq-search-hint"
+          placeholder={t(locale, 'faq.searchPlaceholder')}
+          class="border-rule-strong bg-canvas min-w-0 flex-1 border px-3 py-3 text-base"
+        />
+        <button
+          type="button"
+          data-faq-clear
+          class="border-rule-strong bg-surface hover:bg-canvas border px-4 py-2 font-medium"
         >
-          {t(locale, heading[section.group])}
+          {t(locale, 'faq.clearSearch')}
+        </button>
+      </div>
+      <p id="faq-search-hint" class="text-ink-muted mt-2 text-[0.875rem]">
+        {t(locale, 'faq.searchHint')}
+      </p>
+      <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
+        <p
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+          data-faq-status
+          data-one={t(locale, 'faq.resultsOne')}
+          data-many={t(locale, 'faq.resultsMany')}
+          class="text-ink-muted text-[0.875rem]"
+        >
+          {t(locale, 'faq.resultsMany').replace('{count}', String(questions.length))}
+        </p>
+        <div class="flex flex-wrap gap-x-5 gap-y-2 text-[0.875rem]">
+          <button type="button" data-faq-expand class="min-h-11 underline underline-offset-4">
+            {t(locale, 'faq.expandAll')}
+          </button>
+          <button type="button" data-faq-collapse class="min-h-11 underline underline-offset-4">
+            {t(locale, 'faq.collapseAll')}
+          </button>
+        </div>
+      </div>
+    </form>
+
+    <div class="grid items-start gap-10 lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-14">
+      <nav aria-labelledby="faq-topics-heading" data-faq-nav class="min-w-0 lg:sticky lg:top-6">
+        <h2 id="faq-topics-heading" class="mb-4 text-lg">
+          {t(locale, 'faq.topics')}
         </h2>
-        <Accordion>
-          {section.items.map((item) => (
-            <AccordionItem summary={item.question} lang={item.lang ?? 'en'}>
-              <p class="text-ink-muted measure leading-relaxed">{item.answer}</p>
-              {item.href && (
-                <p class="mt-3">
-                  <a
-                    href={item.href}
-                    class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm"
-                  >
-                    {t(locale, 'faq.more')}
-                    <Icon name="arrow-right" size={13} />
-                  </a>
-                </p>
-              )}
-            </AccordionItem>
+        <ul class="border-rule grid border-t sm:grid-cols-2 lg:grid-cols-1">
+          {sections.map(({ data }) => (
+            <li data-faq-topic-link={data.slug} class="border-rule border-b">
+              <a
+                href={`#faq-${data.slug}`}
+                class="hover:bg-sunk flex min-h-14 items-center justify-between gap-3 px-2 py-3 no-underline"
+              >
+                <span>{t(locale, topicText[data.slug][0])}</span>
+                <span data-faq-topic-count class="text-ink-muted font-mono text-[0.875rem]">
+                  {String(data.questions.length)}
+                </span>
+              </a>
+            </li>
           ))}
-        </Accordion>
-      </section>
-    ))}
+        </ul>
+      </nav>
+
+      <div class="min-w-0 space-y-12" data-faq-sections>
+        <div hidden data-faq-empty class="border-rule border p-6">
+          <h2 class="text-xl">{t(locale, 'faq.noResults')}</h2>
+          <p class="text-ink-muted mt-3">{t(locale, 'faq.noResultsHint')}</p>
+          <button
+            type="button"
+            data-faq-clear
+            class="mt-4 min-h-11 font-medium underline underline-offset-4"
+          >
+            {t(locale, 'faq.clearSearch')}
+          </button>
+          <p class="mt-3">
+            <a href={localizePath('/contact/', locale)}>{t(locale, 'faq.contactAction')}</a>
+          </p>
+        </div>
+        {sections.map(({ data }) => (
+          <section aria-labelledby={`faq-${data.slug}`} data-faq-section={data.slug}>
+            <header class="mb-5">
+              <h2 id={`faq-${data.slug}`} class="text-2xl">
+                {t(locale, topicText[data.slug][0])}
+              </h2>
+              <p class="text-ink-muted mt-2">{t(locale, topicText[data.slug][1])}</p>
+            </header>
+            <Accordion>
+              {data.questions.map((item) => (
+                <div
+                  id={`faq-${item.id}`}
+                  data-faq-item
+                  data-faq-text={`${item.question} ${item.answer}`}
+                >
+                  <AccordionItem summary={item.question}>
+                    <p class="text-base leading-relaxed">{item.answer}</p>
+                    {item.links.length > 0 && (
+                      <ul class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-[0.875rem]">
+                        {item.links.map((link) => (
+                          <li>
+                            <a href={localizePath(link.href, locale)}>{link.label}</a>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                    <div class="text-ink-muted mt-4 flex flex-wrap justify-between gap-x-6 gap-y-3 text-[0.875rem]">
+                      {item.sources.map((source) => (
+                        <p>
+                          {t(locale, 'faq.sources')}: <a href={source.url}>{source.label}</a>
+                        </p>
+                      ))}
+                      <a
+                        href={`#faq-${item.id}`}
+                        aria-label={`${t(locale, 'faq.questionLink')}: ${item.question}`}
+                      >
+                        {t(locale, 'faq.questionLink')}
+                      </a>
+                    </div>
+                  </AccordionItem>
+                </div>
+              ))}
+            </Accordion>
+          </section>
+        ))}
+      </div>
+    </div>
   </div>
+
+  <section
+    aria-labelledby="faq-contact-heading"
+    class="border-rule bg-sunk mt-16 border p-6 sm:p-8 lg:ml-[18.5rem]"
+  >
+    <h2 id="faq-contact-heading" class="text-2xl">
+      {t(locale, 'faq.stillQuestions')}
+    </h2>
+    <p class="text-ink-muted measure mt-3 leading-relaxed">{t(locale, 'faq.contactLead')}</p>
+    <div class="mt-6 flex flex-wrap gap-4">
+      <Button variant="primary" href={localizePath('/contact/', locale)}>
+        {t(locale, 'faq.contactAction')}
+      </Button>
+      <Button href={localizePath('/tours/', locale)}>{t(locale, 'faq.browseTours')}</Button>
+    </div>
+  </section>
 </BaseLayout>
+
+<style>
+  [id^='faq-'] {
+    scroll-margin-top: 2rem;
+  }
+  [data-faq-item]:target {
+    outline: 2px solid var(--color-rule-strong);
+    outline-offset: 3px;
+  }
+  [data-faq-nav][hidden] + [data-faq-sections] {
+    grid-column: 1 / -1;
+  }
+  @media print {
+    [data-faq-search],
+    [data-faq-nav] {
+      display: none;
+    }
+    [data-faq-item],
+    [data-faq-section] {
+      display: block !important;
+    }
+    :global([data-faq-item] details::details-content) {
+      content-visibility: visible;
+      display: block;
+    }
+  }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-faq-root]');
+  if (root) {
+    const form = root.querySelector<HTMLFormElement>('[data-faq-search]')!;
+    const input = root.querySelector<HTMLInputElement>('#faq-search')!;
+    const status = root.querySelector<HTMLElement>('[data-faq-status]')!;
+    const empty = root.querySelector<HTMLElement>('[data-faq-empty]')!;
+    const nav = root.querySelector<HTMLElement>('[data-faq-nav]')!;
+    const sections = [...root.querySelectorAll<HTMLElement>('[data-faq-section]')];
+    const normalize = (value: string) =>
+      value.normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase();
+    const items = [...root.querySelectorAll<HTMLElement>('[data-faq-item]')].map((element) => ({
+      element,
+      details: element.querySelector<HTMLDetailsElement>('details')!,
+      text: normalize(element.dataset.faqText ?? ''),
+    }));
+    let savedOpen: boolean[] | undefined;
+    const filter = () => {
+      const words = normalize(input.value.trim()).split(/\s+/).filter(Boolean);
+      if (words.length && !savedOpen) savedOpen = items.map((item) => item.details.open);
+      let count = 0;
+      items.forEach((item, index) => {
+        const matches = words.every((word) => item.text.includes(word));
+        item.element.hidden = !matches;
+        if (matches) count++;
+        if (words.length) item.details.open = matches;
+        else if (savedOpen) item.details.open = savedOpen[index] ?? false;
+      });
+      if (!words.length) savedOpen = undefined;
+      sections.forEach((section) => {
+        const count = section.querySelectorAll('[data-faq-item]:not([hidden])').length;
+        section.hidden = count === 0;
+        const link = root.querySelector<HTMLElement>(
+          `[data-faq-topic-link="${section.dataset.faqSection}"]`,
+        )!;
+        link.hidden = count === 0;
+        link.querySelector('[data-faq-topic-count]')!.textContent = String(count);
+      });
+      nav.hidden = count === 0;
+      empty.hidden = count > 0;
+      status.textContent = (count === 1 ? status.dataset.one! : status.dataset.many!).replace(
+        '{count}',
+        String(count),
+      );
+    };
+    const clear = () => {
+      input.value = '';
+      filter();
+      input.focus();
+    };
+    root
+      .querySelectorAll<HTMLButtonElement>('[data-faq-clear]')
+      .forEach((button) => button.addEventListener('click', clear));
+    input.addEventListener('input', filter);
+    // Native search inputs can emit a separate event when their clear control is used.
+    input.addEventListener('search', filter);
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      filter();
+    });
+    root.querySelector('[data-faq-expand]')!.addEventListener('click', () => {
+      items
+        .filter((item) => !item.element.hidden)
+        .forEach((item) => {
+          item.details.open = true;
+        });
+    });
+    root.querySelector('[data-faq-collapse]')!.addEventListener('click', () => {
+      items
+        .filter((item) => !item.element.hidden)
+        .forEach((item) => {
+          item.details.open = false;
+        });
+    });
+    const revealAnchor = () => {
+      const target = document.getElementById(location.hash.slice(1));
+      if (!target || !root.contains(target)) return;
+      if (input.value) {
+        input.value = '';
+        filter();
+      }
+      const details = target.querySelector<HTMLDetailsElement>('details');
+      if (target.hasAttribute('data-faq-item') && details) details.open = true;
+      target.scrollIntoView({ block: 'start' });
+    };
+    window.addEventListener('hashchange', revealAnchor);
+    window.addEventListener('pageshow', filter);
+    // Open a directly linked answer and preserve the same anchor across languages.
+    form.hidden = false;
+    filter();
+    revealAnchor();
+    let printState: boolean[] = [];
+    window.addEventListener('beforeprint', () => {
+      printState = items.map((item) => item.details.open);
+      items.forEach((item) => {
+        item.details.open = true;
+      });
+    });
+    window.addEventListener('afterprint', () => {
+      items.forEach((item, index) => {
+        item.details.open = printState[index] ?? false;
+      });
+    });
+  }
+</script>

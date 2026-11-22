@@ -7,6 +7,7 @@ import {
   ARTICLE_CATEGORIES,
   CATEGORIES,
   FAQ_GROUPS,
+  FAQ_TOPICS,
   DEPARTURE_STATUS,
   FILM_MEDIA,
   MEALS,
@@ -111,7 +112,9 @@ const tours = defineCollection({
             (tiers) =>
               tiers.length === 0 ||
               (tiers.length === TOUR_PRICE_GROUP_SIZES.length &&
-                TOUR_PRICE_GROUP_SIZES.every((size, index) => tiers[index]?.minPeople === size)),
+                TOUR_PRICE_GROUP_SIZES.every(
+                  (size, index) => tiers[index]?.minPeople === size,
+                )),
             {
               message: 'price tiers must list 1, 2, 4, 8, and 12 people in that order',
             },
@@ -696,76 +699,116 @@ const practical = defineCollection({
     generateId: localizedId,
   }),
   schema: () =>
-    z.object({
-      slug: slugSchema,
-      locale: localeSchema,
-      /** Shared identity when translated URL slugs differ; defaults to slug. */
-      translationKey: slugSchema.optional(),
-      /** Explicit editorial permission; file presence does not approve publication. */
-      draft: z.boolean().default(true),
-      title: z.string().min(1).max(90),
+    z
+      .object({
+        slug: slugSchema,
+        locale: localeSchema,
+        /** Shared identity when translated URL slugs differ; defaults to slug. */
+        translationKey: slugSchema.optional(),
+        /** Explicit editorial permission; file presence does not approve publication. */
+        draft: z.boolean().default(true),
+        title: z.string().min(1).max(90),
 
-      /** The question as somebody would actually type it. */
-      question: z.string().min(1).max(200),
+        /** The question as somebody would actually type it. */
+        question: z.string().min(1).max(200),
 
-      /**
-       * The answer, and the most important field on the page.
-       *
-       * It has to stand on its own: lifted out of here with no surrounding
-       * page it should still answer the question completely. That is what a
-       * search snippet shows and what an assistant quotes, and it is why the
-       * first sentence must answer rather than introduce.
-       *
-       * Long enough to be a real answer, short enough to be extractable.
-       */
-      answer: z
-        .string()
-        .min(120, 'too short to answer anything on its own')
-        .max(600, 'too long to be extracted as a single answer — put the detail in the body'),
+        /**
+         * The answer, and the most important field on the page.
+         *
+         * It has to stand on its own: lifted out of here with no surrounding
+         * page it should still answer the question completely. That is what a
+         * search snippet shows and what an assistant quotes, and it is why the
+         * first sentence must answer rather than introduce.
+         *
+         * Long enough to be a real answer, short enough to be extractable.
+         */
+        answer: z
+          .string()
+          .min(120, 'too short to answer anything on its own')
+          .max(600, 'too long to be extracted as a single answer — put the detail in the body'),
 
-      /** Grouping on the practical hub. */
-      category: z.enum(PRACTICAL_CATEGORIES),
-      /** Grouping on the FAQ page, which is organised by when you need it. */
-      faqGroup: z.enum(FAQ_GROUPS),
+        /** Grouping on the practical hub. */
+        category: z.enum(PRACTICAL_CATEGORIES),
+        /** Grouping on the FAQ page, which is organised by when you need it. */
+        faqGroup: z.enum(FAQ_GROUPS),
 
-      /**
-       * Shorter questions that belong to this subject but do not need a page.
-       * They appear on the FAQ and in the page's own FAQ block, and they are
-       * what the FAQPage JSON-LD is built from along with the main answer.
-       */
-      moreQuestions: z
-        .array(
-          z.object({
-            question: z.string().min(1).max(200),
-            answer: z.string().min(60).max(600),
-            faqGroup: z.enum(FAQ_GROUPS).optional(),
-          }),
-        )
-        .default([]),
+        /**
+         * Shorter questions that belong to this subject but do not need a page.
+         * They appear on the FAQ and in the page's own FAQ block, and they are
+         * what the FAQPage JSON-LD is built from along with the main answer.
+         */
+        moreQuestions: z
+          .array(
+            z.object({
+              question: z.string().min(1).max(200),
+              answer: z.string().min(60).max(600),
+              faqGroup: z.enum(FAQ_GROUPS).optional(),
+            }),
+          )
+          .default([]),
 
-      /* Article JSON-LD needs all three, and a reader deserves to know who
+        /* Article JSON-LD needs all three, and a reader deserves to know who
          wrote it and when it was last checked. */
-      author: slugSchema.optional(),
-      /** Keep a named byline when the author is not in the guide roster. */
-      authorName: z.string().min(1).max(80).optional(),
-      publishDate: z.coerce.date(),
-      updatedDate: z.coerce.date().optional(),
+        author: slugSchema.optional(),
+        /** Keep a named byline when the author is not in the guide roster. */
+        authorName: z.string().min(1).max(80).optional(),
+        publishDate: z.coerce.date(),
+        updatedDate: z.coerce.date().optional(),
 
-      /**
-       * Which kinds of programme this is relevant to, so the cross-link between
-       * a tour and its practical reading is derived rather than hand-kept.
-       * `alwaysRelevant` covers the ones that apply to every trip.
-       */
-      relatedCategories: z.array(z.enum(CATEGORIES)).default([]),
-      relatedTours: z.array(slugSchema).default([]),
-      alwaysRelevant: z.boolean().default(false),
+        /**
+         * Which kinds of programme this is relevant to, so the cross-link between
+         * a tour and its practical reading is derived rather than hand-kept.
+         * `alwaysRelevant` covers the ones that apply to every trip.
+         */
+        relatedCategories: z.array(z.enum(CATEGORIES)).default([]),
+        relatedTours: z.array(slugSchema).default([]),
+        alwaysRelevant: z.boolean().default(false),
 
-      order: z.number().int().default(0),
-      seo: seoSchema,
-    }).refine((entry) => Boolean(entry.author || entry.authorName), {
-      message: 'author or authorName is required',
-      path: ['author'],
-    }),
+        order: z.number().int().default(0),
+        seo: seoSchema,
+      })
+      .refine((entry) => Boolean(entry.author || entry.authorName), {
+        message: 'author or authorName is required',
+        path: ['author'],
+      }),
+});
+
+/* ------------------------------------------------------------------ faqs */
+
+// FAQ approval is independent of the retained, unpublished practical articles.
+const faqs = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/faqs', generateId: localizedId }),
+  schema: z.object({
+    slug: z.enum(FAQ_TOPICS),
+    locale: localeSchema,
+    draft: z.boolean().default(true),
+    reviewedDate: z.coerce.date(),
+    questions: z
+      .array(
+        z.object({
+          id: slugSchema,
+          question: z.string().min(10).max(200),
+          answer: z.string().min(100).max(900),
+          links: z
+            .array(
+              z.object({
+                label: z.string().min(1).max(100),
+                href: z.string().regex(/^\/(?!\/)[^?#]*\/(?:#[a-z0-9-]+)?$/),
+              }),
+            )
+            .default([]),
+          sources: z
+            .array(
+              z.object({
+                label: z.string().min(1).max(100),
+                url: z.string().url().startsWith('https://'),
+              }),
+            )
+            .default([]),
+        }),
+      )
+      .min(1),
+  }),
 });
 
 /* ------------------------------------------------------------- guesthouse */
@@ -1031,86 +1074,88 @@ const compare = defineCollection({
     generateId: localizedId,
   }),
   schema: () =>
-    z.object({
-      slug: slugSchema,
-      locale: localeSchema,
-      /** Shared identity when translated URL slugs differ; defaults to slug. */
-      translationKey: slugSchema.optional(),
-      title: z.string().min(1).max(90),
+    z
+      .object({
+        slug: slugSchema,
+        locale: localeSchema,
+        /** Shared identity when translated URL slugs differ; defaults to slug. */
+        translationKey: slugSchema.optional(),
+        title: z.string().min(1).max(90),
 
-      /** The question as somebody would type it into a search box. */
-      question: z.string().min(1).max(200),
+        /** The question as somebody would type it into a search box. */
+        question: z.string().min(1).max(200),
 
-      /** The answer, complete, extractable, and first on the page. */
-      verdict: z
-        .string()
-        .min(120, 'too short to settle anything')
-        .max(700, 'too long to be quoted as one answer — move the detail into the body'),
+        /** The answer, complete, extractable, and first on the page. */
+        verdict: z
+          .string()
+          .min(120, 'too short to settle anything')
+          .max(700, 'too long to be quoted as one answer — move the detail into the body'),
 
-      /** The things being compared. At least two, or it is not a comparison. */
-      options: z
-        .array(
-          z.object({
-            name: z.string().min(1).max(80),
-            /** One line: what this option actually is. */
-            summary: z.string().min(20).max(300),
-            bestFor: z.array(z.string().min(3).max(160)).min(1),
-            /** Required. Who should not choose this. */
-            notFor: z.array(z.string().min(3).max(160)).min(1),
-            /** Checkable figures: months, altitude, hours, cost band. */
-            facts: z
-              .array(
-                z.object({
-                  label: z.string().min(1).max(40),
-                  value: z.string().min(1).max(120),
-                }),
-              )
-              .default([]),
-            /** Where to read more, if we have a page for it. */
-            href: z.string().startsWith('/').optional(),
-          }),
-        )
-        .min(2, 'a comparison needs at least two options'),
+        /** The things being compared. At least two, or it is not a comparison. */
+        options: z
+          .array(
+            z.object({
+              name: z.string().min(1).max(80),
+              /** One line: what this option actually is. */
+              summary: z.string().min(20).max(300),
+              bestFor: z.array(z.string().min(3).max(160)).min(1),
+              /** Required. Who should not choose this. */
+              notFor: z.array(z.string().min(3).max(160)).min(1),
+              /** Checkable figures: months, altitude, hours, cost band. */
+              facts: z
+                .array(
+                  z.object({
+                    label: z.string().min(1).max(40),
+                    value: z.string().min(1).max(120),
+                  }),
+                )
+                .default([]),
+              /** Where to read more, if we have a page for it. */
+              href: z.string().startsWith('/').optional(),
+            }),
+          )
+          .min(2, 'a comparison needs at least two options'),
 
-      /**
-       * When the honest answer is "not this" or "not us". Required.
-       */
-      recommendAgainst: z
-        .string()
-        .min(80, 'name a real case where the answer is no — one clause is not an answer')
-        /* Generous, deliberately. This is the field the page exists for, and a
+        /**
+         * When the honest answer is "not this" or "not us". Required.
+         */
+        recommendAgainst: z
+          .string()
+          .min(80, 'name a real case where the answer is no — one clause is not an answer')
+          /* Generous, deliberately. This is the field the page exists for, and a
            cap tight enough to force a summary would produce the hedged
            one-liner it is here to prevent. */
-        .max(900),
+          .max(900),
 
-      /** Short related questions, rendered as an FAQ block and as FAQPage. */
-      moreQuestions: z
-        .array(
-          z.object({
-            question: z.string().min(1).max(200),
-            answer: z.string().min(60).max(600),
-          }),
-        )
-        .default([]),
+        /** Short related questions, rendered as an FAQ block and as FAQPage. */
+        moreQuestions: z
+          .array(
+            z.object({
+              question: z.string().min(1).max(200),
+              answer: z.string().min(60).max(600),
+            }),
+          )
+          .default([]),
 
-      author: slugSchema.optional(),
-      /** Keep a named byline when the author is not in the guide roster. */
-      authorName: z.string().min(1).max(80).optional(),
-      publishDate: z.coerce.date(),
-      updatedDate: z.coerce.date().optional(),
-      /** When the figures on this page were last verified against a source. */
-      lastChecked: z.coerce.date(),
+        author: slugSchema.optional(),
+        /** Keep a named byline when the author is not in the guide roster. */
+        authorName: z.string().min(1).max(80).optional(),
+        publishDate: z.coerce.date(),
+        updatedDate: z.coerce.date().optional(),
+        /** When the figures on this page were last verified against a source. */
+        lastChecked: z.coerce.date(),
 
-      relatedDestinations: z.array(slugSchema).default([]),
-      relatedCategories: z.array(z.enum(CATEGORIES)).default([]),
-      relatedPractical: z.array(slugSchema).default([]),
+        relatedDestinations: z.array(slugSchema).default([]),
+        relatedCategories: z.array(z.enum(CATEGORIES)).default([]),
+        relatedPractical: z.array(slugSchema).default([]),
 
-      order: z.number().int().default(0),
-      seo: seoSchema,
-    }).refine((entry) => Boolean(entry.author || entry.authorName), {
-      message: 'author or authorName is required',
-      path: ['author'],
-    }),
+        order: z.number().int().default(0),
+        seo: seoSchema,
+      })
+      .refine((entry) => Boolean(entry.author || entry.authorName), {
+        message: 'author or authorName is required',
+        path: ['author'],
+      }),
 });
 
 export const collections = {
@@ -1123,6 +1168,7 @@ export const collections = {
   guides,
   articles,
   practical,
+  faqs,
   compare,
   reviews,
 };

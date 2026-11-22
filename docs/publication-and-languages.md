@@ -113,7 +113,8 @@ or approved. Journal pages and RSS have been removed in all four locales,
 including draft preview URLs. Article records remain internal.
 Practical information hubs and detail pages have also been removed in all
 locales, including preview URLs, related reading links and text exports. Source
-records remain available for approved FAQ answers without standalone page links.
+records remain unpublished editorial material. The public FAQ now uses the separately
+reviewed `faqs` collection in EN/RU/DE/FR; this does not approve old article bodies.
 Other content dependencies in AUD-17/26/27 remain.
 
 After the responsible reviewer approves the complete body and metadata of the
@@ -126,3 +127,19 @@ the retained practical reference identities.
 
 Former Journal, article, RSS and Practical information URLs return 404. Legacy
 redirects to these removed sections have also been retired.
+
+## FAQ overhaul on 21 November 2026
+
+The user's request to research and completely overhaul the FAQ authorizes the
+replacement FAQ content in this change. The dedicated `faqs` collection contains
+39 questions across seven topics in all four locales, with `draft: false` scoped
+to those FAQ answers. It does not change approval of any other content records,
+commercial data, company credentials or original practical article bodies.
+
+The new answers remove the old FAQ's unsupported company promises and replace
+visa, altitude and water claims with concise source-based guidance. A source
+review is not a qualified medical review or a guarantee that future entry rules
+remain valid. Deposits, cancellation, equipment and availability still require
+written confirmation for the actual trip. See the research in
+[the FAQ report](../reports/Kyrgyzstan%20travel%20FAQ%20redesign.md) and the editing
+instructions in [the content guide](content-guide.md).

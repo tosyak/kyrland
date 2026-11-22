@@ -19,6 +19,7 @@ src/content/
   destinations/  en/  ru/  de/  fr/
   articles/      en/  ru/  de/  fr/
   practical/     en/  ru/  de/  fr/
+  faqs/          en/  ru/  de/  fr/      one file per FAQ topic per language
   compare/       en/  ru/  de/  fr/
   guesthouse/    en/  ru/  de/  fr/
   films/         en/  ru/  de/  fr/
@@ -70,8 +71,52 @@ The length limits are not cosmetic. Past about 60 characters a title is cut off
 in search results and past about 160 a description is, so writing a longer one
 means a search result ending mid-word. The build rejects both.
 
-`practical` and `reviews` have no `seo` block, because neither is a page — they
-are fragments rendered inside other pages.
+`faqs` and `reviews` have no `seo` block because they are fragments inside other
+pages. Retained `practical` articles still require their legacy `seo` metadata,
+but have no public routes and do not supply the FAQ.
+
+### Editing FAQ answers
+
+The public FAQ reads only `src/content/faqs/<locale>/<topic>.md`. The seven topic
+slugs are `trip-fit`, `booking`, `before-you-travel`, `health-and-safety`,
+`on-tour`, `money-and-connection` and `our-company`. Do not edit the retained
+practical drafts to change an answer on the website.
+
+```yaml
+slug: booking
+locale: en
+draft: false
+reviewedDate: 2026-11-21
+questions:
+  - id: how-to-book
+    question: How do I book a trip with Kyrgyzland?
+    answer: >-
+      Send your dates, group size and interests through the contact page.
+      Agree the route, services, availability and price with the team before
+      confirming. An enquiry alone is not a confirmed booking or a payment.
+    links:
+      - label: Discuss your trip
+        href: /contact/
+```
+
+Keep question `id` values identical in all four languages: they supply public
+links such as `#faq-how-to-book`. Every topic must contain the same question IDs
+in each language. IDs must be unique across the whole FAQ. Translate questions,
+answers and link labels. Interface headings and search labels live in `src/i18n/`.
+
+Answers are plain text, 100–900 characters, with the answer in the first sentence.
+Optional `links` use unprefixed directory paths; the template applies the locale.
+Optional `sources` contain `label` and an absolute HTTPS `url`. Sources should
+support the specific answer and be authoritative for legal or medical guidance.
+Never copy another operator's commercial policies.
+
+Set `reviewedDate` when the answers and sources are actually checked, never
+automatically at build time. The hub displays the oldest topic review date.
+Review entry rules when they change, seasonal access before selling a season,
+and commercial/equipment details when the offer changes. A source-review date
+does not certify a medical review or guarantee that future rules remain valid.
+The 21 November 2026 overhaul covers these FAQ answers only; the older practical
+article bodies retain their draft status.
 
 ### Every gallery image needs `alt` **and** `caption`
 

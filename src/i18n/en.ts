@@ -11,7 +11,6 @@
 const en = {
   'og.country': 'Kyrgyzstan',
   'og.since': 'Since',
-  'site.established': 'Established',
   'lang.englishFallback': 'Translation unavailable — open English',
   'lang.contextAdjusted':
     'Some selected options or the section are unavailable on this page. Please review your selection.',

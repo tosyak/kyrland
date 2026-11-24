@@ -3,7 +3,6 @@ import type { UIStrings } from './types';
 const de: UIStrings = {
   'og.country': 'Kirgisistan',
   'og.since': 'Seit',
-  'site.established': 'Gegründet',
   'lang.englishFallback': 'Übersetzung fehlt — englische Version öffnen',
   'lang.contextAdjusted':
     'Einige ausgewählte Optionen oder der Abschnitt sind auf dieser Seite nicht verfügbar. Bitte prüfen Sie Ihre Auswahl.',

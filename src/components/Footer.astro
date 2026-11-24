@@ -18,7 +18,6 @@ export interface Props {
   /** Omit the switcher entirely, for pages with no locale variants. */
   hideLanguageSwitcher?: boolean;
   coordinates?: string;
-  establishedYear?: number;
 }
 
 const {
@@ -27,7 +26,6 @@ const {
   languageRoutes,
   hideLanguageSwitcher = false,
   coordinates = '42.8766° N 74.6070° E',
-  establishedYear = 1997,
 } = Astro.props;
 
 const columns: { heading: UIKey; links: { path: string; key: UIKey }[] }[] = [
@@ -69,11 +67,7 @@ const companyName = await getCompanyName();
               the company, so it is set in the figure face like every other
               number on this site rather than styled as decoration. */}
           <p class="text-ink-faint mt-3 font-mono text-xs">{t(locale, 'footer.since')}</p>
-          <p class="text-ink-faint mt-4 font-mono text-xs">
-            {coordinates}
-            <br />
-            {t(locale, 'site.established')} {establishedYear}
-          </p>
+          <p class="text-ink-faint mt-4 font-mono text-xs">{coordinates}</p>
         </div>
 
         {columns.map((column) => (

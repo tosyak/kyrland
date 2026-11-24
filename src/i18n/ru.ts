@@ -3,7 +3,6 @@ import type { UIStrings } from './types';
 const ru: UIStrings = {
   'og.country': 'Кыргызстан',
   'og.since': 'С',
-  'site.established': 'Основано в',
   'lang.englishFallback': 'Перевода пока нет — открыть на английском',
   'lang.contextAdjusted':
     'Некоторые выбранные параметры или раздел недоступны на этой странице. Проверьте выбор.',

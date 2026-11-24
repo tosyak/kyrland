@@ -11,7 +11,6 @@ import TourFacts from '../../../../components/TourFacts.astro';
 import TourEnquiryCard from '../../../../components/TourEnquiryCard.astro';
 import TourStickyBar from '../../../../components/TourStickyBar.astro';
 import ItineraryAccordion from '../../../../components/ItineraryAccordion.astro';
-import DepartureTable from '../../../../components/DepartureTable.astro';
 import ElevationProfile from '../../../../components/ElevationProfile.astro';
 import Accordion from '../../../../components/Accordion.astro';
 import AccordionItem from '../../../../components/AccordionItem.astro';
@@ -251,15 +250,7 @@ const viewProps: Record<string, string> = {
         </section>
       )}
 
-      {/* 7 — Departures */}
-      <section aria-labelledby="departures" class="mt-12">
-        <h2 id="departures" class="text-2xl mb-4">
-          {t(locale, 'tour.departures')}
-        </h2>
-        <DepartureTable tour={tour} locale={locale} />
-      </section>
-
-      {/* 8 — Included and not included, side by side and never merged */}
+      {/* 7 — Included and not included, side by side and never merged */}
       {(d.included.length > 0 || d.excluded.length > 0) && (
         <section aria-labelledby="whats-included" class="mt-12">
           <h2 id="whats-included" class="text-2xl mb-4">
@@ -300,7 +291,7 @@ const viewProps: Record<string, string> = {
         </section>
       )}
 
-      {/* 9 — Equipment, collapsible */}
+      {/* 8 — Equipment, collapsible */}
       {d.equipment.length > 0 && (
         <section aria-labelledby="equipment" class="mt-12">
           <h2 id="equipment" class="text-2xl mb-4">
@@ -327,7 +318,7 @@ const viewProps: Record<string, string> = {
         </section>
       )}
 
-      {/* 10 — Tour-specific FAQ */}
+      {/* 9 — Tour-specific FAQ */}
       {d.faq.length > 0 && (
         <section aria-labelledby="faq" class="mt-12">
           <h2 id="faq" class="text-2xl mb-4">
@@ -343,7 +334,7 @@ const viewProps: Record<string, string> = {
         </section>
       )}
 
-      {/* 11 — Reviews for this tour only */}
+      {/* 10 — Reviews for this tour only */}
       {reviews.length > 0 && (
         <section aria-labelledby="reviews" class="mt-12">
           <h2 id="reviews" class="text-2xl mb-4">
@@ -372,7 +363,7 @@ const viewProps: Record<string, string> = {
         </section>
       )}
 
-      {/* 12 — The places this tour visits. The other half of the destination
+      {/* 11 — The places this tour visits. The other half of the destination
            graph: every destination page lists its tours, and every tour lists
            its destinations, so the two link in both directions. */}
       {visits.length > 0 && (
@@ -402,7 +393,7 @@ const viewProps: Record<string, string> = {
         </section>
       )}
 
-      {/* 13 — Related: shared destinations rank above shared category */}
+      {/* 12 — Related: shared destinations rank above shared category */}
       {related.length > 0 && (
         <section aria-labelledby="related" class="mt-12">
           <h2 id="related" class="text-2xl mb-4">

@@ -26,12 +26,7 @@ export interface Props {
   hideLanguageSwitcher?: boolean;
 }
 
-const {
-  locale,
-  availableLocales,
-  languageRoutes,
-  hideLanguageSwitcher = false,
-} = Astro.props;
+const { locale, availableLocales, languageRoutes, hideLanguageSwitcher = false } = Astro.props;
 
 const links: { path: string; key: UIKey }[] = [
   { path: '/tours/', key: 'nav.tours' },
@@ -84,7 +79,7 @@ const linkClass = (path: string) =>
       )}
       <button
         type="button"
-        class="border-rule text-ink hover:bg-sunk inline-flex items-center justify-center border p-1 transition-colors lg:hidden"
+        class="bg-accent text-accent-ink border-rule-strong shadow-raised hover:shadow-overlay active:shadow-none inline-flex items-center justify-center border p-1 transition-[transform,box-shadow,background-color,border-color] hover:-translate-x-px hover:-translate-y-px active:translate-x-px active:translate-y-px lg:hidden"
         data-menu-toggle
         aria-expanded="false"
         aria-controls="site-menu"

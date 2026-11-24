@@ -86,7 +86,14 @@ const contour = `
 `;
 ---
 
-<div class:list={['w-full', tones[tone], className]} aria-hidden="true">
+<div
+  class:list={[
+    'relative left-1/2 w-screen -translate-x-1/2 sm:left-auto sm:w-full sm:translate-x-0',
+    tones[tone],
+    className,
+  ]}
+  aria-hidden="true"
+>
   <!--
     No viewBox, deliberately. A viewBox would scale the whole drawing to the
     element width, stretching a single tile across the full rule. Without

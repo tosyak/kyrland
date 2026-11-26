@@ -1,7 +1,7 @@
 ---
 slug: skazka
 locale: fr
-name: Canyon de Skázka
+name: "Canyon de Skazka"
 altNames:
   - Skazka Canyon
   - Fairytale Canyon

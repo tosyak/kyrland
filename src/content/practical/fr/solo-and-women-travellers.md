@@ -37,7 +37,7 @@ moreQuestions:
     faqGroup: before-you-travel
 author: lyubov
 publishDate: 2026-09-16
-updatedDate: 2026-09-16
+updatedDate: 2026-11-24
 alwaysRelevant: true
 order: 12
 seo:
@@ -59,7 +59,7 @@ Le Kirghizistan fonctionne bien seul. C'est petit, les transports sont bon march
 Chez nous, les points pratiques sont :
 
 - **Rejoindre un départ coûte beaucoup moins cher qu'un voyage privé.** La taille du groupe fait varier notre prix plus que toute autre chose, car le véhicule, le chauffeur et le guide coûtent le même prix, qu'ils soient partagés par une ou huit personnes. Demandez ce qui se passe déjà à vos rendez-vous.
-- **Pas de supplément pour une occupation simple lorsque le partage est disponible** et que vous êtes heureux de partager — une chambre double, ou une place dans une yourte, qui peut de toute façon accueillir tout le monde à même le sol. Lorsque l'itinéraire ne comporte que des chambres privées, ou si vous en souhaitez une, il y a un supplément et nous l'affichons sur une ligne séparée.
+- **Pas de supplément pour une occupation simple lorsque le partage est disponible** et que vous acceptez de partager — une chambre à deux lits ou une place dans une yourte d’accueil partagée, selon les disponibilités. Lorsque l’itinéraire ne comporte que des chambres privées, ou si vous en souhaitez une, un supplément est indiqué séparément.
 - **Vous ne serez pas un exception.** Environ un tiers des personnes qui voyagent avec nous viennent seules.
 
 ## Femmes voyageant
@@ -88,7 +88,7 @@ Les précautions à prendre au Kirghizistan sont ordinaires et les mêmes que ce
 
 Vous êtes un invité dans une maison familiale, et en pratique, c'est plutôt protecteur que l'inverse. Les ménages qui acceptent des invités le font depuis des années, les femmes de la maison s'occuperont de vous et une femme voyageant seule ne leur semble pas remarquable.
 
-Les couchages dans une yourte sont communs : tout le monde sur des matelas en feutre posés au sol, y compris la famille. Si cela ne vous convient pas, dites-le lors de votre réservation et nous utiliserons plutôt des maisons d'hôtes avec chambres.
+Les yourtes d’accueil sont souvent équipées de vrais lits surélevés, de matelas et de literie. Une yourte peut être partagée avec d’autres voyageurs. Si vous souhaitez un hébergement privé, précisez-le lors de la réservation afin que nous confirmions une chambre privée ou une autre option adaptée.
 
 ## Ce que nous faisons
 

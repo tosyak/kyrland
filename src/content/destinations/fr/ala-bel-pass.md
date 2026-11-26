@@ -1,7 +1,7 @@
 ---
 slug: ala-bel-pass
 locale: fr
-name: Ala-Bel Pass
+name: "Col d’Ala-Bel"
 altNames:
 - Ala-Bel
 - Alabel Pass
@@ -50,7 +50,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Guide routier Ala-Bel Pass | Autoroute Bichkek–Osh
+  title: "Col d’Ala-Bel — route Bichkek–Osh"
   description: Comprendre la traversée d'Ala-Bel exposée entre Suusamyr et Chychkan, et vérifier les restrictions
     routières actuelles avant de voyager.
   keywords:

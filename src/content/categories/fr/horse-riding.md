@@ -1,56 +1,56 @@
 ---
 slug: horse-riding
 locale: fr
-name: Équitation
-intro: "À cheval sur les chemins des éleveurs entre les estives : six jours jusqu'à Song-Kul ou
-  huit jours d'initiation pour découvrir l'équitation."
-longDescription: Le cheval kirghize est petit, au pied sûr et habitué à ce terrain. Les
-  itinéraires suivent les pistes que les bergers utilisent encore pour déplacer les animaux
-  entre les pâturages, et les nuits sont passées dans leurs yourtes.
+name: Randonnées à cheval
+intro: Randonnées sur les pistes empruntées par les éleveurs entre les pâturages d’été, d’un
+  circuit de six jours vers Song-Kul à une initiation de huit jours pour les débutants.
+longDescription: Petit, robuste et très sûr sur ses appuis, le cheval kirghize est parfaitement
+  adapté à ce terrain. Les itinéraires suivent les pistes que les éleveurs utilisent encore pour
+  déplacer leurs troupeaux, et les nuits se passent dans leurs yourtes.
 heroImage: ../../../assets/jailoo.jpg
 order: 7
 faq:
-  - question: Dois-je avoir roulé auparavant ?
+  - question: Faut-il avoir déjà pratiqué l’équitation ?
     answer:
-      Pas pour l'initiation de huit jours, qui commence par la manipulation et le sellage et
-      se développe progressivement. Pour le trajet Song-Kul de six jours, vous devriez être à
-      l'aise au pas et au trot pendant quatre à cinq heures, car les journées sont longues et le
-      terrain est inégal. Ni l’un ni l’autre ne vous oblige à galoper.
+      Pas pour l’initiation de huit jours, qui commence par l’approche du cheval et le sellage,
+      puis progresse peu à peu. Pour le circuit de six jours vers Song-Kul, il faut être à l’aise
+      au pas et au trot pendant quatre à cinq heures, car les journées sont longues et le terrain
+      irrégulier. Aucun des deux programmes n’exige de galoper.
   - question: Comment sont les chevaux ?
     answer:
-      Petit, trapu et extrêmement sûr de lui, un cheval kirghize descendra une pente d'éboulis
-      qui inquiéterait un cheval de selle européen. Ce sont des animaux de travail plutôt que
-      des animaux de compagnie, habitués aux terrains de montagne et à être montés toute la
-      journée. Tack est une selle locale que la plupart des cavaliers trouvent confortable après
-      une journée.
-  - question: Combien d'heures par jour en selle ?
+      Les chevaux kirghizes sont petits, trapus et très sûrs sur leurs appuis. Ils descendent des
+      pentes d’éboulis qui mettraient en difficulté de nombreux chevaux de selle européens. Ce
+      sont des animaux de travail habitués à la montagne et aux longues journées. La selle est un
+      modèle local, que la plupart des cavaliers trouvent confortable après une journée
+      d’adaptation.
+  - question: Combien d’heures passe-t-on en selle chaque jour ?
     answer:
-      Quatre à six jours de trajet, avec une longue pause déjeuner. Il est toujours possible
-      de parcourir une section à pied et un véhicule rejoint le groupe là où l'itinéraire le
-      permet.
+      Quatre à six heures les jours de randonnée, avec une longue pause à midi. Il est toujours
+      possible de parcourir une partie de l’étape à pied, et un véhicule rejoint le groupe là où
+      l’itinéraire le permet.
   - question: Y a-t-il une limite de poids ?
     answer:
-      Oui, environ 90 kg, y compris votre sac à dos. Les chevaux sont petits et les journées
-      sont longues ; il s'agit de l'animal plutôt que du cavalier. Dites-le-nous lors de votre
-      demande et nous vous proposerons un cheval approprié.
+      Oui, environ 90 kg, sac de journée compris. Les chevaux sont petits et les étapes longues ;
+      cette limite vise à protéger l’animal. Indiquez-nous votre poids lors de la demande afin que
+      nous puissions choisir un cheval adapté.
 seo:
   title: Randonnées à cheval au Kirghizistan — Song-Kul et Tamga
-  description: Randonnées équestres au Kirghizistan sur les routes du bétail entre les estives,
-    dont Song-Kul à 3 016 m. Convient aux débutants sur les parcours plus courts.
+  description: Randonnées à cheval au Kirghizistan sur les pistes reliant les pâturages d’été,
+    notamment vers Song-Kul à 3 016 m. Des circuits sont accessibles aux débutants.
   keywords:
-    - Kirghizistan équitation
-    - randonnée à cheval Kirghizistan
-    - Équitation Song-Kul
-    - Tour à cheval kirghize
-    - vacances à cheval en Asie centrale
+    - Randonnée à cheval au Kirghizistan
+    - trek à cheval au Kirghizistan
+    - Song-Kul à cheval
+    - cheval kirghize
+    - voyage équestre en Asie centrale
 ---
 
-Un cheval kirghize mesure environ quatorze mains, construit comme un tonneau, et descendra une pente d'éboulis meuble avec un cavalier à son bord et sans inquiétude apparente. Ils sont à l'origine de la traversée et de la colonisation de ce pays, et ils sont toujours des animaux de trait : ce sont les mêmes chevaux qui transportent nos fardeaux sur les itinéraires de randonnée et transportent le bétail des familles jusqu'aux pâturages d'été en juin.
+Le cheval kirghize mesure environ 1,40 m au garrot. Trapu et solide, il descend sans hésiter une pente d’éboulis meuble avec un cavalier sur le dos. Les chevaux ont profondément façonné les déplacements et la vie dans le pays, et restent aujourd’hui des animaux de travail. Ils transportent le matériel sur nos trekkings et accompagnent les familles qui conduisent leurs troupeaux vers les pâturages d’été en juin.
 
-Ici, rouler à cheval n'est pas une activité d'arène déguisée en excursion. Les itinéraires suivent les pistes qu'utilisent réellement les éleveurs - les routes de bétail entre Kochkor et le plateau de Song-Kul, les vallées au-dessus de Tamga - et vous les parcourez au rythme et à la manière des gens qui vivent ici. Les nuits sont passées dans leurs yourtes, ce qui est un dispositif autant pratique que culturel : il n'y a nulle part où dormir à l'alpage d'été.
+Ici, la randonnée à cheval n’est pas une activité de manège transformée en excursion. Les itinéraires suivent les pistes réellement utilisées par les éleveurs : les chemins de transhumance entre Kochkor et le plateau de Song-Kul, ou les vallées au-dessus de Tamga. On avance au même rythme et sur les mêmes voies que les habitants de la région. Les nuits se passent dans leurs yourtes, un choix aussi pratique que culturel puisqu’il n’existe pas d’autre hébergement sur les jailoos.
 
-Deux programmes. La randonnée Song-Kul, d'une durée de six jours, monte de Kochkor jusqu'à un lac à 3 016 m, en suivant l'itinéraire emprunté par les animaux, et passe deux nuits sur le plateau. Il convient à toute personne à l’aise au pas et au trot pendant quatre à cinq heures. L'initiation de huit jours dans les gorges de Tamga et Tosor s'adresse véritablement aux débutants : elle commence par l'approche d'un cheval, comment le seller et comment s'asseoir, et se poursuit par des journées complètes en selle sur une semaine.
+Deux programmes sont proposés. Le circuit de six jours vers Song-Kul monte depuis Kochkor jusqu’au lac, à 3 016 m, en suivant les pistes des troupeaux, puis passe deux nuits sur le plateau. Il convient aux cavaliers capables de rester quatre à cinq heures au pas et au trot. L’initiation de huit jours dans les gorges de Tamga et de Tosor s’adresse réellement aux débutants. Elle commence par la manière d’approcher un cheval, de le seller et de trouver sa position, avant de progresser vers des journées complètes en selle.
 
-Des choses pratiques à connaître avant de réserver. Les journées durent quatre à six heures à cheval avec un long déjeuner ; il y a toujours la possibilité de parcourir une section. Tack est une selle locale, à laquelle il faut une journée pour s'habituer et qui est ensuite confortable. Il y a une limite de poids d'environ 90 kg, sac à dos compris – les chevaux sont petits et les journées sont longues, et cette limite concerne l'animal plutôt que le cavalier.
+Quelques points pratiques sont à connaître avant de réserver. Les journées comptent quatre à six heures à cheval, avec une longue pause à midi, et il est toujours possible de marcher pendant une partie de l’étape. La selle locale demande parfois une journée d’adaptation. La limite de poids est d’environ 90 kg, sac de journée compris : elle tient compte de la taille des chevaux et de la durée des étapes.
 
-La saison s'étend de juin à septembre, lorsque les pâturages sont occupés et les cols ouverts.
+La saison s’étend de juin à septembre, lorsque les pâturages sont occupés et les cols ouverts.

@@ -11,8 +11,8 @@ durationDays: 11
 durationNights: 10
 seasonMonths: [7, 8, 9]
 seasonNote: >-
-  Juillet à mi-septembre. Le col de Kaldamo vers Kazarman et la piste de Saimaluu-Tash constituent la
-  contrainte : Kaldamo est généralement ouvert de juin à octobre, mais Saimaluu-Tash ne se dégage que
+  Juillet à mi-septembre. Le col de Kaldama vers Kazarman et la piste de Saimaluu-Tash constituent la
+  contrainte : Kaldama est généralement ouvert de juin à octobre, mais Saimaluu-Tash ne se dégage que
   de mi-juillet à début septembre environ et peut rester sous la neige toute l'année après un hiver rigoureux.
 maxElevationM: 3346
 difficulty: 3
@@ -134,9 +134,9 @@ itinerary:
   - 'Altitudes : Kazarman 1 310 m, bassin Saimaluu-Tash environ 3 000 m'
   - 'Conduite : environ 70 km aller-retour, 4 heures ; plus 3-4 heures à pied'
 - day: 6
-  title: Kazarman - Col de Kaldamo - Jalal-Abad
+  title: Kazarman - Col de Kaldama - Jalal-Abad
   description: >-
-    Deuxième longue journée sur gravier, passage du col de Kaldamo à 3 062 m et descente du côté ouest
+    Deuxième longue journée sur gravier, passage du col de Kaldama à 3 062 m et descente du côté ouest
     jusqu'aux contreforts de Fergana. Le changement est brutal : en trois heures, le paysage passe des
     pâturages d'altitude au coton, au maïs et aux noyers, et la température grimpe de vingt degrés. Jalal-Abad
     est une ville thermale aux rues bordées d'arbres à 780 m d'altitude.
@@ -148,10 +148,10 @@ itinerary:
   roadSurface: gravel
   roadNote: >-
     Gravier et terre au-dessus du col, étroit par endroits avec une dénivellation d'un côté et glissant
-    lorsqu'il est mouillé. Kaldamo est généralement ouvert de juin à octobre et est la section la plus
+    lorsqu'il est mouillé. Kaldama est généralement ouvert de juin à octobre et est la section la plus
     touchée par la pluie.
   notes:
-  - 'Altitudes : Kazarman 1 310 m, col de Kaldamo 3 062 m, Jalal-Abad 780 m'
+  - 'Altitudes : Kazarman 1 310 m, col de Kaldama 3 062 m, Jalal-Abad 780 m'
   - 'Conduite : 200 km, environ 7 heures'
 - day: 7
   title: Jalal-Abad - Arslanbob
@@ -317,6 +317,6 @@ seo:
     Traversée en 4x4 de onze jours de Bichkek à Osh via Suusamyr, Song-Kul, Kazarman, Saimaluu-Tash et
     Arslanbob. Juillet à mi-septembre.
 ---
-C'est l'ancienne voie à travers le pays : non pas l'autoroute pavée Bichkek-Osh passant par Toktogul, mais la ligne médiane passant par Song-Kul et le col de Kaldamo jusqu'à Kazarman, qui est en gravier pendant deux jours complets et traverse un pays où la route est la seule chose qui a changé en un siècle.
+C'est l'ancienne voie à travers le pays : non pas l'autoroute pavée Bichkek-Osh passant par Toktogul, mais la ligne médiane passant par Song-Kul et le col de Kaldama jusqu'à Kazarman, qui est en gravier pendant deux jours complets et traverse un pays où la route est la seule chose qui a changé en un siècle.
 
 Il se termine au sud, un endroit différent - ouzbek, plus chaud, plus ancien, construit autour de la vallée de Fergana et de ses bazars - et le contraste sur onze jours est le point du voyage.

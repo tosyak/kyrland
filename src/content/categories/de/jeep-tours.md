@@ -2,41 +2,41 @@
 slug: jeep-tours
 locale: de
 name: Jeep-Touren
-intro: Mehrtägige 4x4-Routen über hohe Pässe und raue Grenzlandpisten. Am Steuer sitzen
-  Mitglieder unserer Familie, die diese Straßen seit Jahren kennen.
-longDescription: Jedes Programm gibt für jeden Tag die Fahrstunden, die Entfernung, den
-  Straßenbelag und die maximale Höhe an und sagt deutlich, wie die Straße tatsächlich ist.
+intro: Mehrtägige 4x4-Touren über Schotterpisten, felsige Passagen und tiefe Fahrspuren – durch
+  Hochgebirgspässe, Furten und abgelegene Grenzregionen.
+longDescription: Für jeden Tag nennen wir Fahrzeit, Entfernung, Straßenbelag und maximale Höhe.
+  Außerdem beschreiben wir offen, in welchem Zustand die Strecke tatsächlich ist.
 heroImage: ../../../assets/ridge-now.jpg
 order: 5
 faq:
-  - question: Kann ich selbst fahren?
-    answer: 'Auf den meisten Strecken ja, im Prinzip – mehrere Unternehmen in Bischkek vermieten
-      Land Cruiser und 4Runner. Auf der Kel-Suu-Route nein: Für die Grenzzone ist ein Fahrer
-      erforderlich, der auf der Genehmigung genannt ist, und die Zufahrt weist Furten und
-      Abschnitte auf, in denen Bergungsausrüstung und eine zweite Meinung den Unterschied
-      zwischen einer Unannehmlichkeit und einem nächtlichen Ausflug ausmachen. Wo Selbstfahren
-      nicht möglich ist, vermerken wir dies auf der Tourseite.'
+  - question: Welche Offroad-Passagen erwarten mich?
+    answer: Der Untergrund reicht von festem Schotter über ausgefahrene Erdstraßen bis zu
+      felsigen Anstiegen und tiefen Fahrspuren. Auf dem Weg zum Kel-Suu müssen Furten durchquert
+      werden; auf den Hochplateaus können Regen oder Schnee einzelne Abschnitte schwer passierbar
+      machen. Da der Straßenzustand vom Wetter abhängt, können sich Fahrzeit und genaue Route
+      ändern.
   - question: Welche Fahrzeuge nutzen Sie?
-    answer: Toyota Land Cruiser 105 und Land Cruiser Prado 150, jeweils vier Passagiere, und ein
-      Mitsubishi Delica L400 4WD mit sechs Passagieren. Winterrouten laufen auf Spikereifen und
-      mitgeführten Ketten. Auf jeder Tourseite sind die Fahrzeuge für dieses Programm
-      aufgeführt. Ein fünfter Passagier bedeutet ein zweites Fahrzeug, weshalb der Preis pro
-      Person eher steigt als sinkt.
-  - question: Brauche ich eine Grenzgenehmigung?
-    answer: Für Kel-Suu ja – es liegt nahe der chinesischen Grenze. Wir beantragen den Antrag
-      mindestens zwei Wochen im Voraus, die Bearbeitung dauert fünf bis sieben Werktage und
-      kostet etwa 1.000–3.000 KG pro Person. Der Fahrer braucht auch einen. Das physische
-      Original wird bei der Post überprüft; Fotokopien und Telefonfotos werden abgelehnt. Wir
-      kümmern uns um alles und führen die Originale.
-  - question: Wann öffnen die Hochpässe?
     answer:
-      'Der Tosor auf 4.020 m und das Arabel-Plateau sind normalerweise von Mitte Juni bis Ende
-      September klar. Die Kel-Suu-Strecke findet realistischerweise Ende Juni bis Anfang oder
-      Mitte September statt. Kaldamo an der Kreuzung Bischkek–Osch verkehrt von Juni bis
-      Oktober. Saimaluu-Tash ist das engste Zeitfenster von allen: Mitte Juli bis Anfang
-      September und nicht jedes Jahr.'
+      Wir setzen Geländewagen mit Allradantrieb und hoher Bodenfreiheit ein, abgestimmt auf
+      Route, Jahreszeit und Gruppengröße. Nach Möglichkeit verwenden wir Toyota-Fahrzeuge, meist
+      Land Cruiser der Baureihen 100, 120, 150 oder 200 sowie Toyota Sequoia oder Toyota 4Runner.
+      Für größere Gruppen kann ein zweites Fahrzeug erforderlich sein; deshalb verändert sich
+      der Preis pro Person nicht gleichmäßig mit der Gruppengröße.
+  - question: Brauche ich eine Grenzgenehmigung?
+    answer: Für den Kel-Suu ja, denn der See liegt nahe der chinesischen Grenze. Wir reichen die
+      Unterlagen mindestens zwei Wochen im Voraus ein. Die Bearbeitung dauert fünf bis sieben
+      Werktage und kostet etwa 1.000 bis 3.000 Som pro Person. Am Kontrollposten wird das Original
+      geprüft; Kopien und Fotos auf dem Telefon werden nicht akzeptiert. Wir übernehmen die
+      Abwicklung und bringen die Dokumente mit.
+  - question: Wann öffnen die Hochpässe?
+    answer: >-
+      Der Tosor-Pass auf 4.020 m und das Arabel-Plateau sind normalerweise von Mitte Juni bis
+      Ende September schneefrei. Die Piste zum Kel-Suu ist von Ende Juni bis Anfang oder Mitte
+      September verlässlich befahrbar. Der Kaldama-Pass auf der Route zwischen Bischkek und Osch
+      ist meist von Juni bis Oktober geöffnet. Das kürzeste Zeitfenster hat Saimaluu-Tash: von
+      Mitte Juli bis Anfang September, und selbst das nicht in jedem Jahr.
 seo:
-  title: Kirgisistan Jeep-Touren – 4x4 mit unseren eigenen Fahrern
+  title: Jeep-Touren in Kirgisistan – Hochpässe und Offroad-Routen
   description: 'Jeep-Touren durch Kirgisistan: Kel-Suu, der Tosor-Pass auf 4.020 m und
     Bischkek–Osch. Routen, Straßenverhältnisse und Fahrzeuge im Überblick.'
   keywords:
@@ -47,10 +47,33 @@ seo:
     - Kirgisistan Offroad-Tour
 ---
 
-Eine Jeep-Tour ist die einzige Möglichkeit, einen guten Teil dieses Landes zu erreichen. Kirgisistan verfügt über rund 34.000 km Straßen, von denen ein kleiner Teil asphaltiert ist. Der Rest besteht aus Schotter, Erde und einer Art Weg, der jedes Frühjahr zwei Wochen lang ein Flussbett darstellt. Die Orte, die das Land lohnenswert machen – Kel-Suu, das Arabel-Plateau, das Syrt-Land südlich von Naryn – liegen am Ende genau dieser Art von Straße.
+Viele abgelegene Regionen Kirgisistans sind nur mit einem Geländewagen erreichbar. Das Land
+verfügt über rund 34.000 km Straßen, von denen nur ein kleiner Teil asphaltiert ist. Der Rest
+besteht aus Schotter, Erde und tiefen Fahrspuren, die sich im Frühjahr zeitweise in Bachläufe
+verwandeln. Der Kel-Suu, das Arabel-Plateau und die Syrt-Hochflächen südlich von Naryn liegen
+am Ende genau solcher Pisten.
 
-Wir führen vier Programme durch. Von Kel-Suu und Naryn aus sind es acht Tage bis zu einem Grenzsee auf 3.514 m, der über etwa 100 km unbefestigte Wege mit Flussfurten erreicht wird. Die Issyk-Kul-Hochpässe führen sechs Tage lang über das Arabel-Plateau und den Tosor-Pass auf 4.020 m Höhe und verlaufen in Schleifen von einem einzigen Ausgangspunkt aus, sodass Sie hoch fahren und tief schlafen können. Von Bischkek nach Osch ist eine elftägige Durchquerung des ganzen Landes auf der Mittelroute, davon zwei volle Tage auf Schotter. Und es gibt ein Winterprogramm, das derzeit im Entwurf ist, für Strecken, die im Januar stark gefrieren und im Juli schlammig sind.
+Wir bieten drei Programme an. „Kel-Suu und Naryn“ führt in acht Tagen zu dem Grenzsee auf
+3.514 m; die letzten rund 100 km verlaufen über eine ausgefahrene Piste mit mehreren Furten.
+Das Programm „Die Hochpässe des Issyk-Kul“ dauert sechs Tage und führt über das Arabel-Plateau und den
+4.020 m hohen Tosor-Pass. Die Tagesausflüge starten von einer festen Unterkunft: Tagsüber
+geht es weit hinauf, übernachtet wird in geringerer Höhe. „Bischkek–Osch“ durchquert das Land
+in elf Tagen, darunter zwei volle Tage auf Schotterstraßen.
 
-Die Sache, auf die wir hinweisen, ist, wer fährt. Auf diesem Markt handelt es sich bei einer Jeep-Tour in der Regel um die Anmietung eines Fahrzeugs für eine Woche bei demjenigen, der es fahren kann. Bei uns handelt es sich um Familienrouten, die sie seit Jahren fahren – dieselben Leute, die wissen, welche der Kok-Kiya-Furten am Nachmittag ansteigen und welche man überhaupt nehmen sollte. Dabei handelt es sich weniger um eine Marketinglinie als vielmehr um den tatsächlichen Unterschied zwischen einer guten Woche und einem Bergungseinsatz auf 3.400 m ohne Telefonempfang.
+Offroad-Abschnitte sind hier keine kurze Zugabe, sondern ein wesentlicher Teil der Reise.
+Fester Schotter geht in felsige Anstiege, tiefe Fahrspuren und Furten über. Nach Regen weicht
+der Boden schnell auf; in großer Höhe sind selbst im Sommer Schnee und Eis möglich. Auf solchen
+Pisten kommt man langsam voran, sodass auch kurze Entfernungen mehrere Stunden beanspruchen
+können. Der Straßenzustand wird vor Ort beurteilt. Steigt das Wasser oder verschlechtert sich
+das Wetter, kann die Route angepasst werden.
 
-In jedem Reiseplan sind für jeden Tag angegeben: Stunden hinter dem Lenkrad, zurückgelegte Strecke in Kilometern, die tatsächliche Beschaffenheit des Untergrunds, die maximal erreichte Höhe, wo man schläft und eine ehrliche Anmerkung zum Zustand der Straße. Wenn eine Route von einer Genehmigung, einem Saisonpass oder einem von Jahr zu Jahr unterschiedlichen Seepegel abhängt, steht dies auf der Seite vor der Buchung und nicht in einer E-Mail danach.
+Für jede Route wählen wir einen Geländewagen mit Allradantrieb und hoher Bodenfreiheit, passend
+zu Straßenzustand, Jahreszeit und Gruppengröße. Vor der Abfahrt prüfen wir den Straßenzustand,
+die Wasserstände an den Furten und die Zugänglichkeit der Pässe. Für die Fahrt zum Kel-Suu
+beantragen wir außerdem die Genehmigungen für die Grenzzone und bringen die Originaldokumente
+mit.
+
+Für jeden Reisetag nennen wir Fahrzeit, Entfernung, Straßenbelag, maximale Höhe und
+Übernachtungsort. Hinzu kommt eine klare Einschätzung des Straßenzustands. Hängt eine Route
+von einer Grenzgenehmigung, einem saisonal geöffneten Pass oder einem schwankenden Seepegel
+ab, erfahren Sie das vor der Buchung und nicht erst später per E-Mail.

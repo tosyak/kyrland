@@ -1,26 +1,24 @@
 ---
 slug: vitali
 name: Vitali Danichkin
-role: Account Manager, Guiding und Site-Wartung
+role: Gästebetreuung, Reisebegleitung und Website-Pflege
 basedIn: Bischkek
 yearsActive:
   from: 1997
 bio: >-
-  Vitali wuchs neben Kyrgyzland auf und nahm 1997, noch als Schuljunge, an den ersten Ausflügen
-  der Familie teil. Als er in der Küche half und Zelte aufbaute, entdeckte er schon früh, wie
-  viel Sorgfalt und praktische Arbeit eine Reise mit sich bringt. Diese Anfänge vermittelten ihm
-  einen Einblick in das Familienunternehmen, von der Vorbereitung des Lagers bis zur Begrüßung
-  der Gäste.
+  Vitali wuchs mit Kyrgyzland auf und nahm 1997 schon als Schüler an den ersten Familienreisen
+  teil. Er half in der Küche, baute Zelte auf und erlebte früh, wie viel Sorgfalt und praktische
+  Arbeit in jeder Reise stecken – von der Vorbereitung des Lagers bis zur Begrüßung der Gäste.
 
-  Heute verbindet Vitali die Arbeit hinter den Kulissen mit der Führung auf der Straße. Er
-  kümmert sich um Anfragen und Abrechnungen, hilft den Gästen bei den praktischen Details ihrer
-  Reise und begleitet sie auf Touren durch Kirgisistan. Seine Rolle verbindet die Vorbereitung
-  vor einer Reise mit dem Erlebnis des gemeinsamen Reisens.
+  Heute verbindet Vitali die Organisation hinter den Kulissen mit der Reisebegleitung. Er
+  beantwortet Anfragen, kümmert sich um die Abrechnung, hilft bei praktischen Fragen und
+  begleitet Gäste auf Reisen durch Kirgistan. So bleiben Vorbereitung und Betreuung unterwegs
+  in einer Hand.
 
-  Vitali hält auch die technische Seite unseres Betriebs am Laufen und unterstützt die tägliche
-  Arbeit, die jede Reise möglich macht. Von seinen ersten Tagen als Helfer im Camp bis zu seinen
-  heutigen Aufgaben ist er weiterhin eng in das Familienunternehmen und den persönlichen Ansatz
-  eingebunden, der Kyrgyzland seit 1997 geprägt hat.
+  Außerdem sorgt Vitali dafür, dass die technische Seite des Betriebs und die täglichen Abläufe
+  funktionieren. Von seinen ersten Tagen als Helfer im Camp bis heute ist er eng mit dem
+  Familienunternehmen und der persönlichen Arbeitsweise verbunden, die Kyrgyzland seit 1997
+  prägt.
 languages:
   - Русский
   - English
@@ -36,8 +34,8 @@ seo:
 locale: de
 ---
 
-Vitali wuchs neben Kyrgyzland auf und nahm 1997, noch als Schuljunge, an den allerersten Reisen der Familie teil. Als er in der Küche half und Zelte aufbaute, entdeckte er schon früh, wie viel Sorgfalt und praktische Arbeit eine Reise mit sich bringt. Diese Anfänge vermittelten ihm einen Einblick in das Familienunternehmen, von der Vorbereitung des Lagers bis zur Begrüßung der Gäste.
+Vitali wuchs mit Kyrgyzland auf und nahm 1997 schon als Schüler an den ersten Familienreisen teil. Er half in der Küche, baute Zelte auf und erlebte früh, wie viel Sorgfalt und praktische Arbeit in jeder Reise stecken – von der Vorbereitung des Lagers bis zur Begrüßung der Gäste.
 
-Heute verbindet Vitali die Arbeit hinter den Kulissen mit der Führung auf der Straße. Er kümmert sich um Anfragen und Abrechnungen, hilft den Gästen bei den praktischen Details ihrer Reise und begleitet sie auf Touren durch Kirgisistan. Seine Rolle verbindet die Vorbereitung vor einer Reise mit dem Erlebnis des gemeinsamen Reisens.
+Heute verbindet Vitali die Organisation hinter den Kulissen mit der Reisebegleitung. Er beantwortet Anfragen, kümmert sich um die Abrechnung, hilft bei praktischen Fragen und begleitet Gäste auf Reisen durch Kirgistan. So bleiben Vorbereitung und Betreuung unterwegs in einer Hand.
 
-Vitali hält auch die technische Seite unseres Betriebs am Laufen und unterstützt die tägliche Arbeit, die jede Reise möglich macht. Von seinen ersten Tagen als Helfer im Camp bis zu seinen heutigen Aufgaben ist er weiterhin eng in das Familienunternehmen und den persönlichen Ansatz eingebunden, der Kyrgyzland seit 1997 geprägt hat.
+Außerdem sorgt Vitali dafür, dass die technische Seite des Betriebs und die täglichen Abläufe funktionieren. Von seinen ersten Tagen als Helfer im Camp bis heute ist er eng mit dem Familienunternehmen und der persönlichen Arbeitsweise verbunden, die Kyrgyzland seit 1997 prägt.

@@ -89,9 +89,9 @@ const de: UIStrings = {
   // Page: destinations
   'destinations.title': 'Reiseziele',
   'destinations.description':
-    'Regionen, Städte und Landschaften, durch die wir reisen, samt bester Reisezeit.',
+    'Regionen, Städte und Landschaften Kirgisistans – mit Informationen zur besten Reisezeit und zur Anreise.',
   'destinations.heading': 'Reiseziele',
-  'destinations.lead': 'Wohin wir reisen und warum jeder Ort den Weg lohnt.',
+  'destinations.lead': 'Unsere Reiseziele und was jeden dieser Orte besonders macht.',
   'destinations.toursHere': 'Reisen zu diesem Ziel',
   'destinations.bestTime': 'Beste Reisezeit',
 
@@ -100,7 +100,7 @@ const de: UIStrings = {
   'about.description': 'Wer wir sind, wie wir arbeiten und warum unsere Gruppen klein bleiben.',
   'about.heading': 'Über uns',
   'about.lead':
-    'Kirgistan ist unsere Heimat. Reisen ist die Geschichte unserer Familie. Wir teilen sie mit Ihnen seit 1997.',
+    'Kirgistan ist unser Zuhause, und das Reisen gehört zu unserer Familiengeschichte. Seit 1997 zeigen wir unseren Gästen das Land, das wir kennen und lieben.',
 
   // Page: guides
 
@@ -197,7 +197,7 @@ const de: UIStrings = {
   'archive.silent': 'Ohne Ton',
   'archive.fromArchive': 'Aus unserem Archiv',
   'guide.label': 'Guide',
-  'guide.since': 'Guide seit',
+  'guide.since': 'Bei Kyrgyzland seit',
   'guide.certified': 'Zertifiziert',
   'guide.languages': 'Sprachen',
   'trust.label': 'Warum mit uns',
@@ -338,7 +338,7 @@ const de: UIStrings = {
   'dest.retrieved': 'abgerufen',
   'dest.tourCount': 'Reisen',
   'dest.indexLead':
-    'Alle Orte, zu denen wir reisen, in einer Liste. Keine Kategorien, keine Aufteilung.',
+    'Alle Orte, die auf unseren Routen liegen, in einer Liste – ohne Kategorien und ohne Trennung in bekannte und weniger bekannte Ziele.',
   'dest.filterRegion': 'Region',
   'dest.loadMore': 'Weitere Reiseziele anzeigen',
   'region.issyk-kul': 'Yssykköl',
@@ -374,19 +374,19 @@ const de: UIStrings = {
 
   // Destinations index: the country
   'destIntro.p1':
-    'Kirgistan ist ein kleines Land, das fast vollständig aus Bergen besteht. Die mittlere Höhe liegt bei etwa 2 750 m, rund 94 Prozent der Fläche über 1 000 m und knapp ein Drittel über 3 000 m. Es gibt keine Küste, eine große Stadt und zwei Gebirgssysteme: den Tienschan im Norden, Osten und in der Mitte und den Pamir-Alai entlang der Südgrenze. Fast alles, wofür man herkommt, folgt aus dieser Geometrie: wo die Pässe liegen, wann sie öffnen und in welche Täler die Straße kommt, bevor der Schnee sie wieder schließt.',
-  'destIntro.h2ranges': 'Die Gebirgszüge',
+    'Kirgisistan ist ein kleines Land, das fast vollständig von Bergen geprägt ist. Die durchschnittliche Höhe beträgt etwa 2 750 m: Rund 94 Prozent der Landesfläche liegen über 1 000 m, fast ein Drittel über 3 000 m. Das Land hat keinen Zugang zum Meer, nur eine große Stadt und zwei bedeutende Gebirgssysteme: den Tien Shan im Norden, Osten und Zentrum sowie den Pamir-Alai entlang der Südgrenze. Die Berge bestimmen Routen und Reisezeit. Von der Lage und der saisonalen Öffnung der Pässe hängt ab, welche Täler vor den ersten Schneefällen erreichbar sind.',
+  'destIntro.h2ranges': 'Gebirgszüge',
   'destIntro.p2':
-    'Vier Gebirgszüge leisten die Hauptarbeit. Das **Kirgisische Ala-Too** bildet die Wand über der Hauptstadt und trägt Ala-Artscha, eine Stunde von Bischkek. **Kungey** und **Terskey Ala-Too** stehen sich über dem Issyk-Kul gegenüber und tragen alles, wofür Karakol bekannt ist — Ala-Kul, Altyn-Araschan, Jeti-Ögüz, Barskoon. Dahinter flacht der **Innere Tienschan** zu den Syrten ab: hohe, kalte, baumlose Becken auf 3 000 bis 4 000 m, in denen Song-Kul, Tschatyr-Kul und Kel-Suu liegen. Im äußersten Osten steigt der **Zentrale Tienschan** zum Jengisch Tschokusu (7 439 m) und zum Khan Tengri über dem Inyltschek-Gletscher. Im Süden, jenseits des Fergana-Tals, tragen **Alai** und **Transalai** den Pik Lenin mit 7 134 m.',
-  'destIntro.h2lakes': 'Die Seen',
+    'Die bekanntesten Bergregionen des Landes liegen in mehreren großen Gebirgszügen. Das **Kirgisische Ala-Too** erhebt sich über Bischkek; Ala-Artscha ist von der Hauptstadt in etwa einer Stunde erreichbar. **Kungey** und **Terskey Ala-Too** verlaufen auf gegenüberliegenden Seiten des Issyk-Kul. Zu ihnen gehören die bekanntesten Ziele rund um Karakol: Ala-Kul, Altyn-Araschan, Jeti-Ögüz und Barskoon. Im Landesinneren liegt der **Innere Tien Shan** mit seinen Syrts – kalten, baumlosen Hochflächen und Becken auf 3 000 bis 4 000 m. Hier befinden sich Song-Kul, Tschatyr-Kul und Kel-Suu. Im äußersten Osten erheben sich im **Zentralen Tien Shan** der Jengisch Tschokusu mit 7 439 m und der Khan Tengri über dem Inyltschek-Gletscher. Im Süden, jenseits des Ferganatals, rahmen **Alai** und **Transalai** das Alaital ein; darüber erhebt sich der Pik Lenin mit 7 134 m.',
+  'destIntro.h2lakes': 'Seen',
   'destIntro.p3':
-    'Drei Seen tragen den größten Teil des Tourismus, und sie ähneln einander in nichts. **Issyk-Kul** auf 1 607 m ist riesig, leicht salzig, 668 m tief und gefriert nie; er hat ein Kurufer im Norden und ein Bergufer im Süden, und das sind zwei verschiedene Reisen. **Song-Kul** auf 3 016 m ist eine Sommerweide mit einem See in der Mitte, vier Monate erreichbar und acht Monate leer. **Tschatyr-Kul** auf 3 530 m liegt in der Grenzzone und hat keinerlei Siedlung. Daneben ist das Land voller kleiner Hochgebirgsseen — Ala-Kul, Kol-Ukok, Sary-Tschelek, Kel-Suu —, und jeder liegt einen Tag oder mehr zu Fuß, zu Pferd oder auf grober Piste vom nächsten Asphalt entfernt.',
-  'destIntro.h2seasons': 'Die Jahreszeiten',
+    'Für Reisen durch Kirgisistan sind drei Seen besonders bedeutend, obwohl sie kaum unterschiedlicher sein könnten. Der **Issyk-Kul** liegt auf 1 607 m, ist leicht salzhaltig, bis zu 668 m tief und friert auch im Winter nicht zu. Am Nordufer liegen mehr Ferienorte, während das Südufer von Gebirgslandschaften geprägt ist. Der **Song-Kul** auf 3 016 m ist ein Hochgebirgssee inmitten von Sommerweiden. Die Zufahrten sind meist nur rund vier Monate im Jahr offen; in der übrigen Zeit ist das Plateau nahezu unbewohnt. Der **Tschatyr-Kul** liegt auf 3 530 m in der Grenzzone, ohne dauerhafte Siedlungen an seinen Ufern. Hinzu kommen zahlreiche kleinere Bergseen wie Ala-Kul, Kol-Ukok, Sary-Tschelek und Kel-Suu. Vom nächsten Asphalt sind sie oft einen Tagesmarsch, einen Ritt oder eine lange Fahrt auf unbefestigten Pisten entfernt.',
+  'destIntro.h2seasons': 'Reisezeiten',
   'destIntro.p4':
-    'Den Kalender bestimmt die Höhe, nicht der Monat. Hohe Pässe halten Schnee bis in den Juni und schließen ab September wieder, was dem Hochland eine Saison von etwa zehn bis zwölf Wochen lässt. Jurtenlager stehen nur, solange die Weide belegt ist — vielerorts von Ende Juni bis Anfang September —, eine Buchung für Anfang Oktober ist also eine Buchung für ein leeres Plateau. Unterhalb von etwa 2 000 m ist das Jahr viel länger: Issyk-Kul, Osch, Arslanbob und Bischkek sind in jedem Monat erreichbar, und Mai und später September sind oft die beste Reisezeit überhaupt. Der Winter ist keine tote, sondern eine andere Saison, mit Skitouren in Dschyrgalan und Suusamyr und der Adlerjagd um Bokonbajewo.',
-  'destIntro.h2regions': 'Wie das Land sich gliedert',
+    'Im Gebirge richtet sich die Saison vor allem nach der Höhe. Auf hohen Pässen kann bis in den Juni Schnee liegen, und bereits im September können sie wieder unpassierbar werden. In vielen Hochgebirgsregionen bleiben deshalb nur etwa zehn bis zwölf Wochen Reisezeit. Jurtencamps sind während der sommerlichen Weidesaison geöffnet, meist von Ende Juni bis Anfang September; Anfang Oktober sind die meisten Camps auf den Hochplateaus bereits geschlossen. Unterhalb von etwa 2 000 m dauert die Saison deutlich länger. Issyk-Kul, Osch, Arslanbob und Bischkek sind ganzjährig erreichbar, und Mai sowie Ende September eignen sich oft besonders gut für eine Reise. Auch im Winter wird gereist: Dann stehen Skitouren in Dschyrgalan und Suusamyr sowie die Adlerjagdsaison bei Bokonbajewo im Mittelpunkt.',
+  'destIntro.h2regions': 'Reiseregionen',
   'destIntro.p5':
-    'Verwaltungsmäßig gibt es sieben Gebiete, für die Reise teilt sich das Land jedoch in vier. Der **Norden** — Tschüi, Bischkek, Tschon-Kemin, Ala-Artscha, Burana — ist die Ankunftsregion und der einzige Teil mit wirklich guten Straßen. **Issyk-Kul** ist der See und die beiden Ketten um ihn herum und trägt mehr von dem, was Besucher tun, als jede andere Region. **Naryn und der Innere Tienschan** sind das hohe, leere Syrtland: Song-Kul, Tasch-Rabat, Kel-Suu, Tschatyr-Kul, erreichbar über unbefestigte Pässe und stellenweise nur mit Grenzgenehmigung. Der **Süden** — Osch, Dschalalabat, Batken, der Rand des Fergana-Tals, Arslanbob, Sary-Tschelek und das Alaital — ist heißer, tiefer, in Küche und Kultur usbekischer geprägt und eher ein Flug als eine Fahrt von der Hauptstadt.',
+    'Verwaltungsmäßig ist Kirgisistan in sieben Gebiete gegliedert. Für die Reiseplanung lässt sich das Land jedoch sinnvoll in vier Regionen einteilen. Der **Norden** mit Tschüi, Bischkek, Tschon-Kemin, Ala-Artscha und Burana ist für die meisten Reisenden der Ausgangspunkt; die Straßen sind hier im Durchschnitt besser als im übrigen Land. **Issyk-Kul** umfasst den See und die beiden umliegenden Gebirgszüge und bündelt besonders viele Reiserouten. **Naryn und der Innere Tien Shan** bestehen aus weiten, dünn besiedelten Hochgebirgslandschaften rund um Song-Kul, Tasch-Rabat, Kel-Suu und Tschatyr-Kul. Zu manchen Zielen führen unbefestigte Straßen über Pässe; für einzelne Grenzgebiete ist eine Genehmigung erforderlich. Zum **Süden** gehören Osch, Dschalalabat, Batken, der Rand des Ferganatals, Arslanbob, Sary-Tschelek und das Alaital. Die Regionen liegen tiefer, das Klima ist heißer, und in Kultur und Küche ist der usbekische Einfluss deutlich spürbar. Von Bischkek aus ist ein Flug meist schneller als die Fahrt über Land.',
 
   // Tour detail: places visited
   'tour.destinations': 'Wohin es geht',
@@ -443,9 +443,9 @@ const de: UIStrings = {
   'home.guidesHeading': 'Wer Sie führt',
   'home.guidesLead':
     'Drei Menschen. Wer Sie führt, lernen Sie kennen, bevor es von der Straße weggeht.',
-  'home.destinationsHeading': 'Wohin die Routen führen',
+  'home.destinationsHeading': 'Wohin unsere Routen führen',
   'home.destinationsLead':
-    'Neunundzwanzig Orte, jeder mit Höhe, Saison, Anfahrt und einem ehrlichen Nachteil.',
+    'Von Hochgebirgsseen und Pässen bis zu weiten Tälern – mit Angaben zu Höhenlage, Reisezeit und Anfahrt für jedes Reiseziel.',
   'home.allDestinations': 'Alle Reiseziele',
   'home.reviewsHeading': 'Was Gäste hinterher sagten',
   'home.planningHeading': 'Planung',
@@ -461,17 +461,17 @@ const de: UIStrings = {
   'home.lastChance': 'Schließt für dieses Jahr — letzte Monate',
 
   // About, guides and the guesthouse
-  'about.storyHeading': 'Wie es dazu kam',
+  'about.storyHeading': 'Unsere Geschichte',
   'about.p1':
-    'Wir begannen unsere Reise 1997 mit der Gründung von **Kyrgyzland** — einem familiengeführten Reiseunternehmen, das Gäste in Kirgistan und Zentralasien willkommen heißt. Wir sind die Familie Danichkin, und Kirgistan ist seit vielen Jahren unsere Heimat. Wir lieben seine außergewöhnliche Naturschönheit und möchten diese Liebe mit unseren Gästen teilen.',
+    '1997 gründeten wir **Kyrgyzland**, ein familiengeführtes Unternehmen, das Reisen in Kirgistan und Zentralasien organisiert. Wir sind die Familie Danichkin, und Kirgistan ist seit vielen Jahren unser Zuhause. Wir lieben seine Landschaften und möchten unseren Gästen das Land so zeigen, wie wir es selbst kennen.',
   'about.p2':
-    'Unsere Geschichte begann lange vor der Gründung des Unternehmens. In jungen Jahren verbrachten Alexander und Lyubov Danichkin viel Zeit beim Wandern in den Bergen und arbeiteten in Bergsteigerlagern. Mit der Zeit wurden Outdoor-Abenteuer zu einer Lebensweise unserer Familie. Als sich die Gelegenheit bot, ein eigenes Unternehmen zu gründen, entschieden wir uns daher für das, was wir kannten und liebten — Abenteuerreisen.',
+    'Die Geschichte begann lange vor der Unternehmensgründung. Alexander und Lyubov Danichkin waren schon in jungen Jahren viel in den Bergen unterwegs und arbeiteten in Bergsteigerlagern. Das Leben draußen wurde zum festen Teil des Familienalltags. Als sich die Gelegenheit für ein eigenes Unternehmen bot, entschieden sie sich deshalb für das, was sie kannten und liebten: Abenteuerreisen.',
   'about.p3':
-    'Von Anfang an halfen ihre Kinder — Olga, Mikhail und Vitaliy — mit. Sie wuchsen mit dem Unternehmen auf, lernten von ihren Eltern und wurden nach und nach stärker in das Familienunternehmen eingebunden. So wurde Kyrgyzland zu einem Teil des Lebens von zwei Generationen unserer Familie.',
+    'Von Anfang an halfen ihre Kinder — Olga, Mikhail und Vitaliy — mit. Sie wuchsen mit dem Unternehmen auf, lernten von ihren Eltern und übernahmen nach und nach mehr Aufgaben. Heute arbeiten bei Kyrgyzland zwei Generationen unserer Familie zusammen.',
   'about.p4':
-    'Wir begannen mit zwei Hauptaktivitäten: Trekking und abenteuerlichen Straßenreisen durch die Berge Kirgistans. Im Laufe der Jahre erweiterten wir sowohl unser Tourenangebot als auch die von uns bereisten Orte. Heute bieten wir vielfältige Reiseerlebnisse in ganz Kirgistan an und stellen unseren Gästen auch die Nachbarländer Kasachstan und Usbekistan vor.',
+    'Angefangen haben wir mit Trekkingtouren und Reisen durch die Bergwelt Kirgistans. Im Laufe der Jahre kamen neue Reisearten und Regionen hinzu. Heute führen unsere Reisen durch ganz Kirgistan und auch in die Nachbarländer Kasachstan und Usbekistan.',
   'about.p5':
-    'Bei allem Wachstum bleiben wir dem treu, was uns hierher gebracht hat: einem persönlichen, familiären Ansatz, der Liebe zu unserer Heimat und dem Wunsch, sie Ihnen so zu zeigen, wie wir sie selbst kennen und lieben.',
+    'Auch wenn das Unternehmen wächst, bleiben wir unseren Anfängen treu: der persönlichen Betreuung, dem familiären Miteinander und dem Wunsch, Ihnen unsere Heimat so zu zeigen, wie wir sie selbst kennen und lieben.',
   'about.teamHeading': 'Das Team',
   'about.companyHeading': 'Firmenangaben',
   'about.legalName': 'Eingetragener Name',
@@ -480,7 +480,7 @@ const de: UIStrings = {
   'about.licences': 'Lizenzen',
   'about.memberships': 'Mitgliedschaften',
   'guide.certifications': 'Zertifizierungen',
-  'guide.basedIn': 'Basis',
+  'guide.basedIn': 'Lebt und arbeitet in',
   'house.title': 'Das Haus in Tamga',
   'house.rooms': 'Zimmer',
   'house.facilities': 'Im Haus',
@@ -543,19 +543,19 @@ const de: UIStrings = {
   'practical.alsoAsked': 'Ebenfalls gefragt',
   'compare.title': 'Die richtige Reise in Kirgisistan wählen',
   'compare.description':
-    'Ehrliche Vergleiche: Trekking oder Reiten, Song-Kul oder Kel-Suu, wann man kommen sollte und ob Kirgisistan für eine erste Zentralasienreise taugt.',
+    'Entscheidungshilfen zu Trekking oder Reiten, Song-Kul oder Kel-Suu, der besten Reisezeit und Kirgisistan als erstem Ziel in Zentralasien.',
   'compare.heading': 'Die passende Reise finden',
   'compare.lead':
-    'Klare Vergleiche, einschließlich der Fälle, in denen die Antwort Nein lautet.',
-  'compare.readFull': 'Den ganzen Vergleich lesen',
-  'compare.checked': 'Angaben geprüft',
+    'Wir vergleichen die Möglichkeiten kurz und konkret — und sagen offen, wann keine davon passt.',
+  'compare.readFull': 'Zum ausführlichen Vergleich',
+  'compare.checked': 'Informationen geprüft',
   'compare.bestFor': 'Geeignet für',
   'compare.notFor': 'Nicht geeignet für',
   'compare.against': 'Wann wir abraten',
   'compare.places': 'Um welche Orte es geht',
-  'compare.englishOnly': 'Diese Vergleiche entstehen zuerst auf Englisch.',
+  'compare.englishOnly': 'Einige Vergleiche sind derzeit nur auf Englisch verfügbar.',
   'compare.disclosure':
-    'Wir führen Reisen in allen hier verglichenen Kategorien durch, haben also ein Interesse an Ihrer Buchung. Genau deshalb nennt jede Seite die Fälle, in denen wir eine Anfrage ablehnen würden — ein Vergleich, der nie gegen sich selbst rät, ist nicht lesenswert.',
+    'Wir organisieren Reisen in allen Bereichen, die wir hier vergleichen, und haben daher ein Interesse an Ihrer Buchung. Gerade deshalb erklären wir bei jedem Vergleich, für wen eine Reise nicht geeignet ist und wann wir selbst davon abraten würden. Eine Entscheidungshilfe, bei der jede Möglichkeit gut abschneidet, hilft niemandem.',
   'nav.compare': 'Reise wählen',
   'glossary.title': 'Glossar kirgisischer Reisebegriffe',
   'glossary.description':

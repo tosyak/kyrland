@@ -20,9 +20,7 @@ bestMonths:
   - 6
   - 9
   - 10
-intro: Deuxième ville du Kirghizistan à 963 m d'altitude au bord de la vallée de Fergana,
-  construite autour de Sulaiman-Too, le seul site culturel du pays inscrit au patrimoine mondial
-  de l'UNESCO.
+intro: "Deuxième ville du Kirghizistan à 963 m d'altitude au bord de la vallée de Fergana, construite autour de Sulaiman-Too, un site inscrit au patrimoine mondial de l'UNESCO."
 longDescription: Osh a trois mille ans, c'est la plus ancienne ville du Kirghizistan et l'une
   des plus anciennes d'Asie centrale. C'est également la porte d'entrée de l'autoroute du Pamir
   et de l'Alay, et le point de départ ou d'arrivée de la plupart des itinéraires vers le sud.

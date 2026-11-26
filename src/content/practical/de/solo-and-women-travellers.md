@@ -35,7 +35,7 @@ moreQuestions:
     faqGroup: before-you-travel
 author: lyubov
 publishDate: 2026-09-16
-updatedDate: 2026-09-16
+updatedDate: 2026-11-24
 alwaysRelevant: true
 order: 12
 seo:
@@ -56,7 +56,7 @@ Kirgisistan funktioniert alleine gut. Es ist klein, der Transport ist günstig, 
 Bei uns sind die praktischen Punkte:
 
 - **Die Teilnahme an einer Abfahrt ist viel günstiger als eine Privatreise.** Die Gruppengröße beeinflusst unseren Preis mehr als alles andere, da das Fahrzeug, der Fahrer und der Reiseleiter gleich viel kosten, unabhängig davon, ob eine Person oder acht Personen sie teilen. Fragen Sie, was bei Ihren Dates bereits los ist.
-- **Kein Aufpreis für Einzelbelegung, wenn eine gemeinsame Nutzung möglich ist** und Sie teilen sich gerne – ein Zweibettzimmer oder einen Platz in einer Jurte, in der sowieso jeder auf dem Boden schläft. Wenn der Reiseplan nur Privatzimmer vorsieht oder Sie eines wünschen, gibt es einen Zusatz, den wir in einer separaten Zeile anzeigen.
+- **Kein Aufpreis für Einzelbelegung, wenn eine gemeinsame Nutzung möglich ist** und Sie gerne teilen – ein Zweibettzimmer oder einen Platz in einer gemeinsam genutzten Gästejurte, sofern verfügbar. Wenn der Reiseplan nur Privatzimmer vorsieht oder Sie eines wünschen, gibt es einen Zuschlag, den wir separat ausweisen.
 - **Sie werden nicht der Außenseiter sein.** Ungefähr ein Drittel der Leute, die mit uns reisen, kommen alleine.
 
 ## Frauen reisen
@@ -84,7 +84,7 @@ Die Vorsichtsmaßnahmen, die es in Kirgisistan zu treffen gilt, sind üblich und
 
 Sie sind Gast in einem Familienhaus, und in der Praxis hat das eher Schutz als das Gegenteil. Haushalte, die Gäste aufnehmen, tun dies schon seit Jahren, die Frauen des Hauses kümmern sich um Sie und eine allein reisende Frau ist für sie unauffällig.
 
-Die Schlafmöglichkeiten in einer Jurte sind gemeinschaftlich – alle schlafen auf Filzmatratzen auf dem Boden, auch die Familie. Wenn das für Sie nicht angenehm ist, sagen Sie es bei der Buchung und wir werden stattdessen Pensionen mit Zimmern buchen.
+Gästejurten sind häufig mit richtigen, erhöhten Betten, Matratzen und Bettwäsche ausgestattet. Eine Jurte kann mit anderen Gästen geteilt werden. Wenn Sie eine private Unterkunft wünschen, teilen Sie uns dies bei der Buchung mit, damit wir ein Privatzimmer oder eine andere passende Option bestätigen können.
 
 ## Was wir tun
 

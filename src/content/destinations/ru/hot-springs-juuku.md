@@ -2,7 +2,7 @@
 slug: hot-springs-juuku
 locale: ru
 bestMonths: []
-name: Горячие источники Juuku
+name: "Горячие источники Жууку"
 altNames:
 - Hot Springs of Juuku
 - Jууку hot springs
@@ -48,7 +48,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Горячие источники Juuku — Кыргызстан
+  title: "Горячие источники Жууку — доступ и посещение"
   description: Планируйте посещение термальных источников Джууку на южном берегу Иссык-Куля
     с заметками о доступе, мерами предосторожности и близлежащими прогулками по долине.
   keywords:

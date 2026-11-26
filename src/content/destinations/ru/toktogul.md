@@ -1,7 +1,7 @@
 ---
 slug: toktogul
 locale: ru
-name: Токтогуль
+name: "Токтогул"
 altNames:
 - Toktogul town
 - Токтогул

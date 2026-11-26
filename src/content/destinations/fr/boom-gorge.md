@@ -1,7 +1,7 @@
 ---
 slug: boom-gorge
 locale: fr
-name: Gorge de boom
+name: "Gorge de Boom"
 altNames:
 - Boom Canyon
 - Boomskoye Gorge

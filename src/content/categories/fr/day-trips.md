@@ -1,35 +1,35 @@
 ---
 slug: day-trips
 locale: fr
-name: Excursions d'une journée et modules complémentaires
-intro: "Journées uniques et séances courtes qui s'ajoutent à tout programme plus long : une
-  journée à Ala-Archa, une séance de rock, un atelier feutre, une démonstration de chasse à
-  l'aigle."
-longDescription: Ce ne sont pas des vacances autonomes. Ils occupent une journée libre au début
-  ou à la fin d'un circuit plus long, ou ajoutent une séance de perfectionnement avant un
-  programme d'alpinisme. Plusieurs durent moins d’une heure.
+name: Excursions et activités à la journée
+intro: Une journée à Ala-Archa, une initiation à l’escalade, un atelier de feutre ou une
+  démonstration de chasse à l’aigle à ajouter à un voyage plus long.
+longDescription: Ces activités ne constituent pas des séjours à part entière. Elles permettent
+  d’occuper une journée libre au début ou à la fin d’un circuit, ou de se préparer avant un
+  programme d’alpinisme. Certaines durent moins d’une heure.
 heroImage: ../../../assets/felt.jpg
 order: 8
 faq:
-  - question: Puis-je les réserver moi-même ?
-    answer: Certains d'entre eux. La journée Ala-Archa et l'ascension de Zelenkovoy fonctionnent
-      comme des réservations autonomes depuis Bichkek. L'atelier de feutre et la démonstration
-      de chasse à l'aigle sont généralement rattachés à un programme plus long, car à eux seuls,
-      le transfert coûte plus cher que l'activité.
-  - question: De quel délai de préavis avez-vous besoin ?
+  - question: Puis-je réserver ces activités séparément ?
+    answer: Certaines, oui. La journée à Ala-Archa et l’ascension du pic Zelenkovoy peuvent être
+      réservées seules au départ de Bichkek. L’atelier de feutre et la démonstration de chasse à
+      l’aigle sont généralement intégrés à un circuit plus long, car le transfert coûterait à lui
+      seul plus cher que l’activité.
+  - question: Combien de temps à l’avance faut-il réserver ?
     answer:
-      Deux ou trois jours pour la plupart, et une semaine pour l'ascension du Zelenkovoy, qui
-      nécessite un guide possédant la bonne certification et une fenêtre météo. Si vous voyagez
-      déjà avec nous, nous pouvons souvent organiser un atelier dans la journée.
-  - question: Sont-ils adaptés aux enfants ?
-    answer: "L'atelier de feutre et la démonstration d'aigle, oui, et les deux fonctionnent bien
-      pour eux. Ala-Archa dépend de la hauteur de la vallée que vous souhaitez parcourir : les
-      promenades inférieures conviennent à la plupart des âges. L'ascension de Zelenkovoy n'est
-      pas une journée pour les enfants."
-  - question: Et si le temps est mauvais ?
-    answer: Les séances en salle se déroulent malgré tout. La marche Ala-Archa et l'ascension de
-      Zelenkovoy dépendent de la météo et nous déplacerons ou rembourserons plutôt que de
-      prendre un groupe dans des conditions qui le rendent inutile.
+      Deux ou trois jours suffisent pour la plupart des activités. Il faut compter une semaine
+      pour l’ascension du Zelenkovoy, qui exige un guide qualifié et une météo favorable. Si vous
+      voyagez déjà avec nous, un atelier peut souvent être organisé la veille pour le lendemain.
+  - question: Ces activités conviennent-elles aux enfants ?
+    answer:
+      L’atelier de feutre et la démonstration de chasse à l’aigle conviennent bien aux enfants.
+      À Ala-Archa, tout dépend de la distance parcourue dans la vallée ; les promenades de la
+      partie basse sont accessibles à la plupart des âges. L’ascension du Zelenkovoy, en revanche,
+      n’est pas adaptée aux enfants.
+  - question: Que se passe-t-il en cas de mauvais temps ?
+    answer: Les activités en intérieur sont maintenues. La randonnée à Ala-Archa et l’ascension
+      du Zelenkovoy dépendent de la météo ; nous préférons les reporter ou les rembourser plutôt
+      que d’emmener un groupe en montagne dans de mauvaises conditions.
 seo:
   title: Excursions au Kirghizistan — Bichkek et Issyk-Kul
   description:
@@ -39,16 +39,16 @@ seo:
     - Excursions d'une journée à Bichkek
     - Excursion d'une journée à Ala-Archa
     - Atelier de feutre au Kirghizistan
-    - Spectacle de chasse à l'aigle au Kirghizistan
-    - choses à faire à Bichkek
+    - Démonstration de chasse à l'aigle au Kirghizistan
+    - Activités à Bichkek
 ---
 
-La plupart des gens arrivent avec une journée libre. Un vol atterrit à cinq heures du matin, ou une randonnée se termine un jeudi et le vol de retour a lieu un samedi, ou encore le temps change et une journée en montagne devient impossible. Cette catégorie existe pour ces journées-là et pour les séances courtes qui permettent de mieux fonctionner un programme plus long.
+Beaucoup de voyageurs se retrouvent avec une journée libre : un vol arrive à cinq heures du matin, un trek se termine le jeudi alors que le retour est prévu le samedi, ou la météo rend une sortie en montagne impossible. Ces excursions sont conçues pour ces moments-là, ainsi que pour les activités courtes qui complètent utilement un programme plus long.
 
-Ala-Archa est la solution évidente. C'est la plus grande gorge de la chaîne kirghize, à quarante kilomètres du centre de Bichkek, et vous pouvez y marcher quatre-vingt-dix minutes après avoir quitté votre hôtel. La basse vallée est un sentier doux à travers les genévriers et les épicéas ; en continuant plus loin, on se dirige vers le glacier Ak-Sai et le refuge Racek à 3 350 m. La distance parcourue est décidée le jour même plutôt que réservée à l'avance.
+Ala-Archa est le choix le plus évident. Cette grande gorge de l’Ala-Too kirghize se trouve à quarante kilomètres du centre de Bichkek : on peut commencer à y marcher environ quatre-vingt-dix minutes après avoir quitté son hôtel. Dans la partie basse, un sentier facile traverse genévriers et épicéas. Plus haut, l’itinéraire se dirige vers le glacier Ak-Sai et le refuge Racek, à 3 350 m. La distance est choisie le jour même en fonction du groupe et des conditions.
 
-L'ascension d'une journée du pic Zelenkovoy est l'autre extrémité du même système de vallées : un itinéraire 1B de l'ère soviétique jusqu'à 3 801 m, huit kilomètres dans chaque sens avec environ 1 500 m de dénivelé positif. C'est une longue journée et un véritable sommet, et cela fonctionne bien comme test de condition physique avant un programme d'alpinisme plus long ou comme objectif autonome pour quelqu'un qui dispose d'une journée libre et des jambes pour le faire.
+À l’autre extrémité du même ensemble de vallées, l’ascension du pic Zelenkovoy se fait en une longue journée. Cet itinéraire de cotation russe 1B atteint 3 801 m, avec huit kilomètres dans chaque sens et environ 1 500 m de dénivelé positif. C’est un véritable sommet, utile comme test de condition physique avant un programme d’alpinisme plus long, ou comme objectif à part entière pour une personne bien entraînée.
 
-La séance d'escalade n'est délibérément pas une journée à l'extérieur. C'est une préparation — nœuds, dispositifs d'assurage, déplacement sur rocher — pour les personnes qui partent en stage d'initiation à l'alpinisme, courent soit sur de vraies falaises, soit sur un mur intérieur en fonction de la météo et du revêtement.
+La séance d’escalade n’est volontairement pas une excursion d’une journée. Elle sert de préparation au stage d’initiation à l’alpinisme : nœuds, assurage et déplacements sur le rocher. Selon la météo et les techniques à travailler, elle se déroule en falaise ou sur un mur intérieur.
 
-L'atelier de feutre et la démonstration de chasse à l'aigle sont encore plus courts, respectivement trente à soixante minutes et quarante minutes. La séance de feutre se déroule auprès des femmes qui fabriquent des tapis shyrdak, à Kyzyl-Tuu sur la rive sud ou auprès des coopératives Kochkor ; la démonstration d'aigles se déroule dans les canyons de Skazka ou près de Jeti-Oguz. Tous deux s’attachent naturellement à une journée qui passe déjà.
+L’atelier de feutre et la démonstration de chasse à l’aigle sont encore plus courts : trente à soixante minutes pour le premier, environ quarante minutes pour la seconde. L’atelier se déroule avec des artisanes qui fabriquent des tapis shyrdak, à Kyzyl-Tuu sur la rive sud d’Issyk-Kul ou dans une coopérative de Kochkor. La démonstration a lieu dans les canyons de Skazka ou près de Jeti-Oguz. Ces deux activités s’intègrent facilement à un itinéraire qui passe déjà dans la région.

@@ -148,6 +148,6 @@ seo:
     small family yurt camp on the Kilemche summer pasture before the lake
 ---
 
-The route reaches Son-Kul Lake (3,016 m) by moderate horseback ride or on foot. The first night is at a small camp on Kilemche Jailoo, a summer pasture with three or four yurts. One yurt has a dining area with low tables; guests sit on floor cushions called jer toshok. Tea, sweets, nuts and bread are available, and bedding is provided in the sleeping yurt, which has no beds.
+The route reaches Son-Kul Lake (3,016 m) by moderate horseback ride or on foot. The first night is at a small camp on Kilemche Jailoo, a summer pasture with three or four yurts. One yurt has a dining area with low tables; guests sit on floor cushions called jer toshok. Tea, sweets, nuts and bread are available. Guest yurts are often comfortable and equipped with proper raised beds, mattresses and bedding.
 
 On the second day, cross Djalgyz-Karagay Pass and descend to the lake’s north shore, passing nomad yurts and grazing horses, cattle and sheep. The next yurt camp has tables and chairs in its dining yurt, small beds and space for up to five guests per yurt. A shower can be arranged. The camp also has domestic yaks, traditional Kyrgyz swings and clothing guests can try on.

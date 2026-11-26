@@ -2,7 +2,7 @@
 slug: orto-tokoy-water-reservoir
 locale: ru
 bestMonths: []
-name: Резервуар Орто-Токой
+name: "Орто-Токойское водохранилище"
 altNames:
 - Orto-Tokoi Reservoir
 - Orto-Tokoy Water Reservoir

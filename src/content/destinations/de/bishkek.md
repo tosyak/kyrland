@@ -21,7 +21,7 @@ bestMonths:
   - 5
   - 9
   - 10
-intro: Die Hauptstadt, 800 m hoch am nördlichen Rand des Chuy-Tals – ein niedriges, von Bäumen
+intro: Die Hauptstadt, 800 m hoch im Chuy-Tal – ein niedriges, von Bäumen
   gesäumtes sowjetisches Gitter, in dem fast jede Reise beginnt und endet, anstatt dort zu
   verweilen.
 longDescription: Bischkek ist dort, wo der Flughafen ist, nicht dort, wo die Berge sind. Eine
@@ -61,6 +61,10 @@ caveat: Bischkek ist im Gegensatz zu den Bergen kein Anblick. Es ist eine angene
   gebaut wurde. Was es wirklich gut kann, ist, dass es ein komfortabler, funktioneller
   Stützpunkt auf beiden Seiten der Berge ist.
 sources:
+  - label: Bishkek City Hall — City history
+    url: https://www.bishkek.gov.kg/ru/history
+    confirms: City setting in the Chuy valley and district administration established in 1878
+    retrieved: 2026-11-24
   - label: Wikipedia – Bischkek
     url: https://en.wikipedia.org/wiki/Bishkek
     confirms: Höhenlage ca. 800 m; Bevölkerung und Geschichte als Pishpek, dann Frunze, dann Bischkek
@@ -84,7 +88,7 @@ seo:
     - Sehenswürdigkeiten in Kirgisistan
 ---
 
-Bischkek liegt auf etwa 800 m Höhe am nördlichen Rand des Chuy-Tals, wobei das kirgisische Ala-Too einige Kilometer südlich abrupt ansteigt – an einem klaren Morgen ist die Wand des Gebirges am Ende fast jeder nach Süden ausgerichteten Straße sichtbar. 1878 als russische Festung Pishpek gegründet, wurde sie 1926 unter sowjetischer Herrschaft zu Frunze und wurde mit der Unabhängigkeit 1991 in Bischkek umbenannt. Was aus jeder Epoche erhalten ist, ist lesbar: Straßen aus der russischen Garnisonszeit in der Nähe des Zentrums, ein geplantes sowjetisches Netz aus breiten, von Bäumen gesäumten Alleen aus den 1930er Jahren und eine Bevölkerung, die seitdem auf über eine Million angewachsen ist.
+Bischkek liegt auf etwa 800 m Höhe im Chuy-Tal, wobei das kirgisische Ala-Too einige Kilometer südlich abrupt ansteigt – an einem klaren Morgen ist die Wand des Gebirges am Ende fast jeder nach Süden ausgerichteten Straße sichtbar. Pishpek wurde 1878 zum Bezirkszentrum. Die Stadt erhielt 1926 den Namen Frunze und wurde 1991 in Bischkek umbenannt. Was aus jeder Epoche erhalten ist, ist lesbar: Straßen aus der russischen Garnisonszeit in der Nähe des Zentrums, ein geplantes sowjetisches Netz aus breiten, von Bäumen gesäumten Alleen aus den 1930er Jahren und eine Bevölkerung, die seitdem auf über eine Million angewachsen ist.
 
 ## Was ist eigentlich da?
 

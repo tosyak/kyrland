@@ -1,7 +1,7 @@
 ---
 slug: burial-mound-complex-san-tash
 locale: fr
-name: Monde de sépulture de San-Tash
+name: "Tumulus de San-Tash"
 altNames:
 - Santash
 - San-Tash kurgan

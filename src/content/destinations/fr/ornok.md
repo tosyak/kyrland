@@ -1,7 +1,7 @@
 ---
 slug: ornok
 locale: fr
-name: Ornok Pétroglyphes
+name: "Pétroglyphes d’Ornok"
 altNames:
 - Ornok rock art
 - Ornok petroglyph field
@@ -54,7 +54,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Guide des visiteurs de Ornok Petroglyphes | Issyk-Kul
+  title: "Pétroglyphes d’Ornok — art rupestre d’Issyk-Kul"
   description: Découvrez le paysage rocheux dispersé d'Ornok, à l'ouest de Cholpon-Ata, et visitez ses
     sculptures avec soin.
   keywords:

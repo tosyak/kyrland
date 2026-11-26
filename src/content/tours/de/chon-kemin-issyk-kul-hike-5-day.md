@@ -72,7 +72,7 @@ itinerary:
     Entfernungen und Reisezeit: 15–16 km, 4 Stunden zu Fuß, 3 Stunden mit dem Pferd, 250 km mit dem Auto,
     3,5–4 Stunden Fahrt
 included:
-- Packen Sie Pferde für Campingausrüstung und Essen ein
+- Packpferde oder Träger für Campingausrüstung und Lebensmittel
 - Transport entlang des Programms;
 - Unterbringung im Doppelzimmer in Zelten;
 - Camping- und Küchenausrüstung;

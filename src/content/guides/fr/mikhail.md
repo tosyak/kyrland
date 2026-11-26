@@ -1,14 +1,14 @@
 ---
 slug: mikhail
 name: Mikhail Danichkin
-role: Responsable de Kyrgyzland, guide IFMGA et entraîneur des jeunes
+role: Directeur de Kyrgyzland, guide IFMGA et entraîneur de l’équipe nationale junior
 certifications:
   - name: Guide de montagne IFMGA / UIAGM
     body: Fédération internationale des associations de guides de montagne
     url: https://www.ifmga.info/
-  - name: Master de Sport en Alpinisme
-    body: Classement sportif de l'URSS
-  - name: Premier intervenant en milieu sauvage
+  - name: Titre soviétique de maître de sport en alpinisme
+    body: Classement sportif de l’URSS
+  - name: Wilderness First Responder — secourisme en milieu isolé
 basedIn: Bichkek et Tamga
 yearsActive:
   from: 1997
@@ -43,27 +43,25 @@ peaks:
       Le premier sommet pour la plupart des gens qui apprennent à se déplacer sur neige dans ce
       pays, et celui que l'on accueille en groupe plus que tout autre.
 bio: >-
-  Mikhail fait partie de Kyrgyzland depuis la création de l'entreprise en 1997. Il a grandi aux
-  côtés de l'entreprise familiale, faisant de son amour de la montagne un métier. Initialement
-  formé comme ingénieur en mécanique, il a ensuite obtenu sa certification de guide de montagne
-  IFMGA et a consacré sa carrière à l'organisation de voyages de trekking, d'expéditions
-  d'alpinisme et de programmes de ski.
+  Mikhail fait partie de Kyrgyzland depuis sa création en 1997. Il a grandi avec l’entreprise
+  familiale et fait de sa passion pour la montagne son métier. Ingénieur mécanicien de
+  formation, il est ensuite devenu guide de montagne IFMGA. Il organise et encadre aujourd’hui
+  des treks, des expéditions d’alpinisme et des programmes de ski.
 
-  Son expérience s'étend sur de nombreuses années de guidage dans les montagnes du Kirghizistan
-  et de participation à des expéditions internationales. Parmi ses réalisations figure le titre
-  rare et non officiel de « Léopard des neiges d'hiver », obtenu grâce à l'ascension hivernale
-  des sommets de sept mille mètres de l'ex-Union soviétique, réalisée au cours de seulement
-  trois expéditions hivernales. En 2019, Mikhail a également rejoint une expédition hivernale au
-  K2 avec une équipe d'alpinistes du Kirghizistan, du Kazakhstan et de Russie.
+  Son parcours réunit de nombreuses années de guidage dans les montagnes du Kirghizstan et
+  plusieurs expéditions internationales. Il porte notamment le titre rare et non officiel de
+  « Léopard des neiges d’hiver », obtenu après avoir gravi en hiver les sommets de plus de 7 000
+  mètres de l’ex-Union soviétique au cours de seulement trois expéditions. En 2019, Mikhail a
+  aussi participé à une expédition hivernale au K2 avec une équipe d’alpinistes du Kirghizstan,
+  du Kazakhstan et de Russie.
 
-  Aujourd'hui, il partage son savoir-faire avec la nouvelle génération en entraînant l'équipe
-  nationale de jeunes alpinistes du pays et en organisant des expéditions vers les sommets du
-  Pamir et de l'Himalaya.
+  Il transmet désormais son expérience à la nouvelle génération en entraînant l’équipe nationale
+  junior d’alpinisme du Kirghizstan et en organisant des expéditions dans le Pamir et l’Himalaya.
 
-  Chez Kyrgyzland, Mikhail dirige l'entreprise, conçoit des itinéraires et guide personnellement
-  nos invités. Sa connaissance de ses montagnes natales, son souci du détail et son engagement
-  en faveur de la sécurité façonnent chaque voyage, de la première randonnée d'un invité à une
-  expédition d'alpinisme exigeante.
+  Chez Kyrgyzland, Mikhail dirige l’entreprise, conçoit les itinéraires et accompagne lui-même
+  nos voyageurs. Sa connaissance des montagnes du pays, son souci du détail et son exigence en
+  matière de sécurité façonnent chaque voyage, du premier trek à l’expédition d’alpinisme la plus
+  engagée.
 languages:
   - Русский
   - English
@@ -83,10 +81,10 @@ seo:
 locale: fr
 ---
 
-Mikhail fait partie de Kyrgyzland depuis la création de l'entreprise en 1997. Il a grandi aux côtés de l'entreprise familiale, faisant de son amour de la montagne un métier. Initialement formé comme ingénieur en mécanique, il a ensuite obtenu sa certification de guide de montagne IFMGA et a consacré sa carrière à l'organisation de voyages de trekking, d'expéditions d'alpinisme et de programmes de ski.
+Mikhail fait partie de Kyrgyzland depuis sa création en 1997. Il a grandi avec l’entreprise familiale et fait de sa passion pour la montagne son métier. Ingénieur mécanicien de formation, il est ensuite devenu guide de montagne IFMGA. Il organise et encadre aujourd’hui des treks, des expéditions d’alpinisme et des programmes de ski.
 
-Son expérience s'étend sur de nombreuses années de guidage dans les montagnes du Kirghizistan et de participation à des expéditions internationales. Parmi ses réalisations figure le titre rare et non officiel de « Léopard des neiges d'hiver », obtenu grâce à l'ascension hivernale des sommets de sept mille mètres de l'ex-Union soviétique, réalisée au cours de seulement trois expéditions hivernales. En 2019, Mikhail a également rejoint une expédition hivernale au K2 avec une équipe d'alpinistes du Kirghizistan, du Kazakhstan et de Russie.
+Son parcours réunit de nombreuses années de guidage dans les montagnes du Kirghizstan et plusieurs expéditions internationales. Il porte notamment le titre rare et non officiel de « Léopard des neiges d’hiver », obtenu après avoir gravi en hiver les sommets de plus de 7 000 mètres de l’ex-Union soviétique au cours de seulement trois expéditions. En 2019, Mikhail a aussi participé à une expédition hivernale au K2 avec une équipe d’alpinistes du Kirghizstan, du Kazakhstan et de Russie.
 
-Aujourd'hui, il partage son savoir-faire avec la nouvelle génération en entraînant l'équipe nationale de jeunes alpinistes du pays et en organisant des expéditions vers les sommets du Pamir et de l'Himalaya.
+Il transmet désormais son expérience à la nouvelle génération en entraînant l’équipe nationale junior d’alpinisme du Kirghizstan et en organisant des expéditions dans le Pamir et l’Himalaya.
 
-Chez Kyrgyzland, Mikhail dirige l'entreprise, conçoit des itinéraires et guide personnellement nos invités. Sa connaissance de ses montagnes natales, son souci du détail et son engagement en faveur de la sécurité façonnent chaque voyage, de la première randonnée d'un invité à une expédition d'alpinisme exigeante.
+Chez Kyrgyzland, Mikhail dirige l’entreprise, conçoit les itinéraires et accompagne lui-même nos voyageurs. Sa connaissance des montagnes du pays, son souci du détail et son exigence en matière de sécurité façonnent chaque voyage, du premier trek à l’expédition d’alpinisme la plus engagée.

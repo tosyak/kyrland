@@ -2,7 +2,7 @@
 slug: petroglyph-gallery-cholpon-ata
 locale: ru
 bestMonths: []
-name: Поле Чолпон-Ата Петроглиф
+name: "Петроглифы Чолпон-Аты"
 altNames:
 - Petroglyph Gallery Cholpon-Ata
 - Cholpon-Ata Open-Air Museum
@@ -52,7 +52,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Поле Чолпон-Ата Петроглиф — Кыргызстан
+  title: "Петроглифы Чолпон-Аты — посещение памятника"
   description: Посетите поле петроглифов под открытым небом над Чолпон-Атой с практическими
     советами по интерпретации, доступу и защите резных камней.
   keywords:

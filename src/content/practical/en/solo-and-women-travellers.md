@@ -39,7 +39,7 @@ moreQuestions:
     faqGroup: before-you-travel
 author: lyubov
 publishDate: 2026-09-16
-updatedDate: 2026-09-16
+updatedDate: 2026-11-24
 alwaysRelevant: true
 order: 12
 seo:
@@ -66,9 +66,8 @@ With us, the practical points are:
   than anything else, because the vehicle, the driver and the guide cost the same whether one
   person or eight share them. Ask what is already going on your dates.
 - **No single supplement where sharing is available** and you are happy to share — a twin
-  room, or a place in a yurt, which sleeps everyone on the floor anyway. Where the itinerary
-  only has private rooms, or you want one, there is a supplement and we show it as a separate
-  line.
+  room, or a bed in a shared guest yurt where available. Where the itinerary only has private
+  rooms, or you want one, there is a supplement and we show it as a separate line.
 - **You will not be the odd one out.** Roughly a third of the people who travel with us come
   alone.
 
@@ -112,9 +111,9 @@ You are a guest in a family home, and in practice that is protective rather than
 Households that take guests have done it for years, the women of the house will look after
 you, and a woman travelling alone is unremarkable to them.
 
-Sleeping arrangements in a yurt are communal — everyone on felt mattresses on the floor,
-including the family. If that is not comfortable for you, say so when you book and we will use
-guesthouses with rooms instead.
+Guest yurts are often equipped with proper raised beds, mattresses and bedding. A yurt may be
+shared with other guests. If you want private accommodation, say so when you book and we will
+confirm a private room or another suitable option.
 
 ## What we do
 

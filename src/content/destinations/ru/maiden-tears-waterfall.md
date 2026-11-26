@@ -1,7 +1,7 @@
 ---
 slug: maiden-tears-waterfall
 locale: ru
-name: Дева слезы водопад
+name: "Водопад «Девичьи слёзы»"
 altNames:
 - Maiden's Tears
 - Maiden's Braids
@@ -58,11 +58,11 @@ sources:
   retrieved: 2026-11-05
 featured: false
 seo:
-  title: Maiden Tears Waterfall Guide (альбом)
+  title: "Водопад «Девичьи слёзы» — Жети-Огуз"
   description: Прогуляйтесь или покатайтесь на водопаде Maiden Tears в долине Джети-Огуз с
     практическими заметками о сезонном потоке, скользких скалах и доступе.
   keywords:
-  - Дева слезы водопад
+  - Водопад «Девичьи слёзы»
   - Джети-Огуз
   - Кок-Джайик
   - Иссык-Куль

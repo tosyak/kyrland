@@ -1,0 +1,2487 @@
+[
+  {
+    "slug": "abshir-ata-waterfall",
+    "names": {
+      "de": "Wasserfall Abshir-Ata",
+      "en": "Abshir-Ata Waterfall",
+      "fr": "Cascade d'Abshir-Ata",
+      "ru": "Водопад Абшир-Ата"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "abshir-say-valley",
+    "names": {
+      "de": "Abshir-Say-Tal",
+      "en": "Abshir-Say Valley",
+      "fr": "Vallée d'Abshir-Say",
+      "ru": "Долина Абшир-Сай"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "aflatun-lake",
+    "names": {
+      "de": "Aflatun-See und -Schlucht",
+      "en": "Aflatun Lake and Gorge",
+      "fr": "Lac et gorge d’Aflatun",
+      "ru": "Озеро и ущелье Афлатун"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "ai-kel-lake",
+    "names": {
+      "de": "Ai-Kel-See",
+      "en": "Ai-Kel Lake",
+      "fr": "Lac Ai-Kel",
+      "ru": "Озеро Ай-Кёль"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/fr/ai-kel-lake.md",
+        "slug": "ai-kel-lake",
+        "locale": "fr",
+        "line": 55,
+        "excerpt": "Montagnes battues",
+        "issue": "Искажено географическое название Batken",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "aigul-tash-mountain",
+    "names": {
+      "de": "Berg Aigul-Tash",
+      "en": "Aigul-Tash Mountain",
+      "fr": "Montagne Aigul-Tash",
+      "ru": "Гора Айгуль-Таш"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "ak-kol-dungurme",
+    "names": {
+      "de": "Ak-Kol bei Dungurme",
+      "en": "Ak-Kol near Dungurme",
+      "fr": "Ak-Kol près de Dungurme",
+      "ru": "Ак-Кёль у Дунгурме"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "ak-sai-glacier",
+    "names": {
+      "de": "Ak-Sai-Gletscher",
+      "en": "Ak-Sai Glacier",
+      "fr": "Glacier Ak-Sai",
+      "ru": "Ледник Ак-Сай"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "ak-sai-valley",
+    "names": {
+      "de": "Ak-Sai-Tal",
+      "en": "Ak-Sai Valley",
+      "fr": "Vallée d'Ak-Sai",
+      "ru": "Долина Ак-Сай"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "ak-suu-batken-karavshin",
+    "names": {
+      "de": "Ak-Suu-Tal bei Karavshin in Batken",
+      "en": "Ak-Suu Valley (Batken / Karavshin)",
+      "fr": "Vallée d’Ak-Suu : Batken et Karavshin",
+      "ru": "Долина Ак-Суу: Баткен и Каравшин"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "ak-tuz",
+    "names": {
+      "de": "Ak-Tuz",
+      "en": "Ak-Tuz",
+      "fr": "Ak-Tuz",
+      "ru": "Ак-Тюз"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "aksay-canyons-issyk-kul",
+    "names": {
+      "de": "Ak-Say-Canyons am Südufer des Issyk-Kul",
+      "en": "Ak-Say Canyons (Issyk-Kul South Shore)",
+      "fr": "Canyons d’Ak-Say, rive sud d’Issyk-Kul",
+      "ru": "Каньоны Ак-Сай на южном берегу Иссык-Куля"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "ala-archa",
+    "names": {
+      "de": "Ala-Archa",
+      "en": "Ala-Archa",
+      "fr": "Ala-Archa",
+      "ru": "Ала-Арча"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "ala-bel-pass",
+    "names": {
+      "de": "Ala-Bel-Pass",
+      "en": "Ala-Bel Pass",
+      "fr": "Col d’Ala-Bel",
+      "ru": "Перевал Ала-Бель"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "ala-kul",
+    "names": {
+      "de": "Ala-Kul",
+      "en": "Ala-Kul",
+      "fr": "Ala-Kul",
+      "ru": "Ала-Куль"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "alamedin-gorge",
+    "names": {
+      "de": "Alamedin-Schlucht",
+      "en": "Alamedin Gorge",
+      "fr": "Gorge d'Alamedin",
+      "ru": "Ущелье Аламедин"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/fr/alamedin-gorge.md",
+        "slug": "alamedin-gorge",
+        "locale": "fr",
+        "line": 11,
+        "excerpt": "Kirghizstan Ala-Too",
+        "issue": "Искажено имя Кыргызского Ала-Тоо",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "alay-valley",
+    "names": {
+      "de": "Alay-Tal",
+      "en": "Alay valley",
+      "fr": "Vallée de l'Alay",
+      "ru": "Алайская долина"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "altyn-arashan",
+    "names": {
+      "de": "Altyn-Arashan",
+      "en": "Altyn-Arashan",
+      "fr": "Altyn-Arashan",
+      "ru": "Алтын-Арашан"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "ancient-settlement-koshoy-korgon",
+    "names": {
+      "de": "Koshoy-Korgon",
+      "en": "Koshoy-Korgon",
+      "fr": "Koshoy-Korgon",
+      "ru": "Кошой-Коргон"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "ara-kol-kochkor",
+    "names": {
+      "de": "Ara-Kol bei Kochkor",
+      "en": "Ara-Kol near Kochkor",
+      "fr": "Ara-Kol près de Kochkor",
+      "ru": "Ара-Коль у Кочкора"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "arabel",
+    "names": {
+      "de": "Arabel-Plateau",
+      "en": "Arabel plateau",
+      "fr": "Plateau Arabel",
+      "ru": "Арабель"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "arpa-valley",
+    "names": {
+      "de": "Arpa-Tal",
+      "en": "Arpa Valley",
+      "fr": "Vallée de l'Arpa",
+      "ru": "Долина Арпа"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "arslanbob",
+    "names": {
+      "de": "Arslanbob",
+      "en": "Arslanbob",
+      "fr": "Arslanbob",
+      "ru": "Арсланбоб"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "at-bashi",
+    "names": {
+      "de": "At-Bashi",
+      "en": "At-Bashi",
+      "fr": "At-Bashi",
+      "ru": "Ат-Баши"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "baetov",
+    "names": {
+      "de": "Baetov und die umliegenden Täler",
+      "en": "Baetov and the surrounding valleys",
+      "fr": "Baetov et les vallées environnantes",
+      "ru": "Баетово и окрестные долины"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "barskoon",
+    "names": {
+      "de": "Barskoon",
+      "en": "Barskoon",
+      "fr": "Barskoon",
+      "ru": "Барскоон"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "batken",
+    "names": {
+      "de": "Batken",
+      "en": "Batken",
+      "fr": "Batken",
+      "ru": "Баткен"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "batken-region",
+    "names": {
+      "de": "Region Batken",
+      "en": "Batken Region",
+      "fr": "Région de Batken",
+      "ru": "Баткенская область"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/batken-region.md",
+        "slug": "batken-region",
+        "locale": "ru",
+        "line": 79,
+        "excerpt": "Ночные мероприятия",
+        "issue": "Overnight arrangements переведено как мероприятия",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "belogorka-gorge",
+    "names": {
+      "de": "Belogorka-Schlucht",
+      "en": "Belogorka Gorge",
+      "fr": "Gorge de Bélogorka",
+      "ru": "Белогорское ущелье"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "besh-aral-reserve",
+    "names": {
+      "de": "Staatliches Naturreservat Besh-Aral",
+      "en": "Besh-Aral State Nature Reserve",
+      "fr": "Réserve naturelle d'État de Besh-Aral",
+      "ru": "Беш-Аральский государственный природный заповедник"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "besh-tash-lake",
+    "names": {
+      "de": "Besh-Tash-See",
+      "en": "Besh-Tash Lake",
+      "fr": "Lac Bech-Tash",
+      "ru": "Озеро Беш-Таш"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/besh-tash-lake.md",
+        "slug": "besh-tash-lake",
+        "locale": "ru",
+        "line": 77,
+        "excerpt": "ночные мероприятия",
+        "issue": "Overnight arrangements переведено как мероприятия",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "besh-tash-national-park",
+    "names": {
+      "de": "Naturpark Besh-Tash",
+      "en": "Besh-Tash National Park",
+      "fr": "Parc national de Besh-Tash",
+      "ru": "Национальный парк Беш-Таш"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "bishkek",
+    "names": {
+      "de": "Bischkek",
+      "en": "Bishkek",
+      "fr": "Bichkek",
+      "ru": "Бишкек"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["de", "en", "fr", "ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "boirok-birch-grove",
+    "names": {
+      "de": "Boirok-Birkenhain",
+      "en": "Boirok Birch Grove",
+      "fr": "Boulaie de Boirok",
+      "ru": "Берёзовая роща Бойрок"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "bokonbayevo",
+    "names": {
+      "de": "Bokonbajewo",
+      "en": "Bokonbayevo",
+      "fr": "Bokonbaïevo",
+      "ru": "Боконбаево"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "boom-gorge",
+    "names": {
+      "de": "Boom-Schlucht",
+      "en": "Boom Gorge",
+      "fr": "Gorge de Boom",
+      "ru": "Ущелье Бум"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "borulu-lake",
+    "names": {
+      "de": "Borulu-See",
+      "en": "Borulu Lake",
+      "fr": "Lac Borulu",
+      "ru": "Озеро Борулу"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "boz-salkyn",
+    "names": {
+      "de": "Boz-Salkyn-Tal",
+      "en": "Boz-Salkyn valley",
+      "fr": "Vallée de Boz-Salkyn",
+      "ru": "Долина Боз-Салкын"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "burana",
+    "names": {
+      "de": "Burana",
+      "en": "Burana",
+      "fr": "Bourane",
+      "ru": "Бурана"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "burial-mound-complex-san-tash",
+    "names": {
+      "de": "San-Tash-Kurgan",
+      "en": "San-Tash Burial Mound",
+      "fr": "Tumulus de San-Tash",
+      "ru": "Захоронение Сан-Таш"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr"],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/burial-mound-complex-san-tash.md",
+        "slug": "burial-mound-complex-san-tash",
+        "locale": "ru",
+        "line": 86,
+        "excerpt": "плечевые",
+        "issue": "Калька shoulder season вместо межсезонья",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "chatkal-valley",
+    "names": {
+      "de": "Chatkal-Tal",
+      "en": "Chatkal Valley",
+      "fr": "Vallée du Chatkal",
+      "ru": "Чаткальская долина"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "chatyr-kul",
+    "names": {
+      "de": "Chatyr-Kul und Torugart",
+      "en": "Chatyr-Kul and Torugart",
+      "fr": "Chatyr-Kul et Torugart",
+      "ru": "Чатыр-Куль и Торугарт"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "cholpon-ata",
+    "names": {
+      "de": "Cholpon-Ata",
+      "en": "Cholpon-Ata",
+      "fr": "Tcholponata",
+      "ru": "Чолпон-Ата"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "chon-ak-suu-gorge",
+    "names": {
+      "de": "Chon-Ak-Suu-Schlucht",
+      "en": "Chon Ak-Suu Gorge",
+      "fr": "Gorge Chon Ak-Suu",
+      "ru": "Ущелье Чон-Ак-Суу"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "chon-ashuu-pass",
+    "names": {
+      "de": "Chon-Ashuu-Pass",
+      "en": "Chon-Ashuu Pass",
+      "fr": "Col de Chon-Ashuu",
+      "ru": "Перевал Чон-Ашуу"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "chon-kemin",
+    "names": {
+      "de": "Chon-Kemin",
+      "en": "Chon-Kemin",
+      "fr": "Chon Kemin",
+      "ru": "Чон-Кемин"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "chunkurchak-gorge",
+    "names": {
+      "de": "Chunkurchak-Schlucht",
+      "en": "Chunkurchak Gorge",
+      "fr": "Gorge de Chunkurchak",
+      "ru": "Ущелье Чункурчак"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/fr/chunkurchak-gorge.md",
+        "slug": "chunkurchak-gorge",
+        "locale": "fr",
+        "line": 19,
+        "excerpt": "Kirghizstan Ala-Too",
+        "issue": "Искажено имя Кыргызского Ала-Тоо",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "chuy-region",
+    "names": {
+      "de": "Region Chuy",
+      "en": "Chuy Region",
+      "fr": "Région de Chuy",
+      "ru": "Чуйская область"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/fr/chuy-region.md",
+        "slug": "chuy-region",
+        "locale": "fr",
+        "line": 14,
+        "excerpt": "Kirghizstan Ala-Too",
+        "issue": "Искажено имя Кыргызского Ала-Тоо",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "chuy-valley",
+    "names": {
+      "de": "Chuy-Tal",
+      "en": "Chuy Valley",
+      "fr": "Vallée du Chuy",
+      "ru": "Чуйская долина"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/fr/chuy-valley.md",
+        "slug": "chuy-valley",
+        "locale": "fr",
+        "line": 77,
+        "excerpt": "Kirghizstan Ala-Too",
+        "issue": "Искажено имя Кыргызского Ала-Тоо",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "chychkan-gorge",
+    "names": {
+      "de": "Chychkan-Schlucht",
+      "en": "Chychkan Gorge",
+      "fr": "Gorge de Chychkan",
+      "ru": "Ущелье Чычкан"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "cultural-center-ruh-ordo",
+    "names": {
+      "de": "Kulturzentrum Ruh Ordo",
+      "en": "Ruh Ordo Cultural Center",
+      "fr": "Centre culturel Ruh Ordo",
+      "ru": "Культурный центр Рух Ордо"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "dolon-pass",
+    "names": {
+      "de": "Dolon-Pass",
+      "en": "Dolon Pass",
+      "fr": "Col de Dolon",
+      "ru": "Перевал Долон"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr", "ru"],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/dolon-pass.md",
+        "slug": "dolon-pass",
+        "locale": "ru",
+        "line": 70,
+        "excerpt": "диапазоны",
+        "issue": "Range переведено как диапазон вместо хребта",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "dungan-mosque",
+    "names": {
+      "de": "Dunganische Moschee",
+      "en": "Dungan Mosque",
+      "fr": "Mosquée Dungan",
+      "ru": "Дунганская мечеть"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "eki-naryn-valley",
+    "names": {
+      "de": "Eki-Naryn-Tal",
+      "en": "Eki-Naryn Valley",
+      "fr": "Vallée de l'Eki-Naryn",
+      "ru": "Долина Эки-Нарын"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "fergana-valley",
+    "names": {
+      "de": "Fergana-Tal",
+      "en": "Fergana Valley",
+      "fr": "Vallée de Fergana",
+      "ru": "Ферганская долина"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "gulcha",
+    "names": {
+      "de": "Gulcha",
+      "en": "Gulcha",
+      "fr": "Gulcha",
+      "ru": "Гульча"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/gulcha.md",
+        "slug": "gulcha",
+        "locale": "ru",
+        "line": 70,
+        "excerpt": "плечевые",
+        "issue": "Калька shoulder season вместо межсезонья",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "gumbez-manas",
+    "names": {
+      "de": "Gumbez des Manas",
+      "en": "Gumbez of Manas",
+      "fr": "Gumbez de Manas",
+      "ru": "Гумбез Манаса"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "hot-springs-juuku",
+    "names": {
+      "de": "Heiße Quellen von Juuku",
+      "en": "Juuku Hot Springs",
+      "fr": "Les sources thermales de Juuku",
+      "ru": "Горячие источники Жууку"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/hot-springs-juuku.md",
+        "slug": "hot-springs-juuku",
+        "locale": "ru",
+        "line": 11,
+        "excerpt": "термально-весенняя",
+        "issue": "Spring переведено как время года вместо источника",
+        "status": "confirmed-unfixed"
+      },
+      {
+        "path": "src/content/destinations/ru/hot-springs-juuku.md",
+        "slug": "hot-springs-juuku",
+        "locale": "ru",
+        "line": 61,
+        "excerpt": "## Весна в горной долине",
+        "issue": "Spring переведено как весна вместо источника",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "inylchek",
+    "names": {
+      "de": "Inylchek und Merzbacher See",
+      "en": "Inylchek and Lake Merzbacher",
+      "fr": "Inylchek et le lac Merzbacher",
+      "ru": "Иныльчек и озеро Мерцбахера"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "irkeshtam-pass",
+    "names": {
+      "de": "Irkeshtam-Pass",
+      "en": "Irkeshtam Pass",
+      "fr": "Le col d'Irkeshtam",
+      "ru": "Перевал Иркештам"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "issyk-ata-gorge",
+    "names": {
+      "de": "Issyk-Ata-Schlucht",
+      "en": "Issyk-Ata Gorge",
+      "fr": "Gorge d'Issyk-Ata",
+      "ru": "Иссык-Атинское ущелье"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/fr/issyk-ata-gorge.md",
+        "slug": "issyk-ata-gorge",
+        "locale": "fr",
+        "line": 64,
+        "excerpt": "Kirghizstan Ala-Too",
+        "issue": "Искажено имя Кыргызского Ала-Тоо",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "issyk-kul",
+    "names": {
+      "de": "Issyk-Kul",
+      "en": "Issyk-Kul",
+      "fr": "Issyk-Koul",
+      "ru": "Иссык-Куль"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "issyk-kul-region",
+    "names": {
+      "de": "Region Issyk-Kul",
+      "en": "Issyk-Kul Region",
+      "fr": "Région d'Issyk-Kul",
+      "ru": "Иссык-Кульская область"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/issyk-kul-region.md",
+        "slug": "issyk-kul-region",
+        "locale": "ru",
+        "line": 13,
+        "excerpt": "диапазонами",
+        "issue": "Range переведено как диапазон вместо хребта",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "issyk-kul-reserve",
+    "names": {
+      "de": "Staatliches Naturreservat Issyk-Kul",
+      "en": "Issyk-Kul State Nature Reserve",
+      "fr": "Réserve naturelle de l'État d'Issyk-Kul",
+      "ru": "Иссык-Кульский государственный природный заповедник"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "itagar-gorge",
+    "names": {
+      "de": "Itagar-Schlucht",
+      "en": "Itagar Gorge",
+      "fr": "Gorge d’Itagar",
+      "ru": "Ущелье Итагар"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "jailoo-sarala-saz",
+    "names": {
+      "de": "Sommerweide Sarala-Saz",
+      "en": "Sarala-Saz Jailoo",
+      "fr": "Sarala-Saz Jailoo",
+      "ru": "Жайлоо Сарала-Саз"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "jalal-abad",
+    "names": {
+      "de": "Manas",
+      "en": "Manas",
+      "fr": "Manas",
+      "ru": "Манас"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "jalal-abad-region",
+    "names": {
+      "de": "Region Jalal-Abad",
+      "en": "Jalal-Abad Region",
+      "fr": "Région de Jalal-Abad",
+      "ru": "Джалал-Абадская область"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "jeti-oguz",
+    "names": {
+      "de": "Jeti-Oguz",
+      "en": "Jeti-Oguz",
+      "fr": "Jeti-Oguz",
+      "ru": "Жети-Огуз"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "juuku-gorge",
+    "names": {
+      "de": "Juuku-Schlucht",
+      "en": "Juuku Gorge",
+      "fr": "Gorge de Juuku",
+      "ru": "Ущелье Жууку"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "jyrgalan",
+    "names": {
+      "de": "Jyrgalan",
+      "en": "Jyrgalan",
+      "fr": "Jyrgalan",
+      "ru": "Жыргалан"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kalmak-ashuu-pass",
+    "names": {
+      "de": "Kalmak-Ashuu-Pass",
+      "en": "Kalmak-Ashuu Pass",
+      "fr": "Col de Kalmak-Ashuu",
+      "ru": "Перевал Калмак-Ашуу"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kara-bulak-gorge",
+    "names": {
+      "de": "Kara-Bulak-Schlucht und Bergrefugium",
+      "en": "Kara-Bulak Gorge and Mountain Retreat",
+      "fr": "Gorge de Kara-Bulak",
+      "ru": "Ущелье Кара-Булак"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr", "ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kara-keche-pass",
+    "names": {
+      "de": "Kara-Keche-Pass",
+      "en": "Kara-Keche Pass",
+      "fr": "Col de Kara-Keche",
+      "ru": "Перевал Кара-Кече"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr", "ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kara-shoro-national-park",
+    "names": {
+      "de": "Naturpark Kara-Shoro",
+      "en": "Kara-Shoro Nature Park",
+      "fr": "Parc naturel Kara-Shoro",
+      "ru": "Природный парк Кара-Шоро"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kara-suu-alatay-toktogul",
+    "names": {
+      "de": "Kara-Suu-See im Alatay-Park bei Toktogul",
+      "en": "Kara-Suu Lake (Alatay Park, Toktogul)",
+      "fr": "Lac Kara-Suu, parc d’Alatay, Toktogul",
+      "ru": "Озеро Кара-Суу: парк Алатай, Токтогул"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "karakol",
+    "names": {
+      "de": "Karakol",
+      "en": "Karakol",
+      "fr": "Karakol",
+      "ru": "Каракол"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "karakol-gorge",
+    "names": {
+      "de": "Karakol-Schlucht",
+      "en": "Karakol Gorge",
+      "fr": "Gorge de Karakol",
+      "ru": "Ущелье Каракол"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/karakol-gorge.md",
+        "slug": "karakol-gorge",
+        "locale": "ru",
+        "line": 11,
+        "excerpt": "диапазона",
+        "issue": "Range переведено как диапазон вместо хребта",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "karatal-japyryk-reserve",
+    "names": {
+      "de": "Reservat Karatal-Japyryk",
+      "en": "Karatal-Japyryk Reserve",
+      "fr": "Réserve Karatal-Japyryk",
+      "ru": "Каратал-Япырыкский заповедник"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/karatal-japyryk-reserve.md",
+        "slug": "karatal-japyryk-reserve",
+        "locale": "ru",
+        "line": 74,
+        "excerpt": "ночные мероприятия",
+        "issue": "Overnight arrangements переведено как мероприятия",
+        "status": "confirmed-unfixed"
+      },
+      {
+        "path": "src/content/destinations/ru/karatal-japyryk-reserve.md",
+        "slug": "karatal-japyryk-reserve",
+        "locale": "ru",
+        "line": 76,
+        "excerpt": "Высокая страна",
+        "issue": "High country переведено буквально",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "karatokoi-lake",
+    "names": {
+      "de": "Kara-Tokoy-See",
+      "en": "Kara-Tokoy Lake",
+      "fr": "Lac Kara-Tokoy",
+      "ru": "Озеро Кара-Токой"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "karavshin-gorge",
+    "names": {
+      "de": "Karavshin-Schlucht",
+      "en": "Karavshin Gorge",
+      "fr": "Gorge de Karavshin",
+      "ru": "Ущелье Каравшина"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "karkara",
+    "names": {
+      "de": "Karkara-Tal",
+      "en": "Karkara valley",
+      "fr": "Vallée de Karkara",
+      "ru": "Долина Каркара"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kazarman",
+    "names": {
+      "de": "Kazarman",
+      "en": "Kazarman",
+      "fr": "Kazarman",
+      "ru": "Казарман"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kegety-gorge",
+    "names": {
+      "de": "Kegety-Schlucht",
+      "en": "Kegety Gorge",
+      "fr": "Gorge de Kegety",
+      "ru": "Ущелье Кегети"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/fr/kegety-gorge.md",
+        "slug": "kegety-gorge",
+        "locale": "fr",
+        "line": 10,
+        "excerpt": "Kirghizstan Ala-Too",
+        "issue": "Искажено имя Кыргызского Ала-Тоо",
+        "status": "confirmed-unfixed"
+      },
+      {
+        "path": "src/content/destinations/ru/kegety-gorge.md",
+        "slug": "kegety-gorge",
+        "locale": "ru",
+        "line": 63,
+        "excerpt": "диапазон",
+        "issue": "Range переведено как диапазон вместо хребта",
+        "status": "confirmed-unfixed"
+      },
+      {
+        "path": "src/content/destinations/ru/kegety-gorge.md",
+        "slug": "kegety-gorge",
+        "locale": "ru",
+        "line": null,
+        "excerpt": "Kegety Gorge - экскурсовод по Чуйской области",
+        "issue": "Непереведённые английские слова в SEO-заголовке",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "kegety-waterfall",
+    "names": {
+      "de": "Kegety-Wasserfall",
+      "en": "Kegety Waterfall",
+      "fr": "Cascade de Kegety",
+      "ru": "Водопад Кегети"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr"],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/kegety-waterfall.md",
+        "slug": "kegety-waterfall",
+        "locale": "ru",
+        "line": 63,
+        "excerpt": "высокой страной",
+        "issue": "High country переведено буквально",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "kekemeren",
+    "names": {
+      "de": "Kekemeren-Fluss und -Schlucht",
+      "en": "Kekemeren River and Gorge",
+      "fr": "Rivière et gorge de Kekemeren",
+      "ru": "Река и ущелье Кёкёмерен"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kel-kogur-chon-kemin",
+    "names": {
+      "de": "Kel-Kogur-See im Chon-Kemin",
+      "en": "Kel-Kogur Lake (Chon-Kemin)",
+      "fr": "Lac Kel-Kogur dans le Chon-Kemin",
+      "ru": "Озеро Кёль-Когур в Чон-Кемине"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kel-suu",
+    "names": {
+      "de": "Kel-Suu",
+      "en": "Kel-Suu",
+      "fr": "Kel Suu",
+      "ru": "Кель-Суу"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kel-tor-gorge",
+    "names": {
+      "de": "Kel-Tor-Schlucht (Kegety)",
+      "en": "Kel-Tor Gorge (Kegety)",
+      "fr": "Gorge Kel-Tor (Kegety)",
+      "ru": "Кел-Торское ущелье (Кегети)"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/fr/kel-tor-gorge.md",
+        "slug": "kel-tor-gorge",
+        "locale": "fr",
+        "line": 12,
+        "excerpt": "Kirghizstan Ala-Too",
+        "issue": "Искажено имя Кыргызского Ала-Тоо",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "kezhige-kol",
+    "names": {
+      "de": "Kezhige-Kol-See",
+      "en": "Kezhige-Kol Lake",
+      "fr": "Lac Kezhige-Kol",
+      "ru": "Озеро Кежиге-Кёль"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "khan-tengri-peak",
+    "names": {
+      "de": "Khan-Tengri-Gipfel",
+      "en": "Khan Tengri Peak",
+      "fr": "Pic Khan Tengri",
+      "ru": "Пик Хан Тенгри"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kichi-alay-valley",
+    "names": {
+      "de": "Kichi-Alay-Tal",
+      "en": "Kichi-Alay Valley",
+      "fr": "Vallée de Kichi-Alay",
+      "ru": "Долина Кичи-Алай"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/kichi-alay-valley.md",
+        "slug": "kichi-alay-valley",
+        "locale": "ru",
+        "line": 69,
+        "excerpt": "диапазоном",
+        "issue": "Range переведено как диапазон вместо хребта",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "kilemche-jailoo",
+    "names": {
+      "de": "Sommerweide Kilemche",
+      "en": "Kilemche Jailoo",
+      "fr": "Kilemche Jailoo",
+      "ru": "Жайлоо Килемче"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kirov-reservoir",
+    "names": {
+      "de": "Kirov-Stausee",
+      "en": "Kirov Reservoir",
+      "fr": "Réservoir de Kirov",
+      "ru": "Кировское водохранилище"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kochkor",
+    "names": {
+      "de": "Kochkor",
+      "en": "Kochkor",
+      "fr": "Kochkor",
+      "ru": "Кочкор"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kojomkul-museum",
+    "names": {
+      "de": "Kojomkul-Museum",
+      "en": "Kojomkul Museum",
+      "fr": "Musée Kojomkul",
+      "ru": "Музей Коджомкула"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kok-jaiyk-valley",
+    "names": {
+      "de": "Kok-Jaiyk-Tal",
+      "en": "Kok-Jaiyk Valley",
+      "fr": "Vallée de Kok-Jaiyk",
+      "ru": "Долина Кок-Джайык"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kok-kiya-valley",
+    "names": {
+      "de": "Kok-Kiya-Tal",
+      "en": "Kok-Kiya Valley",
+      "fr": "Vallée de Kok-Kiya",
+      "ru": "Долина Кок-Кия"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/kok-kiya-valley.md",
+        "slug": "kok-kiya-valley",
+        "locale": "ru",
+        "line": 67,
+        "excerpt": "высокой стране",
+        "issue": "High country переведено буквально",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "kok-moinok",
+    "names": {
+      "de": "Kok-Moinok-Schluchten",
+      "en": "Kok-Moinok canyons",
+      "fr": "Canyons de Kok-Moinok",
+      "ru": "Каньоны Кок-Мойнок"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kok-moinok-tuyuk",
+    "names": {
+      "de": "Kok-Moinok-See in der Tuyuk-Schlucht",
+      "en": "Kok-Moinok Lake (Tuyuk Gorge)",
+      "fr": "Lac Kok-Moinok dans la gorge de Tuyuk",
+      "ru": "Озеро Кок-Мойнок в ущелье Туюк"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kol-tor-kegety",
+    "names": {
+      "de": "Kol-Tor-See in Kegety",
+      "en": "Kol-Tor Lake (Kegety)",
+      "fr": "Lac Kol-Tor à Kegety",
+      "ru": "Озеро Кёль-Тор в Кегети"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kol-ukok",
+    "names": {
+      "de": "Kol-Ukok",
+      "en": "Kol-Ukok",
+      "fr": "Kol-Ukok",
+      "ru": "Кёль-Укок"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "konorchek-canyons",
+    "names": {
+      "de": "Konorchek-Canyons",
+      "en": "Konorchek Canyons",
+      "fr": "Canyons de Konorchek",
+      "ru": "Каньоны Конорчек"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "korona-crown-peak",
+    "names": {
+      "de": "Korona-Gipfel",
+      "en": "Korona Peak",
+      "fr": "Le pic de Korona",
+      "ru": "Пик Корона"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/fr/korona-crown-peak.md",
+        "slug": "korona-crown-peak",
+        "locale": "fr",
+        "line": 68,
+        "excerpt": "Kirghizstan Ala-Too",
+        "issue": "Искажено имя Кыргызского Ала-Тоо",
+        "status": "confirmed-unfixed"
+      },
+      {
+        "path": "src/content/destinations/ru/korona-crown-peak.md",
+        "slug": "korona-crown-peak",
+        "locale": "ru",
+        "line": 74,
+        "excerpt": "Лайнеры",
+        "issue": "Калька climbers в альпинистском тексте",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "kozho-kelen",
+    "names": {
+      "de": "Kozho-Kelen-Tal",
+      "en": "Kozho-Kelen Valley",
+      "fr": "Vallée de Kozho-Kelen",
+      "ru": "Долина Кожо-Келен"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kulunatin-reserve",
+    "names": {
+      "de": "Staatliches Naturschutzgebiet Kulun-Ata",
+      "en": "Kulun-Ata State Nature Reserve",
+      "fr": "Réserve naturelle de l'État de Kulun-Ata",
+      "ru": "Кулун-Атинский государственный природный заповедник"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kyrchyn",
+    "names": {
+      "de": "Kyrtschyn",
+      "en": "Kyrchyn",
+      "fr": "Kyrchyn",
+      "ru": "Кырчын"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kyrgyz-ata-national-park",
+    "names": {
+      "de": "Nationalpark Kyrgyz-Ata",
+      "en": "Kyrgyz-Ata National Park",
+      "fr": "Parc national de Kyrgyz-Ata",
+      "ru": "Национальный парк Кыргыз-Ата"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr", "ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kyzart-pass",
+    "names": {
+      "de": "Kyzart-Pass",
+      "en": "Kyzart Pass",
+      "fr": "Col de Kyzart",
+      "ru": "Перевал Кызарт"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr", "ru"],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/kyzart-pass.md",
+        "slug": "kyzart-pass",
+        "locale": "ru",
+        "line": 69,
+        "excerpt": "ночные мероприятия",
+        "issue": "Overnight arrangements переведено как мероприятия",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "kyzyl-kiya",
+    "names": {
+      "de": "Kyzyl-Kiya",
+      "en": "Kyzyl-Kiya",
+      "fr": "Kyzyl-Kiya",
+      "ru": "Кызыл-Кия"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kyzyl-korgon-canyons",
+    "names": {
+      "de": "Canyons von Kyzyl-Korgon",
+      "en": "Kyzyl-Korgon Canyons",
+      "fr": "Canyons Kyzyl-Korgon",
+      "ru": "Каньоны Кызыл-Коргон"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kyzyl-oi",
+    "names": {
+      "de": "Kyzyl-Oi",
+      "en": "Kyzyl-Oi",
+      "fr": "Kyzyl-Oi",
+      "ru": "Кызыл-Ой"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kyzyl-suu-gorge-issyk-kul",
+    "names": {
+      "de": "Chon-Kyzyl-Suu-Schlucht",
+      "en": "Chon-Kyzyl-Suu Gorge",
+      "fr": "Gorge de Chon-Kyzyl-Suu",
+      "ru": "Ущелье Чон-Кызыл-Суу"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "kyzyl-tuu",
+    "names": {
+      "de": "Kyzyl-Tuu",
+      "en": "Kyzyl-Tuu",
+      "fr": "Kyzyl-Tuu",
+      "ru": "Кызыл-Туу"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "lenin-peak-area",
+    "names": {
+      "de": "Lenin-Peak: Sary-Mogol, Tulpar-Köl und Achik-Tash",
+      "en": "Lenin Peak Area (Sary-Mogol, Tulpar-Köl and Achik-Tash)",
+      "fr": "Pic Lénine : Sary-Mogol, Tulpar-Köl et Achik-Tash",
+      "ru": "Район пика Ленина: Сары-Могол, Тулпар-Кёль и Ачик-Таш"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "maiden-tears-waterfall",
+    "names": {
+      "de": "Wasserfall „Tränen der Jungfrau“",
+      "en": "Maiden Tears Waterfall",
+      "fr": "Cascade des Larmes de la jeune fille",
+      "ru": "Водопад «Девичьи слёзы»"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr", "ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "manas-peak",
+    "names": {
+      "de": "Manas-Gipfel",
+      "en": "Manas Peak",
+      "fr": "Le pic de Manas",
+      "ru": "Пик Манас"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/manas-peak.md",
+        "slug": "manas-peak",
+        "locale": "ru",
+        "line": 17,
+        "excerpt": "диапазона",
+        "issue": "Range переведено как диапазон вместо хребта",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "manjyly-ata-valley",
+    "names": {
+      "de": "Heiliges Tal Manjyly-Ata",
+      "en": "Manjyly-Ata Sacred Valley",
+      "fr": "Vallée sacrée de Manjyly-Ata",
+      "ru": "Священная долина Манджылы-Ата"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "mars-canyons",
+    "names": {
+      "de": "Mars-Canyons",
+      "en": "Mars Canyons",
+      "fr": "Canyons Mars",
+      "ru": "Марсианские каньоны"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "moldo-ashu-pass",
+    "names": {
+      "de": "Moldo-Ashu-Pass",
+      "en": "Moldo-Ashu Pass",
+      "fr": "Col de Moldo-Ashu",
+      "ru": "Перевал Молдо-Ашуу"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr", "ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "murdash-gorge",
+    "names": {
+      "de": "Murdash-Schlucht und Sommerweiden",
+      "en": "Murdash Gorge and Jailoo",
+      "fr": "Gorge et alpages de Murdash",
+      "ru": "Ущелье и жайлоо Мурдаш"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "museum-przewalski",
+    "names": {
+      "de": "Przewalski-Gedenkmuseum",
+      "en": "Przewalski Memorial Museum",
+      "fr": "Musée commémoratif de Przewalski",
+      "ru": "Мемориальный музей Пржевальского"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "naryn",
+    "names": {
+      "de": "Naryn",
+      "en": "Naryn",
+      "fr": "Naryn",
+      "ru": "Нарын"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr", "ru"],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/naryn.md",
+        "slug": "naryn",
+        "locale": "ru",
+        "line": 65,
+        "excerpt": "следующую ногу",
+        "issue": "Калька next leg вместо следующего участка пути",
+        "status": "confirmed-unfixed"
+      },
+      {
+        "path": "src/content/destinations/ru/naryn.md",
+        "slug": "naryn",
+        "locale": "ru",
+        "line": 61,
+        "excerpt": "высокой страной",
+        "issue": "High country переведено буквально",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "naryn-canyon",
+    "names": {
+      "de": "Canyon des Naryn-Flusses",
+      "en": "Naryn River Canyon",
+      "fr": "Canyon de la rivière Naryn",
+      "ru": "Каньон реки Нарын"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "naryn-region",
+    "names": {
+      "de": "Gebiet Naryn",
+      "en": "Naryn Region",
+      "fr": "Région de Naryn",
+      "ru": "Нарынская область"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/naryn-region.md",
+        "slug": "naryn-region",
+        "locale": "ru",
+        "line": 71,
+        "excerpt": "ночные мероприятия",
+        "issue": "Overnight arrangements переведено как мероприятия",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "naryn-reserve",
+    "names": {
+      "de": "Staatliches Naturschutzgebiet Naryn",
+      "en": "Naryn State Nature Reserve",
+      "fr": "Réserve naturelle d'État de Naryn",
+      "ru": "Нарынский государственный природный заповедник"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "oguz-bashi-peak",
+    "names": {
+      "de": "Oguz-Bashi-Gipfel",
+      "en": "Oguz-Bashi Peak",
+      "fr": "Pic Oguz-Bashi",
+      "ru": "Пик Огуз-Баши"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "ornok",
+    "names": {
+      "de": "Petroglyphen von Ornok",
+      "en": "Ornok Petroglyphs",
+      "fr": "Pétroglyphes d’Ornok",
+      "ru": "Петроглифы Орнок"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr", "ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "orto-tokoy-water-reservoir",
+    "names": {
+      "de": "Orto-Tokoy-Stausee",
+      "en": "Orto-Tokoy Reservoir",
+      "fr": "Réservoir Orto-Tokoy",
+      "ru": "Орто-Токойское водохранилище"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "osh",
+    "names": {
+      "de": "Osch",
+      "en": "Osh",
+      "fr": "Och",
+      "ru": "Ош"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["de", "en", "fr", "ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "osh-region",
+    "names": {
+      "de": "Gebiet Osch",
+      "en": "Osh Region",
+      "fr": "Région d'Osh",
+      "ru": "Ошская область"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/osh-region.md",
+        "slug": "osh-region",
+        "locale": "ru",
+        "line": 67,
+        "excerpt": "высокая страна",
+        "issue": "High country переведено буквально",
+        "status": "confirmed-unfixed"
+      },
+      {
+        "path": "src/content/destinations/ru/osh-region.md",
+        "slug": "osh-region",
+        "locale": "ru",
+        "line": 65,
+        "excerpt": "диапазонам",
+        "issue": "Range переведено как диапазон вместо хребта",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "padysh-ata-reserve",
+    "names": {
+      "de": "Staatliches Naturschutzgebiet Padysh-Ata",
+      "en": "Padysh-Ata State Nature Reserve",
+      "fr": "Réserve naturelle de l'État de Padysh-Ata",
+      "ru": "Падыш-Атинский государственный природный заповедник"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "pamir-alay-kyrgyzstan",
+    "names": {
+      "de": "Pamir-Alay in Kirgisistan",
+      "en": "Pamir-Alay Region (Kyrgyzstan)",
+      "fr": "Pamir-Alay au Kirghizistan",
+      "ru": "Памиро-Алай в Кыргызстане"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "papan-reservoir",
+    "names": {
+      "de": "Papan-Stausee",
+      "en": "Papan Reservoir",
+      "fr": "Réservoir de Papan",
+      "ru": "Папанское водохранилище"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "petroglyph-gallery-cholpon-ata",
+    "names": {
+      "de": "Petroglyphenfeld Tscholpon-Ata",
+      "en": "Cholpon-Ata Petroglyph Field",
+      "fr": "Champ de pétroglyphes de Cholpon-Ata",
+      "ru": "Петроглифы Чолпон-Аты"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr", "ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "pobeda-peak",
+    "names": {
+      "de": "Pobeda-Gipfel",
+      "en": "Pobeda Peak",
+      "fr": "Pic Pobeda",
+      "ru": "Пик Победы"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr", "ru"],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/pobeda-peak.md",
+        "slug": "pobeda-peak",
+        "locale": "ru",
+        "line": 91,
+        "excerpt": "Лайнеры",
+        "issue": "Калька climbers в альпинистском тексте",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "pyramidalniy-peak",
+    "names": {
+      "de": "Pyramidalny-Gipfel",
+      "en": "Pyramidalniy Peak",
+      "fr": "Pic Pyramidalniy",
+      "ru": "Пик Пирамидальный"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr", "ru"],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/pyramidalniy-peak.md",
+        "slug": "pyramidalniy-peak",
+        "locale": "ru",
+        "line": 71,
+        "excerpt": "диапазона",
+        "issue": "Range переведено как диапазон вместо хребта",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "ratsek-cabin",
+    "names": {
+      "de": "Ratsek-Hütte",
+      "en": "Ratsek Hut",
+      "fr": "Refuge Ratsek",
+      "ru": "Хижина Рацека"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr", "ru"],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/ratsek-cabin.md",
+        "slug": "ratsek-cabin",
+        "locale": "ru",
+        "line": 88,
+        "excerpt": "Лайнеры",
+        "issue": "Калька climbers в альпинистском тексте",
+        "status": "confirmed-unfixed"
+      },
+      {
+        "path": "src/content/destinations/ru/ratsek-cabin.md",
+        "slug": "ratsek-cabin",
+        "locale": "ru",
+        "line": 76,
+        "excerpt": "плечевые",
+        "issue": "Калька shoulder season вместо межсезонья",
+        "status": "confirmed-unfixed"
+      },
+      {
+        "path": "src/content/destinations/ru/ratsek-cabin.md",
+        "slug": "ratsek-cabin",
+        "locale": "ru",
+        "line": 90,
+        "excerpt": "резервное копирование",
+        "issue": "Backup переведено как копирование вместо запасного варианта",
+        "status": "confirmed-unfixed"
+      },
+      {
+        "path": "src/content/destinations/ru/ratsek-cabin.md",
+        "slug": "ratsek-cabin",
+        "locale": "ru",
+        "line": 90,
+        "excerpt": "выполнять все отходы",
+        "issue": "Искажена рекомендация уносить мусор",
+        "status": "confirmed-unfixed"
+      },
+      {
+        "path": "src/content/destinations/ru/ratsek-cabin.md",
+        "slug": "ratsek-cabin",
+        "locale": "ru",
+        "line": 84,
+        "excerpt": "фару",
+        "issue": "Headlamp переведено как автомобильная фара",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "rescue-mountain-tashtar-ata",
+    "names": {
+      "de": "Gedenkhügel Tashtar-Ata",
+      "en": "Tashtar-Ata Memorial Hill",
+      "fr": "Colline commémorative de Tashtar-Ata",
+      "ru": "Мемориальный холм Таштар-Ата"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr", "ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "russian-orthodox-holy-trinity-cathedral",
+    "names": {
+      "de": "Orthodoxe Dreifaltigkeitskathedrale",
+      "en": "Holy Trinity Orthodox Cathedral",
+      "fr": "Cathédrale orthodoxe Sainte Trinité",
+      "ru": "Свято-Троицкий православный собор"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "saimaluu-tash",
+    "names": {
+      "de": "Saimaluu-Tash",
+      "en": "Saimaluu-Tash",
+      "fr": "Saimaluu-Tash",
+      "ru": "Саймалуу-Таш"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "salkyn-tor-national-park",
+    "names": {
+      "de": "Nationalpark Salkyn-Tor",
+      "en": "Salkyn-Tor National Park",
+      "fr": "Parc national de Salkyn-Tor",
+      "ru": "Национальный парк Салкын-Тор"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "sarkent-national-park",
+    "names": {
+      "de": "Naturpark Sarkent",
+      "en": "Sarkent Nature Park",
+      "fr": "Parc naturel de Sarkent",
+      "ru": "Природный парк Саркент"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/sarkent-national-park.md",
+        "slug": "sarkent-national-park",
+        "locale": "ru",
+        "line": 86,
+        "excerpt": "ночные мероприятия",
+        "issue": "Overnight arrangements переведено как мероприятия",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "sary-chelek",
+    "names": {
+      "de": "Sary-Tschelek",
+      "en": "Sary-Chelek",
+      "fr": "Sary-Chelek",
+      "ru": "Сары-Челек"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "sary-jaz",
+    "names": {
+      "de": "Sary-Jaz-Tal",
+      "en": "Sary-Jaz valley",
+      "fr": "Vallée du Sary-Jaz",
+      "ru": "Долина Сары-Джаз"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["de", "en", "fr", "ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "sary-tash",
+    "names": {
+      "de": "Sary-Tash",
+      "en": "Sary-Tash",
+      "fr": "Sary-Tash",
+      "ru": "Сары-Таш"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "sarychat-ertash-reserve",
+    "names": {
+      "de": "Naturschutzgebiet Sarychat-Ertash",
+      "en": "Sarychat-Ertash Nature Reserve",
+      "fr": "Réserve naturelle de Sarychat-Ertash",
+      "ru": "Сарычат-Эрташский заповедник"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "semenov-gorge",
+    "names": {
+      "de": "Semenov-Schlucht",
+      "en": "Semenov Gorge",
+      "fr": "Gorge de Semenov",
+      "ru": "Семёновское ущелье"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/ru/semenov-gorge.md",
+        "slug": "semenov-gorge",
+        "locale": "ru",
+        "line": 65,
+        "excerpt": "диапазону",
+        "issue": "Range переведено как диапазон вместо хребта",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "shaar-waterfall",
+    "names": {
+      "de": "Shaar-Wasserfall",
+      "en": "Shaar Waterfall",
+      "fr": "Cascade de Shaar",
+      "ru": "Водопад Шаар"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "shah-fazil",
+    "names": {
+      "de": "Komplex Shah-Fazil",
+      "en": "Shah-Fazil Complex",
+      "fr": "Complexe Shah-Fazil",
+      "ru": "Комплекс Шах-Фазил"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "shamsi-gorge",
+    "names": {
+      "de": "Shamsi-Schlucht",
+      "en": "Shamsi Gorge",
+      "fr": "Gorge de Shamsi",
+      "ru": "Ущелье Шамси"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr"],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/fr/shamsi-gorge.md",
+        "slug": "shamsi-gorge",
+        "locale": "fr",
+        "line": 10,
+        "excerpt": "Kirghizstan Ala-Too",
+        "issue": "Искажено имя Кыргызского Ала-Тоо",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "skazka",
+    "names": {
+      "de": "Skazka-Schlucht",
+      "en": "Skazka canyon",
+      "fr": "Canyon de Skazka",
+      "ru": "Сказка"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "soek-pass",
+    "names": {
+      "de": "Soek-Pass",
+      "en": "Soek Pass",
+      "fr": "Col de Soek",
+      "ru": "Перевал Суек"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "song-kul",
+    "names": {
+      "de": "Song-Kul",
+      "en": "Song-Kul",
+      "fr": "Song-Kul",
+      "ru": "Сон-Куль"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "sulaiman-too",
+    "names": {
+      "de": "Heiliger Berg Sulaiman-Too",
+      "en": "Sulaiman-Too Sacred Mountain",
+      "fr": "Montagne sacrée de Sulaiman-Too",
+      "ru": "Священная гора Сулайман-Тоо"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["fr", "ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "suusamyr",
+    "names": {
+      "de": "Suusamyr",
+      "en": "Suusamyr",
+      "fr": "Soussamyr",
+      "ru": "Суусамыр"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "talas",
+    "names": {
+      "de": "Talas",
+      "en": "Talas",
+      "fr": "Talas",
+      "ru": "Талас"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "talas-region",
+    "names": {
+      "de": "Gebiet Talas",
+      "en": "Talas Region",
+      "fr": "Région de Talas",
+      "ru": "Таласская область"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "taldyk-pass",
+    "names": {
+      "de": "Taldyk-Pass",
+      "en": "Taldyk Pass",
+      "fr": "Col Taldyk",
+      "ru": "Талдыкский перевал"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "tamga",
+    "names": {
+      "de": "Tamga",
+      "en": "Tamga",
+      "fr": "Tamga",
+      "ru": "Тамга"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "tash-rabat",
+    "names": {
+      "de": "Tasch-Rabat",
+      "en": "Tash-Rabat",
+      "fr": "Tach-Rabat",
+      "ru": "Таш-Рабат"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "teshik-kol",
+    "names": {
+      "de": "Teshik-Köl-See",
+      "en": "Teshik-Köl Lake",
+      "fr": "Lac Teshik-Köl",
+      "ru": "Озеро Тешик-Кёль"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "toktogul",
+    "names": {
+      "de": "Toktogul",
+      "en": "Toktogul",
+      "fr": "Toktogul",
+      "ru": "Токтогул"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "toktogul-water-reservoir",
+    "names": {
+      "de": "Toktogul-Stausee",
+      "en": "Toktogul Reservoir",
+      "fr": "Réservoir de Toktogul",
+      "ru": "Токтогульское водохранилище"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "too-ashu-pass",
+    "names": {
+      "de": "Too-Ashuu-Pass",
+      "en": "Too-Ashuu Pass",
+      "fr": "Le col de l'Ashuu",
+      "ru": "Перевал Тоо-Ашуу"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/fr/too-ashu-pass.md",
+        "slug": "too-ashu-pass",
+        "locale": "fr",
+        "line": 16,
+        "excerpt": "Kirghizstan Ala-Too",
+        "issue": "Искажено имя Кыргызского Ала-Тоо",
+        "status": "confirmed-unfixed"
+      },
+      {
+        "path": "src/content/destinations/ru/too-ashu-pass.md",
+        "slug": "too-ashu-pass",
+        "locale": "ru",
+        "line": 65,
+        "excerpt": "диапазону",
+        "issue": "Range переведено как диапазон вместо хребта",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "tosor-pass",
+    "names": {
+      "de": "Tosor-Pass",
+      "en": "Tosor Pass",
+      "fr": "Col de Tosor",
+      "ru": "Перевал Тосор"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "tuz-kol-dead-lake",
+    "names": {
+      "de": "Tuz-Kol (Toter See)",
+      "en": "Tuz-Kol (Dead Lake)",
+      "fr": "Tuz-Kol (lac des morts)",
+      "ru": "Туз-Коль (Мертвое озеро)"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "uzgen",
+    "names": {
+      "de": "Usgen",
+      "en": "Uzgen",
+      "fr": "Uzgen",
+      "ru": "Узген"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  },
+  {
+    "slug": "west-karakol",
+    "names": {
+      "de": "Tal West-Karakol",
+      "en": "West Karakol Valley",
+      "fr": "Vallée de Karakol Ouest",
+      "ru": "Долина Западного Каракола"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": ["ru"],
+    "outstandingFindings": [
+      {
+        "path": "src/content/destinations/fr/west-karakol.md",
+        "slug": "west-karakol",
+        "locale": "fr",
+        "line": 60,
+        "excerpt": "Kirghizstan Ala-Too",
+        "issue": "Искажено имя Кыргызского Ала-Тоо",
+        "status": "confirmed-unfixed"
+      },
+      {
+        "path": "src/content/destinations/ru/west-karakol.md",
+        "slug": "west-karakol",
+        "locale": "ru",
+        "line": 66,
+        "excerpt": "диапазона",
+        "issue": "Range переведено как диапазон вместо хребта",
+        "status": "confirmed-unfixed"
+      }
+    ]
+  },
+  {
+    "slug": "zhashyl-kel-lake",
+    "names": {
+      "de": "See Zhashyl-Kel",
+      "en": "Zhashyl-Kel Lake",
+      "fr": "Lac Zhashyl-Kel",
+      "ru": "Озеро Жашыл-Кель"
+    },
+    "locales": ["de", "en", "fr", "ru"],
+    "changedLocales": [],
+    "outstandingFindings": []
+  }
+]

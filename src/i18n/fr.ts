@@ -89,9 +89,9 @@ const fr: UIStrings = {
   // Page: destinations
   'destinations.title': 'Destinations',
   'destinations.description':
-    'Les régions, villes et paysages que nous traversons, et la meilleure période pour s’y rendre.',
+    'Régions, villes et paysages du Kirghizistan : les lieux que nous parcourons et les meilleures périodes pour les découvrir.',
   'destinations.heading': 'Destinations',
-  'destinations.lead': 'Où nous allons, et ce qui rend chaque lieu digne du voyage.',
+  'destinations.lead': 'Où nous voyageons et ce qui rend chacun de ces lieux unique.',
   'destinations.toursHere': 'Voyages dans cette destination',
   'destinations.bestTime': 'Meilleure période',
 
@@ -101,7 +101,7 @@ const fr: UIStrings = {
     'Qui nous sommes, comment nous travaillons et pourquoi nos groupes restent petits.',
   'about.heading': 'À propos',
   'about.lead':
-    'Le Kirghizstan est notre pays. Le voyage, c’est l’histoire de notre famille. Nous la partageons avec vous depuis 1997.',
+    'Le Kirghizstan est notre terre d’attache, et le voyage fait partie de notre histoire familiale. Depuis 1997, nous faisons découvrir ce pays à nos voyageurs.',
 
   // Page: guides
 
@@ -197,7 +197,7 @@ const fr: UIStrings = {
   'archive.silent': 'Sans son',
   'archive.fromArchive': 'De nos archives',
   'guide.label': 'Guide',
-  'guide.since': 'Guide depuis',
+  'guide.since': 'Chez Kyrgyzland depuis',
   'guide.certified': 'Certifié',
   'guide.languages': 'Langues',
   'trust.label': 'Pourquoi nous',
@@ -339,7 +339,7 @@ const fr: UIStrings = {
   'dest.retrieved': 'consulté',
   'dest.tourCount': 'voyages',
   'dest.indexLead':
-    'Tous les lieux où nous allons, en une seule liste. Sans catégories ni distinction.',
+    'Tous les lieux traversés par nos itinéraires, réunis dans une seule liste, sans catégories ni distinction entre destinations connues et plus confidentielles.',
   'dest.filterRegion': 'Région',
   'dest.loadMore': 'Afficher plus de destinations',
   'region.issyk-kul': 'Issyk-Koul',
@@ -375,19 +375,19 @@ const fr: UIStrings = {
 
   // Destinations index: the country
   'destIntro.p1':
-    'Le Kirghizstan est un petit pays fait presque entièrement de montagnes. Son altitude moyenne avoisine 2 750 m, environ 94 % du territoire se situe au-dessus de 1 000 m et près d’un tiers au-dessus de 3 000 m. Pas de littoral, une seule grande ville et deux systèmes montagneux : le Tian Shan au nord, à l’est et au centre, et le Pamir-Alaï le long de la frontière sud. Presque tout ce pour quoi on vient découle de cette géométrie : où sont les cols, quand ils ouvrent, et dans quelles vallées la route entre avant que la neige ne les referme.',
-  'destIntro.h2ranges': 'Les chaînes',
+    'Le Kirghizstan est un petit pays presque entièrement occupé par les montagnes. Son altitude moyenne avoisine 2 750 m : environ 94 % du territoire se trouve au-dessus de 1 000 m et près d’un tiers au-dessus de 3 000 m. Le pays n’a pas de littoral, ne compte qu’une grande ville et s’étend sur deux grands ensembles montagneux : le Tian Shan au nord, à l’est et au centre, et le Pamir-Alaï le long de la frontière sud. Les montagnes déterminent à la fois les itinéraires et la saison. De l’emplacement des cols et de leur date d’ouverture dépend l’accès aux vallées avant les premières neiges.',
+  'destIntro.h2ranges': 'Les massifs',
   'destIntro.p2':
-    'Quatre chaînes font l’essentiel du travail. L’**Ala-Too kirghize** dresse un mur au-dessus de la capitale et abrite Ala-Artcha, à une heure de Bichkek. Le **Kungey** et le **Terskey Ala-Too** se font face de part et d’autre de l’Issyk-Koul et portent tout ce qui fait la réputation de Karakol — Ala-Koul, Altyn-Arachan, Jeti-Ögüz, Barskoon. Derrière eux, le **Tian Shan intérieur** s’aplanit en syrts : de hauts bassins froids et sans arbres, entre 3 000 et 4 000 m, où se trouvent Song-Koul, Tchatyr-Koul et Kel-Souou. À l’extrême est, le **Tian Shan central** culmine au Jengish Chokusu (7 439 m) et au Khan Tengri au-dessus du glacier Inyltchek. Au sud, au-delà de la vallée de Ferghana, l’**Alaï** et le **Trans-Alaï** portent le pic Lénine, 7 134 m.',
+    'Les régions de montagne les plus connues du pays se répartissent entre plusieurs grands massifs. L’**Ala-Too kirghize** domine Bichkek ; Ala-Artcha se trouve à environ une heure de la capitale. Le **Kungey** et le **Terskey Ala-Too** s’étendent de part et d’autre de l’Issyk-Koul. Ils regroupent les sites les plus connus des environs de Karakol : Ala-Koul, Altyn-Arachan, Jeti-Ögüz et Barskoon. Au cœur du pays s’étend le **Tian Shan intérieur**, avec ses syrts – de hauts plateaux et bassins froids, sans arbres, situés entre 3 000 et 4 000 m. C’est là que se trouvent Song-Koul, Tchatyr-Koul et Kel-Souou. À l’extrême est, dans le **Tian Shan central**, s’élèvent le Jengish Chokusu à 7 439 m et le Khan Tengri au-dessus du glacier Inyltchek. Au sud, au-delà de la vallée de Ferghana, l’**Alaï** et le **Trans-Alaï** encadrent la vallée d’Alaï, dominée par le pic Lénine à 7 134 m.',
   'destIntro.h2lakes': 'Les lacs',
   'destIntro.p3':
-    'Trois lacs portent l’essentiel du tourisme du pays et ne se ressemblent en rien. L’**Issyk-Koul**, à 1 607 m, est immense, légèrement salé, profond de 668 m et ne gèle jamais ; sa rive nord est balnéaire, sa rive sud montagneuse, et ce sont deux voyages différents. **Song-Koul**, à 3 016 m, est un pâturage d’été avec un lac au milieu, accessible quatre mois et vide pendant huit. **Tchatyr-Koul**, à 3 530 m, se trouve en zone frontalière et ne compte aucun village. Au-delà, le pays est plein de petits lacs d’altitude — Ala-Koul, Kol-Oukok, Sary-Tchelek, Kel-Souou — chacun à une journée ou plus de marche, de cheval ou de piste du bitume le plus proche.',
+    'Trois lacs occupent une place particulière dans les voyages au Kirghizstan, mais ils sont très différents les uns des autres. L’**Issyk-Koul**, à 1 607 m, est un immense lac légèrement salé, profond de 668 m, qui ne gèle jamais. La rive nord compte davantage de stations balnéaires, tandis que la rive sud est dominée par les paysages de montagne. **Song-Koul**, à 3 016 m, est un lac d’altitude entouré de pâturages d’été. Les routes qui y mènent ne sont généralement ouvertes qu’environ quatre mois par an ; le reste du temps, le plateau est presque inhabité. **Tchatyr-Koul**, à 3 530 m, se trouve dans la zone frontalière et ne compte aucune habitation permanente sur ses rives. Le pays possède aussi de nombreux lacs d’altitude plus petits, comme Ala-Koul, Kol-Oukok, Sary-Tchelek et Kel-Souou. Depuis la dernière route goudronnée, il faut souvent une journée de marche, de cheval ou de piste pour les rejoindre.',
   'destIntro.h2seasons': 'Les saisons',
   'destIntro.p4':
-    'C’est l’altitude qui fixe le calendrier, pas le mois. Les hauts cols gardent la neige jusqu’en juin et se referment dès septembre, ce qui laisse à la haute montagne une saison d’environ dix à douze semaines. Les camps de yourtes ne tiennent que tant que le pâturage est occupé — de fin juin à début septembre le plus souvent —, si bien qu’une réservation début octobre est une réservation pour un plateau vide. En dessous de 2 000 m environ, l’année est bien plus longue : l’Issyk-Koul, Och, Arslanbob et Bichkek sont accessibles tous les mois, et mai et fin septembre sont souvent les meilleures périodes de l’année. L’hiver n’est pas une saison morte mais une autre saison : ski de randonnée à Djyrgalan et Suusamyr, et chasse à l’aigle autour de Bokonbaïevo.',
-  'destIntro.h2regions': 'Comment le pays se divise',
+    'En montagne, la saison dépend avant tout de l’altitude. La neige peut rester sur les hauts cols jusqu’en juin, et ceux-ci peuvent redevenir impraticables dès septembre. Dans une grande partie de la haute montagne, la saison ne dure donc que dix à douze semaines. Les camps de yourtes fonctionnent pendant la période d’estive, le plus souvent de fin juin à début septembre ; au début du mois d’octobre, la plupart des camps des hauts plateaux sont déjà fermés. En dessous de 2 000 m environ, la saison est bien plus longue. L’Issyk-Koul, Och, Arslanbob et Bichkek sont accessibles toute l’année, et les mois de mai et de septembre sont souvent particulièrement agréables. Les voyages ne s’arrêtent pas en hiver : c’est la saison du ski de randonnée à Djyrgalan et Suusamyr, ainsi que de la chasse à l’aigle autour de Bokonbaïevo.',
+  'destIntro.h2regions': 'Les régions du pays',
   'destIntro.p5':
-    'Administrativement, le pays compte sept provinces, mais pour le voyage il se divise en quatre. Le **nord** — Tchouï, Bichkek, Tchon-Kemin, Ala-Artcha, Burana — est la région d’arrivée et la seule dotée de routes réellement bonnes. L’**Issyk-Koul**, c’est le lac et les deux chaînes qui l’encadrent ; il concentre plus d’activités que n’importe quelle autre région. **Naryn et le Tian Shan intérieur** forment le haut pays vide des syrts : Song-Koul, Tach-Rabat, Kel-Souou, Tchatyr-Koul, atteints par des cols non revêtus et, par endroits, derrière un permis de zone frontalière. Le **sud** — Och, Djalal-Abad, Batken, la lisière de la vallée de Ferghana, Arslanbob, Sary-Tchelek et l’Alaï — est plus chaud, plus bas, plus ouzbek de culture et de cuisine, et se rejoint en avion plutôt qu’en voiture.',
+    'Administrativement, le Kirghizstan compte sept provinces, mais pour préparer un voyage, il est plus pratique de distinguer quatre grandes régions. Le **nord**, avec Tchouï, Bichkek, Tchon-Kemin, Ala-Artcha et Burana, constitue le point de départ de la plupart des circuits ; les routes y sont en moyenne meilleures que dans le reste du pays. L’**Issyk-Koul** comprend le lac et les deux massifs qui l’encadrent, et concentre un grand nombre d’itinéraires. **Naryn et le Tian Shan intérieur** forment de vastes régions d’altitude peu peuplées, autour de Song-Koul, Tach-Rabat, Kel-Souou et Tchatyr-Koul. Certains sites sont accessibles par des pistes franchissant des cols, et un permis est nécessaire pour quelques zones frontalières. Le **sud** comprend Och, Djalal-Abad, Batken, la lisière de la vallée de Ferghana, Arslanbob, Sary-Tchelek et l’Alaï. Ces régions sont moins élevées et plus chaudes, avec une influence ouzbèke marquée dans la culture et la cuisine. Depuis Bichkek, l’avion est généralement plus rapide que la route.',
 
   // Tour detail: places visited
   'tour.destinations': 'Où passe l’itinéraire',
@@ -444,9 +444,9 @@ const fr: UIStrings = {
   'home.guidesHeading': 'Qui vous accompagne',
   'home.guidesLead':
     'Trois personnes. Vous aurez rencontré celui ou celle qui vous accompagne avant de quitter la route.',
-  'home.destinationsHeading': 'Où mènent les itinéraires',
+  'home.destinationsHeading': 'Où nos itinéraires vous mènent',
   'home.destinationsLead':
-    'Vingt-neuf lieux, chacun avec son altitude, sa saison, sa route et un inconvénient assumé.',
+    'Des lacs d’altitude et des cols de montagne aux vastes vallées, avec l’altitude, la meilleure saison et les conditions d’accès pour chaque destination.',
   'home.allDestinations': 'Toutes les destinations',
   'home.reviewsHeading': 'Ce qu’ils ont dit ensuite',
   'home.planningHeading': 'Préparer',
@@ -462,17 +462,17 @@ const fr: UIStrings = {
   'home.lastChance': 'Se referme pour l’année — derniers mois',
 
   // About, guides and the guesthouse
-  'about.storyHeading': 'Comment cela s’est fait',
+  'about.storyHeading': 'Notre histoire',
   'about.p1':
-    'Nous avons commencé notre aventure en 1997 en fondant **Kyrgyzland**, une entreprise de voyage familiale qui accueille les visiteurs au Kirghizstan et en Asie centrale. Nous sommes la famille Danichkin, et le Kirghizstan est notre foyer depuis de nombreuses années. Nous aimons sa beauté naturelle extraordinaire et voulons partager cet amour avec nos hôtes.',
+    '**Kyrgyzland** est née en 1997. Notre agence familiale accueille des voyageurs au Kirghizstan et en Asie centrale. Nous sommes la famille Danichkin, et le Kirghizstan est depuis longtemps notre foyer. Nous aimons ses paysages et souhaitons les faire découvrir tels que nous les connaissons.',
   'about.p2':
-    'Notre histoire a commencé bien avant la création de l’entreprise. Dans leur jeunesse, Alexander et Lyubov Danichkin ont passé du temps à randonner en montagne et à travailler dans des camps d’alpinisme. Avec le temps, l’aventure en plein air est devenue un mode de vie pour notre famille. Aussi, lorsque l’occasion s’est présentée de créer notre propre entreprise, avons-nous choisi ce que nous connaissions et aimions : le voyage d’aventure.',
+    'L’histoire a commencé bien avant la création de l’agence. Dans leur jeunesse, Alexander et Lyubov Danichkin parcouraient déjà les montagnes et travaillaient dans des camps d’alpinisme. La vie en plein air a peu à peu rythmé le quotidien de la famille. Lorsqu’ils ont eu l’occasion de créer leur propre entreprise, ils ont naturellement choisi ce qu’ils connaissaient et aimaient : le voyage d’aventure.',
   'about.p3':
-    'Dès le début, leurs enfants — Olga, Mikhaïl et Vitaliy — ont aidé au travail. Ils ont grandi aux côtés de l’entreprise, apprenant de leurs parents et s’impliquant peu à peu davantage dans l’affaire familiale. C’est ainsi que Kyrgyzland est devenue, pour notre famille, l’affaire de deux générations.',
+    'Dès le début, leurs enfants — Olga, Mikhaïl et Vitaliy — ont prêté main-forte. Ils ont grandi avec l’agence, appris auprès de leurs parents et pris peu à peu davantage de responsabilités. Aujourd’hui, deux générations de notre famille travaillent ensemble chez Kyrgyzland.',
   'about.p4':
-    'Nous avons commencé avec deux activités principales : le trekking et les road trips d’aventure à travers les montagnes du Kirghizstan. Au fil des ans, nous avons élargi à la fois notre gamme de circuits et les régions que nous explorons. Aujourd’hui, nous proposons diverses expériences de voyage à travers le Kirghizstan et faisons découvrir à nos hôtes le Kazakhstan et l’Ouzbékistan voisins.',
+    'Nous avons commencé par des treks et des circuits à travers les montagnes du Kirghizstan. Au fil des ans, de nouvelles façons de voyager et de nouvelles régions se sont ajoutées. Aujourd’hui, nos itinéraires parcourent tout le Kirghizstan et mènent aussi dans les pays voisins, au Kazakhstan et en Ouzbékistan.',
   'about.p5':
-    'En grandissant, nous restons fidèles à ce qui nous a menés ici : une approche personnelle et familiale, l’amour de notre pays natal, et le désir de vous le faire découvrir tel que nous le connaissons et l’aimons nous-mêmes.',
+    'Même si l’agence grandit, nous restons fidèles à nos débuts : une approche personnelle et familiale, l’attachement à notre pays et l’envie de vous le faire découvrir tel que nous le connaissons et l’aimons.',
   'about.teamHeading': 'L’équipe',
   'about.companyHeading': 'Informations légales',
   'about.legalName': 'Raison sociale',
@@ -481,7 +481,7 @@ const fr: UIStrings = {
   'about.licences': 'Licences',
   'about.memberships': 'Adhésions',
   'guide.certifications': 'Certifications',
-  'guide.basedIn': 'Basé à',
+  'guide.basedIn': 'Vit et travaille à',
   'house.title': 'La maison de Tamga',
   'house.rooms': 'Chambres',
   'house.facilities': 'Dans la maison',
@@ -544,18 +544,19 @@ const fr: UIStrings = {
   'practical.alsoAsked': 'Autres questions',
   'compare.title': 'Choisir son voyage au Kirghizistan',
   'compare.description':
-    'Comparaisons honnêtes : trek ou cheval, Song-Kul ou Kel-Suu, quand venir, et si le Kirghizistan convient à un premier voyage en Asie centrale.',
+    'Des repères pour choisir entre trek et cheval, Song-Kul et Kel-Suu, trouver la bonne saison et préparer un premier voyage en Asie centrale.',
   'compare.heading': 'Choisir son voyage',
-  'compare.lead': 'Des comparaisons directes, y compris les cas où la réponse est non.',
-  'compare.readFull': 'Lire la comparaison complète',
-  'compare.checked': 'Données vérifiées',
-  'compare.bestFor': 'Convient à',
-  'compare.notFor': 'Ne convient pas à',
-  'compare.against': 'Quand nous dirions non',
+  'compare.lead':
+    'Nous comparons les options sans détour — et précisons quand aucune ne convient.',
+  'compare.readFull': 'Voir la comparaison détaillée',
+  'compare.checked': 'Informations vérifiées',
+  'compare.bestFor': 'Idéal pour',
+  'compare.notFor': 'À éviter pour',
+  'compare.against': 'Quand nous déconseillons ce choix',
   'compare.places': 'Les lieux concernés',
-  'compare.englishOnly': 'Ces comparaisons sont rédigées d’abord en anglais.',
+  'compare.englishOnly': 'Certaines comparaisons ne sont encore disponibles qu’en anglais.',
   'compare.disclosure':
-    'Nous organisons des voyages dans toutes les catégories comparées ici : nous avons donc intérêt à ce que vous réserviez. C’est précisément pourquoi chaque page nomme les cas où nous refuserions la demande — une comparaison qui ne déconseille jamais son propre camp ne vaut pas la lecture.',
+    'Nous organisons les différents voyages comparés ici et avons donc intérêt à ce que vous réserviez. C’est justement pourquoi nous précisons à qui chaque option ne convient pas et dans quels cas nous la déconseillons nous-mêmes. Une comparaison où tous les choix semblent bons n’aide personne.',
   'nav.compare': 'Choisir un voyage',
   'glossary.title': 'Glossaire des termes kirghizes',
   'glossary.description':

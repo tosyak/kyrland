@@ -1,43 +1,43 @@
 ---
 slug: ski-touring
 locale: de
-name: Skitouren und Backcountry
+name: Skitouren abseits der Pisten
 intro: Winter- und Frühlingstouren auf trockenem Kontinentalschnee im Kungey und Terskey
-  Ala-Too, Ala-Archa, Suusamyr und Arslanbob, mit lawinensicherer Führung.
-longDescription: Tiefer, trockener, kontinentaler Schnee und sehr wenige Menschen. Jede Gruppe
-  trägt ein Transceiver, eine Schaufel und eine Sonde, das Gelände wird den Bedingungen der
-  Woche angepasst und wir gehen nicht an Tagen hinaus, an denen die Wettervorhersage dies
-  verbietet.
+  Ala-Too, in Ala-Archa, Suusamyr und Arslanbob – unter Führung lawinenkundiger Bergführer.
+longDescription: Tiefer, trockener Kontinentalschnee und nur wenige andere Gruppen. Alle
+  Teilnehmer tragen LVS-Gerät, Schaufel und Sonde. Die Tagesroute wird anhand der aktuellen
+  Schnee- und Lawinenlage gewählt.
 heroImage: ../../../assets/ridge-now.jpg
 order: 4
 faq:
   - question: Wie ist der Schnee eigentlich?
     answer:
-      Trocken und kontinental. Kirgisistan liegt weit entfernt von allen Ozeanen bei etwa 42°
-      nördlicher Breite, sodass die Schneedecke eher kalt und leicht als schwer und maritim ist.
-      Der Nachteil besteht darin, dass eine kontinentale Schneedecke anhaltende Schwachschichten
-      entwickelt, weshalb die Führung hier eine größere Rolle spielt als in den Alpen.
-  - question: Welches Level muss ich haben?
+      Trocken und kontinental. Kirgisistan liegt weit von den Ozeanen entfernt, ungefähr auf 42°
+      nördlicher Breite. Der Schnee ist deshalb meist kalt und leicht. In einer kontinentalen
+      Schneedecke können sich jedoch langlebige Schwachschichten bilden. Erfahrung der Bergführer
+      und eine tägliche Beurteilung der Lawinenlage sind daher besonders wichtig.
+  - question: Welches skifahrerische Niveau brauche ich?
     answer:
-      Bequemes Skifahren abseits der Piste bei wechselndem Schnee und fit genug für vier bis
-      sechs Stunden Klettern auf Fellen. Sie müssen nicht schon einmal eine Tour gemacht haben –
-      wir können Ihnen Übergänge und Spitzkehren beibringen –, aber das ist nicht der richtige
-      Ort, um Skifahren zu lernen.
+      Sie sollten abseits der Piste in unterschiedlichen Schneearten sicher fahren und genügend
+      Kondition für vier bis sechs Stunden Aufstieg mit Fellen mitbringen. Skitourenerfahrung ist
+      nicht zwingend erforderlich; Aufstiegstechnik und Spitzkehren können wir vermitteln. Die
+      Grundlagen des Skifahrens müssen Sie jedoch bereits beherrschen.
   - question: Brauche ich eine eigene Lawinenausrüstung?
     answer:
-      Sie benötigen einen Transceiver, eine Schaufel und eine Sonde und müssen wissen, wie man
-      sie benutzt. Wir vermieten alle drei vor Ort, wenn Sie nicht mit Ihrem eigenen Begleiter
-      reisen, und jede Reise beginnt mit einer Begleitrettungssitzung. Jeder Guide trägt die
-      gleiche Ausrüstung und ist im Umgang damit geschult.
+      Sie benötigen ein LVS-Gerät, eine Schaufel und eine Sonde sowie Grundkenntnisse im Umgang
+      damit. Falls Sie kein eigenes Set besitzen, kann die Ausrüstung vor Ort ausgeliehen werden.
+      Jede Reise beginnt mit einer Übung zur Lawinenverschüttetensuche. Auch die Bergführer tragen
+      ein vollständiges Set und sind für dessen Einsatz ausgebildet.
   - question: Wann ist die Saison?
     answer:
-      Mitte Januar bis Anfang April, wobei Februar und März am zuverlässigsten sind. Suusamyr
-      und Arslanbob laufen in einem guten Jahr bis April. Der Dezember ist normalerweise zu
-      dünn. Der Monatsfilter im Katalog zeigt, was wann ausgeführt wird.
+      Die Saison dauert von Ende November bis Anfang April; am zuverlässigsten sind Februar und
+      März. In schneereichen Jahren sind Suusamyr und Arslanbob bis in den April möglich. Die
+      Bedingungen im November und Dezember hängen von den ersten ergiebigen Schneefällen ab. Mit
+      dem Saisonfilter finden Sie die Programme für Ihren Reisezeitraum.
 seo:
-  title: Skitouren in Kirgisistan – Hinterland im Tien Shan
+  title: Skitouren in Kirgisistan – Backcountry im Tien Shan
   description: 'Skitouren in Kirgisistan: Kungey und Terskey Ala-Too, Ala-Archa, Suusamyr und
-    Arslanbob. Trockener Kontinentalschnee, kleine Gruppen, lawinensichere Führung.'
+    Arslanbob. Trockener Schnee, kleine Gruppen und lawinenkundige Bergführer.'
   keywords:
     - Skitouren in Kirgisistan
     - Backcountry-Skifahren Kirgisistan
@@ -46,12 +46,38 @@ seo:
     - Skifahren in Suusamyr
 ---
 
-Dies ist das am wenigsten überfüllte gute Skigebiet in Asien, und der Grund dafür ist einfache Arithmetik: Kirgisistan verfügt über eine enorme Menge an befahrbarem Gelände oberhalb von 3.000 m, eine kontinentale Schneedecke, die kalt und trocken bleibt, und fast keine darauf ausgerichtete Infrastruktur. Sie können eine Woche im Terskey Ala-Too verbringen und an vielleicht zwei Tagen andere Strecken sehen.
+Kirgisistan gehört zu den ruhigsten Regionen Asiens für Skitouren. Oberhalb von 3.000 m gibt
+es große Flächen geeigneten Tourengeländes, dazu kalten, trockenen Kontinentalschnee und kaum
+auf Skitouren ausgerichtete Infrastruktur. Im Terskey Ala-Too können Sie eine Woche unterwegs
+sein und nur an wenigen Tagen Spuren anderer Gruppen sehen.
 
-Der Schnee ist das Erste, was man versteht. Der Tien Shan liegt weit entfernt von allen Ozeanen bei etwa 42° nördlicher Breite und weist eher kalten, leichten Schnee mit geringer Dichte auf als die heftigen Meeresfälle der Alpen oder des Kaukasus. Das sorgt für hervorragendes Skifahren und eine anspruchsvollere Schneedecke: Kontinentalschnee bildet hartnäckige schwache Schichten, die wochenlang vergraben und reaktiv bleiben können. Das ist der Grund, warum unsere Gruppen klein sind, der Grund, warum das Gelände am Morgen und nicht im Vormonat ausgewählt wird, und der Grund, warum wir Tage stornieren.
+Entscheidend ist die besondere Schneedecke. Der Tien Shan liegt weit von den Ozeanen
+entfernt, etwa auf 42° nördlicher Breite. Hier fällt meist kalter, leichter Schnee mit geringer
+Dichte. Das schafft gute Abfahrtsbedingungen, erfordert aber eine sorgfältige Beurteilung:
+In der kontinentalen Schneedecke können Schwachschichten wochenlang verborgen und störanfällig
+bleiben. Deshalb sind unsere Gruppen klein. Die Route und die Hangexposition werden am Morgen
+nach der aktuellen Lage gewählt, nicht einen Monat im Voraus. Wenn die Bedingungen es
+erfordern, wird ein Tourentag abgesagt.
 
-Unsere Programme decken vier Bereiche ab. Die Karakol-Seite des Terskey Ala-Too verfügt über den zuverlässigsten Zugang und die bekanntesten Linien. Das Kungey-Gebirge auf der anderen Seite des Sees ist ruhiger. Ala-Archa, vierzig Kilometer von Bischkek entfernt, bietet Gletschertouren und -abfahrten aus rund 4.800 m Höhe. Suusamyr ist ein offenes, hügeliges Gelände oberhalb der Baumgrenze jenseits des Too-Ashuu-Tunnels und Arslanbob im Süden gleitet über den größten Walnusswald der Welt – eine Kombination, die es sonst nirgendwo gibt.
+Unsere Programme führen in mehrere Regionen. Die Seite des Terskey Ala-Too bei Karakol bietet
+den zuverlässigsten Zugang und die bekanntesten Abfahrten. Im Kungey-Gebirge auf der anderen
+Seite des Issyk-Kul ist es noch ruhiger. Ala-Archa, vierzig Kilometer von Bischkek entfernt,
+ermöglicht Gletschertouren und Abfahrten aus Höhen um 4.800 m. Hinter dem
+Too-Ashuu-Tunnel beginnt Suusamyr mit offenem, sanftem Gelände oberhalb der Baumgrenze. Im
+südlichen Arslanbob verlaufen die Touren oberhalb des größten Walnusswaldes der Welt – eine
+ungewöhnliche Kombination, die es nur hier gibt.
 
-Ein Programm schläft in beheizten Jurtencamps in der Nähe der Pisten, was die Zufahrtswege verkürzt und Sie jeden Tag eine Stunde früher auf den Schnee bringt. Das ist ein echter Vorteil in einem Land, in dem die Fahrt zum Skifahren oft länger dauert als das Enthäuten.
+Bei einem Programm übernachtet die Gruppe in einem beheizten Jurtencamp nahe den Hängen.
+Dadurch verkürzt sich die Anfahrt, und Sie erreichen den Schnee jeden Tag etwa eine Stunde
+früher. In Kirgisistan dauert die Fahrt zum Ausgangspunkt nicht selten länger als der
+anschließende Aufstieg mit Fellen; ein günstig gelegenes Camp ist daher ein echter Vorteil.
 
-Jede Gruppe trägt ein Transceiver, eine Schaufel und eine Sonde, und jede Reise beginnt mit einer Begleitrettungssitzung, unabhängig davon, ob jemand schon einmal eine solche durchgeführt hat oder nicht. Die Guides sind darin geschult, die gleiche Ausrüstung zu verwenden und den Geländeruf abzugeben. An einem Tag, an dem die Wettervorhersage besagt, dass wir auf einer bestimmten Strecke nicht sein sollten, sind wir nicht auf dieser Strecke und werden stattdessen etwas weniger Aufregendes fahren. Das ist der Deal.
+Alle Teilnehmer tragen LVS-Gerät, Schaufel und Sonde. Jede Reise beginnt mit einer Übung zur
+Lawinenverschüttetensuche, auch wenn einzelne Gäste bereits Erfahrung damit haben. Die
+Bergführer verwenden dieselbe Ausrüstung und entscheiden täglich anhand von Wetter,
+Schneedecke und Gelände über die Route. Ist ein Hang nicht sicher, weicht die Gruppe auf eine
+weniger anspruchsvolle, aber verlässlichere Tour aus oder sagt den Tag ab.
+
+Die Saison dauert gewöhnlich von Ende November bis Anfang April. Die zuverlässigsten
+Bedingungen herrschen meist im Februar und März; im November und Dezember hängen sie von den
+ersten ergiebigen Schneefällen ab.

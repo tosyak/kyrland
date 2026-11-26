@@ -109,9 +109,9 @@ places where transhumance still functions as an economy rather than a performanc
 June, when the snow clears the passes, herding families drive sheep, cattle and horses up
 from the valleys around Kochkor and Naryn and live on the plateau in yurts until September.
 The yurt camps that take visitors are those same families taking paying guests alongside the
-animals. You sleep on the floor of a shared yurt on felt mattresses, eat what is cooked, and
-watch the milking because it is happening ten metres away, not because it has been
-scheduled.
+animals. Guest yurts are often comfortable and furnished with proper raised beds, mattresses,
+bedding and thick quilts. You eat what is cooked and watch the milking because it is happening
+ten metres away, not because it has been scheduled.
 
 **Getting there is the hard part.** Four passes reach the plateau and all of them are
 unsurfaced:
@@ -152,9 +152,10 @@ driven a long way for a photograph; four is more plateau than most people want.
 **Where you sleep, and what it costs.** Yurt camps only. They are run by the herding families
 themselves, charge per person including three meals, and are booked either through the community
 tourism offices in Kochkor and Naryn or simply on arrival — in July and August there is always
-space somewhere on forty kilometres of shoreline. What you get is a shared yurt, felt mattresses
-on the floor, thick quilts, a dung or coal stove, and a long-drop somewhere behind. There is no
-electricity beyond a solar panel and a light bulb, no signal, and no shop.
+space somewhere on forty kilometres of shoreline. Guest yurts are often equipped with proper
+raised beds, mattresses, bedding and thick quilts. Heating, toilets, showers and electricity
+vary by camp and should be confirmed before arrival. There is no dependable mobile signal or
+shop around the lake.
 
 Access follows several high roads. Kalmak-Ashuu and Kara-Keche reach the plateau; Dolon is on
 the separate Kochkor–Naryn road. Kyzart is the trekking approach from Kochkor. Sarala-Saz is

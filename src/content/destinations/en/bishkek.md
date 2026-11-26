@@ -14,7 +14,7 @@ seasonOpen: 1
 seasonClose: 12
 bestMonths: [4, 5, 9, 10]
 intro: >-
-  The capital, at 800 m on the northern edge of the Chuy valley — a low-rise, tree-lined Soviet
+  The capital, at 800 m in the Chuy valley — a low-rise, tree-lined Soviet
   grid that almost every trip starts and ends in rather than lingers over.
 longDescription: >-
   Bishkek is where the airport is, not where the mountains are. A planned Soviet capital of wide
@@ -46,6 +46,10 @@ caveat: >-
   looking for something the city was never built to offer. What it is genuinely good at is being
   a comfortable, functional base either side of the mountains.
 sources:
+  - label: Bishkek City Hall — City history
+    url: https://www.bishkek.gov.kg/ru/history
+    confirms: City setting in the Chuy valley and district administration established in 1878
+    retrieved: 2026-11-24
   - label: Wikipedia — Bishkek
     url: https://en.wikipedia.org/wiki/Bishkek
     confirms: >-
@@ -91,11 +95,9 @@ seo:
     - places to visit in Kyrgyzstan
 ---
 
-Bishkek sits at about 800 m on the northern edge of the Chuy valley, with the Kyrgyz Ala-Too
+Bishkek sits at about 800 m in the Chuy valley, with the Kyrgyz Ala-Too
 rising abruptly a few kilometres to the south — on a clear morning the wall of the range is
-visible at the end of nearly every south-facing street. Founded as the Russian fortress of
-Pishpek in 1878, it became Frunze under Soviet rule in 1926 and was renamed Bishkek at
-independence in 1991. What survives from each period is legible: Russian garrison-era streets
+visible at the end of nearly every south-facing street. Pishpek became a district centre in 1878. The city was renamed Frunze in 1926 and Bishkek in 1991. What survives from each period is legible: Russian garrison-era streets
 near the centre, a planned Soviet grid of wide, tree-lined avenues laid out from the 1930s, and a
 population that has grown past a million since.
 

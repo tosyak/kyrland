@@ -1,7 +1,7 @@
 ---
 slug: chon-ak-suu-gorge
 locale: ru
-name: Ущелье Чон Ак-Суу
+name: "Ущелье Чон-Ак-Суу"
 altNames:
 - Grigoriev Gorge
 - Grigorievskoye Gorge
@@ -56,7 +56,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Чон Ак-Суу (Григорьев) Ущелье гид | Иссык-Куль
+  title: "Ущелье Чон-Ак-Суу (Григорьевское) — Иссык-Куль"
   description: Исследуйте долину реки, поднимающуюся из Иссык-Куля в Кунгей-Ала-Тоо, с практическими
     заметками о доступе, сезонах и местных названиях.
   keywords:

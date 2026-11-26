@@ -107,7 +107,7 @@ const en = {
   'about.description': 'Who we are, how we work, and why we keep our groups small.',
   'about.heading': 'About us',
   'about.lead':
-    'Kyrgyzstan is our home. Travel is our family’s story. We’ve been sharing it with you since 1997.',
+    'Kyrgyzstan is our home, and travel is part of our family’s story. Since 1997, we have been showing guests the country we know and love.',
 
   // Page: FAQ
   'faq.title': 'Kyrgyzstan travel FAQ: planning and booking',
@@ -233,7 +233,7 @@ const en = {
   'archive.silent': 'Silent footage',
   'archive.fromArchive': 'From our archive',
   'guide.label': 'Guide',
-  'guide.since': 'Guiding since',
+  'guide.since': 'With Kyrgyzland since',
   'guide.certified': 'Certified',
   'guide.languages': 'Languages',
   'trust.label': 'Why travel with us',
@@ -479,9 +479,9 @@ const en = {
   'home.guidesHeading': 'Who takes you',
   'home.guidesLead':
     'Three people. You will have met whoever is taking you before you leave the road.',
-  'home.destinationsHeading': 'Where the routes go',
+  'home.destinationsHeading': 'Where our routes take you',
   'home.destinationsLead':
-    'Twenty-nine places, each with its elevation, its season, its road, and one honest drawback.',
+    'From high-altitude lakes and mountain passes to broad valleys, with elevation, season and access details for every destination.',
   'home.allDestinations': 'All destinations',
   'home.reviewsHeading': 'What people said afterwards',
   'home.planningHeading': 'Planning',
@@ -497,17 +497,17 @@ const en = {
   'home.lastChance': 'Closing for the year — last months',
 
   // About, guides and the guesthouse
-  'about.storyHeading': 'How this happened',
+  'about.storyHeading': 'Our story',
   'about.p1':
-    'We began our journey in 1997, founding **Kyrgyzland** — a family-run travel company welcoming visitors to Kyrgyzstan and Central Asia. We are the Danichkin family, and Kyrgyzstan has been our home for many years. We love its extraordinary natural beauty and want to share that love with our guests.',
+    '**Kyrgyzland** began in 1997 as a family-run travel company welcoming guests to Kyrgyzstan and Central Asia. We are the Danichkin family, and Kyrgyzstan has long been our home. We love its remarkable landscapes and want our guests to experience them as we do.',
   'about.p2':
-    'Our story began long before the company was founded. In their younger years, Alexander and Lyubov Danichkin spent time hiking in the mountains and working at mountaineering camps. Over time, outdoor adventures became a way of life for our family. So when the opportunity came to start our own business, we chose what we knew and loved — adventure travel.',
+    'The story began long before the company did. When they were younger, Alexander and Lyubov Danichkin spent much of their time hiking in the mountains and working at mountaineering camps. The outdoors became central to our family life, so when the opportunity came to start a business, they chose what they knew and loved: adventure travel.',
   'about.p3':
-    'From the very beginning, their children — Olga, Mikhail and Vitaliy — helped with the work. They grew up alongside the company, learning from their parents and gradually becoming more involved in the family business. This is how Kyrgyzland became part of life for two generations of our family.',
+    'From the beginning, Alexander and Lyubov’s children — Olga, Mikhail and Vitaliy — helped with the work. They grew up alongside the company, learned from their parents and gradually took on more of the family business. Kyrgyzland now brings together two generations of our family.',
   'about.p4':
-    'We started with two main activities: trekking and adventurous road trips through the mountains of Kyrgyzstan. Over the years, we expanded both our range of tours and the places we explore. Today, we offer a variety of travel experiences across Kyrgyzstan and introduce our guests to neighbouring Kazakhstan and Uzbekistan.',
+    'We began with trekking and road trips through Kyrgyzstan’s mountains. Over the years, we have added new ways to travel and new regions to explore. Today, our journeys cover Kyrgyzstan and also take guests into neighbouring Kazakhstan and Uzbekistan.',
   'about.p5':
-    'As we grow, we remain true to what brought us here: a personal, family approach, a love for our homeland, and a desire to share it with you as we know and love it ourselves.',
+    'As the company grows, we stay true to what brought us here: personal care, a love for our home, and a wish to show it to you as we know and love it ourselves.',
   'about.teamHeading': 'The team',
   'about.companyHeading': 'Company details',
   'about.legalName': 'Registered name',
@@ -516,7 +516,7 @@ const en = {
   'about.licences': 'Licences',
   'about.memberships': 'Memberships',
   'guide.certifications': 'Certifications',
-  'guide.basedIn': 'Based in',
+  'guide.basedIn': 'Lives and works in',
   'house.title': 'The house at Tamga',
   'house.rooms': 'Rooms',
   'house.facilities': 'In the house',

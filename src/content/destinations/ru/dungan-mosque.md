@@ -2,7 +2,7 @@
 slug: dungan-mosque
 locale: ru
 bestMonths: []
-name: Мечеть Дунгана
+name: "Дунганская мечеть"
 altNames:
 - Dungan Ibrahim Haji Mosque
 - Karakol Dungan Mosque
@@ -48,7 +48,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Гид по мечети Дунган | Каракол, Кыргызстан
+  title: "Дунганская мечеть в Караколе — история и посещение"
   description: Посмотрите на мечеть Дунган в Караколе с контекстом ее деревянной архитектуры,
     наследия Дунгана и уважительного этикета посещения.
   keywords:

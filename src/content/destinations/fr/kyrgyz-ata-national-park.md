@@ -2,7 +2,7 @@
 slug: kyrgyz-ata-national-park
 locale: fr
 bestMonths: []
-name: Parc National Kirghizstan-Ata
+name: "Parc national de Kyrgyz-Ata"
 altNames:
 - Kyrgyz-Ata Nature Park
 - Kyrgyz-Ata National Natural Park
@@ -10,7 +10,7 @@ altNames:
 region: osh
 intro: Une vallée protégée de la forêt de genévriers au sud d'Osh, où la rivière Kirghize-Ata descend
   des pentes nord de la chaîne d'Alay.
-longDescription: Kirghizstan-Ata protège les écosystèmes boisés et montagneux du genévrier dans le district
+longDescription: Kyrgyz-Ata protège les écosystèmes boisés et montagneux du genévrier dans le district
   de Nookat. Sa basse vallée est une sortie populaire de la nature d'Osh, mais l'accès est géré et les
   visiteurs devraient suivre les règles du parc et les points de contrôle.
 gettingThere:
@@ -29,7 +29,7 @@ activities:
 - photography
 sleepingNote: Aucun logement public à l'intérieur du parc n'a été vérifié; organiser un séjour de nuit
   avec le personnel du parc ou un hôte local à l'avance.
-caveat: Kirghizstan-Ata est une zone protégée avec des zones gérées et des points de contrôle. Ne pas
+caveat: Kyrgyz-Ata est une zone protégée avec des zones gérées et des points de contrôle. Ne pas
   conduire au-delà des routes autorisées ou entrer dans des zones forestières restreintes sans autorisation.
 firstHand: []
 sources:
@@ -47,11 +47,11 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Guide du parc national Kirghizstan-Ata | Osh
+  title: "Parc national de Kyrgyz-Ata — au sud d’Osh"
   description: Visitez les forêts de genévriers de Kyrgyz-Ata au sud d’Osh ; renseignez-vous sur l’entrée
     du parc, les transports et les zones protégées.
   keywords:
-  - Parc National Kirghizstan-Ata
+  - Parc national de Kyrgyz-Ata
   - forêt de genévriers
   - Région d'Osh
 ---
@@ -73,7 +73,7 @@ Apportez de l'eau, une protection solaire, des chaussures robustes et une couche
 
 Osh est la principale base de transport. Voyagez par la route vers le village Kirghiz-Ata et l'entrée du parc, puis suivez les instructions actuelles des visiteurs. Un taxi local ou un chauffeur organisé est généralement l'option la plus pratique, mais confirmez si le véhicule peut entrer au-delà du point de contrôle et où il devrait attendre. Les transports en commun peuvent desservir une partie de l'itinéraire, mais ils n'atteindront pas nécessairement les sentiers internes du parc.
 
-Les autorités du parc ont mis en place un poste de contrôle automatisé à Kirghizstan-Ata en 2026. Confirmez les règles d'entrée actuelles, les frais, l'accès aux véhicules et les zones approuvées avant d'établir. Gardez l'identification disponible et suivez les instructions du personnel. Ne présumez pas qu'une route indiquée sur une carte est ouverte à tous les visiteurs. Si vous avez besoin d'un guide, organisez-en un par l'intermédiaire d'un opérateur local réputé ou d'un contact avec le parc à l'avance.
+Les autorités du parc ont mis en place un poste de contrôle automatisé à Kyrgyz-Ata en 2026. Confirmez les règles d'entrée actuelles, les frais, l'accès aux véhicules et les zones approuvées avant d'établir. Gardez l'identification disponible et suivez les instructions du personnel. Ne présumez pas qu'une route indiquée sur une carte est ouverte à tous les visiteurs. Si vous avez besoin d'un guide, organisez-en un par l'intermédiaire d'un opérateur local réputé ou d'un contact avec le parc à l'avance.
 
 ## Que faire et où rester
 

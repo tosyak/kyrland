@@ -1,7 +1,7 @@
 ---
 slug: jailoo-sarala-saz
 locale: ru
-name: Сарала-Саз Джайлу
+name: "Жайлоо Сарала-Саз"
 altNames:
 - Sarala-Saz Pasture
 - Sarala-Saz
@@ -54,7 +54,7 @@ sources:
   retrieved: 2026-11-05
 featured: false
 seo:
-  title: Сарала-Саз Джайлоу гид | Кочкор, Кыргызстан
+  title: "Жайлоо Сарала-Саз — пастбища у Кочкора"
   description: Посетите Сарала-Саз, сезонное пастбище к северо-западу от Кочкора, с руководством
     по местному хостингу, этикету пастбищ и летнему доступу.
   keywords:

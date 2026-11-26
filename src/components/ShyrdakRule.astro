@@ -14,9 +14,13 @@
  * `shyrdak` is the footer border, redrawn from the supplied reference:
  * a continuous chain of paired scrolls with a pointed leaf between them,
  * turned horizontally and drawn as solid shapes rather than thin strokes.
+ * `ornament` uses the separate transparent pattern prepared from the user's
+ * supplied black border artwork. It is rendered directly as a repeated PNG:
+ * relying on a CSS mask here would turn the whole fallback box black in a
+ * browser that rejects or cannot load the mask.
  */
 export interface Props {
-  variant?: 'horn' | 'contour' | 'shyrdak';
+  variant?: 'horn' | 'contour' | 'shyrdak' | 'ornament';
   /** Colour role for the stroke. */
   tone?: 'rule' | 'accent' | 'primary';
   class?: string;
@@ -28,6 +32,7 @@ const { variant = 'horn', tone = 'rule', class: className } = Astro.props;
    would both resolve to whichever <defs> came first. */
 const uid = `shyrdak-${variant}-${Math.random().toString(36).slice(2, 10)}`;
 const isBorder = variant === 'shyrdak';
+const isReferenceOrnament = variant === 'ornament';
 const tileWidth = isBorder ? 80 : 40;
 const height = isBorder ? 72 : 24;
 const motifScale = isBorder ? 0.4 : 1;
@@ -100,32 +105,43 @@ const contour = `
     one, user units equal CSS pixels, so patternUnits="userSpaceOnUse" tiles
     the motif at its true size however wide the container is.
   -->
-  <svg
-    width="100%"
-    height={renderedHeight}
-    fill="none"
-    stroke="currentColor"
-    stroke-width={variant === 'horn' ? 2.75 : 1}
-    stroke-linecap="round"
-    focusable="false"
-  >
-    <defs>
-      <pattern
-        id={uid}
-        x={isBorder ? '50%' : 0}
-        y="0"
-        width={tileWidth}
-        height={height}
-        patternUnits="userSpaceOnUse"
-        patternTransform={
-          isBorder
-            ? `translate(${(-tileWidth * motifScale) / 2} 0) scale(${motifScale})`
-            : undefined
-        }
-      >
-        <Fragment set:html={isBorder ? shyrdak : variant === 'horn' ? horn : contour} />
-      </pattern>
-    </defs>
-    <rect width="100%" height={renderedHeight} fill={`url(#${uid})`} stroke="none" />
-  </svg>
+  {isReferenceOrnament ? (
+    <span class="reference-ornament block h-8 w-full bg-center bg-repeat-x" />
+  ) : (
+    <svg
+      width="100%"
+      height={renderedHeight}
+      fill="none"
+      stroke="currentColor"
+      stroke-width={variant === 'horn' ? 2.75 : 1}
+      stroke-linecap="round"
+      focusable="false"
+    >
+      <defs>
+        <pattern
+          id={uid}
+          x={isBorder ? '50%' : 0}
+          y="0"
+          width={tileWidth}
+          height={height}
+          patternUnits="userSpaceOnUse"
+          patternTransform={
+            isBorder
+              ? `translate(${(-tileWidth * motifScale) / 2} 0) scale(${motifScale})`
+              : undefined
+          }
+        >
+          <Fragment set:html={isBorder ? shyrdak : variant === 'horn' ? horn : contour} />
+        </pattern>
+      </defs>
+      <rect width="100%" height={renderedHeight} fill={`url(#${uid})`} stroke="none" />
+    </svg>
+  )}
 </div>
+
+<style>
+  .reference-ornament {
+    background-image: url('../assets/patterns/reference-ornament.png');
+    background-size: auto 23.8px;
+  }
+</style>

@@ -67,7 +67,7 @@ sources:
 featured: false
 order: 34
 seo:
-  title: Sary-Jaz — the ghost town beyond the Chon-Ashu pass
+  title: "Sary-Jaz valley — beyond the Chon-Ashuu pass"
   description: >-
     Sary-Jaz is a remote border-zone valley holding Engilchek, a half-abandoned Soviet mining
     town, reached over the 3 822 m Chon-Ashu pass from Karakol.

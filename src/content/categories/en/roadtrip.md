@@ -22,10 +22,10 @@ faq:
   - question: >-
       Are the yurt nights comfortable?
     answer: >-
-      They are warm, clean and basic. You sleep on felt mattresses on the floor of a shared
-      yurt, usually four to five people, under thick quilts. There is a stove, and there is a
-      long-drop outside. The families who host us live there for the summer; this is their home
-      rather than a reconstruction, which is the point.
+      They are warm, clean and comfortable. Guest yurts are often equipped with proper beds,
+      mattresses, bedding and thick quilts. Yurts vary in size: there are spacious shared yurts
+      as well as small twin yurts. The availability of showers and toilets, heating and
+      electricity depends on the camp, so confirm the accommodation details in advance.
   - question: >-
       Are these tours suitable for children?
     answer: >-
@@ -70,11 +70,12 @@ a felt workshop in Kochkor, at the petroglyph field above Cholpon-Ata, at the Bu
 at a family lunch — because the ground between the sights is where most of the country
 actually is.
 
-The yurt nights are the part people remember. They are also the part most often
-misrepresented: you are sleeping on the floor of a shared yurt on felt mattresses under
-heavy quilts, with a stove in the middle and a long-drop outside. It is warm and it is
-basic, and the family whose yurt it is lives there for the season. That is a working
-pasture, not a demonstration, and the difference is obvious within an hour of arriving.
+The yurt nights are the part people remember. Guest yurts are often warm and comfortable,
+with proper beds, mattresses, bedding and thick quilts. They vary in size, from spacious
+shared yurts to small twin yurts. The availability of showers and toilets, heating and
+electricity depends on the camp, so confirm the accommodation details in advance. The camps
+still sit on working summer pasture rather than in a staged reconstruction, and that
+difference is obvious within an hour of arriving.
 
 These programmes suit travellers who want to see a great deal in ten days, families with
 older children, and anyone who would rather spend their energy looking than walking. If you

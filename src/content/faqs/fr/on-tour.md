@@ -2,11 +2,11 @@
 slug: on-tour
 locale: fr
 draft: false
-reviewedDate: 2026-11-21
+reviewedDate: 2026-11-24
 questions:
   - id: accommodation
     question: 'Dormirons-nous en hôtel, maison d’hôtes, yourte ou tente ?'
-    answer: 'Les étapes du programme déterminent les hébergements. Demandez quelles nuits se passent en hôtel, maison d’hôtes, yourte ou tente, si les chambres sont partagées et quelle literie est fournie. Une yourte peut proposer un espace de couchage commun et des installations simples ; confirmez les conditions de chaque étape.'
+    answer: 'Les étapes du programme déterminent les hébergements. Demandez quelles nuits se passent en hôtel, maison d’hôtes, yourte ou tente et si les chambres sont partagées. Les yourtes d’accueil sont souvent équipées de vrais lits, de matelas et de literie. Elles existent en différentes tailles : de grandes yourtes partagées comme de petites yourtes pour deux personnes. La présence de douches et de toilettes, du chauffage et de l’électricité dépend du camp ; confirmez donc les détails de l’hébergement à l’avance.'
   - id: toilets
     question: 'Y aura-t-il des toilettes, des douches et de l’eau chaude ?'
     answer: 'Les sanitaires, douches et eau chaude diffèrent entre les hébergements urbains et les camps isolés. Certaines étapes peuvent n’avoir que des toilettes extérieures et aucune douche. Si intimité, toilette régulière ou accès aux sanitaires influencent votre choix, vérifiez chaque étape ; un camp de yourtes n’a pas forcément les équipements d’un hôtel.'

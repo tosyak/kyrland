@@ -34,9 +34,10 @@ faq:
   - question: >-
       When is the season?
     answer: >-
-      Mid-January to early April, with February and March the most reliable. Suusamyr and
-      Arslanbob run to April in a good year. December is usually too thin. The month filter on
-      the catalogue shows what runs when.
+      Late November to early April, with February and March the most reliable. Suusamyr and
+      Arslanbob can run into April in a good snow year. Early-season conditions in November and
+      December depend on the first substantial snowfall. The season filter in the catalogue
+      shows which programmes are available for your travel dates.
 seo:
   title: Kyrgyzstan ski touring — backcountry in the Tien Shan
   description: >-

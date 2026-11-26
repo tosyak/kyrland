@@ -2,7 +2,7 @@
 slug: ratsek-cabin
 locale: fr
 bestMonths: []
-name: Ratsek Hut
+name: "Refuge Ratsek"
 altNames:
 - Ratsek Cabin
 - Ratsek Hut
@@ -55,7 +55,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Guide de randonnée Ratsek Hut | Ala-Archa, Kirghizistan
+  title: "Refuge Ratsek — randonnée dans le parc d’Ala-Archa"
   description: Découvrez comment s'approcher du Ratsek Hut à Ala-Archa, ce que le sentier de haute montagne
     implique et ce qu'il faut vérifier avant une nuit.
   keywords:

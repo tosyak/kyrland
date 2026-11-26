@@ -1,7 +1,7 @@
 ---
 slug: pobeda-peak
 locale: fr
-name: Pobeda Peak
+name: "Pic Pobeda"
 altNames:
 - Jengish Chokusu
 - Victory Peak
@@ -56,7 +56,7 @@ sources:
   retrieved: 2026-11-05
 featured: false
 seo:
-  title: Pobeda Peak guide d'expédition | Kirghizistan
+  title: "Pic Pobeda — expédition dans le Tien Shan"
   description: Comprendre l'échelle, les contrôles aux frontières et la logistique des expéditions derrière
     Pobeda Peak, le plus haut sommet du Kirghizistan et le Tien Shan.
   keywords:

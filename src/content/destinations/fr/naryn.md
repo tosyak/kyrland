@@ -1,7 +1,7 @@
 ---
 slug: naryn
 locale: fr
-name: NARYN
+name: "Naryn"
 altNames:
 - Naryn city
 - Нарын

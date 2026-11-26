@@ -1,7 +1,7 @@
 ---
 slug: pyramidalniy-peak
 locale: ru
-name: Пирамидный пик
+name: "Пик Пирамидальный"
 altNames:
 - Pyramid Peak
 - Pyramidal Peak
@@ -57,7 +57,7 @@ sources:
   retrieved: 2026-11-05
 featured: false
 seo:
-  title: Пирамидальный пик - альпинистский гид
+  title: "Пик Пирамидальный — альпинизм в Туркестанском хребте"
   description: Узнайте о технических условиях Пирамидального пика в Туркестане и о необходимом
     опыте, разрешениях и планировании экспедиции.
   keywords:

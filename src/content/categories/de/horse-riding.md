@@ -1,44 +1,41 @@
 ---
 slug: horse-riding
 locale: de
-name: Reiten
-intro: Auf kirgisischen Pferden auf den Viehrouten zwischen Sommerweiden reiten, von einem
-  sechstägigen Ritt hinauf zum Song-Kul bis hin zu einer achttägigen Einführung für Leute, die
-  noch nie geritten sind.
-longDescription: Das kirgisische Pferd ist klein, trittsicher und an diesen Untergrund gewöhnt.
-  Die Routen folgen den Wegen, die die Hirten noch immer nutzen, um ihre Tiere zwischen den
-  Weiden zu bewegen, und die Nächte verbringen sie in ihren Jurten.
+name: Reittouren
+intro: Reittouren auf alten Viehtriebswegen zwischen den Sommerweiden – von der sechstägigen
+  Route zum Song-Kul bis zu einem achttägigen Programm für Gäste ohne Reiterfahrung.
+longDescription: Das kirgisische Pferd ist klein, trittsicher und an dieses Gelände angepasst.
+  Die Routen folgen den Wegen, auf denen Hirten noch heute ihre Tiere zwischen den Weiden
+  treiben. Übernachtet wird in Jurten auf den Jailoos.
 heroImage: ../../../assets/jailoo.jpg
 order: 7
 faq:
-  - question: Muss ich vorher gefahren sein?
+  - question: Brauche ich Reiterfahrung?
     answer:
-      Nicht für die achttägige Einführung, die mit der Handhabung und dem Satteln beginnt und
-      sich nach und nach aufbaut. Für den sechstägigen Song-Kul-Ritt sollten Sie vier bis fünf
-      Stunden lang Schritt und Trab beherrschen, da die Tage lang und der Boden uneben ist.
-      Keiner erfordert Galoppieren.
+      Für das achttägige Einsteigerprogramm nicht. Es beginnt mit dem Umgang mit dem Pferd und
+      dem Satteln; die Belastung wird schrittweise gesteigert. Für den sechstägigen Ritt zum
+      Song-Kul sollten Sie sich vier bis fünf Stunden im Schritt und Trab sicher fühlen, da die
+      Etappen lang und die Wege uneben sind. Galopp ist auf keiner Route erforderlich.
   - question: Wie sind die Pferde?
     answer:
-      Klein, stämmig und äußerst trittsicher – ein kirgisisches Pferd bahnt sich seinen Weg
-      einen Geröllhang hinab, der einem europäischen Reitpferd Sorgen bereiten würde. Sie sind
-      eher Arbeitstiere als Haustiere, sie sind es gewohnt, in den Bergen zu leben und den
-      ganzen Tag geritten zu werden. Tack ist ein lokaler Sattel, den die meisten Reiter nach
-      einem langen Tag als bequem empfinden.
-  - question: Wie viele Stunden pro Tag im Sattel?
+      Kirgisische Pferde sind klein, kräftig und sehr trittsicher. Sie bewegen sich sicher über
+      Geröll und sind an das Berggelände sowie an lange Tage unter dem Sattel gewöhnt. Geritten
+      wird in örtlichen Sätteln, an die sich die meisten Gäste innerhalb eines Tages gewöhnen.
+  - question: Wie viele Stunden verbringt man täglich im Sattel?
     answer:
-      An den Reittagen von vier bis sechs Uhr mit einer langen Mittagspause. Es besteht immer
-      die Möglichkeit, einen Abschnitt zu Fuß zu gehen, und ein Fahrzeug trifft die Gruppe dort,
-      wo es die Route zulässt.
+      An den Reittagen verbringen Sie vier bis sechs Stunden im Sattel, unterbrochen von einer
+      längeren Mittagspause. Sie können jederzeit einen Abschnitt zu Fuß zurücklegen. Wo eine
+      Straße vorhanden ist, kann das Begleitfahrzeug die Gruppe treffen.
   - question: Gibt es eine Gewichtsbeschränkung?
     answer:
-      Ja, etwa 90 kg inklusive Tagesrucksack. Die Pferde sind klein und die Tage lang; Hier
-      geht es eher um das Tier als um den Reiter. Sagen Sie es uns bei der Anfrage und wir
-      vermitteln Ihnen ein passendes Pferd.
+      Ja, etwa 90 kg einschließlich Tagesrucksack. Die Pferde sind klein und die Etappen lang;
+      die Grenze dient dem Schutz der Tiere. Geben Sie Ihr Gewicht bei der Anfrage an, damit wir
+      ein geeignetes Pferd auswählen können.
 seo:
   title: Reittouren in Kirgisistan – Song-Kul und Tamga
   description:
-    Reittouren in Kirgisistan auf den Stockrouten zwischen Sommerweiden, einschließlich
-    Song-Kul auf 3.016 m. Geeignet für Anfänger auf kürzeren Fahrten.
+    Reittouren in Kirgisistan auf Viehtriebswegen zwischen Sommerweiden, darunter der Song-Kul
+    auf 3.016 m. Kürzere Programme eignen sich auch für Anfänger.
   keywords:
     - Reiten in Kirgisistan
     - Pferdewanderung Kirgisistan
@@ -47,12 +44,38 @@ seo:
     - Reiturlaub Zentralasien
 ---
 
-Ein kirgisisches Pferd hat eine Körpergröße von etwa vierzehn Händen, ist wie ein Fass gebaut und läuft mit einem Reiter an Bord und ohne erkennbare Bedenken einen losen Geröllhang hinunter. Sie sind der Grund dafür, dass dieses Land so durchquert und besiedelt wurde, und sie sind immer noch Arbeitstiere: Dieselben Pferde tragen unsere Lasten auf den Trekkingrouten und bringen im Juni das Vieh der Familien auf die Sommerweide.
+Kirgisische Pferde erreichen etwa 140 Zentimeter Stockmaß. Sie sind kompakt, kräftig und
+bewegen sich auch mit Reiter sicher über loses Geröll. Seit Jahrhunderten ermöglichen Pferde
+den Menschen, dieses gebirgige Land zu durchqueren. Noch heute sind sie unverzichtbare
+Arbeitstiere: Sie transportieren Gepäck auf unseren Trekkingrouten und begleiten die Familien,
+wenn das Vieh zu Beginn des Sommers auf die Hochweiden getrieben wird.
 
-Das Reiten hier ist keine als Ausflug getarnte Arenaaktivität. Die Routen folgen den Wegen, die die Hirten tatsächlich benutzen – den Viehrouten zwischen Kochkor und dem Song-Kul-Plateau, den Tälern oberhalb von Tamga – und Sie befahren sie im Tempo und auf die Art und Weise, wie es die Menschen tun, die hier leben. Übernachtet wird in ihren Jurten, was ebenso praktisch wie kulturell ist: Nirgendwo sonst kann man auf der Sommeralm schlafen.
+Unsere Reittouren finden nicht in einer Reithalle statt, sondern auf den tatsächlichen Wegen
+der Hirten. Dazu gehören die Viehtriebsrouten zwischen Kochkor und dem Song-Kul-Plateau sowie
+die Täler oberhalb von Tamga. Die Gruppe bewegt sich in einem ruhigen, dem Berggelände
+angepassten Tempo. Übernachtet wird in Jurten. Das ist nicht nur ein Einblick in die örtliche
+Lebensweise, sondern auch praktisch: Auf den abgelegenen Jailoos gibt es nur wenige andere
+Unterkünfte.
 
-Zwei Programme. Der sechstägige Song-Kul-Ausritt führt von Kochkor aus zu einem See auf 3.016 m, folgt dabei der Route der Tiere und verbringt zwei Nächte auf dem Plateau. Es eignet sich für jeden, der sich im Schritt und Trab für vier bis fünf Stunden auskennt. Die achttägige Einführung in die Tamga- und Tosor-Schlucht ist wirklich etwas für Anfänger: Sie beginnt damit, wie man sich einem Pferd nähert, wie man es sattelt und wie man sitzt, und steigert sich zu ganzen Tagen im Sattel über eine Woche hinweg.
+Wir bieten zwei Programme an. Die sechstägige Route führt von Kochkor zum Song-Kul auf
+3.016 m und folgt den Wegen, auf denen das Vieh zwischen den Weiden getrieben wird. Zwei
+Nächte verbringt die Gruppe auf dem Plateau. Diese Tour eignet sich für Gäste, die vier bis
+fünf Stunden sicher im Schritt und Trab reiten können. Das achttägige Programm in den
+Schluchten Tamga und Tosor ist dagegen für Anfänger gedacht. Zunächst lernen Sie, sich einem
+Pferd zu nähern, es zu satteln und richtig im Sattel zu sitzen. Bis zum Ende der Woche werden
+daraus volle Reittage.
 
-Praktisches Wissenswertes vor der Buchung. Die Tage dauern vier bis sechs Stunden mit einem langen Mittagessen. Es besteht immer die Möglichkeit, einen Abschnitt zu gehen. Tack ist ein einheimischer Sattel, an den man sich einen Tag gewöhnen muss und der dann bequem ist. Es gibt eine Gewichtsbeschränkung von etwa 90 kg inklusive Tagesrucksack – die Pferde sind klein und die Tage lang, und bei dieser Beschränkung geht es eher um das Tier als um den Reiter.
+Vor der Buchung sollten Sie einige praktische Punkte beachten. An Reittagen verbringen Sie
+vier bis sechs Stunden im Sattel und machen eine längere Mittagspause. Einzelne Abschnitte können
+auch zu Fuß zurückgelegt werden. An den örtlichen Sattel gewöhnen sich die meisten Gäste
+innerhalb eines Tages. Die Gewichtsgrenze liegt bei etwa 90 kg einschließlich Tagesrucksack
+und berücksichtigt die Belastung der Pferde.
 
-Die Saison dauert von Juni bis September, wenn die Weiden belegt und die Pässe geöffnet sind.
+Galopp ist auf keiner Route erforderlich; die Gruppe bewegt sich überwiegend im Schritt und
+Trab. Für den Song-Kul-Ritt sollten Sie sich bereits sicher im Sattel fühlen. Das Programm in
+Tamga und Tosor kann dagegen ohne Vorerfahrung begonnen werden. Wenn Sie müde werden oder
+einen schwierigen Abschnitt nicht reiten möchten, können Sie das Pferd führen. Wo eine Straße
+vorhanden ist, trifft ein Fahrzeug die Gruppe.
+
+Die Saison dauert von Juni bis September. In dieser Zeit leben die Familien auf den
+Sommerweiden, und die Pässe sind in der Regel geöffnet.

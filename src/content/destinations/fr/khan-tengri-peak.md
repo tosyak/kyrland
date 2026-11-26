@@ -2,7 +2,7 @@
 slug: khan-tengri-peak
 locale: fr
 bestMonths: []
-name: Khan Tengri Peak
+name: "Pic Khan Tengri"
 altNames:
 - Khan-Tengri
 - Khan Tengry

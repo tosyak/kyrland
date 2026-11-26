@@ -2,7 +2,7 @@
 slug: kegety-waterfall
 locale: fr
 bestMonths: []
-name: Cascades de Kegety
+name: "Cascade de Kegety"
 altNames:
 - Kegeti Waterfall
 - Kegety Falls
@@ -51,7 +51,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Randonnée Kegety Waterfall | Région de Chuy, Kirghizistan
+  title: "Cascade de Kegety — randonnée dans la région de Chuy"
   description: 'Découvrez la cascade de Kegety, dans la région de Chuy : sentier de rivière, transport
     et conditions changeantes en montagne.'
   keywords:

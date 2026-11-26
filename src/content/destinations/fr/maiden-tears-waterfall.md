@@ -1,7 +1,7 @@
 ---
 slug: maiden-tears-waterfall
 locale: fr
-name: Maiden Larmes Cascade
+name: "Cascade des Larmes de la jeune fille"
 altNames:
 - Maiden's Tears
 - Maiden's Braids
@@ -58,7 +58,7 @@ sources:
   retrieved: 2026-11-05
 featured: false
 seo:
-  title: Maiden Larmes Guide des cascade | Jeti-Oguz
+  title: "Cascade des Larmes de la jeune fille — Jeti-Oguz"
   description: Promenade ou promenade à Maiden Lars cascade dans la vallée de Jeti-Oguz, avec des notes
     pratiques sur le débit saisonnier, les rochers glissants et l'accès.
   keywords:

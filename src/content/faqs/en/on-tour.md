@@ -2,11 +2,11 @@
 slug: on-tour
 locale: en
 draft: false
-reviewedDate: 2026-11-21
+reviewedDate: 2026-11-24
 questions:
   - id: accommodation
     question: 'Where will we sleep: hotels, guesthouses, yurts or tents?'
-    answer: 'The overnight stops on your chosen programme determine the accommodation. Ask which nights use hotels, guesthouses, yurts or tents, whether rooms are shared and what bedding is supplied. A yurt stay can involve shared sleeping space and basic facilities; confirm the arrangements for the actual stop.'
+    answer: 'The overnight stops on your chosen programme determine the accommodation. Ask which nights use hotels, guesthouses, yurts or tents and whether rooms are shared. Guest yurts are often equipped with proper beds, mattresses and bedding. Yurts vary in size: there are spacious shared yurts as well as small twin yurts. The availability of showers and toilets, heating and electricity depends on the camp, so confirm the accommodation details in advance.'
   - id: toilets
     question: 'Will there be toilets, showers and hot water?'
     answer: 'Toilets, showers and hot water vary between town accommodation and remote camps. Some overnight stops may have outdoor toilets and no shower. Ask for the facilities at each stop if privacy, regular washing or bathroom access affects your choice; do not assume that a yurt camp has hotel facilities.'

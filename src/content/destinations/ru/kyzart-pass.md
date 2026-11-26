@@ -1,7 +1,7 @@
 ---
 slug: kyzart-pass
 locale: ru
-name: Проездной Kyzart Pass
+name: "Перевал Кызарт"
 altNames:
 - Kyz-Art
 - Кызарт ашуусу
@@ -47,11 +47,11 @@ sources:
   retrieved: 2026-11-05
 featured: false
 seo:
-  title: Kyzart Pass Guide | Кочкор в Джумгале
+  title: "Перевал Кызарт — дорога из Кочкора в Джумгал"
   description: Планируйте переезд или поход из Кызарта, с четкими различиями между перевалом,
     деревней Кызарт и пешеходным маршрутом Сун-Куль.
   keywords:
-  - Проездной Kyzart Pass
+  - Перевал Кызарт
   - Кочкор
   - непристойный
   - Песня-Куль

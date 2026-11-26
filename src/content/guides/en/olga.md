@@ -1,7 +1,7 @@
 ---
 slug: olga
 name: Olga Danichkina
-role: Account manager, guiding and site maintenance
+role: Guest services, guiding and website maintenance
 basedIn: Bishkek
 yearsActive:
   from: 1997

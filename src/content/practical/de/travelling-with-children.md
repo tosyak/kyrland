@@ -28,12 +28,13 @@ moreQuestions:
   - question: Gibt es Familienzimmer?
     answer:
       Im Tamga-Haus gibt es ein Vierbettzimmer mit eigenem Bad und in den Zweibettzimmern gibt
-      es Platz für ein Zustellbett. Pensionen anderswo sind diesbezüglich flexibel; In
-      Jurtenlagern schlafen alle zusammen auf dem Boden, was Kinder im Allgemeinen bevorzugen.
+      es Platz für ein Zustellbett. Pensionen anderswo sind diesbezüglich flexibel. Die von uns
+      genutzten Jurtencamps bieten häufig richtige Betten mit Matratzen und Bettwäsche; eine
+      Familie kann sich eine Jurte teilen.
     faqGroup: booking
 authorName: Anastasia Yahno
 publishDate: 2026-09-16
-updatedDate: 2026-09-16
+updatedDate: 2026-11-24
 relatedCategories:
   - roadtrip
   - day-trips

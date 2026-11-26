@@ -66,7 +66,7 @@ itinerary:
   - >-
     Distances and travel time: 15-16km, 4 hours by foot, 3 hours by horse, 250km by car, 3,5-4h driving
 included:
-- Pack horses for camping gear and food
+- Pack horses or porters for camping gear and food
 - Transport along the program;
 - Twin accommodation in tents ;
 - Camping and kitchen gear;

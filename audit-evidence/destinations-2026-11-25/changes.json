@@ -1,0 +1,929 @@
+[
+  {
+    "path": "src/content/destinations/ru/naryn.md",
+    "field": "name",
+    "before": "Наркин",
+    "after": "Нарын"
+  },
+  {
+    "path": "src/content/destinations/ru/naryn.md",
+    "field": "seo.title",
+    "before": "Нарын путеводитель по Кыргызстану",
+    "after": "Нарын — город и маршруты по Нарынской области"
+  },
+  {
+    "path": "src/content/destinations/ru/dolon-pass.md",
+    "field": "name",
+    "before": "Проездной Dolon Pass",
+    "after": "Перевал Долон"
+  },
+  {
+    "path": "src/content/destinations/ru/dolon-pass.md",
+    "field": "seo.title",
+    "before": "Долон Путеводитель по паспорту Кыргызстан",
+    "after": "Перевал Долон — дорога из Кочкора в Нарын"
+  },
+  {
+    "path": "src/content/destinations/ru/too-ashu-pass.md",
+    "field": "name",
+    "before": "Слишком Ашуу Пасс",
+    "after": "Перевал Тоо-Ашуу"
+  },
+  {
+    "path": "src/content/destinations/ru/too-ashu-pass.md",
+    "field": "seo.title",
+    "before": "Туннель и перевал Туо-Ашуу. Ош-роуд",
+    "after": "Перевал Тоо-Ашуу и тоннель на дороге Бишкек — Ош"
+  },
+  {
+    "path": "src/content/destinations/ru/kyzart-pass.md",
+    "field": "name",
+    "before": "Проездной Kyzart Pass",
+    "after": "Перевал Кызарт"
+  },
+  {
+    "path": "src/content/destinations/ru/kyzart-pass.md",
+    "field": "seo.title",
+    "before": "Kyzart Pass Guide | Кочкор в Джумгале",
+    "after": "Перевал Кызарт — дорога из Кочкора в Джумгал"
+  },
+  {
+    "path": "src/content/destinations/ru/irkeshtam-pass.md",
+    "field": "name",
+    "before": "Иркештамский пропуск",
+    "after": "Перевал Иркештам"
+  },
+  {
+    "path": "src/content/destinations/ru/irkeshtam-pass.md",
+    "field": "seo.title",
+    "before": "Иркештамский пропускной пограничный гид | Кыргызстан-Китай",
+    "after": "Перевал Иркештам — пограничный переход в Китай"
+  },
+  {
+    "path": "src/content/destinations/ru/kara-keche-pass.md",
+    "field": "name",
+    "before": "Кара-Кече Пасс",
+    "after": "Перевал Кара-Кече"
+  },
+  {
+    "path": "src/content/destinations/ru/kara-keche-pass.md",
+    "field": "seo.title",
+    "before": "Кара-Кече Пасс гид | Сон-Куль дорога",
+    "after": "Перевал Кара-Кече — западный подъезд к Сон-Кулю"
+  },
+  {
+    "path": "src/content/destinations/ru/moldo-ashu-pass.md",
+    "field": "name",
+    "before": "Проход Молдо-Ашу",
+    "after": "Перевал Молдо-Ашуу"
+  },
+  {
+    "path": "src/content/destinations/ru/moldo-ashu-pass.md",
+    "field": "seo.title",
+    "before": "Moldo-Ashu Pass Guide | Путь Сун-Куль",
+    "after": "Перевал Молдо-Ашуу — южный подъезд к Сон-Кулю"
+  },
+  {
+    "path": "src/content/destinations/ru/dungan-mosque.md",
+    "field": "name",
+    "before": "Мечеть Дунгана",
+    "after": "Дунганская мечеть"
+  },
+  {
+    "path": "src/content/destinations/ru/dungan-mosque.md",
+    "field": "seo.title",
+    "before": "Гид по мечети Дунган | Каракол, Кыргызстан",
+    "after": "Дунганская мечеть в Караколе — история и посещение"
+  },
+  {
+    "path": "src/content/destinations/ru/gumbez-manas.md",
+    "field": "name",
+    "before": "Гумбез из Манаса",
+    "after": "Гумбез Манаса"
+  },
+  {
+    "path": "src/content/destinations/ru/gumbez-manas.md",
+    "field": "seo.title",
+    "before": "Путеводитель по Гумбезу из Манаса | Talas",
+    "after": "Гумбез Манаса — мавзолей в Таласской области"
+  },
+  {
+    "path": "src/content/destinations/ru/hot-springs-juuku.md",
+    "field": "name",
+    "before": "Горячие источники Juuku",
+    "after": "Горячие источники Жууку"
+  },
+  {
+    "path": "src/content/destinations/ru/hot-springs-juuku.md",
+    "field": "seo.title",
+    "before": "Горячие источники Juuku — Кыргызстан",
+    "after": "Горячие источники Жууку — доступ и посещение"
+  },
+  {
+    "path": "src/content/destinations/ru/jailoo-sarala-saz.md",
+    "field": "name",
+    "before": "Сарала-Саз Джайлу",
+    "after": "Жайлоо Сарала-Саз"
+  },
+  {
+    "path": "src/content/destinations/ru/jailoo-sarala-saz.md",
+    "field": "seo.title",
+    "before": "Сарала-Саз Джайлоу гид | Кочкор, Кыргызстан",
+    "after": "Жайлоо Сарала-Саз — пастбища у Кочкора"
+  },
+  {
+    "path": "src/content/destinations/ru/kara-bulak-gorge.md",
+    "field": "name",
+    "before": "Кара-Булакское ущелье и горный отступление",
+    "after": "Ущелье Кара-Булак"
+  },
+  {
+    "path": "src/content/destinations/ru/kara-bulak-gorge.md",
+    "field": "seo.title",
+    "before": "Кара-Булакский горный ретрит-гид | Недалеко от Бишкека",
+    "after": "Ущелье Кара-Булак — отдых в горах у Бишкека"
+  },
+  {
+    "path": "src/content/destinations/ru/kilemche-jailoo.md",
+    "field": "name",
+    "before": "Килемче Джайло",
+    "after": "Жайлоо Килемче"
+  },
+  {
+    "path": "src/content/destinations/ru/kilemche-jailoo.md",
+    "field": "seo.title",
+    "before": "Kilemche Jailoo путеводитель по Кыргызстану",
+    "after": "Жайлоо Килемче — пешие и конные маршруты к Сон-Кулю"
+  },
+  {
+    "path": "src/content/destinations/ru/kol-tor-kegety.md",
+    "field": "name",
+    "before": "Озеро Кёль-Тор в Кегеты",
+    "after": "Озеро Кёль-Тор в Кегети"
+  },
+  {
+    "path": "src/content/destinations/ru/kol-tor-kegety.md",
+    "field": "seo.title",
+    "before": "Озеро Кёль-Тор в Кегеты",
+    "after": "Озеро Кёль-Тор в Кегети — пеший маршрут"
+  },
+  {
+    "path": "src/content/destinations/ru/kyrgyz-ata-national-park.md",
+    "field": "name",
+    "before": "Национальный парк Кыргызстан-Ата",
+    "after": "Национальный парк Кыргыз-Ата"
+  },
+  {
+    "path": "src/content/destinations/ru/kyrgyz-ata-national-park.md",
+    "field": "seo.title",
+    "before": "Гид по Национальному парку Кыргызстан-Ата | Ош",
+    "after": "Национальный парк Кыргыз-Ата — ущелье к югу от Оша"
+  },
+  {
+    "path": "src/content/destinations/ru/maiden-tears-waterfall.md",
+    "field": "name",
+    "before": "Дева слезы водопад",
+    "after": "Водопад «Девичьи слёзы»"
+  },
+  {
+    "path": "src/content/destinations/ru/maiden-tears-waterfall.md",
+    "field": "seo.title",
+    "before": "Maiden Tears Waterfall Guide (альбом)",
+    "after": "Водопад «Девичьи слёзы» — Жети-Огуз"
+  },
+  {
+    "path": "src/content/destinations/ru/ornok.md",
+    "field": "name",
+    "before": "Орнок Петроглифы",
+    "after": "Петроглифы Орнок"
+  },
+  {
+    "path": "src/content/destinations/ru/ornok.md",
+    "field": "seo.title",
+    "before": "Орнок Петроглифы гид посетитель | Иссык-Куль",
+    "after": "Петроглифы Орнок — наскальное искусство Иссык-Куля"
+  },
+  {
+    "path": "src/content/destinations/ru/orto-tokoy-water-reservoir.md",
+    "field": "name",
+    "before": "Резервуар Орто-Токой",
+    "after": "Орто-Токойское водохранилище"
+  },
+  {
+    "path": "src/content/destinations/ru/petroglyph-gallery-cholpon-ata.md",
+    "field": "name",
+    "before": "Поле Чолпон-Ата Петроглиф",
+    "after": "Петроглифы Чолпон-Аты"
+  },
+  {
+    "path": "src/content/destinations/ru/petroglyph-gallery-cholpon-ata.md",
+    "field": "seo.title",
+    "before": "Поле Чолпон-Ата Петроглиф — Кыргызстан",
+    "after": "Петроглифы Чолпон-Аты — посещение памятника"
+  },
+  {
+    "path": "src/content/destinations/ru/ratsek-cabin.md",
+    "field": "name",
+    "before": "Рацек Хат",
+    "after": "Хижина Рацека"
+  },
+  {
+    "path": "src/content/destinations/ru/ratsek-cabin.md",
+    "field": "seo.title",
+    "before": "Рацек Гуд по хату | Ала-Арча, Кыргызстан",
+    "after": "Хижина Рацека — пеший маршрут в Ала-Арче"
+  },
+  {
+    "path": "src/content/destinations/ru/rescue-mountain-tashtar-ata.md",
+    "field": "name",
+    "before": "Таштар-Ата Мемориал Хилл",
+    "after": "Мемориальный холм Таштар-Ата"
+  },
+  {
+    "path": "src/content/destinations/ru/rescue-mountain-tashtar-ata.md",
+    "field": "seo.title",
+    "before": "Руководство Таштар-Ата | Бишкек, Кыргызстан",
+    "after": "Таштар-Ата — мемориальный холм у Бишкека"
+  },
+  {
+    "path": "src/content/destinations/ru/salkyn-tor-national-park.md",
+    "field": "name",
+    "before": "Национальный парк Салкин-Тор",
+    "after": "Национальный парк Салкын-Тор"
+  },
+  {
+    "path": "src/content/destinations/ru/salkyn-tor-national-park.md",
+    "field": "seo.title",
+    "before": "Путеводитель по Национальному парку Салкин-Тор | Кыргызстан",
+    "after": "Национальный парк Салкын-Тор — прогулки у Нарына"
+  },
+  {
+    "path": "src/content/destinations/ru/sarkent-national-park.md",
+    "field": "name",
+    "before": "Природный парк Саркен",
+    "after": "Природный парк Саркент"
+  },
+  {
+    "path": "src/content/destinations/ru/shaar-waterfall.md",
+    "field": "name",
+    "before": "Водопад Шар",
+    "after": "Водопад Шаар"
+  },
+  {
+    "path": "src/content/destinations/ru/shaar-waterfall.md",
+    "field": "seo.title",
+    "before": "Шаар Водопад гид | Баш-Кайнди, Нарын",
+    "after": "Водопад Шаар — пеший маршрут из Баш-Каинды"
+  },
+  {
+    "path": "src/content/destinations/ru/sulaiman-too.md",
+    "field": "name",
+    "before": "Сулейман-Сакральная гора",
+    "after": "Священная гора Сулайман-Тоо"
+  },
+  {
+    "path": "src/content/destinations/ru/sulaiman-too.md",
+    "field": "seo.title",
+    "before": "Сулейман-Сакральный горный гид | Ош, Кыргызстан",
+    "after": "Сулайман-Тоо — священная гора в Оше"
+  },
+  {
+    "path": "src/content/destinations/ru/toktogul.md",
+    "field": "name",
+    "before": "Токтогуль",
+    "after": "Токтогул"
+  },
+  {
+    "path": "src/content/destinations/fr/at-bashi.md",
+    "field": "name",
+    "before": "À Bashi",
+    "after": "At-Bashi"
+  },
+  {
+    "path": "src/content/destinations/fr/at-bashi.md",
+    "field": "seo.title",
+    "before": "Guide de voyage à Bashi | Kirghizistan",
+    "after": "At-Bashi — vallée et excursions dans la région de Naryn"
+  },
+  {
+    "path": "src/content/destinations/fr/song-kul.md",
+    "field": "name",
+    "before": "Chanson-Kul",
+    "after": "Song-Kul"
+  },
+  {
+    "path": "src/content/destinations/fr/boom-gorge.md",
+    "field": "name",
+    "before": "Gorge de boom",
+    "after": "Gorge de Boom"
+  },
+  {
+    "path": "src/content/destinations/fr/burial-mound-complex-san-tash.md",
+    "field": "name",
+    "before": "Monde de sépulture de San-Tash",
+    "after": "Tumulus de San-Tash"
+  },
+  {
+    "path": "src/content/destinations/fr/dolon-pass.md",
+    "field": "name",
+    "before": "Pass Dolon",
+    "after": "Col de Dolon"
+  },
+  {
+    "path": "src/content/destinations/fr/dolon-pass.md",
+    "field": "seo.title",
+    "before": "Guide de voyage Dolon Pass | Kirghizistan",
+    "after": "Col de Dolon — route entre Kochkor et Naryn"
+  },
+  {
+    "path": "src/content/destinations/fr/ala-bel-pass.md",
+    "field": "name",
+    "before": "Ala-Bel Pass",
+    "after": "Col d’Ala-Bel"
+  },
+  {
+    "path": "src/content/destinations/fr/ala-bel-pass.md",
+    "field": "seo.title",
+    "before": "Guide routier Ala-Bel Pass | Autoroute Bichkek–Osh",
+    "after": "Col d’Ala-Bel — route Bichkek–Osh"
+  },
+  {
+    "path": "src/content/destinations/fr/kara-keche-pass.md",
+    "field": "name",
+    "before": "Carte Kara-Keche",
+    "after": "Col de Kara-Keche"
+  },
+  {
+    "path": "src/content/destinations/fr/khan-tengri-peak.md",
+    "field": "name",
+    "before": "Khan Tengri Peak",
+    "after": "Pic Khan Tengri"
+  },
+  {
+    "path": "src/content/destinations/fr/kyrgyz-ata-national-park.md",
+    "field": "name",
+    "before": "Parc National Kirghizstan-Ata",
+    "after": "Parc national de Kyrgyz-Ata"
+  },
+  {
+    "path": "src/content/destinations/fr/kyrgyz-ata-national-park.md",
+    "field": "seo.title",
+    "before": "Guide du parc national Kirghizstan-Ata | Osh",
+    "after": "Parc national de Kyrgyz-Ata — au sud d’Osh"
+  },
+  {
+    "path": "src/content/destinations/fr/kyzart-pass.md",
+    "field": "name",
+    "before": "Pass Kyzart",
+    "after": "Col de Kyzart"
+  },
+  {
+    "path": "src/content/destinations/fr/maiden-tears-waterfall.md",
+    "field": "name",
+    "before": "Maiden Larmes Cascade",
+    "after": "Cascade des Larmes de la jeune fille"
+  },
+  {
+    "path": "src/content/destinations/fr/maiden-tears-waterfall.md",
+    "field": "seo.title",
+    "before": "Maiden Larmes Guide des cascade | Jeti-Oguz",
+    "after": "Cascade des Larmes de la jeune fille — Jeti-Oguz"
+  },
+  {
+    "path": "src/content/destinations/fr/naryn.md",
+    "field": "name",
+    "before": "NARYN",
+    "after": "Naryn"
+  },
+  {
+    "path": "src/content/destinations/fr/ornok.md",
+    "field": "name",
+    "before": "Ornok Pétroglyphes",
+    "after": "Pétroglyphes d’Ornok"
+  },
+  {
+    "path": "src/content/destinations/fr/ornok.md",
+    "field": "seo.title",
+    "before": "Guide des visiteurs de Ornok Petroglyphes | Issyk-Kul",
+    "after": "Pétroglyphes d’Ornok — art rupestre d’Issyk-Kul"
+  },
+  {
+    "path": "src/content/destinations/fr/pobeda-peak.md",
+    "field": "name",
+    "before": "Pobeda Peak",
+    "after": "Pic Pobeda"
+  },
+  {
+    "path": "src/content/destinations/fr/pobeda-peak.md",
+    "field": "seo.title",
+    "before": "Pobeda Peak guide d'expédition | Kirghizistan",
+    "after": "Pic Pobeda — expédition dans le Tien Shan"
+  },
+  {
+    "path": "src/content/destinations/fr/pyramidalniy-peak.md",
+    "field": "name",
+    "before": "Pyramidalniy Peak",
+    "after": "Pic Pyramidalniy"
+  },
+  {
+    "path": "src/content/destinations/fr/pyramidalniy-peak.md",
+    "field": "seo.title",
+    "before": "Pyramidalniy Peak guide d'escalade",
+    "after": "Pic Pyramidalniy — alpinisme dans le Pamir-Alay"
+  },
+  {
+    "path": "src/content/destinations/fr/ratsek-cabin.md",
+    "field": "name",
+    "before": "Ratsek Hut",
+    "after": "Refuge Ratsek"
+  },
+  {
+    "path": "src/content/destinations/fr/ratsek-cabin.md",
+    "field": "seo.title",
+    "before": "Guide de randonnée Ratsek Hut | Ala-Archa, Kirghizistan",
+    "after": "Refuge Ratsek — randonnée dans le parc d’Ala-Archa"
+  },
+  {
+    "path": "src/content/destinations/fr/rescue-mountain-tashtar-ata.md",
+    "field": "name",
+    "before": "Tashtar-Ata Memorial Hill",
+    "after": "Colline commémorative de Tashtar-Ata"
+  },
+  {
+    "path": "src/content/destinations/fr/shamsi-gorge.md",
+    "field": "name",
+    "before": "Shamsi Gorge",
+    "after": "Gorge de Shamsi"
+  },
+  {
+    "path": "src/content/destinations/fr/shamsi-gorge.md",
+    "field": "seo.title",
+    "before": "Guide de randonnée Shamsi Gorge | Kirghizistan",
+    "after": "Gorge de Shamsi — randonnée au Kirghizistan"
+  },
+  {
+    "path": "src/content/destinations/fr/sulaiman-too.md",
+    "field": "name",
+    "before": "Sulaiman-Too Montagne Sacrée",
+    "after": "Montagne sacrée de Sulaiman-Too"
+  },
+  {
+    "path": "src/content/destinations/fr/sulaiman-too.md",
+    "field": "seo.title",
+    "before": "Sulaiman-Too Sacred Mountain guide | Osh (Kirghizstan)",
+    "after": "Montagne sacrée de Sulaiman-Too — visite à Osh"
+  },
+  {
+    "path": "src/content/destinations/fr/kalmak-ashuu-pass.md",
+    "field": "name",
+    "before": "Col Kalmak-Ashuu",
+    "after": "Col de Kalmak-Ashuu"
+  },
+  {
+    "path": "src/content/destinations/fr/moldo-ashu-pass.md",
+    "field": "name",
+    "before": "Col Moldo-Ashu",
+    "after": "Col de Moldo-Ashu"
+  },
+  {
+    "path": "src/content/destinations/fr/kegety-waterfall.md",
+    "field": "name",
+    "before": "Cascades de Kegety",
+    "after": "Cascade de Kegety"
+  },
+  {
+    "path": "src/content/destinations/fr/kegety-waterfall.md",
+    "field": "seo.title",
+    "before": "Randonnée Kegety Waterfall | Région de Chuy, Kirghizistan",
+    "after": "Cascade de Kegety — randonnée dans la région de Chuy"
+  },
+  {
+    "path": "src/content/destinations/fr/kara-bulak-gorge.md",
+    "field": "name",
+    "before": "Gorge de Kara-Bulak et retraite de montagne",
+    "after": "Gorge de Kara-Bulak"
+  },
+  {
+    "path": "src/content/destinations/fr/kara-bulak-gorge.md",
+    "field": "seo.title",
+    "before": "Guide de retraite de montagne Kara-Bulak | Près de Bichkek",
+    "after": "Gorge de Kara-Bulak — séjour en montagne près de Bichkek"
+  },
+  {
+    "path": "src/content/destinations/fr/petroglyph-gallery-cholpon-ata.md",
+    "field": "name",
+    "before": "Champ pétroglyphe de Cholpon-Ata",
+    "after": "Champ de pétroglyphes de Cholpon-Ata"
+  },
+  {
+    "path": "src/content/destinations/fr/skazka.md",
+    "field": "name",
+    "before": "Canyon de Skázka",
+    "after": "Canyon de Skazka"
+  },
+  {
+    "path": "src/content/destinations/ru/naryn-reserve.md",
+    "field": "text",
+    "before": "Наркин",
+    "after": "Нарын",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/ru/salkyn-tor-national-park.md",
+    "field": "text",
+    "before": "Наркин",
+    "after": "Нарын",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/ru/shaar-waterfall.md",
+    "field": "text",
+    "before": "Наркин",
+    "after": "Нарын",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/ru/eki-naryn-valley.md",
+    "field": "text",
+    "before": "Наркин",
+    "after": "Нарын",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/ru/naryn.md",
+    "field": "text",
+    "before": "Наркин",
+    "after": "Нарын",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/ru/chuy-region.md",
+    "field": "seo.description",
+    "before": "Откройте для себя предгорные ущелья Чуйской области, Ала-Арча, Бурана и простые в использовании маршруты из Бишкека с практическими советами по однодневной…",
+    "after": "Чуйская область: ущелья Ала-Арча и Аламедин, башня Бурана и маршруты из Бишкека. Что посмотреть, как добраться и как спланировать однодневную поездку."
+  },
+  {
+    "path": "src/content/destinations/ru/issyk-ata-gorge.md",
+    "field": "seo.description",
+    "before": "Запланируйте посещение Иссык-Атинского ущелья недалеко от Бишкека, с заметками о его термально-весеннем курорте, горных прогулках и отдельных мероприятиях…",
+    "after": "Иссык-Атинское ущелье у Бишкека: термальные источники, санаторий и пешие маршруты. Как добраться, что проверить перед поездкой и где остановиться."
+  },
+  {
+    "path": "src/content/destinations/ru/kirov-reservoir.md",
+    "field": "seo.description",
+    "before": "Посетите Кировское водохранилище в качестве ландшафтной остановки в западном Таласе, с практическими заметками об использовании ирригации, уровне воды и…",
+    "after": "Кировское водохранилище в Таласской области: виды на воду и горы, подъезд и сезонные изменения уровня воды. Как выбрать безопасное место для остановки."
+  },
+  {
+    "path": "src/content/destinations/ru/museum-przewalski.md",
+    "field": "seo.description",
+    "before": "Посетите мемориальный музей Пржевальского недалеко от Каракола для ознакомления с контекстом экспедиций исследователя в Центральной Азии, памятником и местом…",
+    "after": "Мемориальный музей Пржевальского у Каракола: экспедиции по Центральной Азии, памятник и могила исследователя. Как спланировать посещение."
+  },
+  {
+    "path": "src/content/destinations/ru/naryn.md",
+    "field": "seo.description",
+    "before": "Используйте Нарын в качестве практической базы для внутреннего Тянь-Шаня, с городскими услугами и дальнейшими маршрутами в Ат-Баши, Таш-Рабат и высокогорные…",
+    "after": "Нарын — город на одноимённой реке и база для поездок в Таш-Рабат, Ат-Баши и горные долины. Как добраться, где остановиться и что подготовить перед выездом."
+  },
+  {
+    "path": "src/content/destinations/ru/russian-orthodox-holy-trinity-cathedral.md",
+    "field": "seo.description",
+    "before": "Посмотрите на деревянный православный собор Каракола и узнайте, как землетрясения, богослужения и изменение общественного использования сформировали его…",
+    "after": "Свято-Троицкий собор в Караколе: деревянная архитектура, история восстановления после землетрясения и правила посещения действующего православного храма."
+  },
+  {
+    "path": "src/content/destinations/ru/toktogul-water-reservoir.md",
+    "field": "seo.description",
+    "before": "Посмотрите Токтогульское водохранилище с разрешенных общественных точек зрения и узнайте, как рабочая гидроэнергетика и ирригационный ландшафт формируют долину…",
+    "after": "Токтогульское водохранилище на реке Нарын: горные виды, работа ГЭС и сезонный уровень воды. Как выбрать разрешённую и безопасную точку для остановки."
+  },
+  {
+    "path": "src/content/destinations/ru/tuz-kol-dead-lake.md",
+    "field": "seo.description",
+    "before": "Посетите Туз-Коль, небольшое соленое озеро недалеко от южного берега Иссык-Куля, с практическими заметками о доступе, купании и непроверенных заявлениях о…",
+    "after": "Туз-Коль — солёное озеро у южного берега Иссык-Куля. Как добраться, что учитывать при купании и почему не стоит полагаться на обещания лечебного эффекта."
+  },
+  {
+    "path": "src/content/destinations/en/sary-jaz.md",
+    "field": "seo.title",
+    "before": "Sary-Jaz — the ghost town beyond the Chon-Ashu pass",
+    "after": "Sary-Jaz valley — beyond the Chon-Ashuu pass"
+  },
+  {
+    "path": "src/content/destinations/ru/sary-jaz.md",
+    "field": "seo.title",
+    "before": "Сары-Джаз — город-призрак за перевалом Чон-Ашу",
+    "after": "Долина Сары-Джаз — за перевалом Чон-Ашуу"
+  },
+  {
+    "path": "src/content/destinations/de/sary-jaz.md",
+    "field": "seo.title",
+    "before": "Sary-Jaz – die Geisterstadt jenseits des Chon-Ashu-Passes",
+    "after": "Sary-Jaz-Tal — jenseits des Chon-Ashuu-Passes"
+  },
+  {
+    "path": "src/content/destinations/fr/sary-jaz.md",
+    "field": "seo.title",
+    "before": "Sary-Jaz — la ville fantôme au-delà du col de Chon-Ashu",
+    "after": "Vallée du Sary-Jaz — au-delà du col de Chon-Ashuu"
+  },
+  {
+    "path": "src/content/destinations/ru/ratsek-cabin.md",
+    "field": "text",
+    "before": "Рацек Хат",
+    "after": "Хижина Рацека",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/ru/dolon-pass.md",
+    "field": "text",
+    "before": "Проездной Dolon Pass",
+    "after": "Перевал Долон",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/ru/sarkent-national-park.md",
+    "field": "text",
+    "before": "Природный парк Саркен",
+    "after": "Природный парк Саркент",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/ru/too-ashu-pass.md",
+    "field": "text",
+    "before": "Слишком Ашуу Пасс",
+    "after": "Перевал Тоо-Ашуу",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/ru/maiden-tears-waterfall.md",
+    "field": "text",
+    "before": "Дева слезы водопад",
+    "after": "Водопад «Девичьи слёзы»",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/ru/kyzart-pass.md",
+    "field": "text",
+    "before": "Проездной Kyzart Pass",
+    "after": "Перевал Кызарт",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/ru/kyrgyz-ata-national-park.md",
+    "field": "text",
+    "before": "Национальный парк Кыргызстан-Ата",
+    "after": "Национальный парк Кыргыз-Ата",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/fr/song-kul.md",
+    "field": "text",
+    "before": "Chanson-Kul",
+    "after": "Song-Kul",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/fr/ak-sai-valley.md",
+    "field": "text",
+    "before": "À Bashi",
+    "after": "At-Bashi",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/fr/ancient-settlement-koshoy-korgon.md",
+    "field": "text",
+    "before": "À Bashi",
+    "after": "At-Bashi",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/fr/kyrgyz-ata-national-park.md",
+    "field": "text",
+    "before": "Parc National Kirghizstan-Ata",
+    "after": "Parc national de Kyrgyz-Ata",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/fr/kyrgyz-ata-national-park.md",
+    "field": "text",
+    "before": "Kirghizstan-Ata",
+    "after": "Kyrgyz-Ata",
+    "occurrences": 3
+  },
+  {
+    "path": "src/content/destinations/fr/at-bashi.md",
+    "field": "text",
+    "before": "À Bashi",
+    "after": "At-Bashi",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/fr/kara-keche-pass.md",
+    "field": "text",
+    "before": "Carte Kara-Keche",
+    "after": "Col de Kara-Keche",
+    "occurrences": 1
+  },
+  {
+    "path": "src/content/destinations/en/bishkek.md",
+    "field": "geography/history",
+    "before": "on the northern edge of the Chuy valley",
+    "after": "in the Chuy valley"
+  },
+  {
+    "path": "src/content/destinations/en/bishkek.md",
+    "field": "geography/history",
+    "before": "Founded as the Russian fortress of\nPishpek in 1878",
+    "after": "Pishpek became a district centre in 1878, following an earlier Kokand fortress"
+  },
+  {
+    "path": "src/content/destinations/ru/bishkek.md",
+    "field": "geography/history",
+    "before": "у северного края Чуйской долины",
+    "after": "в Чуйской долине"
+  },
+  {
+    "path": "src/content/destinations/ru/bishkek.md",
+    "field": "geography/history",
+    "before": "Основанный как российская крепость Пишпек в 1878 году",
+    "after": "Ставший уездным центром Пишпек в 1878 году"
+  },
+  {
+    "path": "src/content/destinations/de/bishkek.md",
+    "field": "geography/history",
+    "before": "am nördlichen Rand des Chuy-Tals",
+    "after": "im Chuy-Tal"
+  },
+  {
+    "path": "src/content/destinations/de/bishkek.md",
+    "field": "geography/history",
+    "before": "1878 als russische Festung Pishpek gegründet",
+    "after": "1878 zum Bezirkszentrum Pishpek geworden"
+  },
+  {
+    "path": "src/content/destinations/fr/bishkek.md",
+    "field": "geography/history",
+    "before": "au nord de la vallée de Chuy",
+    "after": "dans la vallée de Chuy"
+  },
+  {
+    "path": "src/content/destinations/fr/bishkek.md",
+    "field": "geography/history",
+    "before": "Fondée en tant que forteresse russe de Pishpek en 1878",
+    "after": "Devenue centre de district sous le nom de Pishpek en 1878"
+  },
+  {
+    "path": "src/content/destinations/en/osh.md",
+    "field": "intro",
+    "before": "the country's only UNESCO World Heritage cultural site",
+    "after": "a UNESCO World Heritage cultural site"
+  },
+  {
+    "path": "src/content/destinations/ru/osh.md",
+    "field": "intro",
+    "before": "единственного в стране объекта культурного наследия ЮНЕСКО",
+    "after": "объекта Всемирного наследия ЮНЕСКО"
+  },
+  {
+    "path": "src/content/destinations/de/osh.md",
+    "field": "intro",
+    "before": "die einzige UNESCO-Weltkulturerbestätte des Landes",
+    "after": "eine UNESCO-Weltkulturerbestätte"
+  },
+  {
+    "path": "src/content/destinations/fr/osh.md",
+    "field": "intro",
+    "before": "le seul site culturel du pays inscrit au patrimoine mondial de l'UNESCO",
+    "after": "un site inscrit au patrimoine mondial de l'UNESCO"
+  },
+  {
+    "path": "src/content/destinations/ru/pobeda-peak.md",
+    "field": "name",
+    "before": "Пик Победа",
+    "after": "Пик Победы"
+  },
+  {
+    "path": "src/content/destinations/ru/pobeda-peak.md",
+    "field": "seo.title",
+    "before": "Экспедиционный гид по Победе пика | Кыргызстан",
+    "after": "Пик Победы — высотная экспедиция в Тянь-Шане"
+  },
+  {
+    "path": "src/content/destinations/ru/pyramidalniy-peak.md",
+    "field": "name",
+    "before": "Пирамидный пик",
+    "after": "Пик Пирамидальный"
+  },
+  {
+    "path": "src/content/destinations/ru/pyramidalniy-peak.md",
+    "field": "seo.title",
+    "before": "Пирамидальный пик - альпинистский гид",
+    "after": "Пик Пирамидальный — альпинизм в Туркестанском хребте"
+  },
+  {
+    "path": "src/content/destinations/ru/chon-ak-suu-gorge.md",
+    "field": "name",
+    "before": "Ущелье Чон Ак-Суу",
+    "after": "Ущелье Чон-Ак-Суу"
+  },
+  {
+    "path": "src/content/destinations/ru/chon-ak-suu-gorge.md",
+    "field": "seo.title",
+    "before": "Чон Ак-Суу (Григорьев) Ущелье гид | Иссык-Куль",
+    "after": "Ущелье Чон-Ак-Суу (Григорьевское) — Иссык-Куль"
+  },
+  {
+    "path": "src/content/destinations/ru/west-karakol.md",
+    "field": "name",
+    "before": "Западная Каракольская долина",
+    "after": "Долина Западного Каракола"
+  },
+  {
+    "path": "src/content/destinations/ru/west-karakol.md",
+    "field": "seo.title",
+    "before": "Западно-Каракольская долина гид | Суусамыр, Кыргызстан",
+    "after": "Долина Западного Каракола — горные маршруты у Суусамыра"
+  },
+  {
+    "path": "src/content/destinations/ru/baetov.md",
+    "field": "name",
+    "before": "Баетов и окрестные долины",
+    "after": "Баетово и окрестные долины"
+  },
+  {
+    "path": "src/content/destinations/ru/baetov.md",
+    "field": "seo.title",
+    "before": "Баетов и окрестные долины | Нарынская область",
+    "after": "Баетово и окрестные долины — Нарынская область"
+  },
+  {
+    "path": "src/content/destinations/en/bishkek.md",
+    "field": "history wording",
+    "before": "Pishpek became a district centre in 1878, following an earlier Kokand fortress, it became Frunze under Soviet rule in 1926 and was renamed Bishkek at\nindependence in 1991.",
+    "after": "Pishpek became a district centre in 1878. The city was renamed Frunze in 1926 and Bishkek in 1991."
+  },
+  {
+    "path": "src/content/destinations/ru/bishkek.md",
+    "field": "history wording",
+    "before": "Ставший уездным центром Пишпек в 1878 году, при советской власти он стал Фрунзе в 1926 году и был переименован в Бишкек после обретения независимости в 1991 году.",
+    "after": "В 1878 году Пишпек стал уездным центром, в 1926 году был переименован во Фрунзе, а в 1991 году — в Бишкек."
+  },
+  {
+    "path": "src/content/destinations/de/bishkek.md",
+    "field": "history wording",
+    "before": "1878 zum Bezirkszentrum Pishpek geworden, wurde sie 1926 unter sowjetischer Herrschaft zu Frunze und wurde mit der Unabhängigkeit 1991 in Bischkek umbenannt.",
+    "after": "Pishpek wurde 1878 zum Bezirkszentrum. Die Stadt erhielt 1926 den Namen Frunze und wurde 1991 in Bischkek umbenannt."
+  },
+  {
+    "path": "src/content/destinations/fr/bishkek.md",
+    "field": "history wording",
+    "before": "Devenue centre de district sous le nom de Pishpek en 1878, elle est devenue Frunze sous le régime soviétique en 1926 et a été rebaptisée Bichkek à l'indépendance en 1991.",
+    "after": "Pishpek est devenue un centre de district en 1878. La ville a été rebaptisée Frunze en 1926, puis Bichkek en 1991."
+  },
+  {
+    "path": "src/content/destinations/en/bishkek.md",
+    "field": "sources (added)",
+    "before": null,
+    "after": {
+      "label": "Bishkek City Hall — City history",
+      "url": "https://www.bishkek.gov.kg/ru/history",
+      "confirms": "City setting in the Chuy valley and district administration established in 1878",
+      "retrieved": "2026-11-24"
+    }
+  },
+  {
+    "path": "src/content/destinations/ru/bishkek.md",
+    "field": "sources (added)",
+    "before": null,
+    "after": {
+      "label": "Bishkek City Hall — City history",
+      "url": "https://www.bishkek.gov.kg/ru/history",
+      "confirms": "City setting in the Chuy valley and district administration established in 1878",
+      "retrieved": "2026-11-24"
+    }
+  },
+  {
+    "path": "src/content/destinations/de/bishkek.md",
+    "field": "sources (added)",
+    "before": null,
+    "after": {
+      "label": "Bishkek City Hall — City history",
+      "url": "https://www.bishkek.gov.kg/ru/history",
+      "confirms": "City setting in the Chuy valley and district administration established in 1878",
+      "retrieved": "2026-11-24"
+    }
+  },
+  {
+    "path": "src/content/destinations/fr/bishkek.md",
+    "field": "sources (added)",
+    "before": null,
+    "after": {
+      "label": "Bishkek City Hall — City history",
+      "url": "https://www.bishkek.gov.kg/ru/history",
+      "confirms": "City setting in the Chuy valley and district administration established in 1878",
+      "retrieved": "2026-11-24"
+    }
+  }
+]

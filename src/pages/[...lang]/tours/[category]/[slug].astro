@@ -237,7 +237,7 @@ const viewProps: Record<string, string> = {
         )}
       </section>
 
-      <ShyrdakRule variant="contour" class="my-10" />
+      <ShyrdakRule variant="ornament" class="my-10" />
 
       {/* 6 — Elevation profile, then the day-by-day accordion */}
       {d.itinerary.length > 0 && (
@@ -393,6 +393,13 @@ const viewProps: Record<string, string> = {
         </section>
       )}
 
+      <TourEnquiryCard
+        tour={tour}
+        locale={locale}
+        headingId="mobile-enquiry-heading"
+        class="mt-12 lg:hidden"
+      />
+
       {/* 12 — Related: shared destinations rank above shared category */}
       {related.length > 0 && (
         <section aria-labelledby="related" class="mt-12">
@@ -429,7 +436,12 @@ const viewProps: Record<string, string> = {
       )}
     </div>
 
-    <TourEnquiryCard tour={tour} locale={locale} class="lg:sticky lg:top-28" />
+    <TourEnquiryCard
+      tour={tour}
+      locale={locale}
+      headingId="desktop-enquiry-heading"
+      class="hidden lg:sticky lg:top-28 lg:block"
+    />
   </div>
 
   {isPublished(d) && <TourStickyBar tour={tour} locale={locale} />}

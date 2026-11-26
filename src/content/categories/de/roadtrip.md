@@ -1,56 +1,78 @@
 ---
 slug: roadtrip
 locale: de
-name: Kultur-Roadtrips
-intro: Mehrtägige Fahrprogramme durch den Norden oder Süden Kirgisistans, rund um Seen,
-  Schluchten und Sommerweiden, mit kurzen Spaziergängen statt langen Trekkingtagen.
-longDescription: Dies sind die Programme für einen ersten Besuch. Sie legen den Weg über die
-  Straße zurück, halten an, wo es etwas gibt, wofür es sich lohnt, anzuhalten, und bringen Sie
-  für ein oder zwei Nächte in eine Jurte, ohne dass Sie etwas mitnehmen müssen.
+name: Kultur- und Rundreisen
+intro: Mehrtägige Rundreisen durch den Norden oder Süden Kirgisistans, zu Seen, Schluchten und
+  Sommerweiden – mit kurzen Spaziergängen statt langer Trekkingetappen.
+longDescription: Diese Programme eignen sich gut für eine erste Reise durch das Land. Die
+  meisten Strecken werden im Fahrzeug zurückgelegt, ergänzt durch sorgfältig ausgewählte Stopps
+  und ein bis zwei Übernachtungen in Jurten. Einen schweren Rucksack müssen Sie nicht tragen.
 heroImage: ../../../assets/jailoo.jpg
 order: 1
 faq:
-  - question: Wie viel Gehen ist erforderlich?
-    answer: An den meisten Tagen ein oder zwei Stunden und nichts, was außer einem bequemen Paar
-      Turnschuhen Stiefel erfordert. Bei diesen Programmen geht es um Fahrten zwischen Orten, an
-      denen sich ein Stopp lohnt, mit kurzen Spaziergängen in Schluchten und hinauf zu
-      Aussichtspunkten. Wenn Sie volle Wandertage wünschen, schauen Sie sich stattdessen unsere
-      Trekkingtouren an.
+  - question: Wie viel wird auf diesen Reisen gewandert?
+    answer: An den meisten Tagen gehen Sie höchstens ein bis zwei Stunden; bequeme Sportschuhe
+      reichen dafür aus. Im Mittelpunkt stehen die Fahrten zwischen den Sehenswürdigkeiten,
+      ergänzt durch kurze Spaziergänge in Schluchten und zu Aussichtspunkten. Wenn Sie ganze Tage
+      zu Fuß unterwegs sein möchten, ist eine Trekkingtour die bessere Wahl.
   - question: Sind die Jurtennächte angenehm?
-    answer:
-      Sie sind warm, sauber und einfach. Geschlafen wird auf Filzmatratzen auf dem Boden einer
-      Gemeinschaftsjurte, meist zu viert bis fünf Personen, unter dicken Bettdecken. Es gibt
-      einen Herd und draußen gibt es einen langen Abhang. Die Familien, die uns beherbergen,
-      wohnen dort den Sommer über; Dies ist ihr Zuhause und nicht eine Rekonstruktion, worum es
-      geht.
+    answer: >-
+      Die Unterkünfte sind warm, sauber und komfortabel. Gästejurten sind häufig mit Betten,
+      Matratzen, Bettwäsche und dicken Decken ausgestattet. Jurten gibt es in verschiedenen
+      Größen: sowohl geräumige Gemeinschaftsjurten als auch kleine Zweibettjurten. Ob Duschen und
+      Toiletten, Heizung oder Strom vorhanden sind, hängt vom jeweiligen Camp ab. Die genauen
+      Ausstattungsmerkmale sollten deshalb vorab geklärt werden.
   - question: Sind diese Rundreisen für Kinder geeignet?
-    answer: 'Ja, mit einer Einschränkung: Die Fahrtage sind lang und die Straßen stellenweise
-      holprig. Song-Kul ist mit 3.016 m hoch für kleine Kinder. Teilen Sie uns bei Ihrer Anfrage
-      das Alter mit und wir sagen Ihnen ehrlich, ob ein bestimmtes Programm funktioniert, oder
-      schlagen ein kürzeres vor.'
-  - question: Wie lang sind die Fahrtage?
-    answer:
-      Vier bis sieben Stunden auf der längsten Strecke, ein oder zwei auf der kürzesten. In
-      jeder Reiseroute sind die Distanz und die Stunden für jeden Tag angegeben, außerdem wird
-      angegeben, wo der Untergrund aus Schotter und nicht aus Asphalt besteht.
+    answer: Ja, allerdings sind einige Fahrtage lang und die Straßen stellenweise holprig. Der
+      Song-Kul liegt auf 3.016 m und damit für kleine Kinder bereits recht hoch. Nennen Sie uns
+      bei der Anfrage das Alter der Kinder; wir sagen Ihnen offen, ob die gewünschte Reise passt,
+      oder schlagen eine kürzere Route vor.
+  - question: Wie lange dauern die Fahrten?
+    answer: An den längsten Tagen vier bis sieben Stunden, an den kürzesten ein bis zwei. Für
+      jeden Reisetag nennen wir Entfernung und Fahrzeit sowie die Abschnitte, die über Schotter
+      statt Asphalt führen.
 seo:
-  title: Kultur-Roadtrips in Kirgisistan – Seen und Jurten
+  title: Kultur- und Rundreisen in Kirgisistan – Seen und Jurten
   description: 'Mehrtägige Kultur- und Rundreisen mit Seen, Schluchten und Jurtenübernachtungen;
     kurze Spaziergänge statt langer Trekkingtage.'
   keywords:
     - Kirgisistan-Touren
     - Kultur-Rundreise Kirgisistan
     - Issyk-Kul-Tour
-    - Aufenthalt in der Song-Kul-Jurte
+    - Jurtenübernachtung am Song-Kul
     - Reiseroute Kirgisistan
 ---
 
-Wenn Sie noch nie in Zentralasien waren, können Sie hier beginnen. Diese Rundreisen führen weit: drei Regionen in zehn Tagen, zwei der großen Seen, ein oder zwei Pässe über 3.000 m und ein oder zwei Nächte in einer Jurte auf der Sommerweide – ohne dass Sie einen Rucksack tragen oder acht Stunden lang laufen müssen.
+Wenn Sie Zentralasien zum ersten Mal besuchen, sind diese Rundreisen ein guter Einstieg. In
+zehn Tagen lernen Sie mehrere Regionen kennen, sehen zwei der großen Seen und überqueren ein
+oder zwei Pässe oberhalb von 3.000 m. Dazu kommen ein oder zwei Nächte in einer Jurte auf der
+Sommerweide – ohne schweren Rucksack und ohne achtstündige Wanderetappen.
 
-Die nördlichen Programme führen von Bischkek durch das Chui-Tal zum Issyk-Kul, dem zweitgrößten Alpensee der Welt, der trotz seiner Lage auf 1.607 m nie zufriert. Von dort verläuft die Route östlich entlang der Küste, die Schluchten Altyn-Arashan und Jeti-Oguz hinauf, über das Arabel-Plateau auf fast 3.900 m Höhe und hinunter zum Song-Kul, einem Bergsee, der von Weiden umgeben ist und zu dem Familien von Juni bis September ihre Tiere bringen. Die südlichen Programme überqueren die Berge nach Osch und zum Rand von Fergana, einem in fast jeder Hinsicht anderen Land – usbekischsprachiges, heißeres, älteres Land, das um Basare herum gebaut ist, auf denen seit zweitausend Jahren auf dem gleichen Gebiet Handel betrieben wird.
+Die nördlichen Programme führen von Bischkek durch das Chui-Tal zum Issyk-Kul, dem
+zweitgrößten Hochgebirgssee der Welt. Obwohl er auf 1.607 m liegt, friert er nicht zu. Von
+dort verläuft die Route am Ufer nach Osten, hinauf in die Schluchten Altyn-Arashan und
+Jeti-Oguz, weiter auf das fast 3.900 m hohe Arabel-Plateau und schließlich zum Song-Kul. Der
+Hochgebirgssee ist von Weiden umgeben, auf die Familien von Juni bis September ihr Vieh
+bringen. Die südlichen Programme führen über die Berge nach Osch und an den Rand des
+Ferganatals. Dort zeigt sich Kirgisistan von einer anderen Seite: heißer, stärker usbekisch
+geprägt und mit Städten, deren Leben seit Jahrhunderten von den Basaren bestimmt wird.
 
-Die Tage sind rund ums Autofahren strukturiert, aber keine langen Tage zum Selbstzweck. In jeder Reiseroute sind die Entfernung und die Stunden angegeben sowie die Stelle, an der die Straße in Schotter übergeht. Wir halten an einer Filzwerkstatt in Kochkor, am Petroglyphenfeld oberhalb von Cholpon-Ata, am Burana-Turm, bei einem Familienessen – denn auf dem Boden zwischen den Sehenswürdigkeiten befindet sich tatsächlich der größte Teil des Landes.
+Die Fahrten nehmen einen wichtigen Teil des Tages ein, doch auch der Weg gehört zur Reise.
+Für jeden Tag nennen wir Entfernung, Fahrzeit und die Abschnitte, auf denen Asphalt in
+Schotter übergeht. Unterwegs besuchen wir eine Filzwerkstatt in Kochkor, das Petroglyphenfeld
+oberhalb von Cholpon-Ata und den Burana-Turm oder essen bei einer örtlichen Familie. Das Land
+erschließt sich nicht nur an bekannten Sehenswürdigkeiten, sondern auch auf den Strecken
+dazwischen.
 
-Die Jurtenabende sind der Teil, an den sich die Menschen erinnern. Sie sind auch der Teil, der am häufigsten falsch dargestellt wird: Man schläft auf dem Boden einer gemeinsamen Jurte auf Filzmatratzen unter schweren Steppdecken, mit einem Ofen in der Mitte und einem langen Gefälle außen. Es ist warm und einfach, und die Familie, deren Jurte es ist, wohnt dort die ganze Saison über. Das ist eine Arbeitsweide, keine Demonstration, und der Unterschied ist bereits eine Stunde nach der Ankunft offensichtlich.
+Besonders in Erinnerung bleiben meist die Nächte in den Jurten. Gästejurten sind häufig warm
+und komfortabel und verfügen über Betten, Matratzen, Bettwäsche und dicke Decken. Es gibt
+sowohl geräumige Gemeinschaftsjurten als auch kleine Zweibettjurten. Ob Duschen und Toiletten,
+Heizung oder Strom vorhanden sind, hängt vom jeweiligen Camp ab; die Ausstattung sollte
+deshalb vorab geklärt werden. Die Camps liegen auf bewirtschafteten Sommerweiden und nicht in
+einer eigens aufgebauten Kulisse. Das alltägliche Leben auf dem Jailoo geht während Ihres
+Aufenthalts weiter.
 
-Diese Programme eignen sich für Reisende, die in zehn Tagen viel sehen möchten, für Familien mit älteren Kindern und für alle, die ihre Energie lieber mit Suchen als mit Wandern verbringen möchten. Wenn Sie Lust auf Wandern haben, fahren unsere Trekking- und Jeep-Kategorien zu härteren Bedingungen in fast dasselbe Land.
+Diese Reisen eignen sich für Gäste, die in relativ kurzer Zeit viel vom Land sehen möchten,
+für Familien mit älteren Kindern und für alle, die Kirgisistan ohne lange Fußmärsche erleben
+wollen. Wenn Sie den Schwerpunkt auf Wandern legen, wählen Sie besser eine Trekkingtour. Für
+abgelegene Regionen und besonders schwierige Straßen ist eine Jeep-Tour geeigneter.

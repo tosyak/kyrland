@@ -1,7 +1,7 @@
 ---
 slug: moldo-ashu-pass
 locale: ru
-name: Проход Молдо-Ашу
+name: "Перевал Молдо-Ашуу"
 altNames:
 - Moldo-Ashuu
 - Moldo Ashuu
@@ -49,7 +49,7 @@ sources:
   retrieved: 2026-11-05
 featured: false
 seo:
-  title: Moldo-Ashu Pass Guide | Путь Сун-Куль
+  title: "Перевал Молдо-Ашуу — южный подъезд к Сон-Кулю"
   description: Планируйте южную дорогу Молдо-Ашу в направлении Сун-Куля, с заметками о различиях
     маршрутов, сезонном снеге и ограниченных услугах.
   keywords:

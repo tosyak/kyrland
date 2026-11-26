@@ -2,38 +2,38 @@
 slug: mountaineering
 locale: de
 name: Bergsteigen
-intro: Aufstiege von einem ersten nichttechnischen Gipfel in Ala-Archa zu einer achtzehntägigen
-  Expedition im Kuilu-Gebirge im zentralen Tien Shan.
-longDescription: Die Studiengänge werden nach dem russischen System bewertet und die Note ist
-  auf jeder Seite angegeben. Einführungskurse setzen keine Erfahrung voraus; Bei den
-  Expeditionen wird davon ausgegangen, dass Sie Seilarbeiten, eine Gletscherreise und einen
-  Gipfel hinter sich haben.
+intro: Bergtouren von einem ersten technisch einfachen Gipfel in Ala-Archa bis zu einer
+  achtzehntägigen Expedition ins Kuilu-Gebirge im zentralen Tien Shan.
+longDescription: Die Routen werden nach dem russischen Schwierigkeitssystem bewertet; die
+  jeweilige Kategorie steht auf jeder Tourseite. Einführungskurse setzen keine Erfahrung
+  voraus. Für Expeditionen sollten Sie bereits mit Seilarbeit, Gletscherbegehungen und
+  Gipfeltouren vertraut sein.
 heroImage: ../../../assets/pass.jpg
 order: 3
 faq:
-  - question: Was bedeutet eine russische Note wie 1B?
+  - question: Was bedeutet eine russische Kategorie wie 1B?
     answer:
-      Das russische System verläuft von 1A bis 6B und bewertet die gesamte Route, nicht nur
-      den schwierigsten Zug. 1A ist ein Aufstieg über steiles Gelände; 1B fügt einfachen Stein
-      oder Schnee hinzu, wenn ein Seil verwendet wird; 2A und höher bringen anhaltendes
-      technisches Klettern. Unsere Einführungsprogramme funktionieren bei 1B, was für jemanden
-      geeignet ist, der fit ist und noch nie geklettert ist. Auf jeder Tourseite ist die Note
-      angegeben.
-  - question: Benötige ich eine eigene technische Ausstattung?
-    answer: Bringen Sie Stiefel, Geschirr und einen Helm mit, falls vorhanden. Seile, Eispickel,
-      Steigeisen und Gruppenausrüstung werden bereitgestellt. Persönliche Ausrüstung können wir
-      vor Ort ausleihen. Auf der Tourseite ist aufgeführt, was enthalten ist und was nicht.
+      Das russische System reicht von 1A bis 6B und bewertet die gesamte Route, nicht nur die
+      schwierigste Einzelstelle. 1A bezeichnet einen einfachen Aufstieg in steilem Gelände. Bei
+      1B können leichte Fels- oder Schneepassagen mit Seilsicherung hinzukommen; ab 2A wird die
+      technische Kletterei länger und anspruchsvoller. Unsere Einführungskurse bewegen sich im
+      Bereich 1B und eignen sich für fitte Teilnehmer ohne Vorerfahrung. Die Kategorie steht auf
+      jeder Tourseite.
+  - question: Brauche ich eigene technische Ausrüstung?
+    answer: Bringen Sie Bergschuhe, Klettergurt und Helm mit, wenn Sie eigene besitzen. Seile,
+      Eispickel, Steigeisen und gemeinschaftlich genutzte technische Ausrüstung stellen wir zur
+      Verfügung. Persönliche Ausrüstung kann vor Ort ausgeliehen werden. Eine vollständige Liste
+      der enthaltenen Leistungen finden Sie auf der jeweiligen Tourseite.
   - question: Wie hoch sind die Gipfel?
-    answer: Die ersten Gipfel des Ala-Archa liegen zwischen 3.800 m und 4.200 m. Die
-      Arabel-Syrt-Gipfel liegen zwischen 3.200 und 3.700 m und sind für ihre Höhe ungewöhnlich
-      gut zugänglich. Die Kuilu-Expedition arbeitet oberhalb von 4.500 m. Die Höhe ist nur ein
-      Teil des Bildes – lesen Sie die Note und den Ansatz.
-  - question: Gibt es eine Rettungsdeckung?
-    answer: Zwar gibt es einen staatlichen Rettungsdienst, doch ist dieser für europäische
-      Verhältnisse dünn und langsam, und die Evakuierung per Helikopter ist weder schnell noch
-      garantiert. Eine Reiseversicherung, die ausdrücklich das Bergsteigen bis zur gewünschten
-      Höhe inklusive Rückführung abdeckt, ist bei jedem Programm in dieser Kategorie eine
-      Voraussetzung und kein Vorschlag.
+    answer: Die leichteren Gipfel in Ala-Archa liegen zwischen 3.800 und 4.200 m. Die Gipfel auf
+      den Arabel-Syrts erreichen 3.200 bis 3.700 m und sind für diese Höhe vergleichsweise leicht
+      zugänglich. Die Kuilu-Expedition findet oberhalb von 4.500 m statt. Die Höhe ist jedoch nur
+      ein Faktor; beachten Sie auch die Routenkategorie und den Zustieg.
+  - question: Welche Rettungsmöglichkeiten gibt es?
+    answer: Es gibt einen staatlichen Rettungsdienst, seine Möglichkeiten sind jedoch begrenzt.
+      Eine Evakuierung per Hubschrauber kann lange dauern und ist nicht garantiert. Für alle
+      Programme ist deshalb eine Versicherung vorgeschrieben, die Bergsteigen bis zur geplanten
+      Höhe sowie eine Rückführung ausdrücklich abdeckt.
 seo:
   title: Bergsteigen in Kirgisistan – Kurse und Expeditionen
   description: 'Bergsteigen in Kirgisistan: Einführungskurse in Ala-Archa, Besteigungen in der
@@ -46,12 +46,37 @@ seo:
     - Kirgisistan Alpinkurs
 ---
 
-Der Tien Shan war das Übungsgelände des sowjetischen Bergsteigens, und die Infrastruktur, die ihn hervorbrachte, steht noch immer: Hütten, Zustiegswege, ein Routenbewertungssystem und ein Alplager an der Mündung der Ala-Archa-Schlucht, vierzig Kilometer von Bischkek entfernt, von wo aus Kletterer seit den 1950er Jahren starten.
+Der Tien Shan gehörte zu den wichtigsten Gebieten des sowjetischen Bergsteigens. Ein Teil der
+damals entstandenen Infrastruktur besteht bis heute: Berghütten, Zustiegswege, ein eigenes
+Bewertungssystem und ein Alpinlager am Eingang der Ala-Archa-Schlucht, vierzig Kilometer von
+Bischkek entfernt. Seit den 1950er Jahren brechen Bergsteiger von hier zu ihren Touren auf.
 
-Diese Geschichte ist das praktische Argument für das Klettern hier. Ala-Archa bietet Ihnen einen 4.000 m hohen Gipfel, zwei Autostunden von einem internationalen Flughafen entfernt, mit einer Hütte auf 3.350 m und einem Dutzend Routen ab 1B aufwärts im selben Talkessel. Für jemanden, der eine Erstbesteigung macht, ist es nahezu ideal: kurze Zustiege, keine Gletscherüberquerung auf den einfacheren Routen erforderlich und die Möglichkeit, sich noch am selben Abend in ein warmes Bett zurückzuziehen, wenn das Wetter umschlägt.
+Diese Geschichte macht Ala-Archa zu einem besonders geeigneten Ort für die erste eigene
+Gipfeltour. Nur etwa zwei Autostunden vom internationalen Flughafen entfernt liegen Gipfel über
+4.000 m, die Racek-Hütte auf 3.350 m und mehrere Routen ab Kategorie 1B im selben Talkessel.
+Die Zustiege sind vergleichsweise kurz, auf den leichteren Routen ist nicht immer eine
+Gletscherbegehung nötig, und bei einem Wetterumschwung kann die Gruppe noch am selben Tag zu
+einer warmen Unterkunft absteigen.
 
-Unsere Programme sind dreigeteilt. Der Einführungskurs in Ala-Archa findet sechs Tage lang von der Racek-Hütte aus statt und setzt nichts voraus – Seilarbeit, gemeinsame Fortbewegung, Steigeisentechnik, Gletscherspaltenrettung und einen Gipfel am Ende. Die Arabel-Syrt-Besteigungen erfolgen auf dem Hochplateau oberhalb von Barskoon auf 3.200 bis 3.700 m Höhe, wo die Gipfel für zentralasiatische Verhältnisse bescheiden sind, der Zustieg jedoch eher eine Autofahrt als eine dreitägige Wanderung ist, was sie für eine Woche ungewöhnlich preiswert macht. Die Kuilu-Expedition ist das ernste Ende: achtzehn Tage im zentralen Tien Shan südöstlich von Issyk-Kul, eine Wanderung zum Basislager und vierzehn Tage Aufstiege in einem trockenen, wenig besuchten Gebirge.
+Unsere Angebote gliedern sich in drei Bereiche. Der sechstägige Einführungskurs in Ala-Archa
+hat seine Basis an der Racek-Hütte und setzt keine Vorerfahrung voraus. Sie lernen den Umgang
+mit dem Seil, das Gehen in der Seilschaft und mit Steigeisen sowie die Spaltenbergung. Am Ende
+steht eine Gipfeltour. Die Besteigungen auf den Arabel-Syrts finden auf einem Hochplateau über
+Barskoon in 3.200 bis 3.700 m Höhe statt. Für zentralasiatische Verhältnisse sind die Gipfel
+nicht besonders hoch, der Ausgangspunkt ist jedoch per Fahrzeug statt nach einem dreitägigen
+Zustieg erreichbar. Dadurch eignen sie sich gut für ein einwöchiges Programm.
 
-Die Noten auf diesen Seiten sind russisch, da die Routen in dieser Kategorie bewertet sind, und die Übersetzung in alpine oder UIAA-Äquivalente führt mehr zu Verlusten als zu Klarheit. Wenn ein Studiengang eine Note hat, wird diese angegeben; Wo die Länge davon abhängt, welchen Gipfel Sie wählen, steht auf der Seite auch, dass es sich um Preise pro Person und Tag handelt, anstatt so zu tun, als gäbe es eine Gesamtpaketsumme.
+Die Kuilu-Expedition ist deutlich anspruchsvoller: achtzehn Tage im zentralen Tien Shan
+südöstlich des Issyk-Kul, ein Zustieg zum Basislager und etwa zwei Wochen für Besteigungen in
+einem trockenen, wenig besuchten Gebirge.
 
-Eines sagen wir ganz klar: Rettung ist hier nicht das, was es in Chamonix gibt. Für alles in dieser Kategorie ist eine Versicherung erforderlich, die das Bergsteigen bis zur gewünschten Höhe mit Rückführung abdeckt.
+Wir verwenden die russischen Schwierigkeitskategorien, weil die Routen ursprünglich nach
+diesem System bewertet wurden. Eine Übertragung in die alpine Skala oder die UIAA-Skala würde
+eher verwirren als für Klarheit sorgen. Wo eine feste Kategorie vorliegt, ist sie angegeben.
+Hängt die Dauer von der gewählten Gipfelroute ab, weisen wir ebenfalls darauf hin und nennen
+einen Preis pro Person und Tag statt eines scheinbar festen Pauschalpreises.
+
+Rettungseinsätze können in diesen Bergen erheblich länger dauern als in den Alpen. Deshalb
+ist für jedes Programm dieser Kategorie eine Versicherung vorgeschrieben, die Bergsteigen bis
+zur geplanten Höhe und eine Rückführung ausdrücklich abdeckt. Dies ist eine
+Teilnahmevoraussetzung und keine allgemeine Empfehlung.

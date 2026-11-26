@@ -2,13 +2,14 @@
 slug: trekking-or-horse-riding
 locale: de
 title: Trekking oder Reiten
-question: Sollte ich in Kirgisistan wandern oder reiten gehen?
-verdict: Trekking eignet sich für hohe Seen und Pässe über 3.500 m, wenn Sie mit Tagesrucksack
-  800–1.200 Höhenmeter bewältigen können. Reiten ermöglicht längere Strecken über Weideland und
-  kann bei Reisen mit Kindern oder empfindlichen Knien besser passen. Trekking erreicht Ziele
-  wie Ala-Kul, Ala-Archa und die Zustiege zum Inylchek. Pferde schaffen auf geeigneten Wegen
-  25–30 km am Tag, Wanderer etwa 12–15 km. Beide Reisearten sind körperlich fordernd, jedoch auf
-  unterschiedliche Weise.
+question: Was passt besser zu mir – Trekking oder eine Reittour?
+verdict: >-
+  Wählen Sie Trekking, wenn Sie Bergseen und Pässe über 3.500 m erreichen möchten und mit einem
+  Tagesrucksack 800–1.200 Höhenmeter bewältigen können. Eine Reittour eignet sich besser für
+  längere Strecken über Weideland, für Familien oder für Menschen, denen lange Abstiege Probleme
+  bereiten. Zu Fuß erreicht man Ala-Kul, Ala-Archa und die Zugänge zum Inylchek. Auf geeigneten
+  Wegen legen Pferde dagegen 25–30 km am Tag zurück, Wandernde etwa 12–15 km. Keine der beiden
+  Reisearten ist leichter — die Belastung ist lediglich eine andere.
 options:
   - name: Trekking
     summary: Wandern mit einem Tagesrucksack, 5–7 Stunden am Tag, während ein Fahrzeug oder

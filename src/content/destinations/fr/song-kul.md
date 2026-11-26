@@ -1,7 +1,7 @@
 ---
 slug: song-kul
 locale: fr
-name: Chanson-Kul
+name: "Song-Kul"
 altNames:
   - Son-Kul
   - Song-Köl
@@ -92,7 +92,7 @@ seo:
     'Song-Kul à 3 016 m : lac de 270 km², estives et camps de yourtes. Accès environ de
     juin à septembre ; nuits froides même en août.'
   keywords:
-    - Chanson-Kul
+    - Song-Kul
     - Lac Song Kul Kirghizistan
     - Séjour en yourte Song-Kul
     - lieux à visiter au Kirghizistan
@@ -100,7 +100,7 @@ seo:
 
 Song-Kul est un lac d'eau douce peu profond couvrant environ 270 km² sur un plateau ouvert à 3 016 m d'altitude, entouré de chaînes basses et arrondies et entouré dans toutes les directions de pâturages. C'est le deuxième plus grand lac du Kirghizistan après Issyk-Kul et il ne pourrait guère en être plus différent : pas de villes, pas de route autour du rivage, pas de bâtiments permanents et, huit mois par an, personne n'y habite.
 
-Ce qui vaut le voyage, ce n’est pas l’eau. C’est que Song-Kul est l’un des derniers endroits où la transhumance fonctionne encore comme une économie plutôt que comme un spectacle. À partir de juin, lorsque la neige dégage les cols, les familles d'éleveurs conduisent les moutons, les bovins et les chevaux des vallées autour de Kochkor et de Naryn et vivent sur le plateau dans des yourtes jusqu'en septembre. Les camps de yourtes qui accueillent les visiteurs sont ces mêmes familles qui accueillent des invités payants aux côtés des animaux. Vous dormez à même le sol d'une yourte partagée sur des matelas en feutre, vous mangez ce qui est cuit et vous assistez à la traite parce qu'elle a lieu à dix mètres de là et non parce qu'elle est programmée.
+Ce qui vaut le voyage, ce n’est pas l’eau. C’est que Song-Kul est l’un des derniers endroits où la transhumance fonctionne encore comme une économie plutôt que comme un spectacle. À partir de juin, lorsque la neige dégage les cols, les familles d'éleveurs conduisent les moutons, les bovins et les chevaux des vallées autour de Kochkor et de Naryn et vivent sur le plateau dans des yourtes jusqu'en septembre. Les camps de yourtes qui accueillent les visiteurs sont ces mêmes familles qui accueillent des invités payants aux côtés des animaux. Les yourtes d’accueil sont souvent confortables et équipées de vrais lits surélevés, de matelas, de literie et de couettes épaisses. Vous mangez ce qui est préparé et assistez à la traite parce qu’elle a lieu à dix mètres, et non parce qu’elle est programmée.
 
 **Y arriver est la partie la plus difficile.** Quatre cols atteignent le plateau et tous ne sont pas goudronnés :
 
@@ -119,6 +119,6 @@ Aucun d’entre eux n’est praticable dans une voiture ordinaire et aucun n’e
 
 Deux ou trois nuits est la bonne durée. Un seul ne suffit pas pour cesser d’avoir l’impression d’avoir parcouru un long chemin pour prendre une photo ; quatre, c'est plus de plateau que ce que la plupart des gens souhaitent.
 
-**Où dormez-vous et ce que ça coûte.** Camps de yourtes seulement. Ils sont gérés par les familles d'éleveurs elles-mêmes, facturent par personne, trois repas compris, et sont réservés soit via les offices de tourisme communautaires de Kochkor et Naryn, soit simplement à l'arrivée : en juillet et août, il y a toujours de la place quelque part sur quarante kilomètres de rivage. Ce que vous obtenez est une yourte partagée, des matelas en feutre sur le sol, des couettes épaisses, un poêle à fumier ou à charbon et une longue chute quelque part derrière. Il n’y a pas d’électricité à part un panneau solaire et une ampoule, pas de signal et pas de magasin.
+**Où dormez-vous et ce que ça coûte.** Camps de yourtes seulement. Ils sont gérés par les familles d'éleveurs elles-mêmes, facturent par personne, trois repas compris, et sont réservés soit via les offices de tourisme communautaires de Kochkor et Naryn, soit simplement à l'arrivée : en juillet et août, il y a toujours de la place quelque part sur quarante kilomètres de rivage. Les yourtes d’accueil sont souvent équipées de vrais lits surélevés, de matelas, de literie et de couettes épaisses. Le chauffage, les toilettes, les douches et l’électricité varient selon le camp et doivent être confirmés avant l’arrivée. Il n’y a ni réseau mobile fiable ni magasin autour du lac.
 
 **Deux choses que personne ne mentionne.** La première, ce sont les mouches. Par temps chaud, le plateau est constitué de pâturages abritant plusieurs milliers d'animaux, et autour des camps, au milieu de la journée, c'est exactement ce que l'on sent et le son. La seconde est que le lac n’est pas un lac de baignade : il est peu profond, il fait environ 10 °C au maximum et le fond est mou. Les gens y nagent. Ils le font une fois.

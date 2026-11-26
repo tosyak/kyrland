@@ -24,9 +24,10 @@ export interface Props {
   tour: TourEntry;
   locale: Locale;
   class?: string;
+  headingId?: string;
 }
 
-const { tour, locale, class: className } = Astro.props;
+const { tour, locale, class: className, headingId = 'enquiry-heading' } = Astro.props;
 
 /* Messaging beside the button, pre-filled with this tour. In this market a
    thread converts better than a form and should not be buried. */
@@ -42,9 +43,9 @@ const money = new Intl.NumberFormat(localeTags[locale], {
 
 <aside
   class:list={['border-rule bg-surface horn border p-4', className]}
-  aria-labelledby="enquiry-heading"
+  aria-labelledby={headingId}
 >
-  <h2 id="enquiry-heading" class="sr-only">
+  <h2 id={headingId} class="sr-only">
     {t(locale, 'action.enquire')}
   </h2>
 

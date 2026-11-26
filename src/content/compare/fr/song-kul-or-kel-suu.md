@@ -2,15 +2,17 @@
 slug: song-kul-or-kel-suu
 locale: fr
 title: Song-Kul ou Kel-Suu
-question: 'Song-Kul ou Kel-Suu : quel haut lac dois-je visiter au Kirghizistan ?'
-verdict: Choisissez Song-Kul pour un séjour d'une semaine ou moins, avec nuits en yourte chez
-  les éleveurs et moins de trajets. Kel-Suu convient plutôt à dix jours ou plus, avec un permis
-  frontalier demandé à l'avance. Song-Kul se situe à 3 016 m, à environ trois heures et demie de
-  piste depuis Kochkor, sans permis. Kel-Suu est à 3 514 m, à deux jours de route de Bichkek.
-  Les derniers kilomètres vers l'eau se font à pied ou en bateau. Pour une première visite,
-  Song-Kul est généralement le choix le plus simple.
+question: 'Song-Kul ou Kel-Suu : quel lac d’altitude choisir ?'
+verdict: >-
+  Choisissez Song-Kul si vous disposez d’une semaine au maximum, souhaitez dormir en yourte au
+  milieu des pâturages d’été et préférez limiter les heures de route. Kel-Suu convient mieux à
+  un voyage d’au moins dix jours et nécessite une autorisation demandée à l’avance pour la zone
+  frontalière. Song-Kul se trouve à 3 016 m, à environ trois heures et demie de Kochkor par une
+  route en gravier. Kel-Suu se situe à 3 514 m, à deux jours de route de Bichkek ; les derniers
+  kilomètres se parcourent à pied ou en bateau. Pour un premier voyage au Kirghizistan,
+  Song-Kul est généralement le meilleur choix.
 options:
-  - name: Chanson-Kul
+  - name: Song-Kul
     summary:
       Un lac de 270 km² sur un plateau ouvert, utilisé comme estive de juin à septembre et
       vide le reste de l'année.
@@ -37,7 +39,7 @@ options:
       - label: Dormir
         value: Camps de yourtes seulement ; pas de bâtiment sur le lac
     href: /fr/destinations/song-kul/
-  - name: Kel Suu
+  - name: Kel-Suu
     summary: Un lac en forme de fjord à 3 514 m d'altitude dans la vallée d'Ak-Say, près de la
       frontière chinoise, retenu derrière un barrage anti-éboulement et accessible uniquement
       par un poste de contrôle militaire.

@@ -1,7 +1,7 @@
 ---
 slug: kyzart-pass
 locale: fr
-name: Pass Kyzart
+name: "Col de Kyzart"
 altNames:
 - Kyz-Art
 - Кызарт ашуусу

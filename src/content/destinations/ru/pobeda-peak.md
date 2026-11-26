@@ -1,7 +1,7 @@
 ---
 slug: pobeda-peak
 locale: ru
-name: Пик Победа
+name: "Пик Победы"
 altNames:
 - Jengish Chokusu
 - Victory Peak
@@ -57,7 +57,7 @@ sources:
   retrieved: 2026-11-05
 featured: false
 seo:
-  title: Экспедиционный гид по Победе пика | Кыргызстан
+  title: "Пик Победы — высотная экспедиция в Тянь-Шане"
   description: Понять масштабы, пограничный контроль и экспедиционную логистику за пиком Победа,
     самой высокой вершиной в Кыргызстане и Тянь-Шане.
   keywords:

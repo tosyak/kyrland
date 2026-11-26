@@ -31,12 +31,12 @@ moreQuestions:
     answer:
       Dans la maison Tamga, il y a une chambre pour quatre personnes avec sa propre salle de
       bain, et les chambres twin disposent d'un lit supplémentaire. Les maisons d'hôtes ailleurs
-      sont flexibles à ce sujet ; les camps de yourtes dorment tous ensemble sur le sol, ce que
-      les enfants préfèrent généralement.
+      sont flexibles à ce sujet. Les camps de yourtes proposent souvent de vrais lits avec
+      matelas et literie, et une famille peut partager la même yourte.
     faqGroup: booking
 authorName: Anastasia Yahno
 publishDate: 2026-09-16
-updatedDate: 2026-09-16
+updatedDate: 2026-11-24
 relatedCategories:
   - roadtrip
   - day-trips

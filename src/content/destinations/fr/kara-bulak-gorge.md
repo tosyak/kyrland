@@ -1,7 +1,7 @@
 ---
 slug: kara-bulak-gorge
 locale: fr
-name: Gorge de Kara-Bulak et retraite de montagne
+name: "Gorge de Kara-Bulak"
 altNames:
 - Kara-Bulak
 - Kara Bulak Eco Resort
@@ -54,7 +54,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Guide de retraite de montagne Kara-Bulak | Près de Bichkek
+  title: "Gorge de Kara-Bulak — séjour en montagne près de Bichkek"
   description: Planifiez un séjour ou une courte promenade à Kara-Bulak dans le tract Tatyr, avec des
     notes sur son accès privé et la proximité de Chunkurchak.
   keywords:

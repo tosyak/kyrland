@@ -2,7 +2,7 @@
 slug: rescue-mountain-tashtar-ata
 locale: ru
 bestMonths: []
-name: Таштар-Ата Мемориал Хилл
+name: "Мемориальный холм Таштар-Ата"
 altNames:
 - The Rescue Mountain Tashtar-Ata
 - Mountain of Salvation
@@ -47,7 +47,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Руководство Таштар-Ата | Бишкек, Кыргызстан
+  title: "Таштар-Ата — мемориальный холм у Бишкека"
   description: Посетите мемориал и часовни Таштар-Аты на вершине холма недалеко от Бишкека
     с уважительным руководством по доступу, символике и цели сайта.
   keywords:

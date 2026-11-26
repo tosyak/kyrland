@@ -11,8 +11,8 @@ durationDays: 11
 durationNights: 10
 seasonMonths: [7, 8, 9]
 seasonNote: >-
-  Juli bis Mitte September. Der Kaldamo-Pass nach Kazarman und die Saimaluu-Tash-Strecke stellen die Einschränkung
-  dar: Kaldamo ist normalerweise von Juni bis Oktober geöffnet, Saimaluu-Tash ist jedoch nur von etwa
+  Juli bis Mitte September. Der Kaldama-Pass nach Kazarman und die Saimaluu-Tash-Strecke stellen die Einschränkung
+  dar: Kaldama ist normalerweise von Juni bis Oktober geöffnet, Saimaluu-Tash ist jedoch nur von etwa
   Mitte Juli bis Anfang September frei und kann nach einem strengen Winter das ganze Jahr über unter Schnee
   bleiben.
 maxElevationM: 3346
@@ -135,9 +135,9 @@ itinerary:
   - 'Höhen: Kazarman 1.310 m, Saimaluu-Tash-Becken etwa 3.000 m'
   - 'Fahrt: ca. 70 km Hin- und Rückfahrt, 4 Stunden; plus 3-4 Stunden zu Fuß'
 - day: 6
-  title: Kazarman – Kaldamo-Pass – Jalal-Abad
+  title: Kazarman – Kaldama-Pass – Jalal-Abad
   description: >-
-    Der zweite lange Schottertag, über den Kaldamo-Pass auf 3.062 m und die Westseite hinunter in die
+    Der zweite lange Schottertag, über den Kaldama-Pass auf 3.062 m und die Westseite hinunter in die
     Ausläufer von Fergana. Der Wechsel ist abrupt: Innerhalb von drei Stunden verwandelt sich die Landschaft
     von kahlen Hochweiden in Baumwolle, Mais und Walnüsse, und die Temperatur steigt um zwanzig Grad.
     Jalal-Abad ist ein Kurort mit von Bäumen gesäumten Straßen auf 780 m Höhe.
@@ -149,10 +149,10 @@ itinerary:
   roadSurface: gravel
   roadNote: >-
     Schotter und Dreck über dem Pass, stellenweise schmal mit einem Gefälle auf einer Seite und bei Nässe
-    rutschig. Kaldamo ist normalerweise von Juni bis Oktober geöffnet und der Abschnitt, der am stärksten
+    rutschig. Kaldama ist normalerweise von Juni bis Oktober geöffnet und der Abschnitt, der am stärksten
     von Regen betroffen ist.
   notes:
-  - 'Höhen: Kazarman 1.310 m, Kaldamo-Pass 3.062 m, Jalal-Abad 780 m'
+  - 'Höhen: Kazarman 1.310 m, Kaldama-Pass 3.062 m, Jalal-Abad 780 m'
   - 'Fahrt: 200 km, ca. 7 Stunden'
 - day: 7
   title: Jalal-Abad – Arslanbob
@@ -317,6 +317,6 @@ seo:
     Elftägige Überfahrt im Geländewagen von Bischkek nach Osch über Suusamyr, Song-Kul, Kazarman, Saimaluu-Tash
     und Arslanbob. Juli bis Mitte September.
 ---
-Dies ist der alte Weg durch das Land: nicht die asphaltierte Autobahn Bischkek-Osch durch Toktogul, sondern die Linie durch die Mitte über Song-Kul und den Kaldamo-Pass nach Kazarman, die zwei volle Tage lang Schotter ist und durch Land führt, wo die Straße das Einzige ist, was sich seit einem Jahrhundert verändert hat.
+Dies ist der alte Weg durch das Land: nicht die asphaltierte Autobahn Bischkek-Osch durch Toktogul, sondern die Linie durch die Mitte über Song-Kul und den Kaldama-Pass nach Kazarman, die zwei volle Tage lang Schotter ist und durch Land führt, wo die Straße das Einzige ist, was sich seit einem Jahrhundert verändert hat.
 
 Sie endet im Süden, einem anderen Ort – usbekisch sprechend, heißer, älter, rund um das Fergana-Tal und seine Basare gebaut – und der Kontrast über elf Tage hinweg ist der Sinn der Reise.

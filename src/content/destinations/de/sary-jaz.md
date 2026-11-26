@@ -75,7 +75,7 @@ sources:
 featured: false
 order: 34
 seo:
-  title: Sary-Jaz – die Geisterstadt jenseits des Chon-Ashu-Passes
+  title: "Sary-Jaz-Tal — jenseits des Chon-Ashuu-Passes"
   description:
     'Sary-Jaz: abgelegenes Grenztal mit der früheren Bergbaustadt Engilchek. Zufahrt ab
     Karakol über den 3.822 m hohen Chon-Ashu-Pass.'

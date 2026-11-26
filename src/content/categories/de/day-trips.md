@@ -1,35 +1,37 @@
 ---
 slug: day-trips
 locale: de
-name: Tagesausflüge und Add-Ons
-intro: 'Einzelne Tage und kurze Sitzungen, die sich an ein längeres Programm anschließen lassen:
-  ein Tag in Ala-Archa, eine Rock-Session, ein Filz-Workshop, eine Adlerjagd-Vorführung.'
-longDescription: Dies sind keine eigenständigen Feiertage. Sie füllen einen freien Tag zu Beginn
-  oder am Ende einer längeren Tour oder fügen vor einem Bergsteigerprogramm eine
-  Geschicklichkeitseinheit hinzu. Einige dauern weniger als eine Stunde.
+name: Tagesausflüge und Zusatzaktivitäten
+intro: Tagesausflüge und kurze Aktivitäten, die sich mit einer längeren Reise verbinden lassen –
+  etwa ein Tag in Ala-Archa, ein Klettertraining, ein Filzworkshop oder eine Vorführung mit
+  Jagdadlern.
+longDescription: Die meisten Angebote ergänzen eine mehrtägige Reise. Sie füllen einen freien
+  Tag am Anfang oder Ende des Programms oder dienen als Vorbereitung auf einen Bergsteigerkurs.
+  Einige Aktivitäten dauern weniger als eine Stunde.
 heroImage: ../../../assets/felt.jpg
 order: 8
 faq:
-  - question: Kann ich diese einzeln buchen?
-    answer: Einige davon. Der Ala-Archa-Tag und der Zelenkovoy-Aufstieg funktionieren als
-      eigenständige Buchungen ab Bischkek. Der Filz-Workshop und die Adlerjagd-Vorführung sind
-      in der Regel an ein längeres Programm angeschlossen, da der Transfer allein mehr kostet
-      als die Aktivität.
+  - question: Kann ich diese Aktivitäten einzeln buchen?
+    answer: Teilweise. Den Ausflug nach Ala-Archa und die Besteigung des Zelenkovoy-Gipfels
+      können Sie separat ab Bischkek buchen. Der Filzworkshop und die Vorführung mit Jagdadlern
+      werden meist in eine längere Reise eingebunden, da ein eigener Transfer mehr kosten kann
+      als die Aktivität selbst.
   - question: Wie viel Vorlaufzeit benötigen Sie?
-    answer: Für die meisten zwei oder drei Tage und eine Woche für den Zelenkovoy-Aufstieg, der
-      einen Führer mit der richtigen Zertifizierung und einem Wetterfenster erfordert. Wenn Sie
-      bereits mit uns unterwegs sind, können wir oft auch tageweise einen Workshop vereinbaren.
-  - question: Sind diese für Kinder geeignet?
-    answer: Der Filz-Workshop und die Adler-Vorführung, ja, und beide funktionieren gut für sie.
-      Ala-Archa hängt davon ab, wie weit Sie das Tal hinaufgehen möchten – die unteren
-      Wanderwege sind für die meisten Altersgruppen geeignet. Der Zelenkovoy-Aufstieg ist kein
-      Kinderausflug.
+    answer: Für die meisten Programme genügen zwei bis drei Tage. Die Besteigung des
+      Zelenkovoy-Gipfels sollten Sie etwa eine Woche im Voraus buchen, da dafür ein entsprechend
+      qualifizierter Bergführer und ein geeignetes Wetterfenster nötig sind. Wenn Sie bereits mit
+      uns unterwegs sind, lässt sich ein Workshop häufig noch am Vortag organisieren.
+  - question: Sind die Aktivitäten für Kinder geeignet?
+    answer: Der Filzworkshop und die Vorführung mit Jagdvögeln eignen sich in der Regel gut für
+      Kinder. In Ala-Archa hängt es von der gewählten Strecke ab; die Wege im unteren Teil des
+      Tals sind für fast jedes Alter geeignet. Die Besteigung des Zelenkovoy-Gipfels ist kein
+      Kinderprogramm.
   - question: Was ist, wenn das Wetter schlecht ist?
-    answer: Die Indoor-Sessions finden trotzdem statt. Die Ala-Archa-Wanderung und der
-      Zelenkovoy-Aufstieg sind wetterabhängig und wir verschieben oder erstatten, anstatt eine
-      Gruppe unter Bedingungen aufzunehmen, die dies sinnlos machen.
+    answer: Aktivitäten in Innenräumen finden unabhängig vom Wetter statt. Die Wanderung in
+      Ala-Archa und die Besteigung des Zelenkovoy-Gipfels hängen von den Bedingungen im Gebirge
+      ab. Ist ein Aufstieg nicht sicher, verschieben wir das Programm oder erstatten den Preis.
 seo:
-  title: Tagesausflüge nach Kirgisistan ab Bischkek und Issyk-Kul
+  title: Tagesausflüge ab Bischkek und Issyk-Kul
   description: 'Tagesausflüge und kurze Ergänzungen in Kirgisistan: Nationalpark Ala-Archa,
     Kletterkurse, Filz-Workshops und Vorführungen bei der Adlerjagd.'
   keywords:
@@ -40,12 +42,37 @@ seo:
     - Unternehmungen in Bischkek
 ---
 
-Die meisten Leute kommen mit einem freien Tag an. Ein Flug landet um fünf Uhr morgens, oder eine Wanderung endet an einem Donnerstag und der Heimflug ist am Samstag, oder das Wetter ändert sich und ein Tag in den Bergen wird unmöglich. Diese Kategorie gibt es für diese Tage und für die kurzen Sitzungen, die dafür sorgen, dass ein längeres Programm besser funktioniert.
+Viele Reisende haben zwischen zwei Programmpunkten einen freien Tag: Der Flug kommt früh am
+Morgen an, eine Trekkingtour endet am Donnerstag und der Rückflug geht erst am Samstag. Auch
+ein Wetterwechsel kann dazu führen, dass ein geplanter Tag im Hochgebirge ausfallen muss.
+Unsere Tagesausflüge und kurzen Aktivitäten nutzen diese Zeit sinnvoll und ergänzen eine
+längere Reise um neue Eindrücke.
 
-Ala-Archa ist das Offensichtliche. Es ist die größte Schlucht im kirgisischen Gebirge, vierzig Kilometer vom Zentrum von Bischkek entfernt, und Sie können neunzig Minuten nach dem Verlassen Ihres Hotels darin spazieren gehen. Das untere Tal ist ein sanfter Weg durch Wacholder und Fichten; Weiter geht es zum Ak-Sai-Gletscher und zur Racek-Hütte auf 3.350 m. Wie weit Sie gehen, wird am Tag entschieden und nicht im Voraus gebucht.
+Ala-Archa ist dafür eine naheliegende Wahl. Die Schlucht liegt nur vierzig Kilometer vom
+Zentrum Bischkeks entfernt; rund neunzig Minuten nach dem Verlassen des Hotels können Sie
+bereits auf dem Wanderweg sein. Im unteren Tal führt ein leichter Weg durch Wacholder und
+Fichten. Weiter oben geht es in Richtung Ak-Sai-Gletscher und zur Racek-Hütte auf 3.350 m.
+Wie weit Sie wandern, lässt sich vor Ort an Wetter, Zeit und Kondition der Gruppe anpassen.
 
-Die eintägige Besteigung des Zelenkovoy-Gipfels ist das andere Ende desselben Talsystems: eine 1B-Route aus der Sowjetzeit auf 3.801 m, acht Kilometer pro Strecke und etwa 1.500 m Höhenunterschied. Es ist ein langer Tag und ein echter Gipfel, und er eignet sich gut als Fitnesstest vor einem längeren Bergsteigerprogramm oder als eigenständiges Ziel für jemanden, der nur einen Tag frei hat und die Beine dafür hat.
+Deutlich anspruchsvoller ist die eintägige Besteigung des 3.801 m hohen
+Zelenkovoy-Gipfels. Die Route der Kategorie 1B stammt aus sowjetischer Zeit. Bis zum Gipfel
+sind es etwa acht Kilometer und rund 1.500 Höhenmeter. Damit ist dies ein voller,
+konditionell fordernder Bergtag. Die Tour eignet sich als Vorbereitungstest vor einem
+längeren Bergsteigerprogramm oder als eigenständiges Ziel für gut trainierte Reisende.
 
-Die Klettertour ist bewusst kein Tagesausflug. Es handelt sich um eine Vorbereitung – Knoten, Sicherungsgeräte, Bewegung am Fels – für Teilnehmer des Einführungskurses zum Bergsteigen. Sie laufen entweder auf echten Felsen oder an einer Indoor-Wand, je nach Wetterlage und Bedarf.
+Das Klettertraining ist kein gewöhnlicher Ausflug, sondern eine gezielte Vorbereitung.
+Teilnehmer üben Knoten, den Umgang mit Sicherungsgeräten und grundlegende Bewegungsabläufe am
+Fels, bevor sie an einem Einführungskurs im Bergsteigen teilnehmen. Je nach Wetter und
+Trainingsziel findet der Kurs draußen am natürlichen Fels oder in einer Kletterhalle statt.
 
-Der Filz-Workshop und die Adlerjagdvorführung sind mit dreißig bis sechzig bzw. vierzig Minuten noch kürzer. Die Filzsitzung findet bei den Frauen statt, die Shyrdak-Teppiche herstellen, in Kyzyl-Tuu an der Südküste oder bei den Kochkor-Kooperativen; Die Adlerdemonstration findet in den Skazka-Schluchten oder in der Nähe von Jeti-Oguz statt. Beides hängt ganz natürlich mit einem Tag zusammen, der bereits vergeht.
+Der Filzworkshop und die Vorführung mit Jagdadlern sind kürzer: Der Workshop dauert etwa
+30 bis 60 Minuten, die Vorführung rund 40 Minuten. Der Filzworkshop findet bei
+Shyrdak-Handwerkerinnen in Kyzyl-Tuu am Südufer des Issyk-Kul oder in Kooperativen in Kochkor
+statt. Die Adlervorführungen werden in den Skazka-Canyons oder nahe Jeti-Oguz
+angeboten. Beide Aktivitäten lassen sich gut in einen Reisetag integrieren, wenn die Route
+ohnehin in der Nähe vorbeiführt.
+
+Die meisten Tagesprogramme sollten zwei bis drei Tage im Voraus gebucht werden. Für die
+Besteigung des Zelenkovoy-Gipfels empfehlen wir etwa eine Woche Vorlauf, damit ein
+qualifizierter Bergführer und ein geeignetes Wetterfenster verfügbar sind. Aktivitäten in
+Innenräumen sind wetterunabhängig; unsichere Bergtouren werden verschoben oder abgesagt.

@@ -1,7 +1,7 @@
 ---
 slug: shamsi-gorge
 locale: fr
-name: Shamsi Gorge
+name: "Gorge de Shamsi"
 altNames:
 - Shamsy Gorge
 - Шамси
@@ -49,7 +49,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Guide de randonnée Shamsi Gorge | Kirghizistan
+  title: "Gorge de Shamsi — randonnée au Kirghizistan"
   description: 'Préparez la randonnée dans la gorge de Shamsi, à l’est de Bichkek : approche de vallée,
     itinéraires de cols et conditions en montagne.'
   keywords:

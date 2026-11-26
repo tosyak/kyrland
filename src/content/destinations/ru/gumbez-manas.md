@@ -1,7 +1,7 @@
 ---
 slug: gumbez-manas
 locale: ru
-name: Гумбез из Манаса
+name: "Гумбез Манаса"
 altNames:
 - Manas Gumbez
 - Manas Kumböz
@@ -44,7 +44,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Путеводитель по Гумбезу из Манаса | Talas
+  title: "Гумбез Манаса — мавзолей в Таласской области"
   description: Посетите Гумбез Манаса недалеко от Таласа и изучите архитектурную историю памятника,
     эпические традиции и текущие соображения доступа.
   keywords:

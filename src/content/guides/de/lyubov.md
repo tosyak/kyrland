@@ -1,13 +1,13 @@
 ---
 slug: lyubov
 name: Lyubov Danichkina
-role: Gründer von Kyrgyzland, Kandidat für Sportmeister, Ausbilder und Autor
+role: Mitgründerin von Kyrgyzland, Bergsteigerin, Ausbilderin und Autorin
 certifications:
-  - name: Kandidat für den Master of Sport im Bergsteigen
+  - name: Anwärterin auf den Titel „Meister des Sports“ im Bergsteigen
     body: Sportklassifikation der UdSSR
   - name: Legende des kirgisischen Bergsteigens
     since: 2025
-  - name: Wildnis-Ersthelfer
+  - name: Wilderness First Responder — Erste Hilfe in abgelegenen Gebieten
 basedIn: Tamga
 yearsActive:
   from: 1997
@@ -28,19 +28,18 @@ peaks:
   - name: Palatka
     where: Oberhalb von Altyn-Arashan
 bio: >-
-  Als ausgebildete Sportlehrerin hat Lyubov ihr Leben dem Sport, den Bergen und der Arbeit mit
-  Menschen gewidmet. Zusammen mit Alexander half sie beim Aufbau unseres Familienunternehmens
-  und kombinierte ihre Erfahrung als Bergsteigerin und Ausbilderin mit der persönlichen
-  Betreuung jedes Gastes.
+  Lyubov ist ausgebildete Sportlehrerin und widmete ihr Leben dem Sport, den Bergen und der
+  Arbeit mit Menschen. Gemeinsam mit Alexander baute sie unser Familienunternehmen auf. Dabei
+  verband sie ihre Erfahrung als Bergsteigerin und Ausbilderin mit persönlicher Betreuung.
 
-  Die Bewahrung der Geschichte des Bergsports nimmt in ihrem Leben einen besonderen Stellenwert
-  ein. Lyubov sammelt Archivmaterialien, Erinnerungen und Sportlergeschichten, um sie an
-  zukünftige Generationen weiterzugeben. Diese Arbeit führte zu ihrer Buchreihe „Die Geschichte
-  des Extremsports in Kirgisistan“. Im November 2025 wurde ihr langjähriger Beitrag mit dem
-  Ehrentitel „Legende des kirgisischen Bergsteigens“ gewürdigt.
+  Besonders wichtig ist ihr die Geschichte des Bergsports. Lyubov sammelt Archivmaterial,
+  Erinnerungen und Berichte von Sportlerinnen und Sportlern, um sie für kommende Generationen zu
+  bewahren. Daraus entstand ihre Buchreihe „Die Geschichte des Extremsports in Kirgisistan“. Im
+  November 2025 wurde ihr langjähriges Engagement mit dem Ehrentitel „Legende des kirgisischen
+  Bergsteigens“ gewürdigt.
 
-  Lyubov ist jetzt im Ruhestand. Ihr Wissen über lokale Traditionen und Handwerke, ihre
-  Herzlichkeit und ihre Liebe zu ihrer Heimat bleiben ein wichtiger Teil der Familienwerte von
+  Heute ist Lyubov im Ruhestand. Ihr Wissen über lokale Traditionen und Handwerk, ihre
+  Herzlichkeit und ihre Liebe zur Heimat bleiben ein wichtiger Teil der Familienwerte von
   Kyrgyzland.
 languages:
   - Русский
@@ -61,8 +60,8 @@ seo:
 locale: de
 ---
 
-Als ausgebildete Sportlehrerin hat Lyubov ihr Leben dem Sport, den Bergen und der Arbeit mit Menschen gewidmet. Zusammen mit Alexander half sie beim Aufbau unseres Familienunternehmens und kombinierte ihre Erfahrung als Bergsteigerin und Ausbilderin mit der persönlichen Betreuung jedes Gastes.
+Lyubov ist ausgebildete Sportlehrerin und widmete ihr Leben dem Sport, den Bergen und der Arbeit mit Menschen. Gemeinsam mit Alexander baute sie unser Familienunternehmen auf. Dabei verband sie ihre Erfahrung als Bergsteigerin und Ausbilderin mit persönlicher Betreuung.
 
-Die Bewahrung der Geschichte des Bergsports nimmt in ihrem Leben einen besonderen Stellenwert ein. Lyubov sammelt Archivmaterialien, Erinnerungen und Sportlergeschichten, um sie an zukünftige Generationen weiterzugeben. Diese Arbeit führte zu ihrer Buchreihe „Die Geschichte des Extremsports in Kirgisistan“. Im November 2025 wurde ihr langjähriger Beitrag mit dem Ehrentitel „Legende des kirgisischen Bergsteigens“ gewürdigt.
+Besonders wichtig ist ihr die Geschichte des Bergsports. Lyubov sammelt Archivmaterial, Erinnerungen und Berichte von Sportlerinnen und Sportlern, um sie für kommende Generationen zu bewahren. Daraus entstand ihre Buchreihe „Die Geschichte des Extremsports in Kirgisistan“. Im November 2025 wurde ihr langjähriges Engagement mit dem Ehrentitel „Legende des kirgisischen Bergsteigens“ gewürdigt.
 
-Lyubov ist jetzt im Ruhestand. Ihr Wissen über lokale Traditionen und Handwerke, ihre Herzlichkeit und ihre Liebe zu ihrer Heimat bleiben ein wichtiger Teil der Familienwerte von Kyrgyzland.
+Heute ist Lyubov im Ruhestand. Ihr Wissen über lokale Traditionen und Handwerk, ihre Herzlichkeit und ihre Liebe zur Heimat bleiben ein wichtiger Teil der Familienwerte von Kyrgyzland.

@@ -33,12 +33,13 @@ moreQuestions:
       Are there family rooms?
     answer: >-
       At the Tamga house there is one room sleeping four with its own bathroom, and the
-      twin rooms take an extra bed. Guesthouses elsewhere are flexible about this; yurt
-      camps sleep everyone together on the floor, which children generally prefer.
+      twin rooms take an extra bed. Guesthouses elsewhere are flexible about this. The yurt
+      camps often provide proper beds with mattresses and bedding, and a family may share one
+      yurt.
     faqGroup: booking
 authorName: Anastasia Yahno
 publishDate: 2026-09-16
-updatedDate: 2026-09-16
+updatedDate: 2026-11-24
 relatedCategories: [roadtrip, day-trips, horse-riding]
 order: 11
 seo:

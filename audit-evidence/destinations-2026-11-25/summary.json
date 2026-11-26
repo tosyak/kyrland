@@ -1,0 +1,47 @@
+{
+  "dates": "2026-11-24/2026-11-25",
+  "destinations": 169,
+  "localizedRecords": 676,
+  "indexPages": 4,
+  "changedContentFiles": 79,
+  "nameCorrectionsAndNormalizations": 56,
+  "seoTitleCorrections": 45,
+  "completedSeoDescriptions": 8,
+  "outstandingEditorialFindings": 47,
+  "recordsWithFindings": 38,
+  "directionsWithFindings": 34,
+  "build": {
+    "origin": "https://ci.invalid",
+    "pages": 1040,
+    "errors": 0,
+    "auditWarnings": 39,
+    "complete": true
+  },
+  "typecheck": {
+    "errors": 0,
+    "warnings": 0,
+    "hints": 1
+  },
+  "http": {
+    "pages": 680,
+    "errors": 0
+  },
+  "photoCheck": {
+    "passed": false,
+    "registeredDirections": 59,
+    "missingDirections": 110,
+    "registeredPhotos": 143
+  },
+  "browser": {
+    "cases": 64,
+    "widths": [360, 1440],
+    "javascript": [true, false],
+    "overflowCases": 0,
+    "axeRuns": 8,
+    "axeViolations": 0
+  },
+  "notes": [
+    "The src-less image placeholder inside the closed lightbox is not a failed image request.",
+    "The Ala-Archa title-long warning counts 68 encoded HTML characters instead of 64 displayed characters."
+  ]
+}

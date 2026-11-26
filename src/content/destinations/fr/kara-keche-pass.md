@@ -1,7 +1,7 @@
 ---
 slug: kara-keche-pass
 locale: fr
-name: Carte Kara-Keche
+name: "Col de Kara-Keche"
 altNames:
 - Kara Keche
 - Karakeche
@@ -49,7 +49,7 @@ seo:
   description: Découvrez l’approche de Kara-Keche vers Song-Kul, sa route d’altitude, les conditions saisonnières
     et son activité minière.
   keywords:
-  - Carte Kara-Keche
+  - Col de Kara-Keche
   - Song-Kul
   - Jumgal
   - Région de Naryn

@@ -2,14 +2,16 @@
 slug: kyrgyzstan-first-central-asia-trip
 locale: fr
 title: Le Kirghizistan pour un premier voyage en Asie centrale
-question: Le Kirghizistan est-il un bon pays pour un premier voyage en Asie centrale ?
-verdict: "Le Kirghizistan est le pays d'Asie centrale le plus facile à visiter et le bon premier
-  choix si vous êtes venu pour les montagnes, mais ce n'est pas le bon premier choix si vous
-  êtes venu pour l'architecture de la Route de la Soie : c'est l'Ouzbékistan. Le Kirghizistan
-  accorde à la plupart des nationalités 60 jours sans visa, n'impose aucune obligation
-  d'enregistrement, ne dispose d'aucun permis interne en dehors de deux zones frontalières et
-  l'anglais est parlé à Bichkek et à Karakol. Ce qu'il n'a pas, c'est Samarkand, Boukhara ou
-  Khiva, et aucun paysage de montagne ne les remplace si vous souhaitez des monuments."
+question: Le Kirghizistan convient-il à un premier voyage en Asie centrale ?
+verdict: >-
+  Le Kirghizistan est une bonne porte d’entrée en Asie centrale si la montagne est votre priorité.
+  Si vous voyagez surtout pour l’architecture de la route de la soie, mieux vaut commencer par
+  l’Ouzbékistan. De nombreux voyageurs peuvent séjourner 60 jours sans visa ; durant cette
+  période, aucune formalité d’enregistrement n’est généralement requise et seules certaines
+  zones frontalières nécessitent une autorisation. Dans les secteurs touristiques de Bichkek et
+  de Karakol, on peut se débrouiller en anglais. En revanche, vous ne trouverez ici ni
+  Samarcande, ni Boukhara, ni Khiva : si les monuments historiques sont votre priorité, les
+  paysages de montagne ne les remplaceront pas.
 options:
   - name: Le Kirghizistan en premier
     summary: Montagnes, pâturages et lacs, avec les conditions d'entrée les plus légères de la

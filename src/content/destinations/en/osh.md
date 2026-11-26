@@ -13,9 +13,7 @@ requiresPermit: false
 seasonOpen: 1
 seasonClose: 12
 bestMonths: [4, 5, 6, 9, 10]
-intro: >-
-  Kyrgyzstan's second city at 963 m on the edge of the Fergana valley, built around Sulaiman-Too,
-  the country's only UNESCO World Heritage cultural site.
+intro: "Kyrgyzstan's second city at 963 m on the edge of the Fergana valley, built around Sulaiman-Too, a UNESCO World Heritage cultural site."
 longDescription: >-
   Osh is three thousand years old, the oldest city in Kyrgyzstan and one of the oldest in Central
   Asia. It is also the gateway to the Pamir Highway and the Alay, and the place most southern

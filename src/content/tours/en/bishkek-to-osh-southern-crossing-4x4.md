@@ -12,8 +12,8 @@ durationDays: 11
 durationNights: 10
 seasonMonths: [7, 8, 9]
 seasonNote: >-
-  July to mid-September. The Kaldamo pass to Kazarman and the Saimaluu-Tash track are the
-  constraint: Kaldamo is usually open from June to October, but Saimaluu-Tash only clears from
+  July to mid-September. The Kaldama pass to Kazarman and the Saimaluu-Tash track are the
+  constraint: Kaldama is usually open from June to October, but Saimaluu-Tash only clears from
   about mid-July to early September and can stay under snow all year after a heavy winter.
 maxElevationM: 3346
 difficulty: 3
@@ -142,9 +142,9 @@ itinerary:
       - 'Altitudes: Kazarman 1 310 m, Saimaluu-Tash basin about 3 000 m'
       - 'Driving: about 70 km round trip, 4 hours; plus 3-4 hours on foot'
   - day: 6
-    title: Kazarman - Kaldamo pass - Jalal-Abad
+    title: Kazarman - Kaldama pass - Jalal-Abad
     description: >-
-      The second long gravel day, over the Kaldamo pass at 3 062 m and down the western side
+      The second long gravel day, over the Kaldama pass at 3 062 m and down the western side
       into the Fergana foothills. The change is abrupt: within three hours the landscape goes
       from bare high pasture to cotton, maize and walnut, and the temperature climbs twenty
       degrees. Jalal-Abad is a spa town of tree-lined streets at 780 m.
@@ -156,9 +156,9 @@ itinerary:
     roadSurface: gravel
     roadNote: >-
       Gravel and dirt over the pass, narrow in places with a drop on one side, and slippery when
-      wet. Kaldamo is usually open June to October and is the section most affected by rain.
+      wet. Kaldama is usually open June to October and is the section most affected by rain.
     notes:
-      - 'Altitudes: Kazarman 1 310 m, Kaldamo pass 3 062 m, Jalal-Abad 780 m'
+      - 'Altitudes: Kazarman 1 310 m, Kaldama pass 3 062 m, Jalal-Abad 780 m'
       - 'Driving: 200 km, about 7 hours'
   - day: 7
     title: Jalal-Abad - Arslanbob
@@ -327,6 +327,6 @@ seo:
     and Arslanbob. July to mid-September.
 ---
 
-This is the old way across the country: not the paved Bishkek-Osh highway through Toktogul, but the line through the middle over Song-Kul and the Kaldamo pass into Kazarman, which is gravel for two full days and passes through country where the road is the only thing that has changed in a century.
+This is the old way across the country: not the paved Bishkek-Osh highway through Toktogul, but the line through the middle over Song-Kul and the Kaldama pass into Kazarman, which is gravel for two full days and passes through country where the road is the only thing that has changed in a century.
 
 It ends in the south, which is a different place - Uzbek-speaking, hotter, older, built around the Fergana valley and its bazaars - and the contrast across eleven days is the point of the trip.

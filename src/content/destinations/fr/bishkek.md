@@ -21,7 +21,7 @@ bestMonths:
   - 5
   - 9
   - 10
-intro: 'Bichkek, capitale à environ 800 m au nord de la vallée de Chuy : avenues arborées,
+intro: 'Bichkek, capitale à environ 800 m dans la vallée de Chuy : avenues arborées,
   urbanisme soviétique et point de départ des voyages vers les montagnes.'
 longDescription: Bichkek est l’endroit où se trouve l’aéroport, pas là où se trouvent les
   montagnes. Une capitale soviétique planifiée avec de larges avenues bordées de peupliers et
@@ -60,6 +60,10 @@ caveat: Bichkek n’est pas un spectacle comme le sont les montagnes. C'est une 
   construite pour offrir. Ce pour quoi il est vraiment bon, c'est d'être une base confortable et
   fonctionnelle de chaque côté des montagnes.
 sources:
+  - label: Bishkek City Hall — City history
+    url: https://www.bishkek.gov.kg/ru/history
+    confirms: City setting in the Chuy valley and district administration established in 1878
+    retrieved: 2026-11-24
   - label: Wikipédia — Bichkek
     url: https://en.wikipedia.org/wiki/Bishkek
     confirms: Dénivelé environ 800 m ; population et histoire comme Pishpek, puis Frunze, puis Bichkek
@@ -83,7 +87,7 @@ seo:
     - lieux à visiter au Kirghizistan
 ---
 
-Bichkek se trouve à environ 800 m d'altitude, à l'extrémité nord de la vallée de Chuy, avec le Kirghiz Ala-Too qui s'élève brusquement à quelques kilomètres au sud. Par temps clair, le mur de la chaîne est visible au bout de presque toutes les rues orientées vers le sud. Fondée en tant que forteresse russe de Pishpek en 1878, elle est devenue Frunze sous le régime soviétique en 1926 et a été rebaptisée Bichkek à l'indépendance en 1991. Ce qui survit de chaque période est lisible : des rues de l'époque de la garnison russe près du centre, un réseau soviétique de larges avenues bordées d'arbres aménagées à partir des années 1930 et une population qui a dépassé le million depuis.
+Bichkek se trouve à environ 800 m d'altitude, dans la vallée de Chuy, avec le Kirghiz Ala-Too qui s'élève brusquement à quelques kilomètres au sud. Par temps clair, le mur de la chaîne est visible au bout de presque toutes les rues orientées vers le sud. Pishpek est devenue un centre de district en 1878. La ville a été rebaptisée Frunze en 1926, puis Bichkek en 1991. Ce qui survit de chaque période est lisible : des rues de l'époque de la garnison russe près du centre, un réseau soviétique de larges avenues bordées d'arbres aménagées à partir des années 1930 et une population qui a dépassé le million depuis.
 
 ## Qu'y a-t-il réellement là-bas
 

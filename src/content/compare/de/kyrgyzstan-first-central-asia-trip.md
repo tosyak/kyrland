@@ -1,15 +1,16 @@
 ---
 slug: kyrgyzstan-first-central-asia-trip
 locale: de
-title: Kirgisistan für eine erste Zentralasienreise
-question: Ist Kirgisistan ein gutes Land für eine erste Reise nach Zentralasien?
-verdict: Kirgisistan ist das am einfachsten zu bereisende Land Zentralasiens und die richtige
-  erste Wahl, wenn Sie wegen der Berge kommen, aber es ist die falsche erste Wahl, wenn Sie
-  wegen der Architektur der Seidenstraße kommen – das ist Usbekistan. Kirgisistan gewährt den
-  meisten Staatsangehörigen 60 Tage Visumfreiheit, es gibt keine Registrierungspflicht, keine
-  inländischen Genehmigungen außerhalb von zwei Grenzzonen und in Bischkek und Karakol wird
-  Englisch gesprochen. Was es nicht gibt, sind Samarkand, Buchara oder Chiwa, und keine noch so
-  große Berglandschaft kann sie ersetzen, wenn Sie Denkmäler suchen.
+title: Kirgisistan als erstes Ziel in Zentralasien
+question: Eignet sich Kirgisistan für die erste Reise nach Zentralasien?
+verdict: >-
+  Kirgisistan eignet sich gut als Einstieg in Zentralasien, wenn die Berge im Mittelpunkt
+  stehen. Wer vor allem die Architektur der Seidenstraße sehen möchte, sollte mit Usbekistan
+  beginnen. Staatsangehörige vieler Länder können sich 60 Tage ohne Visum im Land aufhalten; in
+  diesem Zeitraum ist in der Regel keine Registrierung nötig, und zusätzliche Genehmigungen
+  braucht man nur für einzelne Grenzgebiete. In Bischkek und Karakol kommt man im touristischen
+  Umfeld mit Englisch zurecht. Samarkand, Buchara oder Chiwa gibt es hier jedoch nicht: Wenn
+  historische Bauwerke das Hauptziel der Reise sind, kann die Berglandschaft sie nicht ersetzen.
 options:
   - name: Kirgisistan zuerst
     summary:

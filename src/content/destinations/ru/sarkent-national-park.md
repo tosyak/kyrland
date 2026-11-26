@@ -2,7 +2,7 @@
 slug: sarkent-national-park
 locale: ru
 bestMonths: []
-name: Природный парк Саркен
+name: "Природный парк Саркент"
 altNames:
 - Sarkent National Park
 - Sarkent State Nature Park
@@ -55,7 +55,7 @@ seo:
   description: Планируйте тщательно организованное посещение можжевельниковых лесов и горных
     озер Саркента в отдаленном районе Лейлек.
   keywords:
-  - Природный парк Саркен
+  - Природный парк Саркент
   - Лейлэк
   - Баткенский район
 ---

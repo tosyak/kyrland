@@ -2,14 +2,15 @@
 slug: when-to-visit-kyrgyzstan
 locale: de
 title: Wann sollte man Kirgisistan besuchen?
-question: Was ist der beste Monat für eine Reise nach Kirgisistan und welche Monate sollte ich meiden?
-verdict: 'Kommen Sie in der zweiten Junihälfte oder in der ersten Septemberhälfte, wenn Sie die
-  freie Wahl haben: Die Hochpässe sind geöffnet, die Jurtenlager sind in Betrieb und in keinem
-  Monat herrscht der Augustverkehr. Kommen Sie im Juli oder August, wenn Sie an die Schulferien
-  gebunden sind – alles ist geöffnet, unterhalb von 2.000 m ist es einfach geschäftiger und
-  heißer. Kommen Sie von Januar bis März nur zum Skifahren. Vermeiden Sie die zweite
-  Oktoberhälfte bis Anfang Mai für jede Bergroute: Die Pässe sind gesperrt, die Jurtenlager sind
-  geschlossen und es gibt nichts über 3.000 m, wo man hingehen könnte.'
+question: Wann ist die beste Reisezeit für Kirgisistan und welche Monate sollte man meiden?
+verdict: >-
+  Wenn Sie Ihre Termine frei wählen können, reisen Sie in der zweiten Junihälfte oder in der
+  ersten Septemberhälfte: Die Hochpässe sind offen, die Jurtenlager in Betrieb und auf den
+  Routen ist weniger los als im August. Juli und August eignen sich für alle, die an die
+  Schulferien gebunden sind; dann ist alles zugänglich, unterhalb von 2.000 m aber heißer und
+  voller. Von Januar bis März lohnt sich die Reise vor allem für Skitouren. Für Bergreisen sollte
+  man die Zeit von der zweiten Oktoberhälfte bis Anfang Mai meiden: Die Pässe sind gesperrt, die
+  Jurtenlager abgebaut und Ziele über 3.000 m nicht erreichbar.
 options:
   - name: Mitte Juni bis Mitte September
     summary: Die Bergsaison. Pässe über 3.400 m sind frei, die Sommeralmen sind belegt und jede

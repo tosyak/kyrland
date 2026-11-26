@@ -50,7 +50,7 @@ seo:
     à quoi s'attendre de son paysage archéologique ouvert et musée.
   keywords:
   - Koshoy-Korgon
-  - À Bashi
+  - At-Bashi
   - Région de Naryn
 ---
 ## Une forteresse terrestre dans la vallée de Naryn

@@ -9,7 +9,6 @@ import Badge from '../../../components/Badge.astro';
 import Icon from '../../../components/Icon.astro';
 import TourCard from '../../../components/TourCard.astro';
 import PhotoGallery from '../../../components/PhotoGallery.astro';
-import GuideBadge from '../../../components/GuideBadge.astro';
 import ShyrdakRule from '../../../components/ShyrdakRule.astro';
 import JsonLd from '../../../components/JsonLd.astro';
 import { t, localeTags, locales, type UIKey } from '../../../i18n';
@@ -20,12 +19,10 @@ import {
   getCategories,
   getDestination,
   getDestinations,
-  getGuide,
   getToursByDestination,
 } from '../../../lib/content';
 import { heroImage, seasonWindow } from '../../../lib/tour';
 import { breadcrumbList, imageObject, touristDestination } from '../../../lib/schema-org';
-import { guidePortraits } from '../../../data/images';
 
 /**
  * One page per place, in a single flat section. No sub-categories and no
@@ -82,13 +79,6 @@ const routeFacts = (route: (typeof d.gettingThere)[number]) =>
 const neighbours = (
   await Promise.all(d.nearbyDestinations.map((slug) => getDestination(slug, locale)))
 ).filter((entry): entry is NonNullable<typeof entry> => entry !== undefined);
-
-const firstHandGuides = await Promise.all(
-  d.firstHand.map(async (note) => ({
-    note: note.note,
-    guide: note.guide ? await getGuide(note.guide, locale) : undefined,
-  })),
-);
 
 /* Every tour this place's photographs were taken on, so a caption can link
    back to it. Only approved programmes receive public promotional links. */
@@ -248,35 +238,7 @@ const factsChecked = d.sources
         <p class="text-ink measure mt-2 text-sm leading-relaxed">{d.caveat}</p>
       </section>
 
-      {/* What we know because we have guided here */}
-      {firstHandGuides.length > 0 && (
-        <section aria-labelledby="first-hand" class="mt-10">
-          <h2 id="first-hand" class="text-2xl mb-4">
-            {t(locale, 'dest.firstHand')}
-          </h2>
-          <ul role="list" class="space-y-6">
-            {firstHandGuides.map((entry) => (
-              <li class="border-rule border-l-2 pl-4">
-                <p class="text-ink-muted measure text-sm leading-relaxed">{entry.note}</p>
-                {entry.guide && (
-                  <div class="mt-3">
-                    <GuideBadge
-                      locale={locale}
-                      name={entry.guide.data.name}
-                      role={entry.guide.data.role}
-                      since={entry.guide.data.yearsActive.from}
-                      portrait={guidePortraits[entry.guide.data.slug]}
-                      compact
-                    />
-                  </div>
-                )}
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-      <ShyrdakRule variant="contour" class="my-10" />
+      <ShyrdakRule variant="ornament" class="my-10" />
 
       {/* Our tours that go there — one half of the bidirectional graph */}
       <section aria-labelledby="tours-here">

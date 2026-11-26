@@ -1,7 +1,7 @@
 ---
 slug: kilemche-jailoo
 locale: ru
-name: Килемче Джайло
+name: "Жайлоо Килемче"
 altNames:
 - Kilemche
 - Килемче жайлоо
@@ -50,7 +50,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Kilemche Jailoo путеводитель по Кыргызстану
+  title: "Жайлоо Килемче — пешие и конные маршруты к Сон-Кулю"
   description: Планируйте прогулку или поход на лошади через Kilemche Jailoo, сезонную пастбищную
     остановку на маршрутах из Кызарта в сторону Сун-Куля.
   keywords:

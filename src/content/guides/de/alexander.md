@@ -3,9 +3,9 @@ slug: alexander
 name: Alexander Danichkin
 role: Gründer von Kyrgyzland, Meister des Sports und UdSSR-Meister im Bergsteigen
 certifications:
-  - name: Meister des Sports im Bergsteigen
+  - name: Sowjetischer Titel „Meister des Sports“ im Bergsteigen
     body: Sportklassifikation der UdSSR
-  - name: Wildnis-Ersthelfer
+  - name: Wilderness First Responder — Erste Hilfe in abgelegenen Gebieten
 basedIn: Tamga
 yearsActive:
   from: 1997
@@ -31,18 +31,17 @@ peaks:
       Big-Wall-Granit in der Provinz Batken und der Grund, warum das Turkestan-Gebirge überhaupt
       auf unserer Liste steht.
 bio: >-
-  Als ausgebildeter Ingenieur arbeitete Alexander im Special Design Bureau des Space Research
-  Institute, wo er Instrumente für Satelliten entwickelte. Präzision, Einfallsreichtum und die
-  Fähigkeit, komplexe Probleme zu lösen, erwiesen sich auch in seiner anderen lebenslangen
-  Leidenschaft – den Bergen – als wertvoll.
+  Alexander ist Ingenieur und arbeitete im Sonderkonstruktionsbüro des Instituts für
+  Weltraumforschung, wo er Instrumente für Satelliten entwickelte. Präzision, Einfallsreichtum
+  und die Fähigkeit, komplexe Probleme zu lösen, kamen ihm auch bei seiner zweiten großen
+  Leidenschaft zugute: den Bergen.
 
-  Als erfahrener Bergsteiger und Skifahrer half Alexander dabei, den Grundstein für unser
-  Familienunternehmen zu legen. Sein Wissen und seine Expertise prägten unsere
-  Bergsteigerprogramme und viele unserer Gäste entdeckten Kirgisistan zum ersten Mal mit ihm als
-  Reiseführer auf Trekking- und Roadtrips.
+  Als erfahrener Bergsteiger und Skifahrer legte Alexander den Grundstein für unser
+  Familienunternehmen mit. Sein Wissen prägte die Bergsteigerprogramme von Kyrgyzland. Viele
+  unserer Gäste lernten Kirgistan auf Trekkingtouren und Rundreisen mit ihm kennen.
 
-  Alexander ist jetzt im Ruhestand. Seine Erfahrung, seine Liebe zu den Bergen und seine
-  Fürsorge für die Menschen bleiben ein wichtiger Teil der Familientraditionen von Kyrgyzland.
+  Heute ist Alexander im Ruhestand. Seine Erfahrung, seine Liebe zu den Bergen und seine Fürsorge
+  für andere bleiben ein wichtiger Teil der Familientradition von Kyrgyzland.
 languages:
   - Русский
   - English
@@ -61,8 +60,8 @@ seo:
 locale: de
 ---
 
-Als ausgebildeter Ingenieur arbeitete Alexander im Special Design Bureau des Space Research Institute, wo er Instrumente für Satelliten entwickelte. Präzision, Einfallsreichtum und die Fähigkeit, komplexe Probleme zu lösen, erwiesen sich auch in seiner anderen lebenslangen Leidenschaft – den Bergen – als wertvoll.
+Alexander ist Ingenieur und arbeitete im Sonderkonstruktionsbüro des Instituts für Weltraumforschung, wo er Instrumente für Satelliten entwickelte. Präzision, Einfallsreichtum und die Fähigkeit, komplexe Probleme zu lösen, kamen ihm auch bei seiner zweiten großen Leidenschaft zugute: den Bergen.
 
-Als erfahrener Bergsteiger und Skifahrer half Alexander dabei, den Grundstein für unser Familienunternehmen zu legen. Sein Wissen und seine Expertise prägten unsere Bergsteigerprogramme und viele unserer Gäste entdeckten Kirgisistan zum ersten Mal mit ihm als Reiseführer auf Trekking- und Roadtrips.
+Als erfahrener Bergsteiger und Skifahrer legte Alexander den Grundstein für unser Familienunternehmen mit. Sein Wissen prägte die Bergsteigerprogramme von Kyrgyzland. Viele unserer Gäste lernten Kirgistan auf Trekkingtouren und Rundreisen mit ihm kennen.
 
-Alexander ist jetzt im Ruhestand. Seine Erfahrung, seine Liebe zu den Bergen und seine Fürsorge für die Menschen bleiben ein wichtiger Teil der Familientraditionen von Kyrgyzland.
+Heute ist Alexander im Ruhestand. Seine Erfahrung, seine Liebe zu den Bergen und seine Fürsorge für andere bleiben ein wichtiger Teil der Familientradition von Kyrgyzland.

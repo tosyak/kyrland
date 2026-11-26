@@ -3,12 +3,12 @@ slug: trekking
 locale: en
 name: Trekking
 intro: >-
-  Multi-day walking routes with pack-horse support, from a three-day crossing to Song-Kul to
-  thirteen days under the granite walls of the Turkestan range.
+  Multi-day trekking routes with pack-horse or porter support, from a three-day crossing to
+  Song-Kul to thirteen days under the granite walls of the Turkestan range.
 longDescription: >-
-  Camping routes walked with pack horses carrying the heavy load. Every tour page states its
-  passes, its daily distances and the altitude you sleep at, because those are the numbers that
-  decide whether a route suits you.
+  Camping routes with pack horses or local porters carrying the heavy load, depending on the
+  terrain and local availability. Every tour page states its passes, daily distances and sleeping
+  altitudes so you can judge whether the route suits you.
 heroImage: ../../../assets/pass.jpg
 order: 2
 faq:
@@ -23,10 +23,10 @@ faq:
   - question: >-
       Do I carry my own pack?
     answer: >-
-      No. Pack horses carry tents, food and the group kit; you carry a day sack with water, a
-      layer and a waterproof. The exception is the odd day where a horse cannot follow the line
-      and the group carries a light load for a few hours. Where that happens, the tour page says
-      so.
+      No. Pack horses or, on some routes, local porters carry the tents, food and group kit. You
+      carry a day sack with water, a warm layer and a waterproof. If a particular section does
+      not allow the usual baggage support, the group may carry a light load for a few hours; the
+      tour page states where this applies.
   - question: >-
       What altitude will I sleep at?
     answer: >-
@@ -42,8 +42,8 @@ faq:
 seo:
   title: Kyrgyzstan trekking tours — guided treks since 1997
   description: >-
-    Guided trekking tours in Kyrgyzstan with pack-horse support, from three to thirteen days.
-    Every route states its passes, distances and sleeping altitudes.
+    Guided trekking tours in Kyrgyzstan with pack-horse or porter support, from three to thirteen
+    days. Passes, distances and sleeping altitudes for every route.
   keywords:
     - Kyrgyzstan trekking tours
     - trekking in Kyrgyzstan
@@ -64,11 +64,12 @@ hot springs at Altyn-Arashan, and Asian Patagonia spends thirteen days in the Ak
 Karavshin valleys of the Turkestan range, under granite walls a kilometre high that draw
 climbers from across Europe.
 
-All of them are camping routes supported by pack horses. You walk with a day sack; the
-horses carry the tents, the kitchen and the food, and a horseman travels with the group to
-look after them. This is not a concession to comfort so much as a practical necessity — the
-distances between resupply points are long, and a group carrying full expedition loads would
-move at half the pace and see half as much.
+All of them are camping routes supported by pack horses or local porters. Where the terrain
+allows, horses carry the tents, kitchen equipment and food, and a horseman travels with the
+group to look after them. On routes where animals cannot pass or are not practical, porters
+carry the group load instead. This is not a concession to comfort so much as a practical
+necessity — the distances between resupply points are long, and a group carrying full
+expedition loads would move at half the pace and see half as much.
 
 What we state on every route, and what most operators leave vague: the altitude you sleep at
 each night, the distance and hours for each day, and where the figures are a range rather

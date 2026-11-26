@@ -2,14 +2,16 @@
 slug: when-to-visit-kyrgyzstan
 locale: fr
 title: Quand visiter le Kirghizistan
-question: Quel est le meilleur mois pour visiter le Kirghizistan et quels mois dois-je éviter ?
-verdict: "Venez dans la deuxième quinzaine de juin ou la première quinzaine de septembre si vous
-  pouvez choisir librement : les cols hauts sont ouverts, les camps de yourtes fonctionnent, et
-  aucun des deux mois n'a le trafic d'août. Venez en juillet ou en août si vous êtes liés aux
-  vacances scolaires : tout est ouvert, il fait simplement plus fréquenté et plus chaud en
-  dessous de 2 000 m. Venez de janvier à mars uniquement si vous skiez. Evitez la deuxième
-  quinzaine d'octobre jusqu'au début mai pour tout itinéraire en montagne : les cols sont
-  fermés, les camps de yourtes sont fermés et il n'y a rien au-dessus de 3 000 m d'altitude."
+question: Quelle est la meilleure période pour visiter le Kirghizistan et quels mois éviter ?
+verdict: >-
+  Si vos dates sont flexibles, partez durant la deuxième quinzaine de juin ou la première de
+  septembre : les cols d’altitude sont ouverts, les camps de yourtes fonctionnent et les
+  itinéraires sont moins fréquentés qu’en août. Juillet et août conviennent aux voyageurs liés
+  aux vacances scolaires ; tout est accessible, mais il fait plus chaud et il y a davantage de
+  monde sous 2 000 m. De janvier à mars, la saison s’adresse surtout aux amateurs de ski de
+  randonnée. Pour les itinéraires de montagne, évitez la période comprise entre la deuxième
+  quinzaine d’octobre et le début du mois de mai : les cols sont fermés, les camps démontés et
+  les sites situés au-dessus de 3 000 m inaccessibles.
 options:
   - name: Mi-juin à mi-septembre
     summary:

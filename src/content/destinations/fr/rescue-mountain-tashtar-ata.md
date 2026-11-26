@@ -2,7 +2,7 @@
 slug: rescue-mountain-tashtar-ata
 locale: fr
 bestMonths: []
-name: Tashtar-Ata Memorial Hill
+name: "Colline commémorative de Tashtar-Ata"
 altNames:
 - The Rescue Mountain Tashtar-Ata
 - Mountain of Salvation

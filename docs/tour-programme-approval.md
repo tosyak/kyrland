@@ -56,3 +56,7 @@ continue to default to drafts until approved.
 On 25 September 2026, the requested localization added DE/FR versions of these
 same programmes. All 140 records retain the source approval and commercial
 verification flags. No additional programme was approved by the translation.
+
+On 25 November 2026, `winter-4x4-issyk-kul-and-chon-kemin` was removed in all four
+locales. This later deletion does not change the historical scope of the approval
+record above.

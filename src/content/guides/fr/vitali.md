@@ -1,26 +1,25 @@
 ---
 slug: vitali
 name: Vitali Danichkin
-role: Chargé de compte, encadrement et maintenance du site
+role: Relations clients, accompagnement et gestion du site
 basedIn: Bichkek
 yearsActive:
   from: 1997
 bio: >-
-  Vitali a grandi aux côtés de Kyrgyzland et a participé aux tous premiers voyages de la famille
-  en 1997 alors qu'il était encore écolier. En aidant à la cuisine et en montant les tentes, il
-  a découvert très tôt à quel point un voyage nécessite beaucoup de soin et de travail pratique.
-  Ces débuts lui ont donné une compréhension directe de l'entreprise familiale, de la
-  préparation du camp à l'accueil des invités.
+  Vitali a grandi avec Kyrgyzland et a participé aux tout premiers voyages de la famille en
+  1997, alors qu’il était encore écolier. En aidant en cuisine et en montant les tentes, il a
+  compris très tôt tout le soin et le travail concret qu’exige un voyage, de la préparation du
+  camp à l’accueil des voyageurs.
 
-  Aujourd'hui, Vitali combine travail en coulisses et guidage sur la route. Il gère les demandes
-  de renseignements et les comptes, aide les clients dans les détails pratiques de leur voyage
-  et les accompagne lors de leurs visites à travers le Kirghizistan. Son rôle relie la
-  préparation avant un voyage à l'expérience de voyager ensemble.
+  Aujourd’hui, Vitali partage son temps entre l’organisation en coulisses et l’accompagnement sur
+  le terrain. Il répond aux demandes, s’occupe de la facturation, aide les voyageurs à régler les
+  détails pratiques et les accompagne à travers le Kirghizstan. La préparation et le voyage
+  restent ainsi entre les mêmes mains.
 
-  Vitali assure également le fonctionnement technique de nos opérations, en soutenant le travail
-  quotidien qui rend chaque voyage possible. Depuis ses débuts au camp jusqu'à ses
-  responsabilités actuelles, il reste étroitement impliqué dans l'entreprise familiale et dans
-  l'approche personnelle qui a façonné Kyrgyzland depuis 1997.
+  Vitali veille aussi au bon fonctionnement des outils techniques et des tâches quotidiennes qui
+  rendent chaque départ possible. De ses premiers jours au camp à ses responsabilités actuelles,
+  il reste pleinement engagé dans l’entreprise familiale et dans l’approche personnelle qui
+  façonne Kyrgyzland depuis 1997.
 languages:
   - Русский
   - English
@@ -36,8 +35,8 @@ seo:
 locale: fr
 ---
 
-Vitali a grandi aux côtés de Kyrgyzland et a participé aux tous premiers voyages de la famille en 1997 alors qu'il était encore écolier. En aidant à la cuisine et en montant les tentes, il a découvert très tôt à quel point un voyage nécessite beaucoup de soin et de travail pratique. Ces débuts lui ont donné une compréhension directe de l'entreprise familiale, de la préparation du camp à l'accueil des invités.
+Vitali a grandi avec Kyrgyzland et a participé aux tout premiers voyages de la famille en 1997, alors qu’il était encore écolier. En aidant en cuisine et en montant les tentes, il a compris très tôt tout le soin et le travail concret qu’exige un voyage, de la préparation du camp à l’accueil des voyageurs.
 
-Aujourd'hui, Vitali combine travail en coulisses et guidage sur la route. Il gère les demandes de renseignements et les comptes, aide les clients dans les détails pratiques de leur voyage et les accompagne lors de leurs visites à travers le Kirghizistan. Son rôle relie la préparation avant un voyage à l'expérience de voyager ensemble.
+Aujourd’hui, Vitali partage son temps entre l’organisation en coulisses et l’accompagnement sur le terrain. Il répond aux demandes, s’occupe de la facturation, aide les voyageurs à régler les détails pratiques et les accompagne à travers le Kirghizstan. La préparation et le voyage restent ainsi entre les mêmes mains.
 
-Vitali assure également le fonctionnement technique de nos opérations, en soutenant le travail quotidien qui rend chaque voyage possible. Depuis ses débuts au camp jusqu'à ses responsabilités d'aujourd'hui, il reste étroitement impliqué dans l'entreprise familiale et dans l'approche personnelle qui a façonné Kyrgyzland depuis 1997.
+Vitali veille aussi au bon fonctionnement des outils techniques et des tâches quotidiennes qui rendent chaque départ possible. De ses premiers jours au camp à ses responsabilités actuelles, il reste pleinement engagé dans l’entreprise familiale et dans l’approche personnelle qui façonne Kyrgyzland depuis 1997.

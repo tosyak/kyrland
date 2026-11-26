@@ -2,13 +2,15 @@
 slug: song-kul-or-kel-suu
 locale: de
 title: Song-Kul oder Kel-Suu
-question: Song-Kul oder Kel-Suu – welchen Bergsee sollte ich in Kirgisistan besuchen?
-verdict: Song-Kul passt zu einer Reise von höchstens einer Woche, mit Jurtennächten bei Hirten
-  und kürzeren Fahrten. Kel-Suu eignet sich eher für zehn Tage oder mehr und erfordert eine
-  vorab beantragte Grenzgebietsgenehmigung. Song-Kul liegt auf 3.016 m, etwa dreieinhalb Stunden
-  auf Schotter ab Kochkor; eine Genehmigung ist nicht nötig. Kel-Suu liegt auf 3.514 m, zwei
-  Fahrtage von Bischkek entfernt. Die letzten Kilometer zum Wasser führen zu Fuß oder per Boot
-  weiter. Für die meisten ersten Reisen ist Song-Kul die passendere Wahl.
+question: Song-Kul oder Kel-Suu – welcher Bergsee passt besser zu meiner Reise?
+verdict: >-
+  Wählen Sie Song-Kul, wenn Sie höchstens eine Woche Zeit haben, auf einer Sommerweide in der
+  Jurte übernachten möchten und keine zwei Tage im Fahrzeug verbringen wollen. Kel-Suu passt
+  besser zu Reisen ab zehn Tagen; für den See muss vorab eine Genehmigung für das Grenzgebiet
+  beantragt werden. Song-Kul liegt auf 3.016 m und ist von Kochkor in etwa dreieinhalb Stunden
+  über eine Schotterstraße erreichbar. Kel-Suu liegt auf 3.514 m, zwei Fahrtage von Bischkek
+  entfernt; die letzten Kilometer zum Wasser legt man zu Fuß oder per Boot zurück. Für die erste
+  Kirgisistanreise ist Song-Kul meist die passendere Wahl.
 options:
   - name: Song-Kul
     summary: Ein 270 km² großer See auf einem offenen Plateau, der von Juni bis September als

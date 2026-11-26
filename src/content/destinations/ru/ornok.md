@@ -1,7 +1,7 @@
 ---
 slug: ornok
 locale: ru
-name: Орнок Петроглифы
+name: "Петроглифы Орнок"
 altNames:
 - Ornok rock art
 - Ornok petroglyph field
@@ -53,7 +53,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Орнок Петроглифы гид посетитель | Иссык-Куль
+  title: "Петроглифы Орнок — наскальное искусство Иссык-Куля"
   description: Откройте для себя рассеянный пейзаж рок-арта в Орноке, к западу от Чолпон-Аты,
     и посетите его резьбу с осторожностью.
   keywords:

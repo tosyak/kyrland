@@ -1,7 +1,7 @@
 ---
 slug: kalmak-ashuu-pass
 locale: fr
-name: Col Kalmak-Ashuu
+name: "Col de Kalmak-Ashuu"
 altNames:
 - Kalmak Ashuu
 - Kalmak-Ashu

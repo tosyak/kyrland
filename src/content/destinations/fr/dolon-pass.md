@@ -1,7 +1,7 @@
 ---
 slug: dolon-pass
 locale: fr
-name: Pass Dolon
+name: "Col de Dolon"
 altNames:
 - Dolon
 - Долон ашуусу
@@ -45,7 +45,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Guide de voyage Dolon Pass | Kirghizistan
+  title: "Col de Dolon — route entre Kochkor et Naryn"
   description: Apprenez à quoi vous attendre sur le col de Dolon, une grande traversée de route entre
     Kochkor et Naryn sur la route vers le Kirghizstan.
   keywords:

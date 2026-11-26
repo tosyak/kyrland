@@ -1,0 +1,425 @@
+[
+  {
+    "path": "src/content/destinations/fr/ai-kel-lake.md",
+    "slug": "ai-kel-lake",
+    "locale": "fr",
+    "line": 55,
+    "excerpt": "Montagnes battues",
+    "issue": "Искажено географическое название Batken",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/fr/alamedin-gorge.md",
+    "slug": "alamedin-gorge",
+    "locale": "fr",
+    "line": 11,
+    "excerpt": "Kirghizstan Ala-Too",
+    "issue": "Искажено имя Кыргызского Ала-Тоо",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/fr/chunkurchak-gorge.md",
+    "slug": "chunkurchak-gorge",
+    "locale": "fr",
+    "line": 19,
+    "excerpt": "Kirghizstan Ala-Too",
+    "issue": "Искажено имя Кыргызского Ала-Тоо",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/fr/chuy-region.md",
+    "slug": "chuy-region",
+    "locale": "fr",
+    "line": 14,
+    "excerpt": "Kirghizstan Ala-Too",
+    "issue": "Искажено имя Кыргызского Ала-Тоо",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/fr/chuy-valley.md",
+    "slug": "chuy-valley",
+    "locale": "fr",
+    "line": 77,
+    "excerpt": "Kirghizstan Ala-Too",
+    "issue": "Искажено имя Кыргызского Ала-Тоо",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/fr/issyk-ata-gorge.md",
+    "slug": "issyk-ata-gorge",
+    "locale": "fr",
+    "line": 64,
+    "excerpt": "Kirghizstan Ala-Too",
+    "issue": "Искажено имя Кыргызского Ала-Тоо",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/fr/kegety-gorge.md",
+    "slug": "kegety-gorge",
+    "locale": "fr",
+    "line": 10,
+    "excerpt": "Kirghizstan Ala-Too",
+    "issue": "Искажено имя Кыргызского Ала-Тоо",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/fr/kel-tor-gorge.md",
+    "slug": "kel-tor-gorge",
+    "locale": "fr",
+    "line": 12,
+    "excerpt": "Kirghizstan Ala-Too",
+    "issue": "Искажено имя Кыргызского Ала-Тоо",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/fr/korona-crown-peak.md",
+    "slug": "korona-crown-peak",
+    "locale": "fr",
+    "line": 68,
+    "excerpt": "Kirghizstan Ala-Too",
+    "issue": "Искажено имя Кыргызского Ала-Тоо",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/fr/shamsi-gorge.md",
+    "slug": "shamsi-gorge",
+    "locale": "fr",
+    "line": 10,
+    "excerpt": "Kirghizstan Ala-Too",
+    "issue": "Искажено имя Кыргызского Ала-Тоо",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/fr/too-ashu-pass.md",
+    "slug": "too-ashu-pass",
+    "locale": "fr",
+    "line": 16,
+    "excerpt": "Kirghizstan Ala-Too",
+    "issue": "Искажено имя Кыргызского Ала-Тоо",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/fr/west-karakol.md",
+    "slug": "west-karakol",
+    "locale": "fr",
+    "line": 60,
+    "excerpt": "Kirghizstan Ala-Too",
+    "issue": "Искажено имя Кыргызского Ала-Тоо",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/batken-region.md",
+    "slug": "batken-region",
+    "locale": "ru",
+    "line": 79,
+    "excerpt": "Ночные мероприятия",
+    "issue": "Overnight arrangements переведено как мероприятия",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/besh-tash-lake.md",
+    "slug": "besh-tash-lake",
+    "locale": "ru",
+    "line": 77,
+    "excerpt": "ночные мероприятия",
+    "issue": "Overnight arrangements переведено как мероприятия",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/burial-mound-complex-san-tash.md",
+    "slug": "burial-mound-complex-san-tash",
+    "locale": "ru",
+    "line": 86,
+    "excerpt": "плечевые",
+    "issue": "Калька shoulder season вместо межсезонья",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/dolon-pass.md",
+    "slug": "dolon-pass",
+    "locale": "ru",
+    "line": 70,
+    "excerpt": "диапазоны",
+    "issue": "Range переведено как диапазон вместо хребта",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/gulcha.md",
+    "slug": "gulcha",
+    "locale": "ru",
+    "line": 70,
+    "excerpt": "плечевые",
+    "issue": "Калька shoulder season вместо межсезонья",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/hot-springs-juuku.md",
+    "slug": "hot-springs-juuku",
+    "locale": "ru",
+    "line": 11,
+    "excerpt": "термально-весенняя",
+    "issue": "Spring переведено как время года вместо источника",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/hot-springs-juuku.md",
+    "slug": "hot-springs-juuku",
+    "locale": "ru",
+    "line": 61,
+    "excerpt": "## Весна в горной долине",
+    "issue": "Spring переведено как весна вместо источника",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/issyk-kul-region.md",
+    "slug": "issyk-kul-region",
+    "locale": "ru",
+    "line": 13,
+    "excerpt": "диапазонами",
+    "issue": "Range переведено как диапазон вместо хребта",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/karakol-gorge.md",
+    "slug": "karakol-gorge",
+    "locale": "ru",
+    "line": 11,
+    "excerpt": "диапазона",
+    "issue": "Range переведено как диапазон вместо хребта",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/karatal-japyryk-reserve.md",
+    "slug": "karatal-japyryk-reserve",
+    "locale": "ru",
+    "line": 74,
+    "excerpt": "ночные мероприятия",
+    "issue": "Overnight arrangements переведено как мероприятия",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/karatal-japyryk-reserve.md",
+    "slug": "karatal-japyryk-reserve",
+    "locale": "ru",
+    "line": 76,
+    "excerpt": "Высокая страна",
+    "issue": "High country переведено буквально",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/kegety-gorge.md",
+    "slug": "kegety-gorge",
+    "locale": "ru",
+    "line": 63,
+    "excerpt": "диапазон",
+    "issue": "Range переведено как диапазон вместо хребта",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/kegety-gorge.md",
+    "slug": "kegety-gorge",
+    "locale": "ru",
+    "line": null,
+    "excerpt": "Kegety Gorge - экскурсовод по Чуйской области",
+    "issue": "Непереведённые английские слова в SEO-заголовке",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/kegety-waterfall.md",
+    "slug": "kegety-waterfall",
+    "locale": "ru",
+    "line": 63,
+    "excerpt": "высокой страной",
+    "issue": "High country переведено буквально",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/kichi-alay-valley.md",
+    "slug": "kichi-alay-valley",
+    "locale": "ru",
+    "line": 69,
+    "excerpt": "диапазоном",
+    "issue": "Range переведено как диапазон вместо хребта",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/kok-kiya-valley.md",
+    "slug": "kok-kiya-valley",
+    "locale": "ru",
+    "line": 67,
+    "excerpt": "высокой стране",
+    "issue": "High country переведено буквально",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/korona-crown-peak.md",
+    "slug": "korona-crown-peak",
+    "locale": "ru",
+    "line": 74,
+    "excerpt": "Лайнеры",
+    "issue": "Калька climbers в альпинистском тексте",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/kyzart-pass.md",
+    "slug": "kyzart-pass",
+    "locale": "ru",
+    "line": 69,
+    "excerpt": "ночные мероприятия",
+    "issue": "Overnight arrangements переведено как мероприятия",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/manas-peak.md",
+    "slug": "manas-peak",
+    "locale": "ru",
+    "line": 17,
+    "excerpt": "диапазона",
+    "issue": "Range переведено как диапазон вместо хребта",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/naryn-region.md",
+    "slug": "naryn-region",
+    "locale": "ru",
+    "line": 71,
+    "excerpt": "ночные мероприятия",
+    "issue": "Overnight arrangements переведено как мероприятия",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/naryn.md",
+    "slug": "naryn",
+    "locale": "ru",
+    "line": 65,
+    "excerpt": "следующую ногу",
+    "issue": "Калька next leg вместо следующего участка пути",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/naryn.md",
+    "slug": "naryn",
+    "locale": "ru",
+    "line": 61,
+    "excerpt": "высокой страной",
+    "issue": "High country переведено буквально",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/osh-region.md",
+    "slug": "osh-region",
+    "locale": "ru",
+    "line": 67,
+    "excerpt": "высокая страна",
+    "issue": "High country переведено буквально",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/osh-region.md",
+    "slug": "osh-region",
+    "locale": "ru",
+    "line": 65,
+    "excerpt": "диапазонам",
+    "issue": "Range переведено как диапазон вместо хребта",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/pobeda-peak.md",
+    "slug": "pobeda-peak",
+    "locale": "ru",
+    "line": 91,
+    "excerpt": "Лайнеры",
+    "issue": "Калька climbers в альпинистском тексте",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/pyramidalniy-peak.md",
+    "slug": "pyramidalniy-peak",
+    "locale": "ru",
+    "line": 71,
+    "excerpt": "диапазона",
+    "issue": "Range переведено как диапазон вместо хребта",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/ratsek-cabin.md",
+    "slug": "ratsek-cabin",
+    "locale": "ru",
+    "line": 88,
+    "excerpt": "Лайнеры",
+    "issue": "Калька climbers в альпинистском тексте",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/ratsek-cabin.md",
+    "slug": "ratsek-cabin",
+    "locale": "ru",
+    "line": 76,
+    "excerpt": "плечевые",
+    "issue": "Калька shoulder season вместо межсезонья",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/ratsek-cabin.md",
+    "slug": "ratsek-cabin",
+    "locale": "ru",
+    "line": 90,
+    "excerpt": "резервное копирование",
+    "issue": "Backup переведено как копирование вместо запасного варианта",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/ratsek-cabin.md",
+    "slug": "ratsek-cabin",
+    "locale": "ru",
+    "line": 90,
+    "excerpt": "выполнять все отходы",
+    "issue": "Искажена рекомендация уносить мусор",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/ratsek-cabin.md",
+    "slug": "ratsek-cabin",
+    "locale": "ru",
+    "line": 84,
+    "excerpt": "фару",
+    "issue": "Headlamp переведено как автомобильная фара",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/sarkent-national-park.md",
+    "slug": "sarkent-national-park",
+    "locale": "ru",
+    "line": 86,
+    "excerpt": "ночные мероприятия",
+    "issue": "Overnight arrangements переведено как мероприятия",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/semenov-gorge.md",
+    "slug": "semenov-gorge",
+    "locale": "ru",
+    "line": 65,
+    "excerpt": "диапазону",
+    "issue": "Range переведено как диапазон вместо хребта",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/too-ashu-pass.md",
+    "slug": "too-ashu-pass",
+    "locale": "ru",
+    "line": 65,
+    "excerpt": "диапазону",
+    "issue": "Range переведено как диапазон вместо хребта",
+    "status": "confirmed-unfixed"
+  },
+  {
+    "path": "src/content/destinations/ru/west-karakol.md",
+    "slug": "west-karakol",
+    "locale": "ru",
+    "line": 66,
+    "excerpt": "диапазона",
+    "issue": "Range переведено как диапазон вместо хребта",
+    "status": "confirmed-unfixed"
+  }
+]

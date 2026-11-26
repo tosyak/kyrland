@@ -74,7 +74,7 @@ sources:
 featured: false
 order: 34
 seo:
-  title: Sary-Jaz — la ville fantôme au-delà du col de Chon-Ashu
+  title: "Vallée du Sary-Jaz — au-delà du col de Chon-Ashuu"
   description: "Sary-Jaz : vallée frontalière isolée et ancienne cité minière d'Engilchek,
     accessibles depuis Karakol par le col de Chon-Ashu à 3 822 m."
   keywords:

@@ -2,58 +2,58 @@
 slug: mountaineering
 locale: fr
 name: Alpinisme
-intro: Ascensions depuis un premier sommet non technique à Ala-Archa jusqu'à une expédition de
-  dix-huit jours dans la chaîne Kuilu du Tien Shan Central.
-longDescription: Les programmes sont notés selon le système russe et la note est indiquée sur
-  chaque page. Les cours d'introduction ne supposent aucune expérience ; les expéditions
-  supposent que vous avez du travail sur corde, du voyage sur glacier et un sommet derrière
-  vous.
+intro: Des premiers sommets peu techniques d’Ala-Archa à une expédition de dix-huit jours dans
+  la chaîne de Kuilu, au cœur du Tien Shan central.
+longDescription: Chaque programme indique sa cotation selon le système russe. Les stages
+  d’initiation ne demandent aucune expérience ; les expéditions s’adressent aux participants
+  ayant déjà pratiqué les techniques de corde, la progression sur glacier et l’ascension en
+  altitude.
 heroImage: ../../../assets/pass.jpg
 order: 3
 faq:
-  - question: Que signifie une note russe comme 1B ?
-    answer: Le système russe va de 1A à 6B et note l'ensemble du parcours, pas seulement son
-      mouvement le plus difficile. 1A est une montée sans ascenseur sur un terrain escarpé ; 1B
-      ajoute de simples rochers ou de la neige là où une corde est utilisée ; 2A et plus
-      apportent une escalade technique soutenue. Nos programmes d'initiation fonctionnent au
-      niveau 1B, ce qui convient à quelqu'un en forme qui n'a jamais grimpé. Chaque page de
-      visite indique sa note.
-  - question: Ai-je besoin de mon propre équipement technique ?
+  - question: Que signifie une cotation russe comme 1B ?
     answer:
-      Apportez des bottes, un harnais et un casque si vous en avez. Cordes, piolets, crampons
-      et matériel de groupe sont fournis, et nous pouvons louer du matériel personnel sur place.
-      La page de visite répertorie ce qui est inclus et ce qui ne l'est pas.
-  - question: Quelle est la hauteur des sommets ?
+      Le système russe va de 1A à 6B et évalue l’ensemble de l’itinéraire, pas seulement son
+      passage le plus difficile. Une voie 1A est une ascension non technique sur un terrain raide.
+      La cotation 1B ajoute des passages simples sur rocher ou sur neige où la corde est utilisée.
+      À partir de 2A, l’escalade technique devient plus soutenue. Nos programmes d’initiation se
+      déroulent au niveau 1B, adapté à une personne en bonne condition physique qui n’a encore
+      jamais grimpé. Chaque fiche de circuit indique sa cotation.
+  - question: Dois-je apporter mon propre matériel technique ?
     answer:
-      Les sommets d'initiation d'Ala-Archa se situent entre 3 800 m et 4 200 m. Les sommets du
-      Syrt Arabel s'étendent entre 3 200 et 3 700 m et sont exceptionnellement accessibles pour
-      leur altitude. L'expédition Kuilu travaille au-dessus de 4 500 m. La hauteur n’est qu’une
-      partie du tableau – lisez la note et l’approche.
-  - question: Existe-t-il une couverture de secours ?
+      Apportez vos chaussures d’alpinisme, votre baudrier et votre casque si vous en possédez.
+      Les cordes, piolets, crampons et le matériel collectif sont fournis. Nous pouvons également
+      louer du matériel personnel sur place. La fiche de chaque circuit précise ce qui est inclus.
+  - question: À quelle altitude se trouvent les sommets ?
+    answer: >-
+      Les sommets d’initiation d’Ala-Archa se situent entre 3 800 et 4 200 m. Ceux du syrt
+      d’Arabel, entre 3 200 et 3 700 m, sont particulièrement accessibles compte tenu de leur
+      altitude. L’expédition dans le Kuilu évolue au-dessus de 4 500 m. L’altitude ne dit toutefois
+      pas tout : il faut aussi tenir compte de la cotation et de la marche d’approche.
+  - question: Existe-t-il un service de secours ?
     answer:
-      Il existe un service de secours public, mais il est restreint et lent par rapport aux
-      normes européennes, et l'évacuation par hélicoptère n'est ni rapide ni garantie. Une
-      assurance voyage qui couvre explicitement l'alpinisme jusqu'à l'altitude prévue, avec
-      rapatriement, est une exigence pour chaque programme de cette catégorie plutôt qu'une
-      suggestion.
+      Il existe un service public de secours, mais ses moyens sont plus limités et ses délais plus
+      longs qu’en Europe. Une évacuation en hélicoptère n’est ni rapide ni garantie. Une assurance
+      couvrant explicitement l’alpinisme jusqu’à l’altitude prévue, ainsi que le rapatriement, est
+      obligatoire pour tous les programmes de cette catégorie.
 seo:
-  title: Alpinisme au Kirghizistan — cours et expéditions
+  title: Alpinisme au Kirghizistan — stages et expéditions
   description: "Alpinisme au Kirghizistan : stages d'initiation à Ala-Archa, ascensions dans le
     syrt d'Arabel et expéditions dans la chaîne de Kuilu du Tien Shan central."
   keywords:
     - Alpinisme au Kirghizistan
     - escalade au Kirghizistan
-    - Escalade Ala-Archa
-    - Expédition Tien Shan
-    - Cours alpin au Kirghizistan
+    - Alpinisme à Ala-Archa
+    - Expédition dans le Tien Shan
+    - Stage d'alpinisme au Kirghizistan
 ---
 
-Le Tien Shan était le terrain d'entraînement de l'alpinisme soviétique, et les infrastructures qui l'ont produit sont toujours debout : refuges, pistes d'approche, système de nivellement des voies et alplager à l'embouchure des gorges d'Ala-Archa à quarante kilomètres de Bichkek d'où partaient les grimpeurs depuis les années 1950.
+Le Tien Shan fut l’un des grands terrains d’entraînement de l’alpinisme soviétique. Une partie des infrastructures de cette époque existe encore : refuges, sentiers d’approche, système de cotation des voies et camp alpin à l’entrée des gorges d’Ala-Archa, à quarante kilomètres de Bichkek. Les alpinistes partent d’ici depuis les années 1950.
 
-Cette histoire est l’argument pratique en faveur de l’escalade ici. Ala-Archa vous offre un sommet de 4 000 m à deux heures de route d'un aéroport international, avec un refuge à 3 350 m et une douzaine de voies à partir du 1B sur le même cirque. Pour quelqu'un qui fait une première ascension, c'est presque idéal : des approches courtes, aucun passage sur le glacier requis sur les lignes les plus faciles et la possibilité de se retirer dans un lit chaud le soir même si le temps change.
+Cet héritage présente un avantage très concret. Ala-Archa permet d’atteindre un sommet de 4 000 m à deux heures de route d’un aéroport international. Le refuge se trouve à 3 350 m et une douzaine de voies, cotées à partir de 1B, partent du même cirque. Pour une première ascension, les conditions sont presque idéales : marches d’approche courtes, aucune progression sur glacier sur les itinéraires les plus faciles et possibilité de redescendre vers un lit au chaud le soir même si la météo change.
 
-Nos programmes se divisent en trois. Le cours d'initiation à Ala-Archa se déroule sur six jours depuis le refuge Racek et ne suppose rien : travail sur corde, déplacement ensemble, technique des crampons, sauvetage en crevasse et sommet à la fin. Les ascensions du Syrt d'Arabel se déroulent sur le haut plateau au-dessus de Barskoon, entre 3 200 et 3 700 m, où les sommets sont modestes par rapport aux normes d'Asie centrale, mais l'approche se fait en voiture plutôt qu'en trois jours de marche, ce qui en fait un rapport qualité-prix exceptionnellement bon pour une semaine. L'expédition Kuilu en est la fin sérieuse : dix-huit jours dans le Tien Shan central au sud-est d'Issyk-Kul, un trek jusqu'au camp de base et une quinzaine d'ascensions dans une chaîne sèche et peu visitée.
+Nos programmes se répartissent en trois groupes. Le stage d’initiation à Ala-Archa dure six jours au départ du refuge Racek et ne demande aucune expérience préalable. Il aborde les techniques de corde, la progression en groupe, l’utilisation des crampons et le secours en crevasse, puis se termine par un sommet. Les ascensions du syrt d’Arabel se déroulent sur le haut plateau au-dessus de Barskoon, entre 3 200 et 3 700 m. Les sommets sont modestes à l’échelle de l’Asie centrale, mais la marche d’approche est remplacée par un trajet en voiture, ce qui permet de consacrer davantage de temps aux ascensions. L’expédition dans le Kuilu est le programme le plus engagé : dix-huit jours dans le Tien Shan central, au sud-est d’Issyk-Kul, avec une marche jusqu’au camp de base puis deux semaines d’ascensions dans un massif sec et peu fréquenté.
 
-Les notes sur ces pages sont en russe, car c'est dans cette langue que les itinéraires sont notés et les traduire en équivalents alpins ou UIAA perd plus qu'il ne clarifie. Lorsqu'un programme a une note, celle-ci est indiquée ; où la durée dépend du pic que vous choisissez, la page l'indique également ainsi que les prix par personne et par jour plutôt que de prétendre qu'un total de forfait existe.
+Les cotations indiquées sur ces pages suivent le système russe, car c’est celui qui est utilisé pour ces itinéraires. Les convertir en équivalents alpins ou UIAA ferait perdre plus de précision que cela n’en apporterait. Lorsqu’un programme possède une cotation, elle est indiquée clairement. Si la durée dépend du sommet choisi, la page le précise également et présente un tarif par personne et par jour plutôt qu’un forfait artificiel.
 
-Une chose sur laquelle nous sommes directs : le sauvetage ici n'est pas ce qu'il est à Chamonix. Une assurance couvrant l'alpinisme jusqu'à l'altitude prévue, avec rapatriement, est obligatoire sur tout ce qui entre dans cette catégorie.
+Nous sommes également très clairs sur les secours : ils ne fonctionnent pas ici comme à Chamonix. Une assurance couvrant l’alpinisme jusqu’à l’altitude prévue, avec rapatriement, est obligatoire pour tous les programmes de cette catégorie.

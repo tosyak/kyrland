@@ -1,13 +1,13 @@
 ---
 slug: lyubov
 name: Lyubov Danichkina
-role: Fondateur de Kyrgyzland, Candidat Master of Sport, instructeur et auteur
+role: Cofondatrice de Kyrgyzland, alpiniste, instructrice et autrice
 certifications:
-  - name: Candidat Master of Sport en alpinisme
-    body: Classement sportif de l'URSS
+  - name: Candidate au titre soviétique de maître de sport en alpinisme
+    body: Classement sportif de l’URSS
   - name: Légende de l'alpinisme kirghize
     since: 2025
-  - name: Premier intervenant en milieu sauvage
+  - name: Wilderness First Responder — secourisme en milieu isolé
 basedIn: Tamga
 yearsActive:
   from: 1997
@@ -28,20 +28,20 @@ peaks:
   - name: Palatka
     where: Au-dessus d'Altyn-Arashan
 bio: >-
-  Professeur d'éducation physique de formation, Lyubov a consacré sa vie au sport, à la montagne
-  et au travail avec les gens. Avec Alexander, elle a contribué à la création de notre
-  entreprise familiale, combinant son expérience d'alpiniste et d'instructeur avec le soin
-  personnel de chaque invité.
+  Professeure d’éducation physique de formation, Lyubov a consacré sa vie au sport, à la
+  montagne et aux échanges humains. Avec Alexander, elle a bâti notre entreprise familiale en
+  associant son expérience d’alpiniste et d’instructrice à une attention personnelle pour
+  chaque voyageur.
 
-  La préservation de l’histoire des sports de montagne occupe une place particulière dans sa
-  vie. Lyubov collecte des documents d'archives, des souvenirs et des histoires d'athlètes pour
-  les transmettre aux générations futures. Ce travail a conduit à sa série de livres "L'histoire
-  des sports extrêmes au Kirghizistan". En novembre 2025, sa contribution de longue date a été
-  récompensée par le titre honorifique de « Légende de l'alpinisme kirghize ».
+  L’histoire des sports de montagne lui tient particulièrement à cœur. Lyubov rassemble des
+  archives, des souvenirs et des récits d’athlètes afin de les transmettre aux générations
+  futures. Ce travail a donné naissance à sa série de livres « L’histoire des sports extrêmes au
+  Kirghizstan ». En novembre 2025, son engagement de longue date lui a valu le titre honorifique
+  de « Légende de l’alpinisme kirghize ».
 
-  Lyubov est désormais à la retraite. Sa connaissance des traditions et de l'artisanat locaux,
-  sa chaleur et son amour pour sa patrie restent une partie importante des valeurs familiales de
-  Kyrgyzland.
+  Aujourd’hui retraitée, Lyubov reste au cœur de Kyrgyzland. Sa connaissance des traditions et
+  de l’artisanat locaux, sa bienveillance et son attachement au pays continuent d’incarner les
+  valeurs de la famille.
 languages:
   - Русский
   - English
@@ -61,8 +61,8 @@ seo:
 locale: fr
 ---
 
-Professeur d'éducation physique de formation, Lyubov a consacré sa vie au sport, à la montagne et au travail avec les gens. Avec Alexander, elle a contribué à la création de notre entreprise familiale, combinant son expérience d'alpiniste et d'instructeur avec le soin personnel de chaque invité.
+Professeure d’éducation physique de formation, Lyubov a consacré sa vie au sport, à la montagne et aux échanges humains. Avec Alexander, elle a bâti notre entreprise familiale en associant son expérience d’alpiniste et d’instructrice à une attention personnelle pour chaque voyageur.
 
-La préservation de l’histoire des sports de montagne occupe une place particulière dans sa vie. Lyubov collecte des documents d'archives, des souvenirs et des histoires d'athlètes pour les transmettre aux générations futures. Ce travail a conduit à sa série de livres "L'histoire des sports extrêmes au Kirghizistan". En novembre 2025, sa contribution de longue date a été récompensée par le titre honorifique de « Légende de l'alpinisme kirghize ».
+L’histoire des sports de montagne lui tient particulièrement à cœur. Lyubov rassemble des archives, des souvenirs et des récits d’athlètes afin de les transmettre aux générations futures. Ce travail a donné naissance à sa série de livres « L’histoire des sports extrêmes au Kirghizstan ». En novembre 2025, son engagement de longue date lui a valu le titre honorifique de « Légende de l’alpinisme kirghize ».
 
-Lyubov est désormais à la retraite. Sa connaissance des traditions et de l'artisanat locaux, sa chaleur et son amour pour sa patrie restent une partie importante des valeurs familiales de Kyrgyzland.
+Aujourd’hui retraitée, Lyubov reste au cœur de Kyrgyzland. Sa connaissance des traditions et de l’artisanat locaux, sa bienveillance et son attachement au pays continuent d’incarner les valeurs de la famille.

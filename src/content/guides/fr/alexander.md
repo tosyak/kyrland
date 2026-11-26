@@ -1,11 +1,11 @@
 ---
 slug: alexander
 name: Alexander Danichkin
-role: Fondateur de Kyrgyzland, Maître de Sport et Champion d'URSS en Alpinisme
+role: Fondateur de Kyrgyzland, maître de sport et champion d’URSS d’alpinisme
 certifications:
-  - name: Master de Sport en Alpinisme
-    body: Classement sportif de l'URSS
-  - name: Premier intervenant en milieu sauvage
+  - name: Titre soviétique de maître de sport en alpinisme
+    body: Classement sportif de l’URSS
+  - name: Wilderness First Responder — secourisme en milieu isolé
 basedIn: Tamga
 yearsActive:
   from: 1997
@@ -31,18 +31,17 @@ peaks:
     note: Du granit à grandes parois dans la province de Batken, et la raison pour laquelle la
       chaîne du Turkestan figure sur notre liste.
 bio: >-
-  Ingénieur de formation, Alexander a travaillé au Bureau de conception spéciale de l'Institut
-  de recherche spatiale, où il a développé des instruments pour satellites. La précision,
-  l'ingéniosité et la capacité à résoudre des problèmes complexes se sont révélées tout aussi
-  précieuses dans son autre passion de toujours : la montagne.
+  Ingénieur de formation, Alexander a travaillé au bureau d’études spéciales de l’Institut de
+  recherche spatiale, où il concevait des instruments pour satellites. La précision,
+  l’ingéniosité et la capacité à résoudre des problèmes complexes lui ont été tout aussi utiles
+  dans son autre grande passion : la montagne.
 
-  Alpiniste et skieur expérimenté, Alexander a contribué à jeter les bases de notre entreprise
-  familiale. Ses connaissances et son expertise ont façonné nos programmes d'alpinisme, et
-  nombre de nos invités ont découvert le Kirghizistan pour la première fois avec lui comme guide
-  lors de trekkings et de road trips.
+  Alpiniste et skieur expérimenté, Alexander a contribué à fonder notre entreprise familiale.
+  Son expérience a façonné les programmes d’alpinisme de Kyrgyzland, et de nombreux voyageurs
+  ont découvert le Kirghizstan à ses côtés, lors de treks et de circuits par la route.
 
-  Alexandre est désormais à la retraite. Son expérience, son amour de la montagne et son souci
-  des gens restent une partie importante des traditions familiales de Kyrgyzland.
+  Aujourd’hui retraité, Alexander continue de nourrir l’héritage familial de Kyrgyzland par son
+  expérience, son amour de la montagne et son attention aux autres.
 languages:
   - Русский
   - English
@@ -62,8 +61,8 @@ seo:
 locale: fr
 ---
 
-Ingénieur de formation, Alexander a travaillé au Bureau de conception spéciale de l'Institut de recherche spatiale, où il a développé des instruments pour satellites. La précision, l'ingéniosité et la capacité à résoudre des problèmes complexes se sont révélées tout aussi précieuses dans son autre passion de toujours : la montagne.
+Ingénieur de formation, Alexander a travaillé au bureau d’études spéciales de l’Institut de recherche spatiale, où il concevait des instruments pour satellites. La précision, l’ingéniosité et la capacité à résoudre des problèmes complexes lui ont été tout aussi utiles dans son autre grande passion : la montagne.
 
-Alpiniste et skieur expérimenté, Alexander a contribué à jeter les bases de notre entreprise familiale. Ses connaissances et son expertise ont façonné nos programmes d'alpinisme, et nombre de nos invités ont découvert le Kirghizistan pour la première fois avec lui comme guide lors de trekkings et de road trips.
+Alpiniste et skieur expérimenté, Alexander a contribué à fonder notre entreprise familiale. Son expérience a façonné les programmes d’alpinisme de Kyrgyzland, et de nombreux voyageurs ont découvert le Kirghizstan à ses côtés, lors de treks et de circuits par la route.
 
-Alexandre est désormais à la retraite. Son expérience, son amour de la montagne et son souci des gens restent une partie importante des traditions familiales de Kyrgyzland.
+Aujourd’hui retraité, Alexander continue de nourrir l’héritage familial de Kyrgyzland par son expérience, son amour de la montagne et son attention aux autres.

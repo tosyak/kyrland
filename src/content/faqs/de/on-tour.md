@@ -2,11 +2,11 @@
 slug: on-tour
 locale: de
 draft: false
-reviewedDate: 2026-11-21
+reviewedDate: 2026-11-24
 questions:
   - id: accommodation
     question: 'Übernachten wir in Hotels, Gästehäusern, Jurten oder Zelten?'
-    answer: 'Die Übernachtungsorte Ihres Programms bestimmen die Unterkunft. Fragen Sie, welche Nächte in Hotels, Gästehäusern, Jurten oder Zelten stattfinden, ob Zimmer geteilt werden und welche Schlafausstattung gestellt wird. Jurten können gemeinsame Schlafräume und einfache Einrichtungen haben; klären Sie die Bedingungen am jeweiligen Ort.'
+    answer: 'Die Übernachtungsorte Ihres Programms bestimmen die Unterkunft. Fragen Sie, welche Nächte in Hotels, Gästehäusern, Jurten oder Zelten stattfinden und ob Zimmer geteilt werden. Gästejurten sind häufig mit richtigen Betten, Matratzen und Bettwäsche ausgestattet. Jurten gibt es in verschiedenen Größen: sowohl geräumige Gemeinschaftsjurten als auch kleine Zweibettjurten. Ob Duschen und Toiletten, Heizung und Strom vorhanden sind, hängt vom jeweiligen Camp ab; klären Sie die Unterkunftsdetails daher im Voraus.'
   - id: toilets
     question: 'Gibt es Toiletten, Duschen und warmes Wasser?'
     answer: 'Toiletten, Duschen und warmes Wasser unterscheiden sich zwischen Unterkünften in Städten und abgelegenen Lagern. Einzelne Stopps haben möglicherweise nur Außentoiletten und keine Dusche. Wenn Privatsphäre, regelmäßiges Waschen oder Badezimmerzugang wichtig sind, fragen Sie nach jedem Stopp; Jurtenlager bieten nicht automatisch Hotelkomfort.'

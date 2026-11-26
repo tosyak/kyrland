@@ -6,7 +6,7 @@ import Accordion from '../../components/Accordion.astro';
 import AccordionItem from '../../components/AccordionItem.astro';
 import Button from '../../components/Button.astro';
 import JsonLd from '../../components/JsonLd.astro';
-import { t, localeTags, type UIKey } from '../../i18n';
+import { t, type UIKey } from '../../i18n';
 import { localePaths, localizePath } from '../../i18n/routing';
 import { getFaqs } from '../../lib/content';
 import type { FaqTopic } from '../../content/_schemas';
@@ -17,9 +17,6 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 const { locale } = Astro.props;
 const sections = await getFaqs(locale);
 const questions = sections.flatMap((section) => section.data.questions);
-const reviewed = new Date(
-  Math.min(...sections.map((section) => section.data.reviewedDate.getTime())),
-);
 const topicText: Record<FaqTopic, [UIKey, UIKey]> = {
   'trip-fit': ['faq.tripFit', 'faq.tripFitLead'],
   booking: ['faq.booking', 'faq.bookingLead'],
@@ -47,74 +44,9 @@ const topicText: Record<FaqTopic, [UIKey, UIKey]> = {
       { label: t(locale, 'faq.heading') },
     ]}
     class="mb-8"
-  >
-    <p class="text-ink-muted mt-4 text-[0.875rem]">
-      {t(locale, 'faq.reviewed')}
-      <time datetime={reviewed.toISOString().slice(0, 10)} class="font-mono">
-        {new Intl.DateTimeFormat(localeTags[locale], {
-          day: 'numeric',
-          month: 'long',
-          year: 'numeric',
-          timeZone: 'UTC',
-        }).format(reviewed)}
-      </time>
-    </p>
-  </PageHeader>
+  />
 
   <div data-faq-root>
-    <!-- Only useful when enhanced; the topic links and every answer work without JS. -->
-    <form
-      role="search"
-      hidden
-      data-faq-search
-      class="border-rule bg-sunk mb-10 border p-4 sm:p-6"
-    >
-      <label for="faq-search" class="mb-2 block font-medium">
-        {t(locale, 'faq.searchLabel')}
-      </label>
-      <div class="flex flex-wrap gap-3">
-        <input
-          id="faq-search"
-          type="search"
-          maxlength="120"
-          aria-describedby="faq-search-hint"
-          placeholder={t(locale, 'faq.searchPlaceholder')}
-          class="border-rule-strong bg-canvas min-w-0 flex-1 border px-3 py-3 text-base"
-        />
-        <button
-          type="button"
-          data-faq-clear
-          class="border-rule-strong bg-surface hover:bg-canvas border px-4 py-2 font-medium"
-        >
-          {t(locale, 'faq.clearSearch')}
-        </button>
-      </div>
-      <p id="faq-search-hint" class="text-ink-muted mt-2 text-[0.875rem]">
-        {t(locale, 'faq.searchHint')}
-      </p>
-      <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
-        <p
-          role="status"
-          aria-live="polite"
-          aria-atomic="true"
-          data-faq-status
-          data-one={t(locale, 'faq.resultsOne')}
-          data-many={t(locale, 'faq.resultsMany')}
-          class="text-ink-muted text-[0.875rem]"
-        >
-          {t(locale, 'faq.resultsMany').replace('{count}', String(questions.length))}
-        </p>
-        <div class="flex flex-wrap gap-x-5 gap-y-2 text-[0.875rem]">
-          <button type="button" data-faq-expand class="min-h-11 underline underline-offset-4">
-            {t(locale, 'faq.expandAll')}
-          </button>
-          <button type="button" data-faq-collapse class="min-h-11 underline underline-offset-4">
-            {t(locale, 'faq.collapseAll')}
-          </button>
-        </div>
-      </div>
-    </form>
-
     <div class="grid items-start gap-10 lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-14">
       <nav aria-labelledby="faq-topics-heading" data-faq-nav class="min-w-0 lg:sticky lg:top-6">
         <h2 id="faq-topics-heading" class="mb-4 text-lg">
@@ -138,20 +70,6 @@ const topicText: Record<FaqTopic, [UIKey, UIKey]> = {
       </nav>
 
       <div class="min-w-0 space-y-12" data-faq-sections>
-        <div hidden data-faq-empty class="border-rule border p-6">
-          <h2 class="text-xl">{t(locale, 'faq.noResults')}</h2>
-          <p class="text-ink-muted mt-3">{t(locale, 'faq.noResultsHint')}</p>
-          <button
-            type="button"
-            data-faq-clear
-            class="mt-4 min-h-11 font-medium underline underline-offset-4"
-          >
-            {t(locale, 'faq.clearSearch')}
-          </button>
-          <p class="mt-3">
-            <a href={localizePath('/contact/', locale)}>{t(locale, 'faq.contactAction')}</a>
-          </p>
-        </div>
         {sections.map(({ data }) => (
           <section aria-labelledby={`faq-${data.slug}`} data-faq-section={data.slug}>
             <header class="mb-5">
@@ -162,11 +80,7 @@ const topicText: Record<FaqTopic, [UIKey, UIKey]> = {
             </header>
             <Accordion>
               {data.questions.map((item) => (
-                <div
-                  id={`faq-${item.id}`}
-                  data-faq-item
-                  data-faq-text={`${item.question} ${item.answer}`}
-                >
+                <div id={`faq-${item.id}`} data-faq-item>
                   <AccordionItem summary={item.question}>
                     <p class="text-base leading-relaxed">{item.answer}</p>
                     {item.links.length > 0 && (
@@ -226,11 +140,7 @@ const topicText: Record<FaqTopic, [UIKey, UIKey]> = {
     outline: 2px solid var(--color-rule-strong);
     outline-offset: 3px;
   }
-  [data-faq-nav][hidden] + [data-faq-sections] {
-    grid-column: 1 / -1;
-  }
   @media print {
-    [data-faq-search],
     [data-faq-nav] {
       display: none;
     }
@@ -248,93 +158,19 @@ const topicText: Record<FaqTopic, [UIKey, UIKey]> = {
 <script>
   const root = document.querySelector<HTMLElement>('[data-faq-root]');
   if (root) {
-    const form = root.querySelector<HTMLFormElement>('[data-faq-search]')!;
-    const input = root.querySelector<HTMLInputElement>('#faq-search')!;
-    const status = root.querySelector<HTMLElement>('[data-faq-status]')!;
-    const empty = root.querySelector<HTMLElement>('[data-faq-empty]')!;
-    const nav = root.querySelector<HTMLElement>('[data-faq-nav]')!;
-    const sections = [...root.querySelectorAll<HTMLElement>('[data-faq-section]')];
-    const normalize = (value: string) =>
-      value.normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase();
     const items = [...root.querySelectorAll<HTMLElement>('[data-faq-item]')].map((element) => ({
       element,
       details: element.querySelector<HTMLDetailsElement>('details')!,
-      text: normalize(element.dataset.faqText ?? ''),
     }));
-    let savedOpen: boolean[] | undefined;
-    const filter = () => {
-      const words = normalize(input.value.trim()).split(/\s+/).filter(Boolean);
-      if (words.length && !savedOpen) savedOpen = items.map((item) => item.details.open);
-      let count = 0;
-      items.forEach((item, index) => {
-        const matches = words.every((word) => item.text.includes(word));
-        item.element.hidden = !matches;
-        if (matches) count++;
-        if (words.length) item.details.open = matches;
-        else if (savedOpen) item.details.open = savedOpen[index] ?? false;
-      });
-      if (!words.length) savedOpen = undefined;
-      sections.forEach((section) => {
-        const count = section.querySelectorAll('[data-faq-item]:not([hidden])').length;
-        section.hidden = count === 0;
-        const link = root.querySelector<HTMLElement>(
-          `[data-faq-topic-link="${section.dataset.faqSection}"]`,
-        )!;
-        link.hidden = count === 0;
-        link.querySelector('[data-faq-topic-count]')!.textContent = String(count);
-      });
-      nav.hidden = count === 0;
-      empty.hidden = count > 0;
-      status.textContent = (count === 1 ? status.dataset.one! : status.dataset.many!).replace(
-        '{count}',
-        String(count),
-      );
-    };
-    const clear = () => {
-      input.value = '';
-      filter();
-      input.focus();
-    };
-    root
-      .querySelectorAll<HTMLButtonElement>('[data-faq-clear]')
-      .forEach((button) => button.addEventListener('click', clear));
-    input.addEventListener('input', filter);
-    // Native search inputs can emit a separate event when their clear control is used.
-    input.addEventListener('search', filter);
-    form.addEventListener('submit', (event) => {
-      event.preventDefault();
-      filter();
-    });
-    root.querySelector('[data-faq-expand]')!.addEventListener('click', () => {
-      items
-        .filter((item) => !item.element.hidden)
-        .forEach((item) => {
-          item.details.open = true;
-        });
-    });
-    root.querySelector('[data-faq-collapse]')!.addEventListener('click', () => {
-      items
-        .filter((item) => !item.element.hidden)
-        .forEach((item) => {
-          item.details.open = false;
-        });
-    });
     const revealAnchor = () => {
       const target = document.getElementById(location.hash.slice(1));
       if (!target || !root.contains(target)) return;
-      if (input.value) {
-        input.value = '';
-        filter();
-      }
       const details = target.querySelector<HTMLDetailsElement>('details');
       if (target.hasAttribute('data-faq-item') && details) details.open = true;
       target.scrollIntoView({ block: 'start' });
     };
     window.addEventListener('hashchange', revealAnchor);
-    window.addEventListener('pageshow', filter);
     // Open a directly linked answer and preserve the same anchor across languages.
-    form.hidden = false;
-    filter();
     revealAnchor();
     let printState: boolean[] = [];
     window.addEventListener('beforeprint', () => {

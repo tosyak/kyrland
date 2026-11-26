@@ -1,7 +1,7 @@
 ---
 slug: moldo-ashu-pass
 locale: fr
-name: Col Moldo-Ashu
+name: "Col de Moldo-Ashu"
 altNames:
 - Moldo-Ashuu
 - Moldo Ashuu

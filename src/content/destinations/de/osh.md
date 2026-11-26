@@ -20,8 +20,7 @@ bestMonths:
   - 6
   - 9
   - 10
-intro: Kirgisistans zweitgrößte Stadt auf 963 m Höhe am Rande des Fergana-Tals, erbaut rund um
-  Sulaiman-Too, die einzige UNESCO-Weltkulturerbestätte des Landes.
+intro: "Kirgisistans zweitgrößte Stadt auf 963 m Höhe am Rande des Fergana-Tals, erbaut rund um Sulaiman-Too, eine UNESCO-Weltkulturerbestätte."
 longDescription: Osch ist dreitausend Jahre alt, die älteste Stadt Kirgisistans und eine der
   ältesten in Zentralasien. Es ist auch das Tor zum Pamir Highway und zum Alay und der Ort, an
   dem die meisten südlichen Routen beginnen oder enden.

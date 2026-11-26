@@ -56,7 +56,7 @@ seo:
     près d'At-Bashi et du corridor de Torugart.
   keywords:
   - Vallée d'Ak-Sai Naryn
-  - À Bashi
+  - At-Bashi
   - Torugart
 ---
 La vallée de l'Ak-Sai est un grand bassin de la région de Naryn, situé entre les chaînes de montagnes At-Bashi et Torugart. C'est une montagne ouverte et sans arbres où les prairies et la végétation basse remplacent les forêts du nord du Kirghizistan. Le nom peut causer la confusion: c'est le plateau lointain de Naryn, pas la vallée d'escalade Ak-Sai à l'intérieur d'Ala-Archa près de Bichkek. Les deux endroits ont des paysages différents, des routes d'accès et des demandes de voyage.

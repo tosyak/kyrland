@@ -1,7 +1,7 @@
 ---
 slug: sulaiman-too
 locale: fr
-name: Sulaiman-Too Montagne Sacrée
+name: "Montagne sacrée de Sulaiman-Too"
 altNames:
 - Sulayman-Too
 - Suleiman-Too
@@ -55,7 +55,7 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Sulaiman-Too Sacred Mountain guide | Osh (Kirghizstan)
+  title: "Montagne sacrée de Sulaiman-Too — visite à Osh"
   description: Explorez la montagne sacrée classée par l'UNESCO au cœur d'Osh, avec ses chemins de pèlerinage,
     ses rocailles, ses grottes et ses mosquées historiques.
   keywords:

@@ -2,15 +2,17 @@
 slug: trekking-or-horse-riding
 locale: fr
 title: Randonnée ou équitation
-question: Dois-je faire du trekking ou de l’équitation au Kirghizistan ?
-verdict: Choisissez le trekking pour les lacs et cols au-dessus de 3 500 m si vous pouvez porter
-  un sac sur 800–1 200 m de dénivelé. L'équitation permet de couvrir de plus longues distances
-  sur les pâturages et peut convenir aux familles ou aux personnes gênées par les longues
-  descentes. À pied, on rejoint Ala-Kul, Ala-Archa et les approches d'Inylchek. Sur les
-  itinéraires adaptés, les chevaux parcourent 25–30 km par jour, contre 12–15 km à pied. Les
-  deux activités demandent un effort, mais de nature différente.
+question: Que choisir au Kirghizistan — trek à pied ou randonnée à cheval ?
+verdict: >-
+  Choisissez le trek à pied si vous souhaitez rejoindre des lacs et des cols au-dessus de 3 500 m
+  et pouvez porter un sac à la journée sur 800–1 200 m de dénivelé positif. La randonnée à
+  cheval permet de parcourir de plus longues distances dans les pâturages et convient mieux aux
+  familles ou aux personnes que les longues descentes font souffrir. À pied, on rejoint Ala-Kul,
+  Ala-Archa et les voies d’accès à Inylchek. Sur les itinéraires adaptés, un cheval parcourt
+  25–30 km par jour, contre 12–15 km à pied. Aucune option n’est plus facile : l’effort est
+  simplement différent.
 options:
-  - name: Randonnée
+  - name: Trek à pied
     summary:
       Marcher avec un sac à dos, 5 à 7 heures par jour, pendant qu'un véhicule ou des chevaux
       de trait déplacent le camp. La plupart des treks kirghizes traversent au moins un col
@@ -40,7 +42,7 @@ options:
       - label: Remise en forme
         value: Randonnée régulière au préalable
     href: /fr/tours/trekking/
-  - name: Équitation
+  - name: Randonnée à cheval
     summary: Monter des chevaux locaux à travers les pâturages et les cols bas, 5 à 6 heures par
       jour, avec un cavalier pour quelques cavaliers et l'équipement transporté par des bêtes de
       somme.

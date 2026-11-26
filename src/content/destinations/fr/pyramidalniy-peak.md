@@ -1,7 +1,7 @@
 ---
 slug: pyramidalniy-peak
 locale: fr
-name: Pyramidalniy Peak
+name: "Pic Pyramidalniy"
 altNames:
 - Pyramid Peak
 - Pyramidal Peak
@@ -55,7 +55,7 @@ sources:
   retrieved: 2026-11-05
 featured: false
 seo:
-  title: Pyramidalniy Peak guide d'escalade
+  title: "Pic Pyramidalniy — alpinisme dans le Pamir-Alay"
   description: Lisez à propos de Pyramidalniy Peak de l'établissement technique Turkestan Range et l'expérience,
     les permis et la planification d'expédition nécessaires.
   keywords:

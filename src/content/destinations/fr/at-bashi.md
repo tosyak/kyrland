@@ -1,7 +1,7 @@
 ---
 slug: at-bashi
 locale: fr
-name: À Bashi
+name: "At-Bashi"
 altNames:
 - At-Bashy
 - Ат-Башы
@@ -48,11 +48,11 @@ sources:
   retrieved: 2026-11-04
 featured: false
 seo:
-  title: Guide de voyage à Bashi | Kirghizistan
+  title: "At-Bashi — vallée et excursions dans la région de Naryn"
   description: Utilisez At-Bashi comme un arrêt pratique pour la vallée At-Bashi, Koshoy-Korgon et Tash-Rabat,
     avec des conseils pour aller en montagne.
   keywords:
-  - À Bashi
+  - At-Bashi
   - À Bashy
   - Région de Naryn
 ---

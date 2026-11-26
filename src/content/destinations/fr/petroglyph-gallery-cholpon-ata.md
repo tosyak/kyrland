@@ -2,7 +2,7 @@
 slug: petroglyph-gallery-cholpon-ata
 locale: fr
 bestMonths: []
-name: Champ pétroglyphe de Cholpon-Ata
+name: "Champ de pétroglyphes de Cholpon-Ata"
 altNames:
 - Petroglyph Gallery Cholpon-Ata
 - Cholpon-Ata Open-Air Museum

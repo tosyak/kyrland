@@ -71,7 +71,7 @@ itinerary:
   - >-
     Distances et temps de trajet : 15-16km, 4h à pied, 3h à cheval, 250km en voiture, 3,5-4h de route
 included:
-- Chevaux de bât pour le matériel de camping et la nourriture
+- Chevaux de bât ou porteurs pour le matériel de camping et la nourriture
 - Transport tout au long du programme ;
 - Hébergement jumelé sous tente ;
 - Matériel de camping et de cuisine ;

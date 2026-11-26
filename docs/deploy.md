@@ -38,7 +38,7 @@ Either host, same answers:
 | Variable                                               | Production                     | Previews                      | Why                                                                                                                                   |
 | ------------------------------------------------------ | ------------------------------ | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | `SITE_URL`                                             | Required approved HTTPS origin | Ignored; uses deployment URL  | Resolved at build time for canonical, hreflang, Open Graph and sitemap URLs. Production rejects missing or placeholder configuration. |
-| `PUBLIC_ENQUIRY_ENDPOINT`                              | the real form endpoint         | test-only compatible endpoint | Without it, confirmed direct contacts are shown; if none exist, an honest unavailable state is shown. See enquiry-setup.md.           |
+| `PUBLIC_ENQUIRY_ENDPOINT`                              | usually unset on Netlify       | test-only compatible endpoint | Netlify Forms is the default. Set this only to replace it with a verified compatible POST handler. See enquiry-setup.md.              |
 | `PUBLIC_ANALYTICS_PROVIDER`                            | `plausible` or `umami`         | leave unset                   | Analytics off on previews; no point counting ourselves.                                                                               |
 | `PUBLIC_ANALYTICS_SRC`                                 | the provider script URL        | —                             | Also widens the CSP to that origin, and only that origin.                                                                             |
 | `PUBLIC_ANALYTICS_DOMAIN` / `PUBLIC_ANALYTICS_SITE_ID` | per provider                   | —                             | See `docs/analytics.md`.                                                                                                              |
@@ -48,6 +48,11 @@ Set production `SITE_URL` in the host build environment; `netlify.toml` supplies
 no business domain. Netlify supplies `CONTEXT` and deployment URLs. Other hosts
 must set those variables explicitly; see [Build environments](build-environment.md).
 The exact pnpm version comes from `package.json#packageManager`.
+
+On Netlify, enable **Forms → Form detection** before the production deploy and
+add an email or webhook notification for `tour-enquiry`. The deploy contains the
+static form definition, but dashboard detection and notifications are host
+settings and are not stored in this repository.
 
 ### Previews must not be indexed
 

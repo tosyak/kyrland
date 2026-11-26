@@ -226,7 +226,6 @@ rather than a fault. Accessibility is 100 on all 78.
 | about              | 100 | 99  | 100 | 100 |    1.81 s | 0.000 |
 | guides index       | 100 | 99  | 100 | 100 |    1.89 s | 0.000 |
 | guide detail       | 100 | 99  | 100 | 100 |    1.81 s | 0.000 |
-| guesthouse         | 100 | 99  | 100 | 100 |    1.81 s | 0.000 |
 | heritage index     | 100 | 99  | 100 | 100 |    1.81 s | 0.000 |
 | heritage detail    | 100 | 99  | 100 | 100 |    1.81 s | 0.000 |
 | contact            | 100 | 99  | 100 | 100 |    1.82 s | 0.000 |

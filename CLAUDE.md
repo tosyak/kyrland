@@ -371,7 +371,7 @@ first load, on a throttled mid-range Android profile. Note that Chrome's network
 throttling does not apply to loopback — measure against the LAN address, or the
 numbers are meaningless.
 
-### Guides, the guesthouse and company details
+### Guides and company details
 
 `guides` are locale-agnostic records — a carnet is the same document in every
 language. There is no dedicated `/guides/` route any more: every guide's full
@@ -379,31 +379,19 @@ profile — portrait, credentials, languages, bio and named summits — renders 
 `/about/` via `GuideProfileCard.astro`, one card per guide, each carrying
 `id={slug}` so the rest of the site can link precisely to one guide
 (`/about/#mikhail`) rather than to a page that doesn't exist. A destination's
-first-hand note, a film's cast list, a practical page's author and the
-guesthouse's designer all link this way.
+first-hand note, a film's cast list and a practical page's author all link this
+way.
 
 **Certifications are structured, not strings.** Each carries a name, the
 awarding body, the year and optionally a URL, because IFMGA and UIMLA are
 different carnets covering different terrain and a reader is entitled to see
 which one is being claimed.
 
-The `guesthouse` collection is a product, not page copy — rooms, meals,
-facilities, a season and a price basis, all under the same validation as a tour.
-`lodging()` emits it as `LodgingBusiness`. Tours that sleep there are found by
-matching each itinerary day's `overnightName`, not by a hand-kept list.
-
 The `company` collection holds registered details, licences and memberships.
 **Every field is optional and the About block renders only when something real
 is in it.** That is deliberate: an invented registration number on a real
 trading company is a fabricated business record, so the schema is built to ship
 empty rather than to invite a placeholder.
-
-### Compiler note
-
-The Astro compiler rejects a `\u` escape inside a template literal in a ternary
-arrow body in frontmatter — it reports `Unexpected "export"` pointing at an
-unrelated line. The same escape in a block-bodied function is fine. See
-`travelTime` in `guesthouse.astro`.
 
 ### The archive
 
@@ -807,14 +795,12 @@ no such date emit no date.
 also the check that requirement was really about: content that never reached the
 HTML. Pages containing a `<form>` are exempt — their substance is the form.
 
-Where the warning is true, the page gets `noindex` rather than filler: the
-tour catalogue in locales with no tours, and the guesthouse page in locales
-where it is a signpost to the English one.
+Where the warning is true, the page gets `noindex` rather than filler, such as
+the tour catalogue in locales with no tours.
 
-Two warnings survive a default build, both on `/de/contact/` and `/ru/contact/`,
-and both disappear when `PUBLIC_ENQUIRY_ENDPOINT` is set — without it the form
-does not render and the page really is thin. That is the check reporting a
-misconfigured deploy, so it is left alone.
+The enquiry form renders in every locale and uses Netlify Forms by default.
+`PUBLIC_ENQUIRY_ENDPOINT` is only an override for a separately verified handler;
+host-side form detection and notifications still need deployment verification.
 
 ### Machine-readable endpoints
 

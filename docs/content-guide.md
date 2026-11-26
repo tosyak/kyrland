@@ -21,7 +21,6 @@ src/content/
   practical/     en/  ru/  de/  fr/
   faqs/          en/  ru/  de/  fr/      one file per FAQ topic per language
   compare/       en/  ru/  de/  fr/
-  guesthouse/    en/  ru/  de/  fr/
   films/         en/  ru/  de/  fr/
   guides/        en/  ru/  de/  fr/
   reviews/                               no locale folders

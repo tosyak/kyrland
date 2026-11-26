@@ -218,9 +218,6 @@ Three programmes written from scratch, in English and Russian, in a new
 - **The vehicle list is a placeholder.** The pages name Toyota Land Cruiser 105,
   Land Cruiser Prado 150 and Mitsubishi Delica L400 4WD, with passenger counts.
   Replace with the actual fleet and registration-accurate models.
-- **The Tamga guesthouse has no trading name.** It is referred to throughout as
-  "our own guesthouse in Tamga", which does the job of making it visibly ours, but
-  it should be named. It appears in `issyk-kul-high-passes-4x4` (five nights).
 - **Driver and guide names.** The brief is to lead on who is actually driving, and
   the pages say the drivers are family, but no one is named because the `guides`
   collection is still scaffold placeholder data. Naming them is the single highest-
@@ -699,7 +696,7 @@ The strip takes up to four and will fill out as they arrive.
 
 ---
 
-# The team, the company details, and the guesthouse
+# The team and the company details
 
 ## The team records were replaced
 
@@ -707,12 +704,12 @@ The site previously carried three placeholder guides — Baktybek, Aisuluu and
 Emil Sarybaev, "a Kyrgyz family". They have been replaced by the four real
 people, and every reference migrated:
 
-| Was        | Is now      | Why                                                                                                                           |
-| ---------- | ----------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| `baktybek` | `mikhail`   | Founder, IFMGA since 1997. Took the passes, roads, permits and logistics notes.                                               |
-| `emil`     | `lyubov`    | Candidate Master of Sport in mountaineering. Took the high-route and altitude notes.                                          |
-| `aisuluu`  | `anastasia` | In travel since 2002. Took the camps, culture and felt notes.                                                                 |
-| —          | `alexander` | Master of Sports in climbing, former USSR champion. New record; holds the Tamga house note, because he designed the building. |
+| Was        | Is now      | Why                                                                                  |
+| ---------- | ----------- | ------------------------------------------------------------------------------------ |
+| `baktybek` | `mikhail`   | Founder, IFMGA since 1997. Took the passes, roads, permits and logistics notes.      |
+| `emil`     | `lyubov`    | Candidate Master of Sport in mountaineering. Took the high-route and altitude notes. |
+| `aisuluu`  | `anastasia` | In travel since 2002. Took the camps, culture and felt notes.                        |
+| —          | `alexander` | Master of Sports in climbing, former USSR champion. New record.                      |
 
 57 first-hand notes across the 29 destination pages, 4 article files, 2 film
 records, the homepage, the timeline and the styleguide fixtures were all
@@ -768,27 +765,6 @@ value is present. Outstanding:
 An invented registration number on a real trading company is a fabricated
 business record, so none of these were guessed.
 
-## The guesthouse
-
-`/guesthouse` is written in English only. The page renders a note and a link to
-the English version in the other three locales rather than an empty shell.
-
-Also outstanding on it:
-
-- **Photographs.** The hero is a shared placeholder and the gallery is empty.
-  This is the page where photographs matter most — nobody books a room they
-  cannot see, and it is the one thing on this site no competitor can copy.
-  Interior shots of each room type, the courtyard, the drying room and the
-  workshop room. See `docs/photo-guide.md`.
-- **The room list** — eight rooms in four types, sleeping 18 — is written from
-  the brief's description and needs confirming against the actual house.
-- **The build date** (2004, over three seasons) and Alexander's authorship are
-  from the brief. The house's coordinates are Tamga village's, not the plot's.
-- **Rates.** `priceNote` deliberately quotes no figure, consistent with the rest
-  of the site while pricing is unconfirmed.
-
----
-
 # The archive — what is held and what is missing
 
 ## Both tapes are catalogued, neither is transferred
@@ -832,8 +808,6 @@ Outstanding, in order:
 The 1997, 2003, 2011 and 2019 milestones predate this work. Three were added
 from the brief and need checking against what actually happened:
 
-- **2004 — the house at Tamga.** Alexander drawing it and building it over three
-  seasons is from the brief for the guesthouse page.
 - **2008 — K2 in winter.** The brief states the expedition; the year is not
   stated anywhere and 2008 is a guess. **Correct it or remove the year.**
 - **2024 — the tapes start coming back.** Written to describe work that is
@@ -848,8 +822,8 @@ nothing in the content to support it — see the About section above.
 
 ## English only, for now
 
-The twelve practical pages are written in English. Like destinations and the
-guesthouse, the collection is English-first: the hub and the FAQ build in all
+The twelve practical pages are written in English. Like destinations, the
+collection is English-first: the hub and the FAQ build in all
 four locales with translated chrome, fall back to the English entries, and say
 so in a note at the top rather than rendering an empty page.
 
@@ -904,52 +878,40 @@ that file is where to change them.
 
 # Contact details and the enquiry endpoint
 
-## Nothing is connected yet
+## Public contacts and the form are now connected
 
-The contact page, the form, the thank-you page and the messaging buttons are all
-built and tested. **None of them can do their job until two things are supplied,
-and neither is a code change.**
+The contact page publishes the two phone numbers and email confirmed on the live
+Kyrgyzland website. The form uses Netlify Forms by default and keeps
+`PUBLIC_ENQUIRY_ENDPOINT` as an optional override.
 
 ### 1. The company record
 
-`src/content/company/ala-too-guides.md` has every field commented out with the
-exact YAML to paste in. Each block renders only when its value is real, so the
-page currently says the details are being added rather than showing blanks:
+`src/content/company/ala-too-guides.md` now contains the confirmed public phone
+numbers, email and social profiles. Unconfirmed fields remain commented out:
 
-| Field                                             | Consequence of it being missing                             |
-| ------------------------------------------------- | ----------------------------------------------------------- |
-| `phone`                                           | No phone anywhere on the site.                              |
-| `email`                                           | No direct email; the form is the only route in.             |
-| `whatsapp`                                        | **No WhatsApp button, anywhere** — including on tour pages. |
-| `telegram`                                        | No Telegram button.                                         |
-| `address`, `addressLocality`, `postalCode`        | No office address, and no PostalAddress in the JSON-LD.     |
-| `coordinates`                                     | No map.                                                     |
-| `openingHours`                                    | No hours and no `openingHoursSpecification`.                |
-| `legalName`, `registrationNumber`, `registeredIn` | No company details on /contact or /about.                   |
-| `licences`, `memberships`                         | Neither block appears.                                      |
-| `guesthouse.address`                              | No second address on /contact.                              |
+| Field                                             | Consequence of it being missing                         |
+| ------------------------------------------------- | ------------------------------------------------------- |
+| `address`, `addressLocality`, `postalCode`        | No office address, and no PostalAddress in the JSON-LD. |
+| `coordinates`                                     | No map.                                                 |
+| `openingHours`                                    | No hours and no `openingHoursSpecification`.            |
+| `legalName`, `registrationNumber`, `registeredIn` | No company details on /contact or /about.               |
+| `licences`, `memberships`                         | Neither block appears.                                  |
 
-**With all of them missing, the TravelAgency and LocalBusiness JSON-LD is not
-emitted at all.** That is deliberate: an invented address or phone number in
-that markup is a business record search engines index, repeat in a knowledge
-panel, and send real people to. Verified: none of the placeholder values in the
-commented block appear anywhere in the built output.
-
-The WhatsApp and Telegram numbers are the highest-value of these. The brief for
-this page is right that in this market a messaging thread outperforms a form,
-and right now there is no thread to start.
+Only populated fields enter the TravelAgency and LocalBusiness JSON-LD. Legal
+name, registration and address remain absent rather than being inferred from
+the old site. The confirmed phone, email, WhatsApp and Telegram details are now
+published as direct contact methods.
 
 Already filled in and worth checking: `respondingGuide: anastasia`,
 `responseHours: 24`, and the four reply languages. Those three drive the
 promise on the contact page, the thank-you page and the homepage closing block.
 
-### 2. The form endpoint
+### 2. Form handling
 
-`PUBLIC_ENQUIRY_ENDPOINT` is unset, so the form does not render and the page
-asks people to write directly instead — rather than showing a form that silently
-posts nowhere. `docs/enquiry-setup.md` has the full procedure: which providers
-fit, the exact field names sent, what the autoresponder must do, and how to test
-it with JavaScript disabled first.
+With `PUBLIC_ENQUIRY_ENDPOINT` unset, the form remains visible and carries the
+Netlify Forms attributes. The Netlify project still needs form detection enabled
+and a submission notification configured in the dashboard. `docs/enquiry-setup.md`
+has the exact contract and the local test procedure.
 
 One thing for whoever configures the endpoint: **an empty `started_at` is a
 visitor with JavaScript disabled, not a bot.** The timing check is applied in
@@ -1032,25 +994,22 @@ styleguide. Former Journal URLs and legacy redirects to its hubs are retired.
 
 ### Locales with no content, now `noindex` rather than empty
 
-| Page           | Locales    | Why                                                   |
-| -------------- | ---------- | ----------------------------------------------------- |
-| `/tours/`      | de, fr     | No tour content in those locales — 0 of 30 translated |
-| `/guesthouse/` | de, fr, ru | The entry is English-only; the page is a signpost     |
-| `/reviews/`    | all four   | No reviews exist, and none invented                   |
+| Page        | Locales  | Why                                                   |
+| ----------- | -------- | ----------------------------------------------------- |
+| `/tours/`   | de, fr   | No tour content in those locales — 0 of 30 translated |
+| `/reviews/` | all four | No reviews exist, and none invented                   |
 
 Each flips itself back the moment the content lands — the flag is derived from
 whether the collection returns anything, not hand-set.
 
-**To do:** translate the 30 tours into German and French (Russian is done), the
-guesthouse entry into all three, and collect real reviews with permission to
-publish them.
+**To do:** translate the 30 tours into German and French (Russian is done), and
+collect real reviews with permission to publish them.
 
-### Contact page is thin without its endpoint
+### Contact form host verification
 
-`/de/contact/` and `/ru/contact/` warn at 114 and 109 words on a default build,
-because `PUBLIC_ENQUIRY_ENDPOINT` is unset and the form does not render. Set it
-and the warning clears. Left as a warning on purpose: it is the audit reporting
-a misconfigured deploy, which is worth hearing.
+The default build contains the form in every locale. After the first production
+deploy, verify that Netlify lists `tour-enquiry` under Forms and that one authorized
+submission reaches the configured notification recipient.
 
 ### Destinations with no source retrieval date
 

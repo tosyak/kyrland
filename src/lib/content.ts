@@ -35,7 +35,6 @@ export type PracticalEntry = CollectionEntry<'practical'>;
 export type FaqEntry = CollectionEntry<'faqs'>;
 export type CompareEntry = CollectionEntry<'compare'>;
 export type ReviewEntry = CollectionEntry<'reviews'>;
-export type GuesthouseEntry = CollectionEntry<'guesthouse'>;
 export type CompanyEntry = CollectionEntry<'company'>;
 
 export type Departure = ReturnType<typeof commercial>['departures'][number];
@@ -64,7 +63,6 @@ interface ContentStore {
   faqs: FaqEntry[];
   compare: CompareEntry[];
   reviews: ReviewEntry[];
-  guesthouse: GuesthouseEntry[];
   company: CompanyEntry[];
 }
 
@@ -214,26 +212,6 @@ function assertReferentialIntegrity(store: ContentStore): void {
     }
   }
 
-  for (const house of store.guesthouse) {
-    const where = `guesthouse/${house.data.locale}/${house.data.slug}`;
-    if (!destinationsByLocale.get(house.data.locale)?.has(house.data.destination)) {
-      problems.push(
-        `${where}: destination "${house.data.destination}" has no entry in this locale`,
-      );
-    }
-    if (house.data.designedBy && !guideSlugs.has(house.data.designedBy)) {
-      problems.push(`${where}: designedBy "${house.data.designedBy}" is not a guide`);
-    }
-    for (const place of house.data.nearby) {
-      if (
-        place.destination &&
-        !destinationsByLocale.get(house.data.locale)?.has(place.destination)
-      ) {
-        problems.push(`${where}: nearby "${place.destination}" has no entry in this locale`);
-      }
-    }
-  }
-
   for (const review of store.reviews) {
     if (!tourSlugs.has(review.data.tourSlug)) {
       problems.push(
@@ -250,7 +228,6 @@ function assertReferentialIntegrity(store: ContentStore): void {
     'faqs',
     'compare',
     'articles',
-    'guesthouse',
     'films',
     'guides',
   ] as const) {
@@ -355,7 +332,6 @@ function assertFilesMatchFrontmatter(store: ContentStore): void {
       ['practical', store.practical],
       ['faqs', store.faqs],
       ['compare', store.compare],
-      ['guesthouse', store.guesthouse],
       ['films', store.films],
       ['guides', store.guides],
     ];
@@ -401,7 +377,6 @@ export function load(): Promise<ContentStore> {
       faqs,
       compare,
       reviews,
-      guesthouse,
       company,
     ] = await Promise.all([
       getCollection('tours'),
@@ -414,7 +389,6 @@ export function load(): Promise<ContentStore> {
       getCollection('faqs'),
       getCollection('compare'),
       getCollection('reviews'),
-      getCollection('guesthouse'),
       getCollection('company'),
     ]);
 
@@ -429,7 +403,6 @@ export function load(): Promise<ContentStore> {
       faqs,
       compare,
       reviews,
-      guesthouse,
       company,
     };
 
@@ -455,7 +428,6 @@ type LocalizedCollection =
   | 'practical'
   | 'faqs'
   | 'compare'
-  | 'guesthouse'
   | 'films'
   | 'guides';
 
@@ -676,11 +648,6 @@ export async function getPageTranslations(
     }
     return routes;
   }
-  if (path === '/guesthouse/') {
-    for (const entry of store.guesthouse)
-      routes[entry.data.locale] = localizePath(path, entry.data.locale);
-    return routes;
-  }
   for (const language of available) routes[language] = localizePath(path, language);
   return routes;
 }
@@ -721,12 +688,6 @@ export async function getFeaturedDestinations(
   const destinations = await getDestinations(locale);
   const featured = destinations.filter((entry) => entry.data.featured);
   return (featured.length > 0 ? featured : destinations).slice(0, limit);
-}
-
-/** The guesthouse entry for a locale, if one has been written in it. */
-export async function getGuesthouse(locale: Locale): Promise<GuesthouseEntry | undefined> {
-  const store = await load();
-  return store.guesthouse.find((house) => house.data.locale === locale);
 }
 
 /**
@@ -961,7 +922,6 @@ export async function getCoverageReport(): Promise<CoverageReport> {
       practical: store.practical.length,
       faqs: store.faqs.length,
       compare: store.compare.length,
-      guesthouse: store.guesthouse.length,
       reviews: store.reviews.length,
     },
     localized: {
@@ -972,7 +932,6 @@ export async function getCoverageReport(): Promise<CoverageReport> {
       practical: build(store.practical),
       faqs: build(store.faqs),
       compare: build(store.compare),
-      guesthouse: build(store.guesthouse),
       films: build(store.films),
       guides: build(store.guides),
     },

@@ -434,9 +434,6 @@ const de: UIStrings = {
   'home.why2': 'Ein IFMGA-Bergführer, seit 1997',
   'home.why2Body':
     'International-Mountain-Leader-Ausweise, dazu Wilderness First Responder im gesamten Team. Die Zertifizierung steht auf der Seite jedes Guides, prüfbar.',
-  'home.why3': 'Unser eigenes Gästehaus in Tamga',
-  'home.why3Body':
-    'Am Südufer des Issyk-Kul. Barskoon, Arabel auf 3 800 m und Skazka sind Tagesausflüge von der Haustür — eine Woche dort heißt ein Bett, nicht fünf.',
   'home.why4': 'Derselbe Guide, jede Saison',
   'home.why4Body':
     'Michail weiß, welche der drei Furten unterhalb des Ala-Kul in einem warmen Juli zuerst geht, weil er sie seit 1997 jede Saison geht. Das kann ein für die Saison eingeflogener Guide nicht sagen.',
@@ -460,7 +457,7 @@ const de: UIStrings = {
   'home.openingNext': 'Öffnet als Nächstes — jetzt buchen für',
   'home.lastChance': 'Schließt für dieses Jahr — letzte Monate',
 
-  // About, guides and the guesthouse
+  // About and guides
   'about.storyHeading': 'Unsere Geschichte',
   'about.p1':
     '1997 gründeten wir **Kyrgyzland**, ein familiengeführtes Unternehmen, das Reisen in Kirgistan und Zentralasien organisiert. Wir sind die Familie Danichkin, und Kirgistan ist seit vielen Jahren unser Zuhause. Wir lieben seine Landschaften und möchten unseren Gästen das Land so zeigen, wie wir es selbst kennen.',
@@ -481,19 +478,6 @@ const de: UIStrings = {
   'about.memberships': 'Mitgliedschaften',
   'guide.certifications': 'Zertifizierungen',
   'guide.basedIn': 'Lebt und arbeitet in',
-  'house.title': 'Das Haus in Tamga',
-  'house.rooms': 'Zimmer',
-  'house.facilities': 'Im Haus',
-  'house.meals': 'Verpflegung',
-  'house.nearby': 'Ab dem Tor',
-  'house.staying': 'Reisen, die hier übernachten',
-  'house.booking': 'Einzeln buchen',
-  'house.designedBy': 'Entworfen und gebaut von',
-  'house.sleeps': 'Betten',
-  'house.ensuite': 'eigenes Bad',
-  'house.shared': 'Gemeinschaftsbad',
-  'house.minutes': 'Min.',
-  'house.openAllYear': 'Ganzjährig geöffnet',
 
   // Archive components
   'archive.noVideo': 'Ihr Browser kann diese Datei nicht abspielen.',
@@ -528,9 +512,6 @@ const de: UIStrings = {
   'footer.since': 'Wir führen durch den Tienschan seit 1997',
 
   // Timeline milestones
-  'about.y2004': 'Das Haus in Tamga',
-  'about.y2004Body':
-    'Alexander zeichnet das Gästehaus auf dem Grundstück und beginnt zu bauen. Drei Saisons später sind die Wochen am Südufer nicht mehr vier Gästehäuser, sondern ein Bett.',
   'about.y2008': 'K2 im Winter',
   'about.y2008Body':
     'Michail nimmt an einer Winterexpedition zum K2 teil und kommt ohne Gipfel zurück, was der übliche Ausgang ist. Mitgebracht hat er stattdessen, wie wir entscheiden, wann eine Gruppe umkehrt.',
@@ -610,6 +591,8 @@ const de: UIStrings = {
     'Online-Anfragen sind nicht verfügbar. Nutzen Sie bitte eine der unten aufgeführten Kontaktmöglichkeiten.',
   'contact.formAvailable':
     'Fragen Sie über das folgende Formular nach einer Reise. Ihre Anfrage wird an den Formulardienst gesendet.',
+  'contact.directHeading': 'Direkter Kontakt',
+  'contact.channelUnavailable': 'nicht eingerichtet',
   'enq.legend': 'Fragen Sie uns zu einer Reise',
   'enq.tour': 'Welche Reise',
   'enq.notSure': 'Noch unsicher — helfen Sie mir zu wählen',
@@ -645,9 +628,7 @@ const de: UIStrings = {
   'contact.office': 'Büro',
   'contact.hours': 'Öffnungszeiten',
   'contact.localTime': 'Ortszeit jetzt',
-  'contact.guesthouse': 'Das Gästehaus',
   'contact.legal': 'Firmenangaben',
-  'contact.detailsPending': 'Bestätigte Firmenangaben sind hier noch nicht veröffentlicht.',
   'thanks.title': 'Status Ihrer Anfrage',
   'thanks.heading': 'Nach dem Absenden Ihrer Anfrage',
   'thanks.body':
@@ -665,9 +646,6 @@ const de: UIStrings = {
   'error.500.lead':
     'Nicht Ihre Schuld und vermutlich vorübergehend. Versuchen Sie es in einer Minute erneut; wenn es bleibt, schreiben Sie uns, was Sie getan haben — das hilft wirklich.',
 
-  // Guesthouse description
-  'house.description':
-    'Unser eigenes Gästehaus mit acht Zimmern am Südufer des Issyk-Kul, 2004 von Alexander gebaut. Barskoon, Arabel und Skazka sind Tagesausflüge ab dem Tor.',
   'faq.tripFit': 'Die passende Reise',
   'faq.healthAndSafety': 'Gesundheit und Sicherheit',
   'faq.moneyAndConnection': 'Geld und Verbindung',

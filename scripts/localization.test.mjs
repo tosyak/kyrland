@@ -10,7 +10,6 @@ const collections = [
   'destinations',
   'practical',
   'compare',
-  'guesthouse',
   'guides',
   'films',
   'articles',
@@ -35,7 +34,6 @@ const entries = (collection, locale) =>
 const route = (collection, entry) => {
   if (collection === 'tours') return `tours/${entry.category}/${entry.slug}/`;
   if (collection === 'categories') return `tours/${entry.slug}/`;
-  if (collection === 'guesthouse') return 'guesthouse/';
   if (collection === 'guides') return 'about/';
   return `${collection}/${entry.slug}/`;
 };

@@ -5,7 +5,7 @@ tradingName: Kyrgyzland
 founders: []
 
 # ---------------------------------------------------------------------------
-# NOT YET SUPPLIED.
+# CONFIRMED PUBLIC CONTACTS.
 #
 # Every field below is optional. Each block on /contact and /about renders only
 # when its value is real, the JSON-LD omits whatever is missing, and the
@@ -15,9 +15,12 @@ founders: []
 # nowhere and a fabricated address in LocalBusiness markup is a business record
 # that search engines will index and repeat.
 #
-# Uncomment and fill in from the company's own paperwork. No code changes.
+# The phone, email and messenger details below were confirmed directly for
+# publication. Public social profiles remain linked from the company's website.
+# Legal and registered details still require the company's paperwork.
+# Uncomment other fields only after they have been confirmed. No code changes.
 # See docs/content-todo.md for the full list and docs/enquiry-setup.md for the
-# form endpoint, which is configured separately through environment variables.
+# default Netlify Forms setup and optional endpoint override.
 # ---------------------------------------------------------------------------
 
 # --- Identity --------------------------------------------------------------
@@ -27,17 +30,17 @@ founders: []
 # vatNumber: ...
 
 # --- How to reach us -------------------------------------------------------
-# phone: '+996 700 000 000'        # full international format
-# phoneNote: Office hours only; use WhatsApp outside them.
-# email: office@example.com
-# whatsapp: '996700000000'         # digits only, country code first, no +
-# telegram: confirmed_username    # replace with approved username, without @
+phone: '+996550999609'
+additionalPhones: []
+email: kyrgyzland.tours@gmail.com
+whatsapp: '996550999609'
+telegram: tosyachok
 
 # Every profile of ours elsewhere. Search engines use this to connect them to
 # us rather than treating each as a separate business, so list all of them:
-# sameAs:
-#   - https://www.instagram.com/...
-#   - https://www.facebook.com/...
+sameAs:
+  - https://www.instagram.com/kyrgyzlandcom/
+  - https://www.facebook.com/kyrgyzlandcom/
 #   - https://www.tripadvisor.com/...
 #   - https://www.google.com/maps/place/...
 #   - https://www.youtube.com/@...
@@ -52,15 +55,6 @@ founders: []
 # coordinates:
 #   lat: 42.8746
 #   lng: 74.5698
-
-# guesthouse:
-#   label: The house at Tamga
-#   address:
-#     - Tamga village
-#     - Ton district, Issyk-Kul province
-#   coordinates:
-#     lat: 42.1442
-#     lng: 77.5578
 
 # --- When we are there -----------------------------------------------------
 # openingHours:
@@ -92,5 +86,6 @@ replyLanguages:
 #     since: 2003
 ---
 
-Registered details and contact channels for Kyrgyzland. Everything
-commented out above is outstanding — see `docs/content-todo.md`.
+Registered details and contact channels for Kyrgyzland. Public phone, email and
+messenger details are confirmed for publication; commented legal fields remain
+outstanding — see `docs/content-todo.md`.

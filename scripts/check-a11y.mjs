@@ -35,7 +35,6 @@ const TEMPLATES = [
   ['compare detail', '/compare/song-kul-or-kel-suu/', ALL],
   ['glossary', '/glossary/', ALL],
   ['about', '/about/', ALL],
-  ['guesthouse', '/guesthouse/', ALL],
   ['contact', '/contact/', ALL],
   ['404', '/404.html', ['en']],
   ['styleguide', '/styleguide/', ['en']],

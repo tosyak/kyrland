@@ -811,92 +811,6 @@ const faqs = defineCollection({
   }),
 });
 
-/* ------------------------------------------------------------- guesthouse */
-
-/**
- * The Tamga house. One entry per locale.
- *
- * A collection rather than page copy because it is a product: it has rooms, a
- * season, a location and a price basis, and every one of those is a fact that
- * belongs under the same validation as a tour. No competitor in this market
- * owns their accommodation, so it is not a footnote on the About page.
- */
-const guesthouse = defineCollection({
-  loader: glob({
-    pattern: '**/*.md',
-    base: './src/content/guesthouse',
-    generateId: localizedId,
-  }),
-  schema: (context) =>
-    z
-      .object({
-        slug: slugSchema,
-        locale: localeSchema,
-        /** Shared identity when translated URL slugs differ; defaults to slug. */
-        translationKey: slugSchema.optional(),
-        name: z.string().min(1).max(80),
-        /** The place it stands in, as a destination slug, so the two link up. */
-        destination: slugSchema,
-        coordinates: coordinatesSchema,
-        elevationM: z.number().int().min(0).max(9000),
-
-        intro: z.string().min(1).max(200),
-
-        /** Guide slug of whoever designed or built it. */
-        designedBy: slugSchema.optional(),
-        builtYear: yearSchema.optional(),
-
-        rooms: z
-          .array(
-            z.object({
-              name: z.string().min(1),
-              sleeps: z.number().int().min(1).max(12),
-              /** How many rooms of this kind there are. */
-              count: z.number().int().min(1).default(1),
-              beds: z.string().min(1).optional(),
-              ensuite: z.boolean().default(false),
-              note: z.string().min(1).optional(),
-            }),
-          )
-          .min(1),
-
-        facilities: z.array(z.string().min(1)).default([]),
-        meals: z.array(z.enum(MEALS)).default([]),
-        mealsNote: z.string().min(1).optional(),
-
-        /** What is within reach, with how long it takes to get there. */
-        nearby: z
-          .array(
-            z.object({
-              name: z.string().min(1),
-              /** Destination slug where one exists, so the card can link. */
-              destination: slugSchema.optional(),
-              minutes: z.number().int().min(0).optional(),
-              note: z.string().min(1).optional(),
-            }),
-          )
-          .default([]),
-
-        seasonOpen: monthSchema,
-        seasonClose: monthSchema,
-
-        /** Standalone booking, separate from any tour. */
-        standalone: z.boolean().default(true),
-        priceNote: z.string().min(1).optional(),
-
-        /** The one honest drawback, same rule as a destination page. */
-        caveat: z.string().min(1),
-
-        gallery: gallerySchema(context).default([]),
-        heroImage: context.image(),
-        seo: seoSchema,
-      })
-      .refine((house) => house.rooms.length > 0, {
-        message: 'a guesthouse needs at least one room',
-        path: ['rooms'],
-      }),
-});
-
 /* ---------------------------------------------------------------- company */
 
 /**
@@ -937,6 +851,13 @@ const company = defineCollection({
         .string()
         .regex(/^\+[0-9 ]{7,20}$/, 'Use full international format, e.g. +996 700 123 456')
         .optional(),
+      additionalPhones: z
+        .array(
+          z
+            .string()
+            .regex(/^\+[0-9 ]{7,20}$/, 'Use full international format, e.g. +996 700 123 456'),
+        )
+        .default([]),
       phoneNote: z.string().min(1).optional(),
       email: z.string().email().optional(),
       /** Digits only, no plus and no spaces — this goes into a wa.me URL. */
@@ -963,15 +884,6 @@ const company = defineCollection({
       addressRegion: z.string().min(1).optional(),
       postalCode: z.string().min(1).optional(),
       coordinates: coordinatesSchema.optional(),
-
-      /** A second address for the guesthouse, which is not the office. */
-      guesthouse: z
-        .object({
-          label: z.string().min(1),
-          address: z.array(z.string().min(1)).default([]),
-          coordinates: coordinatesSchema.optional(),
-        })
-        .optional(),
 
       /* -- When we are there ---------------------------------------------- */
       /**
@@ -1162,7 +1074,6 @@ export const collections = {
   tours,
   categories,
   destinations,
-  guesthouse,
   company,
   films,
   guides,

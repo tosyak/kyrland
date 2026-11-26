@@ -31,8 +31,13 @@ const messages = {
  * Native URL-encoded POST. The configured handler must implement the exact
  * field/redirect contract; a provider URL alone does not establish compatibility.
  */
-const endpoint = enquiryEndpoint(import.meta.env.PUBLIC_ENQUIRY_ENDPOINT);
 const thanksPath = localizePath('/contact/thank-you/', locale);
+const configuredEndpoint = enquiryEndpoint(import.meta.env.PUBLIC_ENQUIRY_ENDPOINT);
+/* This repository is configured for Netlify. Its static form handling is the
+   production default; an explicitly configured compatible endpoint can still
+   replace it without changing the form or its field contract. */
+const usesNetlifyForms = !configuredEndpoint;
+const endpoint = configuredEndpoint ?? thanksPath;
 /* Absolute, because the redirect is resolved by the form endpoint on its own
    origin — a relative path there points at the provider, not at us. */
 const thanks = new URL(thanksPath, Astro.site ?? Astro.url.origin).href;
@@ -53,25 +58,24 @@ const months = Array.from({ length: 14 }, (_, i) => {
 });
 ---
 
-{!endpoint ? (
-  <p class="border-danger bg-danger-soft text-danger measure border-2 p-4 text-sm">
-    {t(locale, 'enq.notConfigured')}
-  </p>
-) : (
-  <form
-    class:list={['enquiry-form min-w-0 grid gap-5', className]}
-    action={endpoint}
-    method="post"
-    data-enquiry-form
-    data-messages={JSON.stringify(messages)}
-  >
-    {/* The endpoint needs to know where to send the visitor and in which
+<form
+  class:list={['enquiry-form min-w-0 grid gap-5', className]}
+  name="tour-enquiry"
+  action={endpoint}
+  method="post"
+  data-netlify={usesNetlifyForms ? 'true' : undefined}
+  data-netlify-honeypot={usesNetlifyForms ? 'company_website' : undefined}
+  data-enquiry-form
+  data-messages={JSON.stringify(messages)}
+>
+  {usesNetlifyForms && <input type="hidden" name="form-name" value="tour-enquiry" />}
+  {/* The endpoint needs to know where to send the visitor and in which
           language to autorespond. Names are documented in docs/enquiry-setup.md. */}
-    <input type="hidden" name="_redirect" value={thanks} />
-    <input type="hidden" name="locale" value={locale} />
-    <input type="hidden" name="source_page" value={Astro.url.pathname} data-source-page />
+  {configuredEndpoint && <input type="hidden" name="_redirect" value={thanks} />}
+  <input type="hidden" name="locale" value={locale} />
+  <input type="hidden" name="source_page" value={Astro.url.pathname} data-source-page />
 
-    {/*
+  {/*
         Spam, without a CAPTCHA.
 
         Deliberately not `.sr-only`: that class exists to expose things to
@@ -79,183 +83,182 @@ const months = Array.from({ length: 14 }, (_, i) => {
         off-screen, aria-hidden and not focusable, so no assistive technology
         announces it and no keyboard reaches it.
       */}
-    <div
-      style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden"
-      aria-hidden="true"
-    >
-      <label for="company_website">Leave this field empty</label>
+  <div
+    style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden"
+    aria-hidden="true"
+  >
+    <label for="company_website">Leave this field empty</label>
+    <input
+      type="text"
+      id="company_website"
+      name="company_website"
+      tabindex="-1"
+      autocomplete="off"
+    />
+  </div>
+  <input type="hidden" name="started_at" data-started-at value="" />
+
+  <div
+    class="border-danger bg-danger-soft text-danger border-2 p-4 text-sm"
+    data-error-summary
+    role="alert"
+    tabindex="-1"
+    hidden
+  >
+    {t(locale, 'form.errorSummary')}
+  </div>
+
+  <div>
+    <label class={label} for="enq-tour">
+      {t(locale, 'enq.tour')}
+    </label>
+    <select class={field} id="enq-tour" name="tour">
+      <option value="">{t(locale, 'enq.notSure')}</option>
+      {tours.map((tour) => (
+        <option value={tour.value} lang={tour.lang} selected={tour.value === preselect}>
+          {tour.label}
+        </option>
+      ))}
+    </select>
+  </div>
+
+  <div class="grid gap-5 sm:grid-cols-2">
+    <div>
+      <label class={label} for="enq-when">
+        {t(locale, 'enq.when')}
+      </label>
       <input
+        class={field}
+        id="enq-when"
+        name="when"
         type="text"
-        id="company_website"
-        name="company_website"
-        tabindex="-1"
+        list="enq-months"
         autocomplete="off"
+        aria-describedby="enq-when-hint"
+      />
+      <datalist id="enq-months">
+        {months.map((month) => (
+          <option value={month} />
+        ))}
+      </datalist>
+      <p class="text-ink-faint mt-1 text-xs" id="enq-when-hint">
+        {t(locale, 'enq.whenHint')}
+      </p>
+    </div>
+
+    <div>
+      <label class={label} for="enq-travellers">
+        {t(locale, 'enq.travellers')}{' '}
+        <span class="text-ink-faint font-normal">({t(locale, 'form.requiredMark')})</span>
+      </label>
+      <input
+        class={field}
+        id="enq-travellers"
+        name="travellers"
+        type="number"
+        inputmode="numeric"
+        min="1"
+        max="30"
+        step="1"
+        required
+        aria-describedby="enq-travellers-hint"
+        value="2"
+      />
+      <p class="text-ink-faint mt-1 text-xs" id="enq-travellers-hint">
+        {t(locale, 'error.tooManyTravellers')}
+      </p>
+      <p class="text-danger mt-1 text-xs" data-error-for="travellers" hidden />
+    </div>
+  </div>
+
+  <div class="grid gap-5 sm:grid-cols-2">
+    <div>
+      <label class={label} for="enq-name">
+        {t(locale, 'form.name')}{' '}
+        <span class="text-ink-faint font-normal">({t(locale, 'form.requiredMark')})</span>
+      </label>
+      <input
+        class={field}
+        id="enq-name"
+        name="name"
+        type="text"
+        required
+        pattern={'.*\\S.*'}
+        title={t(locale, 'error.required')}
+        autocomplete="name"
+      />
+      <p class="text-danger mt-1 text-xs" data-error-for="name" hidden />
+    </div>
+
+    <div>
+      <label class={label} for="enq-email">
+        {t(locale, 'form.email')}{' '}
+        <span class="text-ink-faint font-normal">({t(locale, 'form.requiredMark')})</span>
+      </label>
+      <input
+        class={field}
+        id="enq-email"
+        name="email"
+        type="email"
+        required
+        autocomplete="email"
+        aria-describedby="enq-email-hint"
+      />
+      <p class="text-ink-faint mt-1 text-xs" id="enq-email-hint">
+        {t(locale, 'enq.emailReply')}
+      </p>
+      <p class="text-danger mt-1 text-xs" data-error-for="email" hidden />
+    </div>
+  </div>
+
+  <div class="grid gap-5 sm:grid-cols-2">
+    <div>
+      <label class={label} for="enq-country">
+        {t(locale, 'enq.country')}
+      </label>
+      <input
+        class={field}
+        id="enq-country"
+        name="country"
+        type="text"
+        autocomplete="country-name"
       />
     </div>
-    <input type="hidden" name="started_at" data-started-at value="" />
 
-    <div
-      class="border-danger bg-danger-soft text-danger border-2 p-4 text-sm"
-      data-error-summary
-      role="alert"
-      tabindex="-1"
-      hidden
-    >
-      {t(locale, 'form.errorSummary')}
-    </div>
+    {/* The existing handler contract supplies only an email reply address. */}
+    <input type="hidden" name="channel" value="email" />
+  </div>
 
-    <div>
-      <label class={label} for="enq-tour">
-        {t(locale, 'enq.tour')}
-      </label>
-      <select class={field} id="enq-tour" name="tour">
-        <option value="">{t(locale, 'enq.notSure')}</option>
-        {tours.map((tour) => (
-          <option value={tour.value} lang={tour.lang} selected={tour.value === preselect}>
-            {tour.label}
-          </option>
-        ))}
-      </select>
-    </div>
+  <div>
+    <label class={label} for="enq-message">
+      {t(locale, 'enq.message')}
+    </label>
+    <textarea
+      class={field}
+      id="enq-message"
+      name="message"
+      rows="5"
+      minlength="10"
+      aria-describedby="enq-message-hint"
+    ></textarea>
+    <p class="text-ink-faint measure mt-1 text-xs" id="enq-message-hint">
+      {t(locale, 'enq.messageHint')} {t(locale, 'enq.messageMinimum')}
+    </p>
+    <p class="text-danger mt-1 text-xs" data-error-for="message" hidden />
+  </div>
 
-    <div class="grid gap-5 sm:grid-cols-2">
-      <div>
-        <label class={label} for="enq-when">
-          {t(locale, 'enq.when')}
-        </label>
-        <input
-          class={field}
-          id="enq-when"
-          name="when"
-          type="text"
-          list="enq-months"
-          autocomplete="off"
-          aria-describedby="enq-when-hint"
-        />
-        <datalist id="enq-months">
-          {months.map((month) => (
-            <option value={month} />
-          ))}
-        </datalist>
-        <p class="text-ink-faint mt-1 text-xs" id="enq-when-hint">
-          {t(locale, 'enq.whenHint')}
-        </p>
-      </div>
+  <p class="text-ink-muted measure text-sm">{t(locale, 'enq.retryNote')}</p>
+  <noscript>
+    <p class="text-ink-muted measure text-sm">{t(locale, 'enq.noScript')}</p>
+  </noscript>
 
-      <div>
-        <label class={label} for="enq-travellers">
-          {t(locale, 'enq.travellers')}{' '}
-          <span class="text-ink-faint font-normal">({t(locale, 'form.requiredMark')})</span>
-        </label>
-        <input
-          class={field}
-          id="enq-travellers"
-          name="travellers"
-          type="number"
-          inputmode="numeric"
-          min="1"
-          max="30"
-          step="1"
-          required
-          aria-describedby="enq-travellers-hint"
-          value="2"
-        />
-        <p class="text-ink-faint mt-1 text-xs" id="enq-travellers-hint">
-          {t(locale, 'error.tooManyTravellers')}
-        </p>
-        <p class="text-danger mt-1 text-xs" data-error-for="travellers" hidden />
-      </div>
-    </div>
-
-    <div class="grid gap-5 sm:grid-cols-2">
-      <div>
-        <label class={label} for="enq-name">
-          {t(locale, 'form.name')}{' '}
-          <span class="text-ink-faint font-normal">({t(locale, 'form.requiredMark')})</span>
-        </label>
-        <input
-          class={field}
-          id="enq-name"
-          name="name"
-          type="text"
-          required
-          pattern={'.*\\S.*'}
-          title={t(locale, 'error.required')}
-          autocomplete="name"
-        />
-        <p class="text-danger mt-1 text-xs" data-error-for="name" hidden />
-      </div>
-
-      <div>
-        <label class={label} for="enq-email">
-          {t(locale, 'form.email')}{' '}
-          <span class="text-ink-faint font-normal">({t(locale, 'form.requiredMark')})</span>
-        </label>
-        <input
-          class={field}
-          id="enq-email"
-          name="email"
-          type="email"
-          required
-          autocomplete="email"
-          aria-describedby="enq-email-hint"
-        />
-        <p class="text-ink-faint mt-1 text-xs" id="enq-email-hint">
-          {t(locale, 'enq.emailReply')}
-        </p>
-        <p class="text-danger mt-1 text-xs" data-error-for="email" hidden />
-      </div>
-    </div>
-
-    <div class="grid gap-5 sm:grid-cols-2">
-      <div>
-        <label class={label} for="enq-country">
-          {t(locale, 'enq.country')}
-        </label>
-        <input
-          class={field}
-          id="enq-country"
-          name="country"
-          type="text"
-          autocomplete="country-name"
-        />
-      </div>
-
-      {/* The existing handler contract supplies only an email reply address. */}
-      <input type="hidden" name="channel" value="email" />
-    </div>
-
-    <div>
-      <label class={label} for="enq-message">
-        {t(locale, 'enq.message')}
-      </label>
-      <textarea
-        class={field}
-        id="enq-message"
-        name="message"
-        rows="5"
-        minlength="10"
-        aria-describedby="enq-message-hint"
-      ></textarea>
-      <p class="text-ink-faint measure mt-1 text-xs" id="enq-message-hint">
-        {t(locale, 'enq.messageHint')} {t(locale, 'enq.messageMinimum')}
-      </p>
-      <p class="text-danger mt-1 text-xs" data-error-for="message" hidden />
-    </div>
-
-    <p class="text-ink-muted measure text-sm">{t(locale, 'enq.retryNote')}</p>
-    <noscript>
-      <p class="text-ink-muted measure text-sm">{t(locale, 'enq.noScript')}</p>
-    </noscript>
-
-    <div class="flex flex-wrap items-center gap-4">
-      <Button variant="primary" type="submit" iconEnd="arrow-right" data-submit>
-        {t(locale, 'enq.send')}
-      </Button>
-      <p class="text-ink-faint text-xs">{t(locale, 'enq.noObligation')}</p>
-    </div>
-  </form>
-)}
+  <div class="flex flex-wrap items-center gap-4">
+    <Button variant="primary" type="submit" iconEnd="arrow-right" data-submit>
+      {t(locale, 'enq.send')}
+    </Button>
+    <p class="text-ink-faint text-xs">{t(locale, 'enq.noObligation')}</p>
+  </div>
+</form>
 
 <script>
   const form = document.querySelector<HTMLFormElement>('[data-enquiry-form]');

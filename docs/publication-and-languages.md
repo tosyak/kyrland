@@ -57,14 +57,13 @@ availability or immediate booking.
 
 ## Current editorial status — explicit tour approval recorded
 
-| Content            | EN          | RU               | DE               | FR               |
-| ------------------ | ----------- | ---------------- | ---------------- | ---------------- |
-| Tour records       | 35 approved | 35 approved      | none             | none             |
-| Categories         | 9           | 9                | none             | none             |
-| Destinations       | 35          | 30               | none             | none             |
-| Practical articles | 12          | none             | none             | none             |
-| Comparisons        | 4           | none             | none             | none             |
-| Guesthouse         | 1           | English signpost | English signpost | English signpost |
+| Content            | EN          | RU          | DE   | FR   |
+| ------------------ | ----------- | ----------- | ---- | ---- |
+| Tour records       | 35 approved | 35 approved | none | none |
+| Categories         | 9           | 9           | none | none |
+| Destinations       | 35          | 30          | none | none |
+| Practical articles | 12          | none        | none | none |
+| Comparisons        | 4           | none        | none | none |
 
 The two archive-film records and guide biographies are English. Translated
 interface labels do not change that. The full file/route inventory, including
@@ -76,8 +75,8 @@ their independent verification settings.
 
 Relevant unresolved content dependencies must be reviewed specifically:
 
-- **AUD-17:** `/guesthouse/`, team qualifications on `/about/` and guide cards,
-  company FAQ claims, archive records and the affected tour's guides/lodgings.
+- **AUD-17:** team qualifications on `/about/` and guide cards, company FAQ
+  claims, archive records and the affected tour's guides/lodgings.
   Verify the claims used by that programme; do not treat unrelated missing
   company paperwork as proof every route is editorially invalid.
 - **AUD-26:** `/practical/visas-and-entry/`, practical/FAQ excerpts, relevant

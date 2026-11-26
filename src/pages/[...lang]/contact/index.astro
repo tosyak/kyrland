@@ -4,17 +4,15 @@ import Foreign from '../../../components/Foreign.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../components/PageHeader.astro';
 import EnquiryForm from '../../../components/EnquiryForm.astro';
-import ChatButtons from '../../../components/ChatButtons.astro';
 import StaticMap from '../../../components/StaticMap.astro';
 import GuideBadge from '../../../components/GuideBadge.astro';
 import JsonLd from '../../../components/JsonLd.astro';
 import Icon from '../../../components/Icon.astro';
 import ShyrdakRule from '../../../components/ShyrdakRule.astro';
 import { t, localeTags } from '../../../i18n';
-import { enquiryEndpoint } from '../../../lib/enquiry';
 import { localePaths, localizePath } from '../../../i18n/routing';
 import { translationKey } from '../../../lib/publication.mjs';
-import { getTours, getCompany, getGuide, getGuesthouse } from '../../../lib/content';
+import { getTours, getCompany, getGuide } from '../../../lib/content';
 import { travelAgency } from '../../../lib/schema-org';
 import { guidePortraits } from '../../../data/images';
 
@@ -36,12 +34,33 @@ const tag = localeTags[locale];
 
 const company = await getCompany();
 const d = company?.data;
-const endpoint = enquiryEndpoint(import.meta.env.PUBLIC_ENQUIRY_ENDPOINT);
-const hasDirectContact = Boolean(d?.email || d?.phone || d?.whatsapp || d?.telegram);
-const hasContact = Boolean(endpoint || hasDirectContact);
+const instagram = d?.sameAs.find((profile) => {
+  try {
+    return new URL(profile).hostname.replace(/^www\./, '') === 'instagram.com';
+  } catch {
+    return false;
+  }
+});
+const phones = d
+  ? [d.phone, ...d.additionalPhones].filter((phone): phone is string => Boolean(phone))
+  : [];
+const hasDirectContact = Boolean(
+  d?.email || phones.length > 0 || d?.whatsapp || d?.telegram || instagram,
+);
+const contactMessage = encodeURIComponent(t(locale, 'enq.prefillGeneral'));
+const socialButtonClass =
+  'text-white shadow-raised hover:shadow-overlay ' +
+  'inline-flex size-[42px] items-center justify-center rounded-sm border ' +
+  'transition-[transform,box-shadow,filter] hover:-translate-x-px hover:-translate-y-px hover:brightness-95 ' +
+  'active:translate-x-px active:translate-y-px active:shadow-none';
+const disabledSocialButtonClass =
+  'bg-accent text-accent-ink border-rule-strong inline-flex size-[42px] cursor-not-allowed ' +
+  'items-center justify-center rounded-sm border opacity-50';
+/* Netlify Forms is the static-host default; PUBLIC_ENQUIRY_ENDPOINT remains an
+   optional override for another compatible handler. */
+const hasForm = true;
+const hasContact = Boolean(hasForm || hasDirectContact);
 const replier = d?.respondingGuide ? await getGuide(d.respondingGuide, locale) : undefined;
-const house = await getGuesthouse(locale);
-
 /* Approved local programmes plus clearly labelled English fallbacks. */
 const localTours = await getTours(locale);
 const englishTours = locale === 'en' ? localTours : await getTours('en');
@@ -71,8 +90,7 @@ const officeNow = d?.timeZone
   : undefined;
 
 const hasOfficeDetails = Boolean(
-  d &&
-  (d.phone || d.email || d.address.length > 0 || d.coordinates || d.openingHours.length > 0),
+  d && (d.address.length > 0 || d.coordinates || d.openingHours.length > 0),
 );
 const hasLegal = Boolean(
   d &&
@@ -92,7 +110,7 @@ const hasLegal = Boolean(
     heading={t(locale, 'contact.heading')}
     lead={t(
       locale,
-      endpoint
+      hasForm
         ? 'contact.formAvailable'
         : hasDirectContact
           ? 'contact.directOnly'
@@ -117,202 +135,270 @@ const hasLegal = Boolean(
       ),
     )}
   >
-    <div>
+    <div class="order-2 lg:order-none">
       <h2 class="sr-only">{t(locale, 'enq.legend')}</h2>
-      {endpoint && fallbackTours.length > 0 && (
+      {hasForm && fallbackTours.length > 0 && (
         <p class="text-ink-muted mb-4 text-sm">{t(locale, 'enq.tourFallback')}</p>
       )}
       <EnquiryForm locale={locale} tours={tours} />
     </div>
 
-    {/* Expectations, stated rather than implied. */}
+    {/* Direct contact first, then expectations stated rather than implied. */}
     {hasContact && (
-      <aside class="border-rule bg-sunk horn border p-6">
-        {replier && (
-          <>
-            <p class="caps text-ink-faint mb-3">{t(locale, 'enq.whoReplies')}</p>
-            <GuideBadge
-              locale={locale}
-              name={replier.data.name}
-              role={replier.data.role}
-              since={replier.data.yearsActive.from}
-              portrait={guidePortraits[replier.data.slug] ?? replier.data.photo}
-              compact
-            />
-          </>
+      <div class="contents lg:block lg:space-y-5">
+        {hasDirectContact && (
+          <section
+            class="border-rule order-1 border p-6 lg:order-none"
+            aria-labelledby="direct-contact"
+          >
+            <h2 id="direct-contact" class="caps text-ink-faint mb-4">
+              {t(locale, 'contact.directHeading')}
+            </h2>
+            <dl class="space-y-4 text-sm">
+              {phones.length > 0 && (
+                <div class="flex flex-wrap items-start justify-between gap-x-5 gap-y-1">
+                  <dt class="caps text-ink-faint pt-1">{t(locale, 'form.phone')}</dt>
+                  <dd class="space-y-1 text-right">
+                    {phones.map((phone) => (
+                      <a
+                        href={`tel:${phone.replace(/[^+\d]/g, '')}`}
+                        data-track="phone_clicked"
+                        class="text-ink hover:text-accent-text block font-mono font-semibold"
+                      >
+                        {phone}
+                      </a>
+                    ))}
+                    {d?.phoneNote && (
+                      <span class="text-ink-faint block text-xs">{d.phoneNote}</span>
+                    )}
+                  </dd>
+                </div>
+              )}
+              {d?.email && (
+                <div class="border-rule flex flex-wrap items-start justify-between gap-x-5 gap-y-1 border-t pt-4">
+                  <dt class="caps text-ink-faint pt-1">{t(locale, 'form.email')}</dt>
+                  <dd class="text-right">
+                    <a
+                      href={`mailto:${d.email}`}
+                      class="text-ink hover:text-accent-text break-all font-mono font-semibold"
+                    >
+                      {d.email}
+                    </a>
+                  </dd>
+                </div>
+              )}
+            </dl>
+
+            <ul role="list" class="mt-5 flex flex-wrap justify-end gap-3">
+              <li>
+                {d?.whatsapp ? (
+                  <a
+                    href={`https://wa.me/${d.whatsapp}?text=${contactMessage}`}
+                    target="_blank"
+                    rel="noopener"
+                    aria-label={t(locale, 'enq.channelWhatsapp')}
+                    title={t(locale, 'enq.channelWhatsapp')}
+                    data-track="enquiry_chat_opened"
+                    data-track-channel="whatsapp"
+                    class={socialButtonClass}
+                    style="background-color: #25d366; border-color: #128c7e;"
+                  >
+                    <Icon name="whatsapp" size={22} />
+                  </a>
+                ) : (
+                  <span
+                    class={disabledSocialButtonClass}
+                    aria-disabled="true"
+                    aria-label={`${t(locale, 'enq.channelWhatsapp')} — ${t(locale, 'contact.channelUnavailable')}`}
+                    title={`${t(locale, 'enq.channelWhatsapp')} — ${t(locale, 'contact.channelUnavailable')}`}
+                  >
+                    <Icon name="whatsapp" size={22} />
+                  </span>
+                )}
+              </li>
+              <li>
+                {d?.telegram ? (
+                  <a
+                    href={`https://t.me/${d.telegram}?text=${contactMessage}`}
+                    target="_blank"
+                    rel="noopener"
+                    aria-label={t(locale, 'enq.channelTelegram')}
+                    title={t(locale, 'enq.channelTelegram')}
+                    data-track="enquiry_chat_opened"
+                    data-track-channel="telegram"
+                    class={socialButtonClass}
+                    style="background-color: #229ed9; border-color: #1877a3;"
+                  >
+                    <Icon name="telegram" size={22} />
+                  </a>
+                ) : (
+                  <span
+                    class={disabledSocialButtonClass}
+                    aria-disabled="true"
+                    aria-label={`${t(locale, 'enq.channelTelegram')} — ${t(locale, 'contact.channelUnavailable')}`}
+                    title={`${t(locale, 'enq.channelTelegram')} — ${t(locale, 'contact.channelUnavailable')}`}
+                  >
+                    <Icon name="telegram" size={22} />
+                  </span>
+                )}
+              </li>
+              <li>
+                {instagram ? (
+                  <a
+                    href={instagram}
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="Instagram"
+                    title="Instagram"
+                    data-track="social_opened"
+                    data-track-channel="instagram"
+                    class={socialButtonClass}
+                    style="background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%); border-color: #c13584;"
+                  >
+                    <Icon name="instagram" size={22} />
+                  </a>
+                ) : (
+                  <span
+                    class={disabledSocialButtonClass}
+                    aria-disabled="true"
+                    aria-label={`Instagram — ${t(locale, 'contact.channelUnavailable')}`}
+                    title={`Instagram — ${t(locale, 'contact.channelUnavailable')}`}
+                  >
+                    <Icon name="instagram" size={22} />
+                  </span>
+                )}
+              </li>
+            </ul>
+          </section>
         )}
 
-        <dl class="border-rule mt-5 space-y-3 border-t pt-5 text-sm">
-          {d?.responseHours && (
-            <div class="flex items-baseline justify-between gap-4">
-              <dt class="caps text-ink-faint">{t(locale, 'enq.within')}</dt>
-              <dd class="text-accent-text font-mono font-semibold">
-                {d.responseHours} {t(locale, 'enq.hours')}
-              </dd>
-            </div>
+        <aside class="border-rule bg-sunk horn order-3 border p-6 lg:order-none">
+          {replier && (
+            <>
+              <p class="caps text-ink-faint mb-3">{t(locale, 'enq.whoReplies')}</p>
+              <GuideBadge
+                locale={locale}
+                name={replier.data.name}
+                role={replier.data.role}
+                since={replier.data.yearsActive.from}
+                portrait={guidePortraits[replier.data.slug] ?? replier.data.photo}
+                compact
+              />
+            </>
           )}
-          {(d?.replyLanguages.length ?? 0) > 0 && (
-            <div class="flex items-baseline justify-between gap-4">
-              <dt class="caps text-ink-faint shrink-0">{t(locale, 'enq.inLanguages')}</dt>
-              <dd class="text-ink text-right font-mono text-xs">
-                <Foreign items={d!.replyLanguages} locale={locale} />
-              </dd>
-            </div>
-          )}
-        </dl>
 
-        <p class="text-ink measure-tight border-rule mt-5 border-t pt-5 text-sm">
-          {t(locale, 'enq.noObligation')}
-        </p>
+          <dl class="border-rule mt-5 space-y-3 border-t pt-5 text-sm">
+            {d?.responseHours && (
+              <div class="flex items-baseline justify-between gap-4">
+                <dt class="caps text-ink-faint">{t(locale, 'enq.within')}</dt>
+                <dd class="text-accent-text font-mono font-semibold">
+                  {d.responseHours} {t(locale, 'enq.hours')}
+                </dd>
+              </div>
+            )}
+            {(d?.replyLanguages.length ?? 0) > 0 && (
+              <div class="flex items-baseline justify-between gap-4">
+                <dt class="caps text-ink-faint shrink-0">{t(locale, 'enq.inLanguages')}</dt>
+                <dd class="text-ink text-right font-mono text-xs">
+                  <Foreign items={d!.replyLanguages} locale={locale} />
+                </dd>
+              </div>
+            )}
+          </dl>
 
-        <ol class="text-ink-muted mt-4 space-y-2 text-sm">
-          <li class="flex gap-2">
-            <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
-            <span>{t(locale, 'enq.step1')}</span>
-          </li>
-          <li class="flex gap-2">
-            <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
-            <span>{t(locale, 'enq.step2')}</span>
-          </li>
-          <li class="flex gap-2">
-            <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
-            <span>{t(locale, 'enq.step3')}</span>
-          </li>
-        </ol>
+          <p class="text-ink measure-tight border-rule mt-5 border-t pt-5 text-sm">
+            {t(locale, 'enq.noObligation')}
+          </p>
 
-        <ChatButtons locale={locale} company={company} class="border-rule mt-5 border-t pt-5" />
-      </aside>
+          <ol class="text-ink-muted mt-4 space-y-2 text-sm">
+            <li class="flex gap-2">
+              <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
+              <span>{t(locale, 'enq.step1')}</span>
+            </li>
+            <li class="flex gap-2">
+              <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
+              <span>{t(locale, 'enq.step2')}</span>
+            </li>
+            <li class="flex gap-2">
+              <Icon name="check" size={15} class="text-accent-text mt-0.5 shrink-0" />
+              <span>{t(locale, 'enq.step3')}</span>
+            </li>
+          </ol>
+        </aside>
+      </div>
     )}
   </div>
 
-  <ShyrdakRule variant="ornament" class="my-12" />
-
   {/* Where we are, when, and who we legally are. */}
-  {!hasOfficeDetails && !hasLegal ? (
-    <p class="border-rule bg-sunk text-ink-muted measure border p-6 text-sm">
-      {t(locale, 'contact.detailsPending')}
-    </p>
-  ) : (
-    <div class="grid gap-10 lg:grid-cols-2 lg:items-start">
-      <section aria-labelledby="office">
-        <h2 id="office" class="text-2xl mb-4">
-          {t(locale, 'contact.office')}
-        </h2>
-
-        <dl class="border-rule border-t text-sm">
-          {d?.address && d.address.length > 0 && (
-            <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-3">
-              <dt class="caps text-ink-faint">{t(locale, 'about.address')}</dt>
-              <dd class="text-ink text-right">
-                {d.address.map((line) => (
-                  <span class="block">{line}</span>
-                ))}
-                {d.addressLocality && (
-                  <span class="block">
-                    {d.postalCode} {d.addressLocality}
-                  </span>
-                )}
-              </dd>
-            </div>
-          )}
-          {d?.phone && (
-            <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-3">
-              <dt class="caps text-ink-faint">{t(locale, 'form.phone')}</dt>
-              <dd class="text-right">
-                <a
-                  href={`tel:${d.phone.replace(/[^+\d]/g, '')}`}
-                  data-track="phone_clicked"
-                  class="text-ink font-mono"
-                >
-                  {d.phone}
-                </a>
-                {d.phoneNote && <span class="text-ink-faint block text-xs">{d.phoneNote}</span>}
-              </dd>
-            </div>
-          )}
-          {d?.email && (
-            <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-3">
-              <dt class="caps text-ink-faint">{t(locale, 'form.email')}</dt>
-              <dd>
-                <a href={`mailto:${d.email}`} class="text-ink font-mono">
-                  {d.email}
-                </a>
-              </dd>
-            </div>
-          )}
-          {(d?.openingHours.length ?? 0) > 0 && (
-            <div class="border-rule border-b py-3">
-              <dt class="caps text-ink-faint mb-2">{t(locale, 'contact.hours')}</dt>
-              <dd>
-                <ul role="list" class="space-y-1 font-mono text-xs">
-                  {d!.openingHours.map((slot) => (
-                    <li class="flex justify-between gap-4">
-                      <span class="text-ink-muted">{dayLabel(slot.days)}</span>
-                      <span class="text-ink">
-                        {slot.opens} – {slot.closes}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-                <p class="text-ink-faint mt-2 font-mono text-xs">
-                  {d!.utcOffset}
-                  {officeNow && (
-                    <>
-                      <span aria-hidden="true"> · </span>
-                      {t(locale, 'contact.localTime')}{' '}
-                      <span class="text-accent-text font-semibold" data-office-clock>
-                        {officeNow}
-                      </span>
-                    </>
-                  )}
-                </p>
-              </dd>
-            </div>
-          )}
-        </dl>
-
-        {d?.coordinates && (
-          <StaticMap
-            locale={locale}
-            lat={d.coordinates.lat}
-            lng={d.coordinates.lng}
-            label={d.addressLocality ?? t(locale, 'contact.office')}
-            class="mt-6"
-          />
-        )}
-      </section>
-
-      <div>
-        {/* The guesthouse is a second address and a product of its own. */}
-        {(d?.guesthouse || house) && (
-          <section aria-labelledby="gh" class="mb-10">
-            <h2 id="gh" class="text-2xl mb-4">
-              {t(locale, 'contact.guesthouse')}
+  {(hasOfficeDetails || hasLegal) && (
+    <>
+      <ShyrdakRule variant="ornament" class="my-12" />
+      <div
+        class:list={[
+          'grid gap-10',
+          hasOfficeDetails && hasLegal && 'lg:grid-cols-2 lg:items-start',
+        ]}
+      >
+        {hasOfficeDetails && (
+          <section aria-labelledby="office">
+            <h2 id="office" class="text-2xl mb-4">
+              {t(locale, 'contact.office')}
             </h2>
-            <p class="text-ink-muted measure text-sm leading-relaxed">{house?.data.intro}</p>
-            {d?.guesthouse && (
-              <address class="text-ink mt-3 text-sm not-italic">
-                {d.guesthouse.address.map((line) => (
-                  <span class="block">{line}</span>
-                ))}
-              </address>
-            )}
-            <p class="mt-3">
-              <a
-                href={localizePath('/guesthouse/', locale)}
-                class="text-ink hover:text-accent-text inline-flex items-center gap-1 text-sm"
-              >
-                {t(locale, 'house.title')}
-                <Icon name="arrow-right" size={13} />
-              </a>
-            </p>
-            {d?.guesthouse?.coordinates && (
+
+            <dl class="border-rule border-t text-sm">
+              {d?.address && d.address.length > 0 && (
+                <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-3">
+                  <dt class="caps text-ink-faint">{t(locale, 'about.address')}</dt>
+                  <dd class="text-ink text-right">
+                    {d.address.map((line) => (
+                      <span class="block">{line}</span>
+                    ))}
+                    {d.addressLocality && (
+                      <span class="block">
+                        {d.postalCode} {d.addressLocality}
+                      </span>
+                    )}
+                  </dd>
+                </div>
+              )}
+              {(d?.openingHours.length ?? 0) > 0 && (
+                <div class="border-rule border-b py-3">
+                  <dt class="caps text-ink-faint mb-2">{t(locale, 'contact.hours')}</dt>
+                  <dd>
+                    <ul role="list" class="space-y-1 font-mono text-xs">
+                      {d!.openingHours.map((slot) => (
+                        <li class="flex justify-between gap-4">
+                          <span class="text-ink-muted">{dayLabel(slot.days)}</span>
+                          <span class="text-ink">
+                            {slot.opens} – {slot.closes}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                    <p class="text-ink-faint mt-2 font-mono text-xs">
+                      {d!.utcOffset}
+                      {officeNow && (
+                        <>
+                          <span aria-hidden="true"> · </span>
+                          {t(locale, 'contact.localTime')}{' '}
+                          <span class="text-accent-text font-semibold" data-office-clock>
+                            {officeNow}
+                          </span>
+                        </>
+                      )}
+                    </p>
+                  </dd>
+                </div>
+              )}
+            </dl>
+
+            {d?.coordinates && (
               <StaticMap
                 locale={locale}
-                lat={d.guesthouse.coordinates.lat}
-                lng={d.guesthouse.coordinates.lng}
-                label={d.guesthouse.label}
-                class="mt-5"
+                lat={d.coordinates.lat}
+                lng={d.coordinates.lng}
+                label={d.addressLocality ?? t(locale, 'contact.office')}
+                class="mt-6"
               />
             )}
           </section>
@@ -354,7 +440,7 @@ const hasLegal = Boolean(
           </section>
         )}
       </div>
-    </div>
+    </>
   )}
 
   <script is:inline>

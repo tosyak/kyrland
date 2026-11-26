@@ -9,7 +9,6 @@ import type {
   DestinationEntry,
   FilmEntry,
   GalleryImage,
-  GuesthouseEntry,
   GuideEntry,
   PracticalEntry,
   ReviewEntry,
@@ -200,40 +199,6 @@ export function imageObject(
   };
 }
 
-/** The guesthouse as a LodgingBusiness — it is a product, not a page section. */
-export function lodging(
-  house: GuesthouseEntry,
-  options: { site: URL | string; url: string; placeName: string },
-) {
-  const { site, url, placeName } = options;
-  const d = house.data;
-  const absolute = new URL(url, site).href;
-  const beds = d.rooms.reduce((total, room) => total + room.sleeps * room.count, 0);
-
-  return {
-    '@type': 'LodgingBusiness',
-    '@id': `${absolute}#lodging`,
-    name: d.name,
-    description: d.intro,
-    url: absolute,
-    address: { '@type': 'PostalAddress', addressLocality: placeName, addressCountry: 'KG' },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: d.coordinates.lat,
-      longitude: d.coordinates.lng,
-      elevation: `${d.elevationM} m`,
-    },
-    numberOfRooms: d.rooms.reduce((total, room) => total + room.count, 0),
-    occupancy: { '@type': 'QuantitativeValue', maxValue: beds, unitText: 'guests' },
-    amenityFeature: d.facilities.map((name) => ({
-      '@type': 'LocationFeatureSpecification',
-      name,
-      value: true,
-    })),
-    petsAllowed: false,
-  };
-}
-
 /**
  * A film as a VideoObject.
  *
@@ -405,6 +370,9 @@ export function travelAgency(
   const { site, url, guides = [] } = options;
   const founders = approvedFounders(d.founders, guides);
   const sameAs = d.sameAs;
+  const phones = [d.phone, ...d.additionalPhones].filter((phone): phone is string =>
+    Boolean(phone),
+  );
 
   /* Nothing to say at all — no name, no founders, no details — is the one case
      where emitting an organisation is worse than emitting none. */
@@ -430,7 +398,7 @@ export function travelAgency(
     ...(d.legalName && d.legalName !== d.tradingName ? { legalName: d.legalName } : {}),
     url: new URL('/', site).href,
     ...(d.email ? { email: d.email } : {}),
-    ...(d.phone ? { telephone: d.phone } : {}),
+    ...(phones.length > 0 ? { telephone: phones.length === 1 ? phones[0] : phones } : {}),
     ...(address ? { address } : {}),
     ...(d.coordinates
       ? {
@@ -475,14 +443,16 @@ export function travelAgency(
     knowsLanguage: d.replyLanguages,
     /* One contact point per language, which is what the brief asks for and
        what tells a consumer it can be approached in that language at all. */
-    ...(d.email || d.phone
+    ...(d.email || phones.length > 0
       ? {
           contactPoint: (d.replyLanguages.length > 0 ? d.replyLanguages : ['English']).map(
             (language) => ({
               '@type': 'ContactPoint',
               contactType: 'reservations',
               ...(d.email ? { email: d.email } : {}),
-              ...(d.phone ? { telephone: d.phone } : {}),
+              ...(phones.length > 0
+                ? { telephone: phones.length === 1 ? phones[0] : phones }
+                : {}),
               availableLanguage: language,
               areaServed: 'Worldwide',
             }),

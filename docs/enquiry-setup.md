@@ -1,28 +1,34 @@
 # Enquiry setup and native POST contract
 
-The site is static. No recipient, provider account or external handler is currently
-configured or verified. Setting a URL makes the form available; it does **not**
-prove endpoint compatibility, acceptance or delivery. Do not deploy or send a real
-inquiry as part of the local tests below.
+The site is static and the repository is configured for Netlify. The form uses
+Netlify Forms by default, with no client-side API call or public recipient
+address. `PUBLIC_ENQUIRY_ENDPOINT` is an optional override for a separately
+verified compatible handler. Do not send a real inquiry as part of local tests.
 
 ## Contact states and configuration
 
-| State                                               | Visitor sees                                                                                        |
-| --------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| `PUBLIC_ENQUIRY_ENDPOINT` configured                | Native POST form; confirmed direct contacts, if any, remain available                               |
-| No endpoint, but public company contacts configured | No form; only the configured direct links and an explanation                                        |
-| Neither configured                                  | Explicit unavailability, no invitation to use a nonexistent form/email and no response-time promise |
+| State                                | Visitor sees                                                             |
+| ------------------------------------ | ------------------------------------------------------------------------ |
+| Netlify, no endpoint override        | Native POST form handled by Netlify Forms, plus confirmed contacts       |
+| `PUBLIC_ENQUIRY_ENDPOINT` configured | The same form posts to the verified external handler                     |
+| Non-Netlify host, no override        | Form remains visible for review; submissions require compatible handling |
 
-Set `PUBLIC_ENQUIRY_ENDPOINT` in the build environment or Astro `.env`. It must
-be an HTTPS URL or a same-origin absolute path to a real POST handler. HTTP
-loopback URLs are accepted only for local testing. Credentials in the URL and
-fragments are rejected. A static Astro page is not itself a POST handler.
+On Netlify, enable **Forms → Form detection**, redeploy, and add a submission
+notification for the `tour-enquiry` form. Netlify stores verified submissions in
+the Forms dashboard; notifications require separate dashboard configuration.
+
+To replace Netlify Forms, set `PUBLIC_ENQUIRY_ENDPOINT` in the build environment
+or Astro `.env`. It must be an HTTPS URL or a same-origin absolute path to a real
+POST handler. HTTP loopback URLs are accepted only for local testing. Credentials
+in the URL and fragments are rejected. A static Astro page is not itself a POST
+handler.
 
 Only confirmed **public** `email`, `phone`, `whatsapp` and/or `telegram` values
-in `src/content/company/ala-too-guides.md` may be published. At least one confirmed
-fallback contact is recommended before release. Keep the private recipient mailbox,
-provider secrets and routing rules in the handler's private configuration, never
-in `PUBLIC_*`, HTML or JavaScript. No legacy contact details were imported.
+in `src/content/company/ala-too-guides.md` may be published. The current phone,
+email, WhatsApp number and Telegram username were supplied directly for
+publication.
+Keep any private recipient mailbox, provider secrets and routing rules in host
+configuration, never in `PUBLIC_*`, HTML or JavaScript.
 
 Production `SITE_URL`/`CONTEXT` use the separate process-environment rules in
 [build-environment.md](build-environment.md). `PUBLIC_STATIC_MAP_URL` remains
@@ -45,14 +51,15 @@ There is no fetch/CORS dependency, iframe, new provider or form framework.
 | `message`         | Optional; if entered, at least 10 characters, matching the prior client rule                                           |
 | `locale`          | `en`, `ru`, `de` or `fr`                                                                                               |
 | `source_page`     | Localized contact pathname only, no query or personal data                                                             |
-| `_redirect`       | Absolute localized `/contact/thank-you/` URL; handler must validate against an allowlist                               |
+| `form-name`       | `tour-enquiry`; submitted only in the default Netlify Forms mode                                                       |
+| `_redirect`       | Absolute localized `/contact/thank-you/` URL; submitted only to an endpoint override                                   |
 | `company_website` | Honeypot, must be empty                                                                                                |
 | `started_at`      | Client timestamp in milliseconds; **empty is valid for no-JavaScript visitors**                                        |
 
-This is the project's contract, not a claim that any provider supports these exact
-fields. Verify the configured handler before release. If it needs authentication,
-other field names or a different redirect mechanism, adapt and test that contract
-explicitly; a generic provider URL is insufficient.
+Netlify reads the static `data-netlify` form definition and uses the localized
+`action` path as the success page. An endpoint override must support the exact
+contract above. If it needs authentication, other field names or a different
+redirect mechanism, adapt and test that contract explicitly.
 
 The form offers email replies only because this contract collects no messenger
 identifier. WhatsApp/Telegram reply radio buttons have been removed. Confirmed
@@ -79,7 +86,7 @@ a second user submission. `pageshow` restores the original button, icon and stat
 on browser Back, including BFCache, without clearing entered values. No names,
 addresses or message text are written to URL parameters or browser storage.
 
-The external handler must:
+Any external endpoint override must:
 
 - Revalidate all fields independently, including integer/range rules, locale,
   channel and tour allowlists; trim/reject blank names and validate email.
@@ -100,9 +107,9 @@ The external handler must:
   connection fails after acceptance, tell the visitor how to check status before
   resending. Exactly-once processing requires handler support and is unverified.
 
-Native navigation means this page cannot inspect the external response or catch
-network failures as fetch would. An error page/browser error is followed by Back
-and retry. The handler owns error responses and acceptance acknowledgement.
+Native navigation means this page cannot inspect the response or catch network
+failures as fetch would. An error page/browser error is followed by Back and
+retry. Netlify or the override handler owns acceptance acknowledgement.
 
 ## Acceptance is not delivery
 
@@ -152,12 +159,11 @@ contract, hint restoration, stale summary, native POST, repeated submission,
 all contact languages, keyboard order, mobile form reflow, axe on the changed
 form, and functional native validation/submission with JavaScript disabled.
 
-Also build without endpoint and with only synthetic direct-contact fixtures in a
-temporary company record; do not write test contacts into production content.
-See [stage-two evidence](../audit-evidence/remediation-stage2/README.md).
+Also build without an endpoint override and verify that the generated form has
+`name="tour-enquiry"`, `data-netlify="true"`, the honeypot declaration and the
+localized success action.
 
-Before release the owner still needs to supply the compatible endpoint, private
-recipient/routing configuration, confirmed public fallback contact(s), approved
-production origin, and confirmation of group/message limits. Real acceptance,
-server validation, duplicate handling, autoresponder and delivery require a
-separately authorized end-to-end test. **The inquiry flow is not production-ready.**
+Before release, enable Netlify form detection, configure a notification recipient,
+set the approved production origin, confirm the group/message limits and perform
+one authorized end-to-end submission. The repository can activate collection,
+but only the host dashboard can prove detection, notification and delivery.

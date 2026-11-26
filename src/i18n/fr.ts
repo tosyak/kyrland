@@ -435,9 +435,6 @@ const fr: UIStrings = {
   'home.why2': 'Un guide IFMGA, depuis 1997',
   'home.why2Body':
     'Carnets d’accompagnateur en montagne international, plus Wilderness First Responder dans toute l’équipe. La certification figure sur la page de chaque guide.',
-  'home.why3': 'Notre propre maison d’hôtes à Tamga',
-  'home.why3Body':
-    'Sur la rive sud de l’Issyk-Koul. Barskoon, Arabel à 3 800 m et Skazka sont des excursions à la journée depuis la porte : une semaine là-bas, c’est un lit et non cinq.',
   'home.why4': 'Le même guide, chaque saison',
   'home.why4Body':
     'Mikhaïl sait laquelle des trois traversées de rivière sous l’Ala-Koul lâche en premier lors d’un juillet chaud, parce qu’il y passe chaque saison depuis 1997. Un guide venu pour la saison ne le sait pas.',
@@ -461,7 +458,7 @@ const fr: UIStrings = {
   'home.openingNext': 'Ouvre bientôt — réservez pour',
   'home.lastChance': 'Se referme pour l’année — derniers mois',
 
-  // About, guides and the guesthouse
+  // About and guides
   'about.storyHeading': 'Notre histoire',
   'about.p1':
     '**Kyrgyzland** est née en 1997. Notre agence familiale accueille des voyageurs au Kirghizstan et en Asie centrale. Nous sommes la famille Danichkin, et le Kirghizstan est depuis longtemps notre foyer. Nous aimons ses paysages et souhaitons les faire découvrir tels que nous les connaissons.',
@@ -482,19 +479,6 @@ const fr: UIStrings = {
   'about.memberships': 'Adhésions',
   'guide.certifications': 'Certifications',
   'guide.basedIn': 'Vit et travaille à',
-  'house.title': 'La maison de Tamga',
-  'house.rooms': 'Chambres',
-  'house.facilities': 'Dans la maison',
-  'house.meals': 'Repas',
-  'house.nearby': 'Depuis le portail',
-  'house.staying': 'Voyages qui y logent',
-  'house.booking': 'Réserver seule',
-  'house.designedBy': 'Conçue et bâtie par',
-  'house.sleeps': 'couchages',
-  'house.ensuite': 'salle de bain privée',
-  'house.shared': 'salle de bain partagée',
-  'house.minutes': 'min',
-  'house.openAllYear': 'Ouvert toute l’année',
 
   // Archive components
   'archive.noVideo': 'Votre navigateur ne peut pas lire ce fichier.',
@@ -529,9 +513,6 @@ const fr: UIStrings = {
   'footer.since': 'Nous guidons dans le Tian Shan depuis 1997',
 
   // Timeline milestones
-  'about.y2004': 'La maison de Tamga',
-  'about.y2004Body':
-    'Alexander dessine la maison d’hôtes sur la parcelle et commence à bâtir. Trois saisons plus tard, les semaines de la rive sud cessent d’être quatre maisons d’hôtes pour devenir un seul lit.',
   'about.y2008': 'Le K2 en hiver',
   'about.y2008Body':
     'Mikhaïl participe à une expédition hivernale au K2 et revient sans le sommet, ce qui est l’issue habituelle. Ce qu’il en a ramené, c’est notre façon de décider quand faire demi-tour.',
@@ -609,6 +590,8 @@ const fr: UIStrings = {
     'Les demandes en ligne sont indisponibles. Utilisez l’un des moyens de contact indiqués ci-dessous.',
   'contact.formAvailable':
     'Posez votre question sur un voyage dans le formulaire ci-dessous. Votre demande sera transmise au service de traitement du formulaire.',
+  'contact.directHeading': 'Nous contacter directement',
+  'contact.channelUnavailable': 'non configuré',
   'enq.legend': 'Posez-nous une question sur un voyage',
   'enq.tour': 'Quel voyage',
   'enq.notSure': 'Pas encore décidé — aidez-moi à choisir',
@@ -645,10 +628,7 @@ const fr: UIStrings = {
   'contact.office': 'Bureau',
   'contact.hours': 'Heures d’ouverture',
   'contact.localTime': 'Heure locale',
-  'contact.guesthouse': 'La maison d’hôtes',
   'contact.legal': 'Informations légales',
-  'contact.detailsPending':
-    'Les informations confirmées sur l’entreprise ne sont pas encore publiées ici.',
   'thanks.title': 'Statut de la demande',
   'thanks.heading': 'Après l’envoi de votre demande',
   'thanks.body':
@@ -666,9 +646,6 @@ const fr: UIStrings = {
   'error.500.lead':
     'Ce n’est pas de votre faute et c’est sans doute temporaire. Réessayez dans une minute ; si cela persiste, écrivez-nous ce que vous faisiez — c’est vraiment utile.',
 
-  // Guesthouse description
-  'house.description':
-    'Notre maison d’hôtes de huit chambres sur la rive sud de l’Issyk-Koul, bâtie par Alexander en 2004. Barskoon, Arabel et Skazka sont à une journée du portail.',
   'faq.tripFit': 'Choisir son voyage',
   'faq.healthAndSafety': 'Santé et sécurité',
   'faq.moneyAndConnection': 'Argent et connexion',

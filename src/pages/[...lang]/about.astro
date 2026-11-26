@@ -23,6 +23,9 @@ const guides = await getGuides(locale);
 const company = await getCompany();
 
 const d = company?.data;
+const phones = d
+  ? [d.phone, ...d.additionalPhones].filter((phone): phone is string => Boolean(phone))
+  : [];
 
 /* The only markup allowed in that copy is **bold** around the company name. */
 const emphasise = (text: string) =>
@@ -37,7 +40,7 @@ const hasCompanyDetails = Boolean(
   (d.legalName ||
     d.registrationNumber ||
     d.address.length > 0 ||
-    d.phone ||
+    phones.length > 0 ||
     d.email ||
     d.licences.length > 0 ||
     d.memberships.length > 0),
@@ -127,17 +130,19 @@ const hasCompanyDetails = Boolean(
               </dd>
             </div>
           )}
-          {d.phone && (
+          {phones.length > 0 && (
             <div class="border-rule flex flex-wrap justify-between gap-x-4 border-b py-2">
               <dt class="caps text-ink-faint">{t(locale, 'form.phone')}</dt>
-              <dd>
-                <a
-                  href={`tel:${d.phone.replace(/[^+\d]/g, '')}`}
-                  data-track="phone_clicked"
-                  class="text-ink font-mono"
-                >
-                  {d.phone}
-                </a>
+              <dd class="space-y-1 text-right">
+                {phones.map((phone) => (
+                  <a
+                    href={`tel:${phone.replace(/[^+\d]/g, '')}`}
+                    data-track="phone_clicked"
+                    class="text-ink font-mono block"
+                  >
+                    {phone}
+                  </a>
+                ))}
               </dd>
             </div>
           )}

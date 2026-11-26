@@ -470,9 +470,6 @@ const en = {
   'home.why2': 'An IFMGA guide, since 1997',
   'home.why2Body':
     'International Mountain Leader carnets, plus Wilderness First Responder across the team. The certification is named on each guide’s page so you can check it.',
-  'home.why3': 'Our own guesthouse in Tamga',
-  'home.why3Body':
-    'On the Issyk-Kul south shore. Barskoon, Arabel at 3 800 m and Skazka are all day trips from the front door, so a week there is one bed and not five.',
   'home.why4': 'The same guide, every season',
   'home.why4Body':
     'Mikhail knows which of the three river crossings below Ala-Kul goes first in a warm July, because he has walked it every season since 1997. That is not something a guide flown in for the season can tell you.',
@@ -496,7 +493,7 @@ const en = {
   'home.openingNext': 'Opens next — book now for',
   'home.lastChance': 'Closing for the year — last months',
 
-  // About, guides and the guesthouse
+  // About and guides
   'about.storyHeading': 'Our story',
   'about.p1':
     '**Kyrgyzland** began in 1997 as a family-run travel company welcoming guests to Kyrgyzstan and Central Asia. We are the Danichkin family, and Kyrgyzstan has long been our home. We love its remarkable landscapes and want our guests to experience them as we do.',
@@ -517,19 +514,6 @@ const en = {
   'about.memberships': 'Memberships',
   'guide.certifications': 'Certifications',
   'guide.basedIn': 'Lives and works in',
-  'house.title': 'The house at Tamga',
-  'house.rooms': 'Rooms',
-  'house.facilities': 'In the house',
-  'house.meals': 'Meals',
-  'house.nearby': 'From the gate',
-  'house.staying': 'Tours that stay here',
-  'house.booking': 'Booking it on its own',
-  'house.designedBy': 'Designed and built by',
-  'house.sleeps': 'sleeps',
-  'house.ensuite': 'own bathroom',
-  'house.shared': 'shared bathroom',
-  'house.minutes': 'min',
-  'house.openAllYear': 'Open all year',
 
   // Archive components
   'archive.noVideo': 'Your browser cannot play this file.',
@@ -564,9 +548,6 @@ const en = {
   'footer.since': 'Guiding the Tien Shan since 1997',
 
   // Timeline milestones
-  'about.y2004': 'The house at Tamga',
-  'about.y2004Body':
-    'Alexander draws the guesthouse on the plot and starts building. Three seasons later the south-shore weeks stop being four guesthouses and become one bed.',
   'about.y2008': 'K2 in winter',
   'about.y2008Body':
     'Mikhail joins a winter expedition to K2 and comes back without the summit, which is the usual outcome. What he brought back instead is how we decide when to turn a group round.',
@@ -642,6 +623,8 @@ const en = {
     'Online enquiries are unavailable. Please use one of the contact methods listed below.',
   'contact.formAvailable':
     'Use the form below to ask about a trip. Your enquiry is submitted to our form handler.',
+  'contact.directHeading': 'Contact us directly',
+  'contact.channelUnavailable': 'not configured',
   'enq.legend': 'Ask us about a trip',
   'enq.tour': 'Which trip',
   'enq.notSure': 'Not sure yet — help me choose',
@@ -677,9 +660,7 @@ const en = {
   'contact.office': 'Office',
   'contact.hours': 'Office hours',
   'contact.localTime': 'Local time now',
-  'contact.guesthouse': 'The guesthouse',
   'contact.legal': 'Company details',
-  'contact.detailsPending': 'Confirmed company details have not yet been published here.',
   'thanks.title': 'Enquiry status',
   'thanks.heading': 'After submitting your enquiry',
   'thanks.body':
@@ -696,10 +677,6 @@ const en = {
   'error.500.heading': 'Something broke at our end',
   'error.500.lead':
     'Not your fault, and probably temporary. Try again in a minute; if it keeps happening, write to us and tell us what you were doing — that is genuinely useful.',
-
-  // Guesthouse description
-  'house.description':
-    'Our own eight-room guesthouse on the Issyk-Kul south shore, built by Alexander in 2004. Barskoon, Arabel and Skazka are day trips from the gate.',
 } as const;
 
 export default en;

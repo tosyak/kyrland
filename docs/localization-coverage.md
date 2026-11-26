@@ -67,5 +67,4 @@ were preserved. These checks validate source consistency, not factual accuracy.
   no horizontal page overflow.
 
 The local development site is served at `http://127.0.0.1:4324/`. Example pages:
-`/de/tours/moto-tours/`, `/fr/tours/moto-tours/`, `/ru/guesthouse/` and
-`/fr/about/`.
+`/de/tours/moto-tours/`, `/fr/tours/moto-tours/` and `/fr/about/`.

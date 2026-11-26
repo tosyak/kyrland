@@ -67,7 +67,6 @@ export const GET: APIRoute = async ({ site }) => {
   }
 
   push(
-    '- We own and run a guesthouse at Tamga on the Issyk-Kul south shore, built 2004.',
     '- We have filmed our own seasons since the first; the tapes are catalogued and being transferred.',
     '',
     '## What we do not claim',
@@ -85,6 +84,7 @@ export const GET: APIRoute = async ({ site }) => {
       d.legalName && `Registered as ${d.legalName}`,
       d.registrationNumber && `Registration ${d.registrationNumber}`,
       d.phone && `Phone ${d.phone}`,
+      ...d.additionalPhones.map((phone) => `Phone ${phone}`),
       d.email && `Email ${d.email}`,
     ].filter(Boolean);
     if (details.length > 0) push('## Company', '', ...details.map((line) => `- ${line}`), '');
@@ -177,7 +177,7 @@ export const GET: APIRoute = async ({ site }) => {
     '## Other languages',
     '',
     'Russian, German and French versions exist for the site chrome and the main pages.',
-    'Destination and guesthouse pages are written in English first.',
+    'Destination pages are written in English first.',
     '',
     '---',
     '',

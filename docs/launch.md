@@ -59,19 +59,18 @@ See [enquiry setup](enquiry-setup.md) for the required live verification.
 
 ## 4. Contact details, company registration and office hours are correct
 
-**BLOCKED, and deliberately empty.** The `company` collection has every field
-optional and nothing filled in, so the contact and about pages render a "details
-are being added" state and the `TravelAgency`/`LocalBusiness` JSON-LD is not
-emitted at all.
+**PARTIAL.** The public phone, email, WhatsApp number, Telegram username and
+social profiles are confirmed and published. Registration, address, licences,
+memberships and opening hours remain deliberately empty.
 
 That is a choice, not an oversight: an invented registration number on a real
 trading company is a fabricated business record, and search engines would index
 and display it.
 
-_Needs, from the family:_ legal name, registration number, registered address,
-office address in Tamga, phone with country code, email, opening hours with UTC
-offset, and the WhatsApp and Telegram handles. The moment those land in
-`src/content/company/`, every dependent block appears on its own.
+_Still needed from the family:_ legal name, registration number, registered
+address, office address, opening hours and any licences or memberships. The
+moment those land in `src/content/company/`, every dependent block appears on
+its own.
 
 ## 5. Search Console and analytics verified; sitemap submitted
 
@@ -95,8 +94,7 @@ after cutover.
 
 Check one page of each shape: a tour (`TouristTrip`), a destination (`Place` +
 `TouristDestination`), a practical page (`Article` + `FAQPage`), a guide
-(`Person` with `hasCredential`), the guesthouse (`LodgingBusiness`), and the
-homepage (the organisation graph).
+(`Person` with `hasCredential`) and the homepage (the organisation graph).
 
 An approved tour with price on request legitimately omits `Offer`. Fixed-price
 Offers require verified pricing; availability requires separately verified
@@ -120,8 +118,8 @@ upcoming departures. This is not a reason to block publication of the route.
 
 **WARN — three open items, all deliberate and all recorded:**
 
-1. **Locales with no content are `noindex`** — `/de/tours/`, `/fr/tours/`, the
-   and the untranslated guesthouse. Each
+1. **Locales with no content are `noindex`** — `/de/tours/` and `/fr/tours/`.
+   Each
    flips itself back when content lands.
 2. **Destination source dates.** `dateModified` comes from the newest source
    retrieval date; destinations whose sources carry no date emit no date.

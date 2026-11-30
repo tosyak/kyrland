@@ -20,3 +20,15 @@ export function enquiryEndpoint(value: string | undefined): string | undefined {
     'PUBLIC_ENQUIRY_ENDPOINT must be an HTTPS POST URL or a same-origin path (HTTP loopback is allowed for local tests).',
   );
 }
+
+/** Use the Instagram account recorded alongside the company's other public profiles. */
+export function instagramProfile(profiles: readonly string[] = []): string | undefined {
+  return profiles.find((profile) => {
+    try {
+      const url = new URL(profile);
+      return url.protocol === 'https:' && /^(?:www\.)?instagram\.com$/.test(url.hostname);
+    } catch {
+      return false;
+    }
+  });
+}

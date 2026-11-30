@@ -1,0 +1,92 @@
+---
+import Icon from './Icon.astro';
+import { t, type Locale } from '../i18n';
+import type { CompanyEntry } from '../lib/content';
+import { instagramProfile } from '../lib/enquiry';
+
+interface Props {
+  locale: Locale;
+  company: CompanyEntry | undefined;
+  showUnavailable?: boolean;
+  variant?: 'brand' | 'accent';
+  class?: string;
+}
+
+const {
+  locale,
+  company,
+  showUnavailable = false,
+  variant = 'brand',
+  class: className,
+} = Astro.props;
+const data = company?.data;
+const message = encodeURIComponent(t(locale, 'enq.prefillGeneral'));
+const channels = [
+  {
+    icon: 'whatsapp',
+    label: t(locale, 'enq.channelWhatsapp'),
+    href: data?.whatsapp ? `https://wa.me/${data.whatsapp}?text=${message}` : undefined,
+    event: 'enquiry_chat_opened',
+    style: 'background-color: #25d366; border-color: #128c7e;',
+  },
+  {
+    icon: 'telegram',
+    label: t(locale, 'enq.channelTelegram'),
+    href: data?.telegram ? `https://t.me/${data.telegram}?text=${message}` : undefined,
+    event: 'enquiry_chat_opened',
+    style: 'background-color: #229ed9; border-color: #1877a3;',
+  },
+  {
+    icon: 'instagram',
+    label: 'Instagram',
+    href: instagramProfile(data?.sameAs),
+    event: 'social_opened',
+    style:
+      'background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%); border-color: #c13584;',
+  },
+] as const;
+const visible = showUnavailable ? channels : channels.filter((channel) => channel.href);
+const buttonClass = 'inline-flex size-[42px] items-center justify-center rounded-sm border';
+---
+
+{visible.length > 0 && (
+  <ul role="list" class:list={['flex flex-wrap gap-3', className]}>
+    {visible.map(({ icon, label, href, event, style }) => (
+      <li>
+        {href ? (
+          <a
+            href={href}
+            target="_blank"
+            rel="noopener"
+            aria-label={label}
+            title={label}
+            data-track={event}
+            data-track-channel={icon}
+            class:list={[
+              buttonClass,
+              variant === 'accent'
+                ? 'bg-accent text-accent-ink border-rule-strong'
+                : 'text-white',
+              'shadow-raised hover:shadow-overlay transition-[transform,box-shadow,filter] hover:-translate-x-px hover:-translate-y-px hover:brightness-95 active:translate-x-px active:translate-y-px active:shadow-none',
+            ]}
+            style={variant === 'brand' ? style : undefined}
+          >
+            <Icon name={icon} size={22} />
+          </a>
+        ) : (
+          <span
+            class:list={[
+              buttonClass,
+              'bg-accent text-accent-ink border-rule-strong cursor-not-allowed opacity-50',
+            ]}
+            aria-disabled="true"
+            aria-label={`${label} — ${t(locale, 'contact.channelUnavailable')}`}
+            title={`${label} — ${t(locale, 'contact.channelUnavailable')}`}
+          >
+            <Icon name={icon} size={22} />
+          </span>
+        )}
+      </li>
+    ))}
+  </ul>
+)}

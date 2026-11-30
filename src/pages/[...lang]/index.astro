@@ -4,6 +4,7 @@ import { usablePhoto } from '../../lib/photography';
 import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Button from '../../components/Button.astro';
+import ContactSocialLinks from '../../components/ContactSocialLinks.astro';
 import Picture from '../../components/Picture.astro';
 import TourCard from '../../components/TourCard.astro';
 import CategoryCard from '../../components/CategoryCard.astro';
@@ -15,6 +16,7 @@ import { localePaths, localizePath } from '../../i18n/routing';
 import { heroImage, seasonWindow } from '../../lib/tour';
 import {
   getCategories,
+  getCompany,
   getFeaturedDestinations,
   getFeaturedTours,
   getGuides,
@@ -41,6 +43,7 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 const { locale } = Astro.props;
 const tag = localeTags[locale];
 
+const company = await getCompany();
 const categories = await getCategories(locale);
 const featuredTours = await getFeaturedTours(locale, 6);
 const destinations = await getFeaturedDestinations(locale, 4);
@@ -62,9 +65,10 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
   title={t(locale, 'home.title')}
   description={t(locale, 'home.description')}
   ogImage={homeHero}
+  footerSocialLinks
   bare
 >
-  {/* 1 — A full-width landscape, one claim and one action. */}
+  {/* 1 — A full-width landscape with the trip and contact links. */}
   <section
     aria-labelledby="home-heading"
     class="home-hero bg-inverse-surface text-ink-inverse relative isolate overflow-hidden"
@@ -80,11 +84,11 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
     />
     <div class="home-hero-shade absolute inset-0 -z-10" aria-hidden="true"></div>
     <div class="mx-auto flex min-h-[inherit] w-full max-w-6xl items-end px-4 py-14 sm:py-20 lg:py-24">
-      <div class="max-w-3xl">
-        <h1 id="home-heading" class="home-hero-heading text-balance">
+      <div class="w-full min-w-0">
+        <h1 id="home-heading" class="home-hero-heading max-w-3xl text-balance">
           {t(locale, 'home.claim')}
         </h1>
-        <div class="mt-8">
+        <div class="mt-8 flex flex-wrap items-center gap-x-4 gap-y-3">
           <Button
             variant="primary"
             href={localizePath('/contact/', locale)}
@@ -92,6 +96,12 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
           >
             {t(locale, 'home.planTrip')}
           </Button>
+          <ContactSocialLinks
+            locale={locale}
+            company={company}
+            variant="accent"
+            class="ms-auto"
+          />
         </div>
       </div>
     </div>

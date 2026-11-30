@@ -4,6 +4,7 @@ import Foreign from '../../../components/Foreign.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../components/PageHeader.astro';
 import EnquiryForm from '../../../components/EnquiryForm.astro';
+import ContactSocialLinks from '../../../components/ContactSocialLinks.astro';
 import StaticMap from '../../../components/StaticMap.astro';
 import GuideBadge from '../../../components/GuideBadge.astro';
 import JsonLd from '../../../components/JsonLd.astro';
@@ -12,6 +13,7 @@ import ShyrdakRule from '../../../components/ShyrdakRule.astro';
 import { t, localeTags } from '../../../i18n';
 import { localePaths, localizePath } from '../../../i18n/routing';
 import { translationKey } from '../../../lib/publication.mjs';
+import { instagramProfile } from '../../../lib/enquiry';
 import { getTours, getCompany, getGuide } from '../../../lib/content';
 import { travelAgency } from '../../../lib/schema-org';
 import { guidePortraits } from '../../../data/images';
@@ -34,28 +36,12 @@ const tag = localeTags[locale];
 
 const company = await getCompany();
 const d = company?.data;
-const instagram = d?.sameAs.find((profile) => {
-  try {
-    return new URL(profile).hostname.replace(/^www\./, '') === 'instagram.com';
-  } catch {
-    return false;
-  }
-});
 const phones = d
   ? [d.phone, ...d.additionalPhones].filter((phone): phone is string => Boolean(phone))
   : [];
 const hasDirectContact = Boolean(
-  d?.email || phones.length > 0 || d?.whatsapp || d?.telegram || instagram,
+  d?.email || phones.length > 0 || d?.whatsapp || d?.telegram || instagramProfile(d?.sameAs),
 );
-const contactMessage = encodeURIComponent(t(locale, 'enq.prefillGeneral'));
-const socialButtonClass =
-  'text-white shadow-raised hover:shadow-overlay ' +
-  'inline-flex size-[42px] items-center justify-center rounded-sm border ' +
-  'transition-[transform,box-shadow,filter] hover:-translate-x-px hover:-translate-y-px hover:brightness-95 ' +
-  'active:translate-x-px active:translate-y-px active:shadow-none';
-const disabledSocialButtonClass =
-  'bg-accent text-accent-ink border-rule-strong inline-flex size-[42px] cursor-not-allowed ' +
-  'items-center justify-center rounded-sm border opacity-50';
 /* Netlify Forms is the static-host default; PUBLIC_ENQUIRY_ENDPOINT remains an
    optional override for another compatible handler. */
 const hasForm = true;
@@ -189,86 +175,12 @@ const hasLegal = Boolean(
               )}
             </dl>
 
-            <ul role="list" class="mt-5 flex flex-wrap justify-end gap-3">
-              <li>
-                {d?.whatsapp ? (
-                  <a
-                    href={`https://wa.me/${d.whatsapp}?text=${contactMessage}`}
-                    target="_blank"
-                    rel="noopener"
-                    aria-label={t(locale, 'enq.channelWhatsapp')}
-                    title={t(locale, 'enq.channelWhatsapp')}
-                    data-track="enquiry_chat_opened"
-                    data-track-channel="whatsapp"
-                    class={socialButtonClass}
-                    style="background-color: #25d366; border-color: #128c7e;"
-                  >
-                    <Icon name="whatsapp" size={22} />
-                  </a>
-                ) : (
-                  <span
-                    class={disabledSocialButtonClass}
-                    aria-disabled="true"
-                    aria-label={`${t(locale, 'enq.channelWhatsapp')} — ${t(locale, 'contact.channelUnavailable')}`}
-                    title={`${t(locale, 'enq.channelWhatsapp')} — ${t(locale, 'contact.channelUnavailable')}`}
-                  >
-                    <Icon name="whatsapp" size={22} />
-                  </span>
-                )}
-              </li>
-              <li>
-                {d?.telegram ? (
-                  <a
-                    href={`https://t.me/${d.telegram}?text=${contactMessage}`}
-                    target="_blank"
-                    rel="noopener"
-                    aria-label={t(locale, 'enq.channelTelegram')}
-                    title={t(locale, 'enq.channelTelegram')}
-                    data-track="enquiry_chat_opened"
-                    data-track-channel="telegram"
-                    class={socialButtonClass}
-                    style="background-color: #229ed9; border-color: #1877a3;"
-                  >
-                    <Icon name="telegram" size={22} />
-                  </a>
-                ) : (
-                  <span
-                    class={disabledSocialButtonClass}
-                    aria-disabled="true"
-                    aria-label={`${t(locale, 'enq.channelTelegram')} — ${t(locale, 'contact.channelUnavailable')}`}
-                    title={`${t(locale, 'enq.channelTelegram')} — ${t(locale, 'contact.channelUnavailable')}`}
-                  >
-                    <Icon name="telegram" size={22} />
-                  </span>
-                )}
-              </li>
-              <li>
-                {instagram ? (
-                  <a
-                    href={instagram}
-                    target="_blank"
-                    rel="noopener"
-                    aria-label="Instagram"
-                    title="Instagram"
-                    data-track="social_opened"
-                    data-track-channel="instagram"
-                    class={socialButtonClass}
-                    style="background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%); border-color: #c13584;"
-                  >
-                    <Icon name="instagram" size={22} />
-                  </a>
-                ) : (
-                  <span
-                    class={disabledSocialButtonClass}
-                    aria-disabled="true"
-                    aria-label={`Instagram — ${t(locale, 'contact.channelUnavailable')}`}
-                    title={`Instagram — ${t(locale, 'contact.channelUnavailable')}`}
-                  >
-                    <Icon name="instagram" size={22} />
-                  </span>
-                )}
-              </li>
-            </ul>
+            <ContactSocialLinks
+              locale={locale}
+              company={company}
+              showUnavailable
+              class="mt-5 justify-end"
+            />
           </section>
         )}
 

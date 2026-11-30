@@ -5,36 +5,36 @@ draft: false
 reviewedDate: 2026-11-21
 questions:
   - id: choose-trip
-    question: 'Comment choisir le bon voyage au Kirghizistan ?'
-    answer: 'Commencez par l’activité, la saison et le temps disponible, puis comparez les distances quotidiennes, le dénivelé, les trajets et les nuits. Un circuit routier, une randonnée à cheval et une ascension technique demandent des expériences différentes. Décrivez vos envies et vos dernières sorties pour discuter d’un programme adapté.'
+    question: 'Quel voyage choisir au Kirghizistan ?'
+    answer: 'Choisissez d’abord une activité, une saison et une durée. Comparez ensuite la distance par étape, le dénivelé, les temps de trajet et les hébergements. Un circuit en voiture, une randonnée à cheval et une ascension technique demandent chacun une expérience différente. Parlez-nous de vos envies et de vos dernières sorties.'
     links:
-      - label: 'Comparer les programmes'
+      - label: 'Voir les circuits'
         href: /tours/
   - id: best-time
-    question: 'Quelle est la meilleure période pour visiter le Kirghizistan ?'
-    answer: 'La bonne saison dépend de l’itinéraire : les treks en haute montagne se font généralement en été, les vallées basses peuvent convenir au printemps et à l’automne, et le ski de randonnée demande des conditions hivernales. Consultez la saison du programme. Neige, rivières et accès aux cols peuvent modifier les dates possibles.'
+    question: 'Quand partir au Kirghizistan ?'
+    answer: 'Pour un trek en haute montagne, privilégiez l’été. Les vallées plus basses se prêtent aussi aux sorties de printemps et d’automne. Le ski de randonnée demande des conditions hivernales. Consultez la saison indiquée pour chaque circuit. L’enneigement, le niveau des rivières et l’ouverture des cols peuvent faire varier les dates.'
     links:
-      - label: 'Comparer les programmes'
+      - label: 'Voir les circuits'
         href: /tours/
   - id: fitness
     question: 'Quelle condition physique faut-il pour un trek ?'
-    answer: 'La difficulté dépend des jours de marche consécutifs, du dénivelé, du terrain, de l’altitude des nuits et du poids porté. La distance ne suffit pas à l’évaluer. Décrivez vos randonnées comparables et vos limites ; demandez les détails de la journée la plus difficile et du programme d’acclimatation avant de choisir.'
+    answer: 'Tenez compte des jours de marche d’affilée, du dénivelé, du terrain, de l’altitude des hébergements et du poids du sac. Parlez-nous de vos randonnées et de vos limites. Avant de choisir, demandez quelle est l’étape la plus exigeante et combien de temps est prévu pour l’acclimatation.'
   - id: horse-experience
-    question: 'Un débutant peut-il participer à une randonnée à cheval ?'
-    answer: 'L’adéquation dépend du parcours et de votre expérience : une initiation courte et une traversée de montagne de plusieurs jours sont très différentes. Signalez si vous n’avez jamais monté. Avant de réserver, confirmez les heures en selle, le terrain, l’encadrement et la disponibilité d’un casque d’équitation bien ajusté.'
+    question: 'Puis-je faire une randonnée à cheval si je débute ?'
+    answer: 'Cela dépend du parcours. Une courte balade est plus accessible qu’une traversée de plusieurs jours en montagne. Dites-nous si vous n’avez jamais monté. Vérifiez les heures en selle, le terrain, les consignes prévues et la disponibilité d’un casque à votre taille.'
   - id: children
     question: 'Peut-on voyager avec des enfants ?'
-    answer: 'Un voyage en famille doit correspondre à l’âge, aux intérêts et à l’expérience des enfants. Discutez des trajets, marches, altitudes, chambres et repas, puis confirmez sièges enfants et équipement. Consultez un professionnel de santé pour un séjour en altitude ; aucune règle d’âge unique ne convient à tous les itinéraires.'
+    answer: 'Oui, si le circuit convient à l’âge, aux envies et à l’expérience de vos enfants. Voyons ensemble les trajets, les marches, l’altitude, les chambres et les repas. Vérifiez que des sièges auto et du matériel adapté sont disponibles. Pour un séjour en haute altitude, demandez un avis médical.'
   - id: solo
     question: 'Puis-je voyager seul ou rejoindre un groupe ?'
-    answer: 'Les voyageurs seuls peuvent demander si un départ partagé est disponible pour un programme précis. Un itinéraire publié ne confirme ni groupe ni départ. Faites préciser par écrit l’effectif minimum, les places disponibles, le partage des chambres et un éventuel supplément pour une chambre individuelle.'
+    answer: 'Demandez si un départ en groupe est confirmé pour le circuit qui vous intéresse. Faites préciser par écrit les places libres, le nombre minimum de participants, le partage des chambres et l’éventuel supplément pour une chambre individuelle.'
     links:
-      - label: 'Discuter du voyage'
+      - label: 'Se renseigner sur les départs en groupe'
         href: /contact/
   - id: accessibility
-    question: 'Le voyage est-il possible avec une mobilité réduite ?'
-    answer: 'L’accessibilité doit être vérifiée pour le parcours, les véhicules et chaque hébergement. Décrivez l’aide nécessaire, les marches, l’accès aux sanitaires et vos limites de déplacement. Les logements isolés et les terrains irréguliers peuvent réduire les possibilités ; obtenez une confirmation précise avant de vous engager.'
+    question: 'Puis-je participer si j’ai une mobilité réduite ?'
+    answer: 'Cela dépend des chemins, des véhicules et des hébergements. Les terrains irréguliers et les camps isolés peuvent limiter le choix. Précisez les distances que vous pouvez parcourir, l’aide nécessaire et vos besoins pour les marches et l’accès aux sanitaires. Faites confirmer ces points avant de réserver.'
     links:
-      - label: 'Discuter du voyage'
+      - label: 'Nous contacter au sujet de l’accessibilité'
         href: /contact/
 ---

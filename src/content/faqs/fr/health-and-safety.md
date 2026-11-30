@@ -6,32 +6,32 @@ reviewedDate: 2026-11-21
 questions:
   - id: insurance
     question: 'Quelle assurance voyage dois-je choisir ?'
-    answer: 'Choisissez une assurance couvrant explicitement vos activités et l’altitude maximale du parcours, ainsi que les soins urgents, l’évacuation et le rapatriement. Vérifiez avec l’assureur les exclusions pour l’équitation, le ski, l’alpinisme technique et les restrictions des conseils aux voyageurs. Gardez les références du contrat et le numéro d’assistance.'
+    answer: 'Choisissez une assurance qui couvre vos activités, l’altitude maximale du circuit, les soins d’urgence, l’évacuation et le rapatriement. Vérifiez les exclusions liées à l’équitation, au ski, à l’alpinisme technique et aux avertissements officiels aux voyageurs. Gardez sur vous les références du contrat et le numéro d’assistance.'
     sources:
-      - label: 'FCDO · Kirghizistan'
+      - label: 'Conseils britanniques sur la sécurité au Kirghizistan'
         url: 'https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security'
   - id: altitude
-    question: 'Comment se préparer à l’altitude ?'
-    answer: 'Le mal d’altitude peut toucher toute personne, même entraînée. Prévoyez une montée progressive et signalez immédiatement maux de tête, nausées, vertiges ou fatigue inhabituelle après l’ascension. Ne montez pas avec des symptômes. Une aggravation, une confusion, une perte de coordination ou un essoufflement au repos nécessitent une aide médicale urgente et une descente ; consultez avant le voyage pour vos risques personnels.'
+    question: 'Comment se préparer à la haute altitude ?'
+    answer: 'Montez progressivement pour vous acclimater. Le mal des montagnes peut toucher même les personnes entraînées. Après une montée, signalez immédiatement maux de tête, nausées, vertiges ou fatigue inhabituelle. Arrêtez de monter si des symptômes apparaissent. En cas d’aggravation, de confusion, de perte de coordination ou d’essoufflement au repos, redescendez et demandez une aide médicale urgente. Parlez de vos risques à un médecin avant le départ.'
     sources:
-      - label: 'CDC · Altitude'
+      - label: 'Recommandations des CDC pour les séjours en altitude'
         url: 'https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes'
   - id: rescue
-    question: 'Comment se déroule un secours en montagne ?'
-    answer: 'En zone isolée, un secours peut être lent et dépend de la météo, de l’accès, des communications et des moyens disponibles. Un hélicoptère ou un délai précis ne peut être garanti. Avant le départ, confirmez le plan d’urgence et les moyens de communication du parcours et emportez une assurance adaptée et ses coordonnées d’assistance.'
+    question: 'Que se passe-t-il en cas d’urgence en montagne ?'
+    answer: 'En montagne, les secours peuvent mettre du temps à arriver. Le délai et le recours éventuel à un hélicoptère dépendent de la météo, de l’accès, des communications et des moyens disponibles. Demandez à l’avance comment donner l’alerte et quel plan d’urgence est prévu. Vérifiez votre assurance et gardez le numéro d’assistance sur vous.'
     sources:
-      - label: 'FCDO · Kirghizistan'
+      - label: 'Conseils britanniques sur la sécurité au Kirghizistan'
         url: 'https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security'
   - id: safety
-    question: 'Le Kirghizistan est-il une destination sûre ?'
-    answer: 'Les conditions varient selon la région, l’activité et l’actualité. Consultez les conseils de votre gouvernement, y compris les restrictions régionales, avant la réservation et le départ. Routes de montagne, météo et isolement demandent une évaluation spécifique ; discutez de votre parcours avec l’équipe plutôt que de vous fier à une assurance générale.'
+    question: 'Peut-on voyager en sécurité au Kirghizistan ?'
+    answer: 'Cela dépend de la région, de votre activité et de l’actualité. Consultez les conseils aux voyageurs de votre pays et les restrictions locales avant de réserver, puis avant le départ. Parlez-nous des routes de montagne, de la météo et des étapes isolées sur votre itinéraire.'
     sources:
-      - label: 'FCDO · Kirghizistan'
+      - label: 'Conseils aux voyageurs britanniques pour le Kirghizistan'
         url: 'https://www.gov.uk/foreign-travel-advice/kyrgyzstan'
   - id: water
     question: 'Peut-on boire l’eau du robinet, des sources ou des ruisseaux ?'
-    answer: 'En cas de doute, utilisez de l’eau en bouteille scellée ou correctement traitée, même en montagne. Une eau de source ou de ruisseau limpide peut contenir des microbes. Apportez une gourde, confirmez l’approvisionnement prévu et suivez des recommandations fiables ainsi que les instructions de votre matériel de traitement.'
+    answer: 'En cas de doute, buvez de l’eau en bouteille encore scellée ou de l’eau correctement traitée. Même limpide, l’eau de source ou de ruisseau peut contenir des microbes. Emportez une gourde et renseignez-vous sur l’eau potable disponible. Si vous traitez l’eau, suivez des recommandations fiables et le mode d’emploi.'
     sources:
-      - label: 'CDC · Eau'
+      - label: 'Recommandations des CDC sur le traitement de l’eau en voyage'
         url: 'https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html'
 ---

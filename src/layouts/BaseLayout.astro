@@ -40,8 +40,6 @@ export interface Props {
   /** Error pages exist once, with no locale variants, so offering a switcher
       there would only produce links to pages that are not built. */
   hideLanguageSwitcher?: boolean;
-  /** Show the company's social links in the footer. */
-  footerSocialLinks?: boolean;
 }
 
 const {
@@ -56,7 +54,6 @@ const {
   trackView,
   bare = false,
   hideLanguageSwitcher = false,
-  footerSocialLinks = false,
 } = Astro.props;
 
 const locale = localeProp ?? toLocale(Astro.currentLocale);
@@ -135,7 +132,7 @@ const organisation = travelAgency(company, {
       availableLocales={Object.keys(navigationRoutes) as Locale[]}
       languageRoutes={navigationRoutes}
       hideLanguageSwitcher={hideLanguageSwitcher}
-      socialCompany={footerSocialLinks ? company : undefined}
+      socialCompany={company}
     />
   </body>
 </html>

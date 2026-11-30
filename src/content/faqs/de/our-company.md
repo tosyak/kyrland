@@ -6,20 +6,20 @@ reviewedDate: 2026-11-21
 questions:
   - id: who-we-are
     question: 'Wer steht hinter Kyrgyzland?'
-    answer: 'Kyrgyzland ist ein Familienreiseunternehmen in Kirgisistan. Auf der Seite Über uns stellen sich die Menschen hinter den Programmen mit ihrer Erfahrung vor. Fragen Sie vor der Buchung, wer Ihre Reise leitet und welche Sprachen möglich sind; nicht jedes Teammitglied begleitet jede Abfahrt.'
+    answer: 'Kyrgyzland ist ein familiengeführter Reiseveranstalter in Kirgisistan. Unter „Über uns“ stellen wir unser Team und seine Erfahrung vor. Fragen Sie vor der Buchung, wer Ihre Tour leitet und in welcher Sprache.'
     links:
-      - label: 'Team kennenlernen'
+      - label: 'Unser Team kennenlernen'
         href: /about/
   - id: guides
-    question: 'Wer führt meine Reise und welche Qualifikationen hat die Person?'
-    answer: 'Erfahrung und Qualifikationen unterscheiden sich nach Person und Aktivität. Die Teamprofile nennen individuelle Hintergründe und Nachweise. Fragen Sie nach der zugeteilten Reiseleitung, den technischen Anforderungen der Route und der Führungssprache; eine Biografie bestätigt keine Person für einen bestimmten Termin.'
+    question: 'Wer leitet meine Tour und welche Qualifikationen hat mein Guide?'
+    answer: 'Das hängt von der Tour und vom Termin ab. Die Teamprofile zeigen Erfahrung und Qualifikationen. Fragen Sie für Ihren Termin nach dem Guide, der Führungssprache und den Qualifikationen, die Ihre Route erfordert.'
     links:
-      - label: 'Team kennenlernen'
+      - label: 'Profile unserer Guides ansehen'
         href: /about/
   - id: responsible
     question: 'Wie kann ich in Kirgisistan verantwortungsvoll reisen?'
-    answer: 'Respektieren Sie Gastgeber, Weideflächen und Wildtiere, fragen Sie vor Personenfotos und nehmen Sie Abfall bis zu einer geeigneten Entsorgungsstelle mit. Befolgen Sie örtliche Hinweise zu Kleidung, Hausbesuchen und heiligen Orten. Besprechen Sie beim Reiten Pferdewohl und Lasten sowie die Zusammenarbeit mit Gastgebern und den Umgang mit Abfällen.'
+    answer: 'Nehmen Sie Rücksicht auf Gastgeber, Weiden und Wildtiere. Fragen Sie vor Personenfotos um Erlaubnis, nehmen Sie Ihren Müll mit und beachten Sie örtliche Gepflogenheiten bei Kleidung, Hausbesuchen und an heiligen Orten. Fragen Sie uns nach der Zusammenarbeit mit Gastgebern, der Müllentsorgung und bei Reittouren nach Pferdehaltung und Traglast.'
   - id: photos
-    question: 'Darf ich Menschen fotografieren und eine Drohne nutzen?'
-    answer: 'Fragen Sie vor Fotos von Menschen oder in Häusern um Erlaubnis und respektieren Sie eine Ablehnung. Drohnenregeln, Genehmigungen und Beschränkungen müssen für Ort und Datum geprüft werden, besonders an Grenzen und in Schutzgebieten. Informieren Sie das Team vorab; eine Reisebuchung erteilt keine Flugerlaubnis.'
+    question: 'Darf ich Menschen fotografieren und mit einer Drohne fliegen?'
+    answer: 'Fragen Sie vor Fotos von Menschen oder in Privathäusern um Erlaubnis. Respektieren Sie ein Nein. Prüfen Sie die Drohnenregeln und nötigen Genehmigungen für Ort und Datum, besonders in Grenz- und Schutzgebieten. Sagen Sie uns vorab Bescheid und holen Sie eine nötige Flugerlaubnis separat ein.'
 ---

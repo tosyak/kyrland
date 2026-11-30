@@ -6,41 +6,41 @@ reviewedDate: 2026-11-21
 questions:
   - id: how-to-book
     question: 'Wie buche ich eine Reise bei Kyrgyzland?'
-    answer: 'Senden Sie über die Kontaktseite Ihre Wunschdaten, Teilnehmerzahl und das gewünschte Programm oder Ihre Interessen. Route, Leistungen, Verfügbarkeit und Preis müssen mit dem Team vereinbart werden. Eine Anfrage beginnt die Planung; sie ist weder eine bestätigte Buchung noch eine Zahlung.'
+    answer: 'Schreiben Sie uns Ihre Wunschtermine, die Teilnehmerzahl und Ihre Tourwünsche. Mit Ihnen klären wir Route, Leistungen, Verfügbarkeit und Preis. Die Buchung bestätigen Sie anschließend separat.'
     links:
-      - label: 'Reise besprechen'
+      - label: 'Reise anfragen'
         href: /contact/
   - id: whats-included
-    question: 'Welche Leistungen sind im Reisepreis enthalten?'
-    answer: 'Die Leistungen richten sich nach Programm und vereinbartem Angebot. Prüfen Sie Unterkunft, Mahlzeiten, Reiseleitung, Transport, Flughafentransfers, Genehmigungen, Ausrüstung und Aktivitäten einzeln. Klären Sie auch Ausschlüsse wie Flüge, Versicherung und persönliche Ausgaben. Verlangen Sie eine schriftliche Aufstellung.'
+    question: 'Was ist im Reisepreis enthalten?'
+    answer: 'Das steht in Ihrem Angebot. Lassen Sie Unterkunft, Mahlzeiten, Reiseleitung, Fahrten, Flughafentransfers, Genehmigungen, Ausrüstung und Aktivitäten schriftlich auflisten. Klären Sie, ob Flüge, Versicherung und persönliche Ausgaben hinzukommen.'
     links:
-      - label: 'Programme vergleichen'
+      - label: 'Touren ansehen'
         href: /tours/
   - id: price
-    question: 'Warum gibt es manche Reisepreise nur auf Anfrage?'
-    answer: 'Für ein individuelles Angebot sind Reisedaten, Gruppengröße und gewünschte Leistungen nötig. Veröffentlichte Programme beschreiben mögliche Routen; ein Preis auf Anfrage bestätigt keine Verfügbarkeit. Fragen Sie vor einem Vergleich nach Gesamtbetrag, Währung, Berechnungsgrundlage und Zuschlägen für Ihre Gruppe.'
+    question: 'Warum steht bei manchen Touren „Preis auf Anfrage“?'
+    answer: 'Der Preis richtet sich nach Reisedaten, Gruppengröße und Leistungen. Mit dem Angebot klären wir auch die Verfügbarkeit. Fragen Sie nach dem Gesamtpreis, der Währung, der Berechnungsgrundlage und möglichen Zuschlägen.'
     links:
-      - label: 'Reise besprechen'
+      - label: 'Angebot anfragen'
         href: /contact/
   - id: deposit
-    question: 'Welche Anzahlung und Zahlungsarten gelten?'
-    answer: 'Anzahlung, Restzahlungstermin, Zahlungsart und mögliche Bankgebühren müssen für Ihre Buchung festgelegt werden. Lassen Sie sich diese Bedingungen vor einer Zahlung schriftlich geben. Diese Website nimmt keine Onlinezahlungen entgegen; mit einer Anfrage stimmen Sie keinem Zahlungsplan zu.'
+    question: 'Wie hoch ist die Anzahlung und wie bezahle ich?'
+    answer: 'Wir vereinbaren Anzahlung, Restzahlungstermin, Zahlungsart und mögliche Bankgebühren für Ihre Buchung. Lassen Sie sich die Bedingungen vor der Zahlung schriftlich geben. Die Reiseanfrage ist unverbindlich. Onlinezahlungen sind auf der Website nicht möglich.'
     links:
-      - label: 'Reise besprechen'
+      - label: 'Zahlungsbedingungen erfragen'
         href: /contact/
   - id: cancellation
-    question: 'Was geschieht, wenn ich die Reise stornieren muss?'
-    answer: 'Storno- und Erstattungsbedingungen müssen vor der Reisebestätigung schriftlich vereinbart werden. Fragen Sie nach zeitabhängigen Gebühren, einer Absage durch den Veranstalter und Sonderbedingungen einzelner Leistungen. Prüfen Sie Ihren Versicherungsschutz; ein allgemeiner Erstattungssatz wird hier nicht zugesagt.'
+    question: 'Was passiert, wenn ich stornieren muss?'
+    answer: 'Lassen Sie sich vor der Buchung die Stornofristen, Gebühren und Erstattungen schriftlich bestätigen. Fragen Sie, was bei einer Absage durch den Veranstalter und für einzelne Leistungen gilt. Prüfen Sie Ihren Versicherungsschutz.'
     links:
-      - label: 'Reise besprechen'
+      - label: 'Stornobedingungen erfragen'
         href: /contact/
   - id: flights
     question: 'Wann sollte ich meine Flüge buchen?'
-    answer: 'Kaufen Sie Flüge nach Bestätigung Ihrer Reisedaten und Vereinbarungen und nach Prüfung der Einreisebestimmungen. Falls Sie ein Visum benötigen, beachten Sie die amtliche Empfehlung zur Genehmigung vor dem Ticketkauf. Prüfen Sie Zielflughafen und Anschlussverbindungen, bevor Sie einen nicht erstattbaren Tarif buchen.'
+    answer: 'Buchen Sie nach Bestätigung der Reisedaten und Leistungen und nach Prüfung der Einreisebestimmungen. Wenn Sie ein E-Visum brauchen, warten Sie laut den Behörden auf die Genehmigung. Prüfen Sie bei nicht erstattbaren Tickets vor dem Kauf Zielflughafen und Anschlüsse.'
     sources:
-      - label: 'Kirgisische Republik · E-Visum'
+      - label: 'Offizielles Portal für das kirgisische E-Visum'
         url: 'https://www.evisa.e-gov.kg/get_information.php?lng=en'
   - id: changes
-    question: 'Was passiert, wenn das Wetter die Route verändert?'
-    answer: 'Gebirgswetter, Schnee, Straßenzustand und Wasserstände können Routenänderungen erfordern. Besprechen Sie vor der Buchung Alternativen, Zuständigkeit für Sicherheitsentscheidungen sowie zusätzliche Kosten und ungenutzte Leistungen. Ein Reiseplan kann den Zugang zu jedem Pass und Übernachtungsort nicht garantieren.'
+    question: 'Was passiert, wenn die Route geändert werden muss?'
+    answer: 'Wetter, Schnee, Straßenverhältnisse oder Wasserstände können eine andere Route nötig machen, etwa wenn ein Pass oder eine Unterkunft nicht erreichbar ist. Klären Sie vorab Alternativen, Zuständigkeiten bei Sicherheitsfragen und die Abrechnung von Mehrkosten oder ausgefallenen Leistungen.'
 ---

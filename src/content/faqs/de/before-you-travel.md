@@ -6,29 +6,29 @@ reviewedDate: 2026-11-21
 questions:
   - id: visas
     question: 'Brauche ich ein Visum für Kirgisistan?'
-    answer: 'Visumspflicht und erlaubte Aufenthaltsdauer hängen von Reisepass und Reisezweck ab. Prüfen Sie Ihre Staatsangehörigkeit auf dem amtlichen E-Visum-Portal Kirgisistans und klären Sie Zweifel vor dem Flugkauf mit einer kirgisischen Botschaft. Gehen Sie nicht davon aus, dass eine Aus- und Wiedereinreise den erlaubten Aufenthalt zurücksetzt.'
+    answer: 'Visumspflicht und Aufenthaltsdauer hängen vom Pass und vom Reisezweck ab. Wählen Sie das Land Ihres Passes im offiziellen E-Visum-Portal. Klären Sie vor dem Ticketkauf offene Fragen mit einer kirgisischen Botschaft, auch zur Aufenthaltsdauer bei erneuter Einreise.'
     sources:
-      - label: 'Kirgisische Republik · E-Visum'
+      - label: 'Offizielles Portal für das kirgisische E-Visum'
         url: 'https://www.evisa.e-gov.kg/get_information.php?lng=en'
   - id: passport
-    question: 'Welchen Reisepass und welche Unterlagen brauche ich?'
-    answer: 'Prüfen Sie vor der Reise die Passgültigkeit und Visumbedingungen für Ihre Staatsangehörigkeit bei den kirgisischen Behörden und Ihrer Fluggesellschaft. Nehmen Sie Reisepass, nötige Visa und Genehmigungen, Versicherungsdaten und die Adresse der ersten Unterkunft mit. Bewahren Sie geschützte Offlinekopien getrennt von den Originalen auf.'
+    question: 'Welche Unterlagen brauche ich für die Einreise?'
+    answer: 'Prüfen Sie Passgültigkeit und Visumregeln bei den kirgisischen Behörden und Ihrer Fluggesellschaft. Nehmen Sie Pass, nötige Visa und Genehmigungen, Versicherungsdaten und die Adresse Ihrer ersten Unterkunft mit. Speichern Sie geschützte Offline-Kopien getrennt von den Originalen.'
     sources:
-      - label: 'Kirgisische Republik · E-Visum'
+      - label: 'Offizielles Portal für das kirgisische E-Visum'
         url: 'https://www.evisa.e-gov.kg/get_information.php?lng=en'
   - id: registration
     question: 'Muss ich meinen Aufenthalt registrieren lassen?'
-    answer: 'Die Registrierung ist vom Visum getrennt. Ausnahmen und Fristen hängen von Staatsangehörigkeit, Aufenthaltsstatus und Aufenthaltsdauer ab. Prüfen Sie die amtlichen Regeln vor der Einreise, besonders bei längeren Besuchen, und klären Sie, wer eine erforderliche Registrierung übernimmt. Visumfreie Einreise beantwortet diese Frage allein nicht.'
+    answer: 'Fristen und Ausnahmen hängen von Staatsangehörigkeit, Aufenthaltsstatus und Reisedauer ab. Klären Sie vor der Einreise, ob, bis wann und durch wen Sie angemeldet werden müssen. Prüfen Sie das auch bei visumfreier Einreise, besonders für längere Aufenthalte.'
     sources:
-      - label: 'Kirgisische Republik · E-Visum'
+      - label: 'Kirgisisches E-Visum-Portal zur Registrierung'
         url: 'https://www.evisa.e-gov.kg/get_information.php?lng=en'
   - id: border-permits
-    question: 'Ist eine Grenzgebietsgenehmigung dasselbe wie ein Visum?'
-    answer: 'Eine Grenzgebietsgenehmigung erlaubt den Zugang zu bestimmten grenznahen Gebieten und ersetzt kein Visum. Nennen Sie Ihre geplante Route frühzeitig, damit Zonen, Unterlagen, Vorlauf und Gebühren geprüft werden können. Eine Genehmigung garantiert auch nicht, dass ein internationaler Grenzübergang geöffnet ist.'
+    question: 'Wann brauche ich eine Genehmigung fürs Grenzgebiet?'
+    answer: 'In manchen Grenzgebieten brauchen Sie zusätzlich zum Visum eine eigene Genehmigung. Teilen Sie uns frühzeitig Ihre Route mit, damit wir betroffene Gebiete, Unterlagen, Fristen und Gebühren klären können. Ob ein internationaler Grenzübergang geöffnet ist, prüfen Sie separat.'
   - id: arrival
-    question: 'Soll ich in Bischkek oder Osch ankommen, und ist der Transfer enthalten?'
-    answer: 'Der richtige Ankunftsflughafen hängt von Start und Ende Ihrer Route ab. Bestätigen Sie Flughafen, Ankunftsdatum und Transfer im Angebot vor dem Flugkauf. Falls Sie früher, spät nachts oder getrennt von der Gruppe ankommen, klären Sie Treffpunkt und mögliche Zusatzkosten.'
+    question: 'Soll ich nach Bischkek oder nach Osch fliegen?'
+    answer: 'Das hängt davon ab, wo Ihre Tour beginnt und endet. Lassen Sie Flughafen, Ankunftsdatum und Transfer vor dem Ticketkauf im Angebot bestätigen. Bei früher, nächtlicher oder separater Ankunft fragen Sie nach Treffpunkt und Zusatzkosten.'
     links:
-      - label: 'Reise besprechen'
+      - label: 'Flughafen und Transfer klären'
         href: /contact/
 ---

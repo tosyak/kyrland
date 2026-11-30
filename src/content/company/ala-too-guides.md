@@ -72,7 +72,6 @@ responseHours: 24
 replyLanguages:
   - English
   - Русский
-  - Кыргызча
   - Deutsch
 
 # --- Paperwork -------------------------------------------------------------

@@ -6,32 +6,32 @@ reviewedDate: 2026-11-21
 questions:
   - id: insurance
     question: 'Welche Reiseversicherung brauche ich?'
-    answer: 'Wählen Sie eine Versicherung, die Ihre Aktivitäten und die höchste Höhe der Route ausdrücklich abdeckt, einschließlich medizinischer Notfallbehandlung, Evakuierung und Rücktransport. Prüfen Sie Ausschlüsse für Reiten, Skifahren, technische Besteigungen und Reisewarnungen beim Versicherer. Nehmen Sie Notrufnummer und Versicherungsdaten mit.'
+    answer: 'Wählen Sie eine Police, die Ihre Aktivitäten, die maximale Höhe sowie Notfallbehandlung, Evakuierung und Rücktransport abdeckt. Fragen Sie den Versicherer nach Ausschlüssen beim Reiten, Skifahren, bei technischen Besteigungen und bei Reisewarnungen. Nehmen Sie die Versicherungsdaten und die Notrufnummer des Versicherers mit.'
     sources:
-      - label: 'FCDO · Kirgisistan'
+      - label: 'Britische Reisehinweise zu Sicherheit in Kirgisistan'
         url: 'https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security'
   - id: altitude
     question: 'Wie bereite ich mich auf große Höhe vor?'
-    answer: 'Höhenkrankheit kann unabhängig von der Fitness auftreten. Wählen Sie einen langsamen Aufstieg und melden Sie Kopfschmerzen, Übelkeit, Schwindel oder ungewöhnliche Erschöpfung nach einem Aufstieg sofort. Steigen Sie mit Symptomen nicht weiter auf. Verschlechterung, Verwirrtheit, Koordinationsverlust oder Atemnot in Ruhe erfordern dringend medizinische Hilfe und Abstieg; besprechen Sie persönliche Risiken vorab ärztlich.'
+    answer: 'Steigen Sie langsam auf und geben Sie Ihrem Körper Zeit zur Höhenanpassung. Auch fitte Menschen können höhenkrank werden. Melden Sie Kopfschmerzen, Übelkeit, Schwindel oder ungewöhnliche Erschöpfung sofort. Steigen Sie mit Symptomen nicht weiter auf. Bei Verschlechterung, Verwirrtheit, Koordinationsproblemen oder Atemnot in Ruhe müssen Sie absteigen und umgehend medizinische Hilfe holen. Besprechen Sie persönliche Risiken vorab ärztlich.'
     sources:
-      - label: 'CDC · Höhe'
+      - label: 'CDC-Empfehlungen für Reisen in große Höhen'
         url: 'https://wwwnc.cdc.gov/travel/page/travel-to-high-altitudes'
   - id: rescue
     question: 'Was passiert bei einem Notfall in den Bergen?'
-    answer: 'Rettung in abgelegenen Bergen kann lange dauern und hängt von Wetter, Zugang, Kommunikation und verfügbaren Ressourcen ab. Ein Hubschrauber oder eine bestimmte Reaktionszeit kann nicht garantiert werden. Klären Sie vor der Reise Notfallplan und Kommunikation für die Route und führen Sie geeigneten Versicherungsschutz und die Notfallkontakte mit.'
+    answer: 'In abgelegenen Bergregionen kann die Rettung lange dauern. Wetter, Zugang, Kommunikation und verfügbare Rettungsmittel bestimmen, wie schnell Hilfe kommt und ob ein Hubschrauber eingesetzt werden kann. Klären Sie vorab den Notfallplan und die Kommunikation. Sorgen Sie für passenden Versicherungsschutz und nehmen Sie die Notfallkontakte mit.'
     sources:
-      - label: 'FCDO · Kirgisistan'
+      - label: 'Britische Reisehinweise zu Sicherheit in Kirgisistan'
         url: 'https://www.gov.uk/foreign-travel-advice/kyrgyzstan/safety-and-security'
   - id: safety
     question: 'Ist eine Reise nach Kirgisistan sicher?'
-    answer: 'Die Bedingungen unterscheiden sich nach Region, Aktivität und aktuellen Ereignissen. Lesen Sie vor der Buchung und Abreise die aktuellen Reisehinweise Ihrer Regierung samt regionalen Einschränkungen. Gebirgsstraßen, Wetter und abgelegenes Gelände brauchen eine eigene Beurteilung; besprechen Sie Ihre konkrete Route mit dem Team.'
+    answer: 'Das hängt von Region, Aktivität und aktueller Lage ab. Prüfen Sie vor der Buchung und vor der Abreise die Reisehinweise Ihres Landes, auch zu regionalen Einschränkungen. Besprechen Sie mit uns Straßenverhältnisse, Wetter und abgelegene Etappen Ihrer Route.'
     sources:
-      - label: 'FCDO · Kirgisistan'
+      - label: 'Britische Reisehinweise für Kirgisistan'
         url: 'https://www.gov.uk/foreign-travel-advice/kyrgyzstan'
   - id: water
     question: 'Kann ich Leitungs-, Quell- oder Bachwasser trinken?'
-    answer: 'Verwenden Sie bei unklarer Sicherheit versiegeltes Flaschenwasser oder sachgerecht aufbereitetes Wasser, auch im Gebirge. Klares Quell- und Bachwasser kann Krankheitserreger enthalten. Bringen Sie eine wiederverwendbare Flasche mit, klären Sie die Wasserversorgung und befolgen Sie zuverlässige Hinweise und die Anleitung Ihrer Aufbereitungsmittel.'
+    answer: 'Trinken Sie im Zweifel Wasser aus original verschlossenen Flaschen oder fachgerecht aufbereitetes Wasser. Auch klares Quell- oder Bachwasser kann Krankheitserreger enthalten. Nehmen Sie eine Trinkflasche mit und klären Sie die Wasserversorgung. Befolgen Sie bei der Aufbereitung verlässliche Empfehlungen und die Gebrauchsanleitung.'
     sources:
-      - label: 'CDC · Wasser'
+      - label: 'CDC-Empfehlungen zur Trinkwasseraufbereitung unterwegs'
         url: 'https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html'
 ---

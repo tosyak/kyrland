@@ -106,10 +106,10 @@ const fr: UIStrings = {
   // Page: guides
 
   // Page: FAQ
-  'faq.title': 'FAQ Kirghizistan : préparer et réserver son voyage',
+  'faq.title': 'Voyage au Kirghizistan : les questions fréquentes',
   'faq.description':
-    'Préparez votre voyage au Kirghizistan : choix du circuit, réservation, visas, permis, assurance, altitude, hébergement, repas, argent et réseau.',
-  'faq.heading': 'Questions sur le voyage au Kirghizistan',
+    'Quand partir au Kirghizistan, quel circuit choisir et comment réserver ? Retrouvez les réponses sur les formalités, l’altitude et la vie sur place.',
+  'faq.heading': 'Questions fréquentes sur les voyages au Kirghizistan',
   'faq.lead': 'Si votre question n’y figure pas, écrivez-nous.',
 
   // Tour reviews
@@ -556,9 +556,9 @@ const fr: UIStrings = {
   'glossary.englishOnly': 'Le glossaire est rédigé en anglais.',
   'nav.glossary': 'Glossaire',
   'faq.lead2':
-    'Du choix du parcours à votre première nuit en yourte. Trouvez les réponses pratiques, puis discutons des détails propres à votre voyage.',
-  'faq.booking': 'Réservation et prix',
-  'faq.beforeYouTravel': 'Entrée et arrivée',
+    'Quel circuit choisir ? Quels papiers emporter ? À quoi s’attendre sur place ? Retrouvez les réponses avant de partir.',
+  'faq.booking': 'Réservation et tarifs',
+  'faq.beforeYouTravel': 'Formalités et arrivée',
   'faq.onTour': 'Hébergement et repas',
   'faq.ourCompany': 'À propos de Kyrgyzland',
   'faq.more': 'En savoir plus',
@@ -646,11 +646,11 @@ const fr: UIStrings = {
   'error.500.lead':
     'Ce n’est pas de votre faute et c’est sans doute temporaire. Réessayez dans une minute ; si cela persiste, écrivez-nous ce que vous faisiez — c’est vraiment utile.',
 
-  'faq.tripFit': 'Choisir son voyage',
+  'faq.tripFit': 'Choisir son circuit',
   'faq.healthAndSafety': 'Santé et sécurité',
-  'faq.moneyAndConnection': 'Argent et connexion',
+  'faq.moneyAndConnection': 'Argent, réseau et électricité',
   'faq.eyebrow': 'Préparer son voyage',
-  'faq.topics': 'Parcourir les thèmes',
+  'faq.topics': 'Par thème',
   'faq.searchLabel': 'Rechercher dans les questions et réponses',
   'faq.searchPlaceholder': 'Par exemple « visa », « végétarien » ou « cheval »',
   'faq.searchHint': 'Recherchez dans toutes les réponses ou choisissez un thème ci-dessous.',
@@ -662,21 +662,20 @@ const fr: UIStrings = {
     'Essayez un terme plus court ou effacez la recherche pour voir tous les thèmes.',
   'faq.expandAll': 'Ouvrir les réponses',
   'faq.collapseAll': 'Fermer les réponses',
-  'faq.questionLink': 'Lien vers cette réponse',
   'faq.sources': 'Source',
   'faq.reviewed': 'Contenu vérifié',
-  'faq.stillQuestions': 'Une autre question ?',
+  'faq.stillQuestions': 'Vous avez d’autres questions ?',
   'faq.contactLead':
-    'Indiquez vos dates, le nombre de voyageurs et vos envies. Nous discuterons des détails de votre parcours.',
-  'faq.contactAction': 'Discuter du voyage',
-  'faq.browseTours': 'Comparer les programmes',
-  'faq.tripFitLead': 'Saison, expérience et choix du bon parcours.',
-  'faq.bookingLead': 'De la première demande à l’accord écrit sur le voyage.',
-  'faq.entryLead': 'Documents, permis et trajet jusqu’au point de départ.',
-  'faq.healthLead': 'Préparer l’altitude et les étapes en zone isolée.',
-  'faq.onTourLead': 'Les nuitées et la vie quotidienne sur le parcours.',
-  'faq.moneyLead': 'Espèces, réseau et détails pratiques.',
-  'faq.companyLead': 'Les personnes derrière le voyage et le respect des lieux.',
+    'Écrivez-nous en précisant vos dates, le nombre de voyageurs et ce que vous aimeriez faire.',
+  'faq.contactAction': 'Nous contacter',
+  'faq.browseTours': 'Voir les circuits',
+  'faq.tripFitLead': 'Quand partir, quel niveau prévoir et que choisir en famille ou en solo.',
+  'faq.bookingLead': 'Devis, prestations, paiement et annulation.',
+  'faq.entryLead': 'Visas, permis et transferts depuis l’aéroport.',
+  'faq.healthLead': 'Assurance, acclimatation, secours et eau potable.',
+  'faq.onTourLead': 'Où vous dormirez, ce que vous mangerez et quoi emporter.',
+  'faq.moneyLead': 'Espèces, pourboires, cartes SIM et recharge des appareils.',
+  'faq.companyLead': 'Notre équipe, nos guides et les usages à respecter sur place.',
 };
 
 export default fr;

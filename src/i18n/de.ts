@@ -105,10 +105,10 @@ const de: UIStrings = {
   // Page: guides
 
   // Page: FAQ
-  'faq.title': 'Kirgisistan FAQ: Reiseplanung und Buchung',
+  'faq.title': 'Kirgisistan-Reise: Häufige Fragen zur Planung',
   'faq.description':
-    'Antworten für Ihre Kirgisistanreise: Tourenwahl, Buchung, Visa, Grenzgebiete, Versicherung, Höhe, Unterkünfte, Verpflegung, Geld und Mobilfunk.',
-  'faq.heading': 'Fragen zur Reise nach Kirgisistan',
+    'Häufige Fragen zur Reise nach Kirgisistan. Erfahren Sie, wann Sie reisen können, wie die Buchung abläuft und worauf es bei der Einreise ankommt.',
+  'faq.heading': 'Häufige Fragen zur Reise nach Kirgisistan',
   'faq.lead': 'Wenn Ihre Frage fehlt, schreiben Sie uns.',
 
   // Tour reviews
@@ -556,7 +556,7 @@ const de: UIStrings = {
   'glossary.englishOnly': 'Das Glossar ist auf Englisch verfasst.',
   'nav.glossary': 'Glossar',
   'faq.lead2':
-    'Von der Routenwahl bis zur ersten Nacht in einer Jurte. Hier finden Sie praktische Antworten; die Einzelheiten Ihrer Reise besprechen wir gemeinsam.',
+    'Welche Tour passt zu Ihnen? Welche Unterlagen brauchen Sie? Und wie sieht der Alltag unterwegs aus? Hier finden Sie Antworten für Ihre Reiseplanung.',
   'faq.booking': 'Buchung und Kosten',
   'faq.beforeYouTravel': 'Einreise und Ankunft',
   'faq.onTour': 'Unterkunft und Verpflegung',
@@ -646,11 +646,11 @@ const de: UIStrings = {
   'error.500.lead':
     'Nicht Ihre Schuld und vermutlich vorübergehend. Versuchen Sie es in einer Minute erneut; wenn es bleibt, schreiben Sie uns, was Sie getan haben — das hilft wirklich.',
 
-  'faq.tripFit': 'Die passende Reise',
+  'faq.tripFit': 'Die passende Tour finden',
   'faq.healthAndSafety': 'Gesundheit und Sicherheit',
-  'faq.moneyAndConnection': 'Geld und Verbindung',
+  'faq.moneyAndConnection': 'Geld, Empfang und Strom',
   'faq.eyebrow': 'Reiseplanung',
-  'faq.topics': 'Nach Thema suchen',
+  'faq.topics': 'Themen im Überblick',
   'faq.searchLabel': 'Fragen und Antworten durchsuchen',
   'faq.searchPlaceholder': 'Zum Beispiel „Visum“, „vegetarisch“ oder „Pferd“',
   'faq.searchHint': 'Alle Antworten durchsuchen oder unten ein Thema wählen.',
@@ -662,21 +662,21 @@ const de: UIStrings = {
     'Versuchen Sie einen kürzeren Begriff oder setzen Sie die Suche zurück, um alle Themen zu sehen.',
   'faq.expandAll': 'Antworten öffnen',
   'faq.collapseAll': 'Antworten schließen',
-  'faq.questionLink': 'Link zu dieser Antwort',
   'faq.sources': 'Quelle',
   'faq.reviewed': 'Inhalte geprüft',
-  'faq.stillQuestions': 'Noch eine Frage?',
+  'faq.stillQuestions': 'Haben Sie noch Fragen?',
   'faq.contactLead':
-    'Nennen Sie Reisedaten, Gruppengröße und Ihre Vorstellungen. Wir besprechen die Einzelheiten Ihrer Route.',
-  'faq.contactAction': 'Reise besprechen',
-  'faq.browseTours': 'Programme vergleichen',
-  'faq.tripFitLead': 'Jahreszeit, Erfahrung und die richtige Route.',
-  'faq.bookingLead': 'Von der ersten Anfrage bis zur schriftlichen Reisevereinbarung.',
-  'faq.entryLead': 'Dokumente, Genehmigungen und die Anreise zum Startpunkt.',
-  'faq.healthLead': 'Vorbereitung auf Höhe und abgelegene Regionen.',
-  'faq.onTourLead': 'Unterkünfte und Alltag unterwegs.',
-  'faq.moneyLead': 'Bargeld, Empfang und praktische Grundlagen.',
-  'faq.companyLead': 'Die Menschen hinter der Reise und respektvolles Reisen.',
+    'Schreiben Sie uns, wann Sie reisen möchten, wie viele Personen mitkommen und was Sie vorhaben.',
+  'faq.contactAction': 'Kontakt aufnehmen',
+  'faq.browseTours': 'Touren ansehen',
+  'faq.tripFitLead': 'Reisezeit, Kondition und Touren für Familien oder Alleinreisende.',
+  'faq.bookingLead': 'Angebote, Leistungen, Zahlung und Stornierung.',
+  'faq.entryLead': 'Visa, Genehmigungen und der Transfer vom Flughafen.',
+  'faq.healthLead': 'Versicherung, Höhenanpassung, Notfälle und Trinkwasser.',
+  'faq.onTourLead': 'Übernachtungen, Mahlzeiten und was Sie einpacken sollten.',
+  'faq.moneyLead': 'Bargeld, Trinkgeld, SIM-Karten und Lademöglichkeiten.',
+  'faq.companyLead':
+    'Unser Team, unsere Guides und der Umgang mit Menschen und Natur unterwegs.',
 };
 
 export default de;

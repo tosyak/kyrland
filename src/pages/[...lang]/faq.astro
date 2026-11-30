@@ -92,19 +92,15 @@ const topicText: Record<FaqTopic, [UIKey, UIKey]> = {
                         ))}
                       </ul>
                     )}
-                    <div class="text-ink-muted mt-4 flex flex-wrap justify-between gap-x-6 gap-y-3 text-[0.875rem]">
-                      {item.sources.map((source) => (
-                        <p>
-                          {t(locale, 'faq.sources')}: <a href={source.url}>{source.label}</a>
-                        </p>
-                      ))}
-                      <a
-                        href={`#faq-${item.id}`}
-                        aria-label={`${t(locale, 'faq.questionLink')}: ${item.question}`}
-                      >
-                        {t(locale, 'faq.questionLink')}
-                      </a>
-                    </div>
+                    {item.sources.length > 0 && (
+                      <div class="text-ink-muted mt-4 flex flex-wrap gap-x-6 gap-y-3 text-[0.875rem]">
+                        {item.sources.map((source) => (
+                          <p>
+                            {t(locale, 'faq.sources')}: <a href={source.url}>{source.label}</a>
+                          </p>
+                        ))}
+                      </div>
+                    )}
                   </AccordionItem>
                 </div>
               ))}

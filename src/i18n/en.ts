@@ -131,7 +131,6 @@ const en = {
   'faq.noResultsHint': 'Try a shorter phrase or clear the search to browse every topic.',
   'faq.expandAll': 'Expand answers',
   'faq.collapseAll': 'Collapse answers',
-  'faq.questionLink': 'Link to this answer',
   'faq.sources': 'Source',
   'faq.reviewed': 'Content reviewed',
   'faq.stillQuestions': 'Still have a question?',

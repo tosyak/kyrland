@@ -5,21 +5,21 @@ draft: false
 reviewedDate: 2026-11-21
 questions:
   - id: cash
-    question: 'Welche Währung und wie viel Bargeld brauche ich?'
-    answer: 'Die Landeswährung Kirgisistans ist der Som, KGS. Planen Sie Bargeld für kleine Betriebe und abgelegene Gebiete ein und prüfen Sie Auslandsgebühren und Abhebungslimits Ihrer Bank. Der Bedarf hängt von den enthaltenen Leistungen ab; fragen Sie nach persönlichen Ausgaben, bevor Sie eine Stadt mit Bankdiensten verlassen.'
+    question: 'Welche Währung brauche ich und wie viel Bargeld sollte ich mitnehmen?'
+    answer: 'In Kirgisistan zahlen Sie mit dem Som (KGS). Nehmen Sie Bargeld für kleine Läden und abgelegene Gegenden mit. Prüfen Sie die Auslandsgebühren und Abhebelimits Ihrer Bank. Wie viel Sie brauchen, hängt von den Leistungen im Angebot ab. Klären Sie zusätzliche Ausgaben vor der Abfahrt aus der Stadt.'
   - id: cards
-    question: 'Kann ich mit Karte zahlen und Geldautomaten nutzen?'
-    answer: 'Karten und Geldautomaten sind in größeren Städten nützlich, auf dem Land sind Akzeptanz und Bargeldversorgung weniger verlässlich. Nehmen Sie mehrere Zahlungsmöglichkeiten und vor abgelegenen Abschnitten genügend Som mit. Prüfen Sie die Auslandseinstellungen Ihrer Karte und verlassen Sie sich nicht auf einen einzelnen Geldautomaten.'
+    question: 'Wo kann ich mit Karte zahlen oder Geld abheben?'
+    answer: 'In größeren Städten klappt beides meist besser als auf dem Land. Prüfen Sie, ob Ihre Karte fürs Ausland freigeschaltet ist. Halten Sie eine zweite Zahlungsmöglichkeit bereit und heben Sie für abgelegene Etappen frühzeitig genug Som ab. Planen Sie dabei eine Alternative ein, falls ein Automat ausfällt.'
   - id: signal
-    question: 'Gibt es Mobilfunk, WLAN oder eine lokale SIM-Karte?'
-    answer: 'Auf abgelegenen Gebirgsrouten kann Empfang fehlen; WLAN hängt von der Unterkunft ab. Laden Sie Karten und Dokumente in der Stadt herunter und informieren Sie Angehörige über Zeiten ohne Verbindung. Fragen Sie den Anbieter nach SIM- oder eSIM-Identitätsprüfung und Geräteregistrierung und das Team nach der Notfallkommunikation auf der Route.'
+    question: 'Habe ich unterwegs Handyempfang und WLAN?'
+    answer: 'Auf abgelegenen Bergetappen fehlt oft der Empfang. WLAN hängt von der Unterkunft ab. Laden Sie Karten und Unterlagen in der Stadt herunter und informieren Sie Angehörige über Zeiten ohne Empfang. Klären Sie mit dem Anbieter die Formalitäten für SIM, eSIM und Geräteregistrierung. Fragen Sie uns, wie Sie im Notfall Hilfe rufen können.'
     sources:
-      - label: 'O! · SIM / eSIM'
+      - label: 'SIM und eSIM für Reisende beim Mobilfunkanbieter O!'
         url: 'https://o.kg/en/novosti/svyaz-o-dlya-inostrantsev-esim-onlayn-ili-sim-karta-po-pasportu-lyuboy-strany'
   - id: power
-    question: 'Kann ich Telefon und Kamera während der Reise laden?'
-    answer: 'Lademöglichkeiten hängen vom Übernachtungsort ab und können in Lagern oder beim Trekking fehlen. Fragen Sie nach Steckdosen, Stromzeiten und nötigen Adaptern. Bringen Sie eine geladene Powerbank und genügend Akkukapazität für den abgelegenen Abschnitt mit; rechnen Sie nicht in jeder Jurte mit Strom.'
+    question: 'Kann ich unterwegs Handy und Kamera laden?'
+    answer: 'Das hängt von der Unterkunft ab. In Camps oder beim Trekking gibt es unter Umständen keine Steckdose. Fragen Sie, wann Strom verfügbar ist und ob Sie einen Adapter brauchen. Nehmen Sie für abgelegene Etappen eine geladene Powerbank und ausreichend Akkus mit.'
   - id: tipping
-    question: 'Sind Trinkgelder enthalten oder üblich?'
-    answer: 'Fragen Sie, ob Trinkgelder im Angebot enthalten sind und wie sie für Ihre Reise gehandhabt werden. Gewohnheiten und Wünsche unterscheiden sich; ein fester Prozentsatz wird hier nicht genannt. Wenn Sie Guides, Fahrern oder Lagerpersonal Trinkgeld geben möchten, planen Sie es separat und bitten Sie das Team um praktische Hinweise.'
+    question: 'Ist Trinkgeld üblich und ist es im Preis enthalten?'
+    answer: 'Fragen Sie uns, was vor Ort üblich ist und ob Ihr Angebot Trinkgeld enthält. Wenn Sie Guides, Fahrern oder dem Campteam Trinkgeld geben möchten, rechnen Sie es separat ein.'
 ---

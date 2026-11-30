@@ -5,21 +5,21 @@ draft: false
 reviewedDate: 2026-11-24
 questions:
   - id: accommodation
-    question: 'Übernachten wir in Hotels, Gästehäusern, Jurten oder Zelten?'
-    answer: 'Die Übernachtungsorte Ihres Programms bestimmen die Unterkunft. Fragen Sie, welche Nächte in Hotels, Gästehäusern, Jurten oder Zelten stattfinden und ob Zimmer geteilt werden. Gästejurten sind häufig mit richtigen Betten, Matratzen und Bettwäsche ausgestattet. Jurten gibt es in verschiedenen Größen: sowohl geräumige Gemeinschaftsjurten als auch kleine Zweibettjurten. Ob Duschen und Toiletten, Heizung und Strom vorhanden sind, hängt vom jeweiligen Camp ab; klären Sie die Unterkunftsdetails daher im Voraus.'
+    question: 'Wo übernachten wir unterwegs?'
+    answer: 'Je nach Route schlafen Sie in Hotels, Gästehäusern, Jurten oder Zelten. Gästejurten haben oft Betten mit Matratzen und Bettwäsche. Es gibt kleine Jurten für zwei Personen und größere Gemeinschaftsjurten. Fragen Sie für jede Nacht nach der Unterkunft, der Zimmeraufteilung und der Ausstattung mit Dusche, Toilette, Heizung und Strom.'
   - id: toilets
     question: 'Gibt es Toiletten, Duschen und warmes Wasser?'
-    answer: 'Toiletten, Duschen und warmes Wasser unterscheiden sich zwischen Unterkünften in Städten und abgelegenen Lagern. Einzelne Stopps haben möglicherweise nur Außentoiletten und keine Dusche. Wenn Privatsphäre, regelmäßiges Waschen oder Badezimmerzugang wichtig sind, fragen Sie nach jedem Stopp; Jurtenlager bieten nicht automatisch Hotelkomfort.'
+    answer: 'Das hängt von der Unterkunft ab. In abgelegenen Camps gibt es manchmal nur Außentoiletten und keine Dusche. Wenn Ihnen ein eigenes Bad, warmes Wasser oder regelmäßiges Duschen wichtig ist, fragen Sie für jede Etappe nach.'
   - id: diet
-    question: 'Ist vegetarische oder andere besondere Ernährung möglich?'
-    answer: 'Teilen Sie Ernährungswünsche schon bei der Anfrage mit. Außerhalb der Städte kann die Auswahl kleiner sein; Mahlzeiten müssen für die konkrete Route geprüft werden. Erläutern Sie, welche Lebensmittel Sie essen und meiden, statt nur eine Ernährungsform zu nennen, und bestätigen Sie die Vereinbarungen vor der Buchung.'
+    question: 'Sind vegetarische Mahlzeiten und andere Ernährungswünsche möglich?'
+    answer: 'Sagen Sie uns schon bei der Anfrage, was Sie essen und was Sie meiden. Außerhalb der Städte ist die Auswahl oft kleiner. Klären Sie vor der Buchung, welche Mahlzeiten auf Ihrer Route möglich sind.'
   - id: allergies
-    question: 'Können sichere Mahlzeiten bei schwerer Allergie garantiert werden?'
-    answer: 'Allergiesichere Zubereitung kann in Gemeinschaftsküchen und abgelegenen Lagern nicht vorausgesetzt werden. Nennen Sie vor der Buchung Allergen und Schweregrad, um Zutaten, Zubereitung und Kreuzkontakt zu besprechen. Eine vegetarische oder glutenfreie Option garantiert keine sichere Zubereitung; planen Sie Notfälle mit Ihrer Ärztin oder Ihrem Arzt.'
+    question: 'Was muss ich bei einer schweren Lebensmittelallergie beachten?'
+    answer: 'In Gemeinschaftsküchen und abgelegenen Camps ist es schwierig, den Kontakt mit Allergenen auszuschließen. Nennen Sie uns vor der Buchung das Allergen und die Schwere der Allergie. Klären Sie Zutaten und mögliche Allergenkontakte in der Küche, auch bei vegetarischen oder glutenfreien Gerichten. Besprechen Sie den Notfallplan mit Ihrer Ärztin oder Ihrem Arzt.'
   - id: packing
-    question: 'Welche Kleidung und Ausrüstung soll ich mitbringen?'
-    answer: 'Die Packliste hängt von Aktivität, Saison und Übernachtungen ab. Bereiten Sie sich auf wechselhaftes Gebirgswetter, Sonne und Regen vor und fragen Sie nach der Ausrüstungsliste für Ihre Route. Klären Sie vor dem Packen, was gestellt oder vermietet wird, etwa Schlafsäcke, Matten, Helme und technische Ausrüstung.'
+    question: 'Was sollte ich für die Tour einpacken?'
+    answer: 'Was Sie brauchen, hängt von der Tour, der Jahreszeit und den Unterkünften ab. Rechnen Sie im Gebirge mit raschen Wetterwechseln und packen Sie für Sonne und Regen. Fragen Sie nach der Packliste und klären Sie, ob Schlafsack, Isomatte, Helm oder technische Ausrüstung gestellt oder verliehen werden.'
   - id: luggage
-    question: 'Wie wird mein Gepäck beim Trekking oder auf einer Rundreise transportiert?'
-    answer: 'Gepäckregelung und Grenzen hängen von Fahrzeugen, Pferden oder Trägern auf Ihrer Route ab. Klären Sie Tagesgepäck, Hauptgepäckgrenze und Aufbewahrung zurückgelassener Sachen. Halten Sie Dokumente, Medikamente, Wasser und wichtige Kleidung griffbereit; setzen Sie weder unbegrenztes Gepäck noch täglichen Zugriff auf die Haupttasche voraus.'
+    question: 'Wie wird mein Gepäck unterwegs transportiert?'
+    answer: 'Je nach Route kommt das Hauptgepäck ins Fahrzeug oder wird von Pferden oder Trägern befördert. Klären Sie Tagesgepäck, Gewichtslimit, Zugriff auf die Haupttasche und Aufbewahrung für übriges Gepäck. Halten Sie Dokumente, Medikamente, Wasser und wichtige Kleidung griffbereit.'
 ---

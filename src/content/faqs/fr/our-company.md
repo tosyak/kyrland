@@ -5,21 +5,21 @@ draft: false
 reviewedDate: 2026-11-21
 questions:
   - id: who-we-are
-    question: 'Qui est derrière Kyrgyzland ?'
-    answer: 'Kyrgyzland est une entreprise familiale de voyages au Kirghizistan. La page À propos présente les personnes derrière les programmes et leur expérience. Avant de réserver, demandez qui encadrera votre voyage et dans quelles langues ; ne supposez pas que chaque membre accompagne tous les départs.'
+    question: 'Qui sommes-nous ?'
+    answer: 'Kyrgyzland est une agence de voyages familiale au Kirghizistan. Notre page « À propos » présente l’équipe et ses parcours. Demandez-nous qui accompagnera votre groupe aux dates prévues et dans quelle langue.'
     links:
-      - label: 'Rencontrer l’équipe'
+      - label: 'Découvrir l’équipe'
         href: /about/
   - id: guides
-    question: 'Qui guidera mon voyage et quelles sont ses qualifications ?'
-    answer: 'L’expérience et les qualifications varient selon la personne et l’activité. Les profils de l’équipe présentent les parcours et titres individuels. Demandez qui est affecté au programme, les compétences techniques requises et la langue utilisée ; une biographie ne confirme pas un guide pour une date précise.'
+    question: 'Qui m’accompagnera et quelles sont ses qualifications ?'
+    answer: 'Cela dépend du circuit et de la date de départ. Vous trouverez les parcours et les qualifications dans les profils de l’équipe. Pour votre départ, faites confirmer le nom de votre guide, la langue de l’accompagnement et les qualifications requises pour l’itinéraire.'
     links:
-      - label: 'Rencontrer l’équipe'
+      - label: 'Voir les profils des guides'
         href: /about/
   - id: responsible
     question: 'Comment voyager de manière responsable au Kirghizistan ?'
-    answer: 'Respectez les hôtes, les pâturages et la faune, demandez avant de photographier des personnes et rapportez vos déchets vers un point adapté. Suivez les usages locaux pour la tenue, les maisons et les lieux sacrés. Pour l’équitation, discutez du bien-être des chevaux, des charges et du travail avec les hôtes ainsi que de la gestion des déchets.'
+    answer: 'Respectez vos hôtes, les pâturages et la faune. Demandez la permission avant de photographier quelqu’un et gardez vos déchets jusqu’à un point de collecte. Suivez les usages locaux pour la tenue, les visites chez l’habitant et les lieux sacrés. Interrogez-nous sur le travail avec les hôtes, la gestion des déchets et, à cheval, les soins et les charges des montures.'
   - id: photos
     question: 'Puis-je photographier des personnes et utiliser un drone ?'
-    answer: 'Demandez l’autorisation avant de photographier des personnes ou à l’intérieur des maisons et respectez un refus. Les règles, permis et restrictions des drones doivent être vérifiés pour le lieu et la date, surtout aux frontières et dans les espaces protégés. Prévenez l’équipe ; réserver un voyage n’autorise pas à voler.'
+    answer: 'Demandez la permission avant de photographier quelqu’un ou de prendre des photos chez l’habitant. Respectez les refus. Pour un drone, vérifiez les règles et permis applicables au lieu et à la date du vol, surtout près des frontières et dans les espaces protégés. Prévenez-nous à l’avance et demandez séparément les autorisations nécessaires.'
 ---

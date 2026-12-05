@@ -16,6 +16,11 @@ import type { CategoryEntry, TourEntry } from './content';
 
 type Itinerary = TourEntry['data']['itinerary'];
 
+/** The itinerary index also distinguishes blocks that share a day number. */
+export function itineraryDayId(index: number): string {
+  return `itinerary-day-${index + 1}`;
+}
+
 /**
  * Convert an itinerary into points the elevation chart can plot.
  *

@@ -288,6 +288,34 @@ const en = {
   // Tour detail page
   'tour.keyFacts': 'Key facts',
   'tour.overview': 'Overview',
+  'tour.mapTitle': 'Route map',
+  'tour.googleMapAllDays': 'All days',
+  'tour.googleMapDaysTitle': 'Daily routes on Google Maps',
+  'tour.googleMapDaySelect': 'Itinerary day',
+  'tour.googleMapType': 'Map type',
+  'tour.googleMapSatellite': 'Satellite',
+  'tour.googleMapTerrain': 'Terrain',
+  'tour.googleMapLoading': 'Loading Google Maps…',
+  'tour.googleMapUnavailable': 'Google Maps is unavailable. Choose a day to see its stops.',
+  'tour.googleMapJavaScript': 'Enable JavaScript to view Google Maps. The itinerary is below.',
+  'tour.googleMapDirectionsNote':
+    'Google Maps shows approximate driving routes. The OpenStreetMap above shows the full track to the Arabel Plateau and the walking trails.',
+  'tour.mapVisit': 'Stops and sights',
+  'tour.mapStops': 'Places and itinerary days',
+  'tour.mapNote':
+    'Numbers show itinerary days. Overnight markers indicate the town or area of the stay.',
+  'tour.mapNorth': 'N',
+  'tour.mapRoad': 'By vehicle',
+  'tour.mapWalk': 'On foot',
+  'tour.mapRouteNote':
+    'The lines show indicative routes along mapped roads and paths. The guide confirms the route for each departure.',
+  'tour.mapControls': 'Map controls',
+  'tour.mapZoomIn': 'Zoom in',
+  'tour.mapZoomOut': 'Zoom out',
+  'tour.mapReset': 'Show the whole route',
+  'tour.mapResetShort': 'Whole route',
+  'tour.mapHelp':
+    'Use plus and minus to zoom, the arrow keys to move around and Home to show the whole route.',
   'tour.departures': 'Departure dates',
   'tour.nextDepartures': 'Next departures',
   'tour.noDepartures':

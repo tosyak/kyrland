@@ -27,11 +27,11 @@ const { slug, name, intro } = category.data;
 
 <article class="group border-rule bg-surface horn hover:border-rule-strong hover:shadow-raised focus-within:border-rule-strong relative flex flex-col overflow-hidden border transition-[box-shadow,border-color]">
   <div class="bg-sunk aspect-[3/2] overflow-hidden">
-    {/* The linked category heading supplies the accessible name for this artwork. */}
+    {/* The linked category heading supplies the accessible name for this photograph. */}
     <Picture
       src={categoryImages[slug]}
       alt=""
-      widths={[360, 560, 760, 1200]}
+      widths={[180, 280, 360, 560, 760, 1200]}
       sizes={sizes}
       class="h-full w-full object-cover"
       pictureClass="block h-full"

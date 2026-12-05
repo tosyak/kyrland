@@ -253,6 +253,36 @@ const de: UIStrings = {
   // Tour detail page
   'tour.keyFacts': 'Eckdaten',
   'tour.overview': 'Überblick',
+  'tour.mapTitle': 'Routenkarte',
+  'tour.googleMapAllDays': 'Alle Tage',
+  'tour.googleMapDaysTitle': 'Tagesrouten auf Google Maps',
+  'tour.googleMapDaySelect': 'Reisetag',
+  'tour.googleMapType': 'Kartentyp',
+  'tour.googleMapSatellite': 'Satellit',
+  'tour.googleMapTerrain': 'Gelände',
+  'tour.googleMapLoading': 'Google Maps wird geladen …',
+  'tour.googleMapUnavailable':
+    'Google Maps ist nicht verfügbar. Wählen Sie einen Tag, um dessen Haltepunkte zu sehen.',
+  'tour.googleMapJavaScript':
+    'Aktivieren Sie JavaScript, um Google Maps zu sehen. Das Reiseprogramm steht weiter unten.',
+  'tour.googleMapDirectionsNote':
+    'Google Maps zeigt ungefähre Fahrtrouten. Die OpenStreetMap oben zeigt die vollständige Strecke zum Arabel-Plateau und die Wanderwege.',
+  'tour.mapVisit': 'Stopps und Sehenswürdigkeiten',
+  'tour.mapStops': 'Orte und Reisetage',
+  'tour.mapNote':
+    'Die Zahlen stehen für die Reisetage. Übernachtungsmarkierungen zeigen den Ort oder die Umgebung der Unterkunft.',
+  'tour.mapNorth': 'N',
+  'tour.mapRoad': 'Mit dem Fahrzeug',
+  'tour.mapWalk': 'Zu Fuß',
+  'tour.mapRouteNote':
+    'Die Linien zeigen ungefähre Routen auf kartierten Straßen und Wegen. Die Reiseleitung bestätigt die Route für den jeweiligen Termin.',
+  'tour.mapControls': 'Kartensteuerung',
+  'tour.mapZoomIn': 'Karte vergrößern',
+  'tour.mapZoomOut': 'Karte verkleinern',
+  'tour.mapReset': 'Gesamte Route anzeigen',
+  'tour.mapResetShort': 'Gesamte Route',
+  'tour.mapHelp':
+    'Mit Plus und Minus zoomen Sie, mit den Pfeiltasten verschieben Sie die Karte und mit Pos1 zeigen Sie die gesamte Route.',
   'tour.departures': 'Termine',
   'tour.nextDepartures': 'Nächste Termine',
   'tour.noDepartures':

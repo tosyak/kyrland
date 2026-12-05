@@ -1,0 +1,128 @@
+{
+  "settings": {
+    "width": 1200,
+    "height": 800,
+    "jpegQuality": 86,
+    "colourSpace": "srgb"
+  },
+  "photos": [
+    {
+      "category": "roadtrip",
+      "originalFilename": "roadtrip.jpg",
+      "originalSha256": "83750690a51e3738e0d602a5e302327abb9bae844304a482b506f43c5be5bc1f",
+      "originalBytes": 3950207,
+      "originalWidth": 3090,
+      "originalHeight": 2048,
+      "cropPosition": "centre",
+      "localPath": "src/assets/categories/kyrgyzland-roadtrip-yurts-mountain-valley.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 260225,
+      "sha256": "e5d49b08ffbe49934abae037dbdee187441b4e67ec60ed2f817d9c9f282cc08b"
+    },
+    {
+      "category": "trekking",
+      "originalFilename": "tracking.jpg",
+      "originalSha256": "ee46529045df47a8a95a4f0b18e00d0cb4bc193e65f750446b252685c0d0cf60",
+      "originalBytes": 4863504,
+      "originalWidth": 3497,
+      "originalHeight": 2622,
+      "cropPosition": "south",
+      "localPath": "src/assets/categories/kyrgyzland-trekking-camp-glacier-valley.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 360019,
+      "sha256": "cd536bc512d525585f490dee6ee83b384d1a8c9c23a47da1e80c41f488a92348"
+    },
+    {
+      "category": "mountaineering",
+      "originalFilename": "moutaneering.jpg",
+      "originalSha256": "da65cd9cc27b97a743c0cda5d0ad988af5d48d376be65a5f8405e202b44dd6cd",
+      "originalBytes": 1127073,
+      "originalWidth": 1544,
+      "originalHeight": 1024,
+      "cropPosition": "centre",
+      "localPath": "src/assets/categories/kyrgyzland-mountaineering.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 330522,
+      "sha256": "f5b4e01737624672428d4a3d81047948d43e24ce151639c61f29880229714bd7"
+    },
+    {
+      "category": "ski-touring",
+      "originalFilename": "skitour.jpg",
+      "originalSha256": "73da0dcfc504b2ef94d66fe7b9456468bb863ceb6ba82cda02493a94123661d5",
+      "originalBytes": 1843205,
+      "originalWidth": 2904,
+      "originalHeight": 2178,
+      "cropPosition": "south",
+      "localPath": "src/assets/categories/kyrgyzland-ski-touring.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 218907,
+      "sha256": "44c80ff9ab99893e2921f7445c5fb66e151b9f82f6d21bb118f6f5686a66d873"
+    },
+    {
+      "category": "jeep-tours",
+      "originalFilename": "jeep_tour.JPG",
+      "originalSha256": "e35c36b8fa836cf39fead4d4a85b06544734da39d829123b7cd9999204e881a3",
+      "originalBytes": 5095956,
+      "originalWidth": 5314,
+      "originalHeight": 3543,
+      "cropPosition": "centre",
+      "localPath": "src/assets/categories/kyrgyzland-jeep-tours.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 131280,
+      "sha256": "19dd0b4d8a04dc435106536090bc786401277afadb43e7ce9bc4794899cd6433"
+    },
+    {
+      "category": "cycling",
+      "originalFilename": "bike-tour.jpg",
+      "originalSha256": "b49f1e61f5e477a1be7eeef23c5c54d4f0ff3f4157f133c850fe66228bd6774a",
+      "originalBytes": 550024,
+      "originalWidth": 1259,
+      "originalHeight": 839,
+      "cropPosition": "centre",
+      "localPath": "src/assets/categories/kyrgyzland-cycling.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 245705,
+      "sha256": "c306313f12d8251758eb2db165132faf0cd59ceeb639285fb642a378317e3f95"
+    },
+    {
+      "category": "horse-riding",
+      "originalFilename": "horseriding.jpg",
+      "originalSha256": "6def75e771cb74720e4d9efe04122a77cf721f2e6894f7ef287f3217c8bfef11",
+      "originalBytes": 4536972,
+      "originalWidth": 3648,
+      "originalHeight": 2736,
+      "cropPosition": "south",
+      "localPath": "src/assets/categories/kyrgyzland-horse-riding.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 273559,
+      "sha256": "f320ca2543402c0e6dc18ff8aec5168f9e031a79424827013e9c6839e493469f"
+    },
+    {
+      "category": "day-trips",
+      "originalFilename": "eagle-hunting.jpg",
+      "originalSha256": "cc658f6bc17dbd674056129cf1fea267eef30f19c62449a5ec077e0206e308e5",
+      "originalBytes": 2184491,
+      "originalWidth": 4284,
+      "originalHeight": 5712,
+      "cropPosition": "centre",
+      "sourceCrop": {
+        "left": 0,
+        "top": 714,
+        "width": 4284,
+        "height": 2856
+      },
+      "localPath": "src/assets/categories/kyrgyzland-day-trips-eagle-hunting.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 152627,
+      "sha256": "941ecf0527fc06c386a25b94cfc921515e82e6fc1658037c50bef04c03af0528"
+    }
+  ]
+}

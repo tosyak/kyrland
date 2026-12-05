@@ -1,0 +1,257 @@
+---
+import {
+  classicProgramGoogleDays,
+  classicProgramGoogleOverviewQuery,
+} from '../data/maps/classic-program-google';
+import type { TourMap } from '../data/tour-maps';
+import { t, type Locale } from '../i18n';
+import type { TourEntry } from '../lib/content';
+import type { GoogleTourMapData } from '../lib/google-tour-map';
+import { resolveTourMapStops } from '../lib/tour-map-stops';
+import Button from './Button.astro';
+
+interface Props {
+  locale: Locale;
+  myMapId?: string;
+  overnightDays: readonly number[];
+  apiPreview?: { key: string; map: TourMap; tour: TourEntry };
+}
+
+const { locale, myMapId = '', overnightDays, apiPreview } = Astro.props;
+const googleEmbed = 'https://www.google.com/maps/embed?';
+const customMap = /^[\w-]{1,120}$/.test(myMapId);
+const overview = {
+  id: 'all',
+  label: t(locale, 'tour.googleMapAllDays'),
+  url: customMap
+    ? `https://www.google.com/maps/d/embed?${new URLSearchParams({ mid: myMapId, hl: locale })}`
+    : googleEmbed + classicProgramGoogleOverviewQuery,
+};
+const title = t(locale, 'tour.googleMapDaysTitle');
+const days = classicProgramGoogleDays.map(({ day, points, query }) => ({
+  id: String(day),
+  day,
+  points,
+  url: googleEmbed + query,
+  label: `${t(locale, 'itinerary.day')} ${day}`,
+}));
+const views = [overview, ...days];
+const apiData: GoogleTourMapData | undefined = apiPreview && {
+  key: apiPreview.key,
+  language: locale,
+  layers: {
+    label: t(locale, 'tour.googleMapType'),
+    satellite: t(locale, 'tour.googleMapSatellite'),
+    terrain: t(locale, 'tour.googleMapTerrain'),
+  },
+  routes: apiPreview.map.routes ?? [],
+  stops: (await resolveTourMapStops(apiPreview.map, apiPreview.tour, locale)).map(
+    ({ name, coordinates, kind, days, dayLabel }) => ({
+      coordinates,
+      kind,
+      days: days.map(({ number }) => number),
+      dayLabel,
+      title: `${name} · ${t(locale, kind === 'overnight' ? 'itinerary.overnight' : 'tour.mapVisit')} · ${t(locale, 'itinerary.day')} ${dayLabel}`,
+    }),
+  ),
+};
+---
+
+<section class="mb-10" aria-labelledby="google-route-map" data-google-day-map>
+  <h2 id="google-route-map" class="text-2xl scroll-mt-32">
+    {title}
+  </h2>
+  <div
+    class="invisible mt-4 flex flex-wrap gap-2"
+    role="group"
+    aria-label={t(locale, 'tour.googleMapDaySelect')}
+    data-google-day-controls
+  >
+    {views.map(({ id, label, url }) => (
+      <Button
+        variant="primary"
+        size="sm"
+        class="min-h-11 whitespace-nowrap aria-[pressed=false]:bg-accent-soft aria-pressed:translate-px aria-pressed:shadow-none aria-pressed:underline"
+        aria-pressed={id === overview.id ? 'true' : 'false'}
+        aria-controls="google-map-view google-map-points"
+        data-google-day-filter={id}
+        data-google-src={apiData ? undefined : url}
+      >
+        {label}
+      </Button>
+    ))}
+  </div>
+  <div id="google-map-points" aria-live="polite">
+    {days.map(({ id, day, points }) => (
+      <div data-google-day-points={id} hidden>
+        <ol role="list" class="text-ink-muted mt-3 flex flex-wrap gap-x-3 gap-y-2 text-sm">
+          {points.map((point, index) => (
+            <li class="flex items-baseline gap-1.5">
+              <span
+                aria-hidden="true"
+                class="text-ink rounded-sm border border-rule px-1 font-mono text-xs"
+              >
+                {index + 1}
+              </span>
+              <span>
+                {point}
+                {index === points.length - 1 && overnightDays.includes(day) && (
+                  <small class="block">{t(locale, 'itinerary.overnight')}</small>
+                )}
+              </span>
+            </li>
+          ))}
+        </ol>
+      </div>
+    ))}
+  </div>
+  {apiData ? (
+    <figure class="mt-4">
+      <div class="horn border-rule bg-sunk relative aspect-[19/12] min-h-80 w-full overflow-hidden border">
+        <div
+          id="google-map-view"
+          class="absolute inset-0"
+          data-google-map-canvas={JSON.stringify(apiData)}
+          aria-label={`${title} · ${overview.label}`}
+        ></div>
+        <div
+          class="bg-sunk text-ink-muted absolute inset-0 grid place-content-center p-5 text-center text-sm"
+          data-google-map-message
+        >
+          <p data-google-map-loading role="status" hidden>
+            {t(locale, 'tour.googleMapLoading')}
+          </p>
+          <p data-google-map-unavailable role="status" hidden>
+            {t(locale, 'tour.googleMapUnavailable')}
+          </p>
+          <noscript>
+            <p>{t(locale, 'tour.googleMapJavaScript')}</p>
+          </noscript>
+        </div>
+      </div>
+      <figcaption class="mt-3">
+        <ul role="list" class="text-ink flex flex-wrap gap-x-4 gap-y-2 text-sm">
+          <li class="flex items-center gap-2">
+            <span
+              class="border-accent size-3 rounded-full border-2 bg-white"
+              aria-hidden="true"
+            ></span>
+            {t(locale, 'tour.mapVisit')}
+          </li>
+          <li class="flex items-center gap-2">
+            <span class="bg-accent h-3 w-4 rounded-sm" aria-hidden="true"></span>
+            {t(locale, 'itinerary.overnight')}
+          </li>
+          <li class="flex items-center gap-2">
+            <span class="border-secondary w-6 border-t-2" aria-hidden="true"></span>
+            {t(locale, 'tour.mapRoad')}
+          </li>
+          <li class="flex items-center gap-2">
+            <span class="border-primary w-6 border-t-2 border-dashed" aria-hidden="true"></span>
+            {t(locale, 'tour.mapWalk')}
+          </li>
+        </ul>
+        <p class="text-ink-muted mt-2 text-sm">{t(locale, 'tour.mapNote')}</p>
+        <p class="text-ink-muted mt-1 text-sm">{t(locale, 'tour.mapRouteNote')}</p>
+        <a
+          class="text-ink-faint mt-1 inline-block text-xs"
+          href="https://www.openstreetmap.org/copyright"
+        >
+          © OpenStreetMap · ODbL
+        </a>
+      </figcaption>
+    </figure>
+  ) : (
+    <>
+      <iframe
+        id="google-map-view"
+        src={overview.url}
+        title={`${title} · ${overview.label}`}
+        data-google-day-frame
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+        width="760"
+        height="480"
+        class="horn border-rule bg-sunk mt-4 block aspect-[19/12] h-auto min-h-80 w-full border"
+      ></iframe>
+      <p class="text-ink-muted mt-2 text-sm">{t(locale, 'tour.googleMapDirectionsNote')}</p>
+    </>
+  )}
+</section>
+
+<script>
+  import { drawGoogleTourMap, type GoogleTourMapData } from '../lib/google-tour-map';
+
+  for (const map of document.querySelectorAll('[data-google-day-map]')) {
+    const controls = map.querySelector<HTMLElement>('[data-google-day-controls]');
+    const frame = map.querySelector<HTMLIFrameElement>('[data-google-day-frame]');
+    const canvas = map.querySelector<HTMLElement>('[data-google-map-canvas]');
+    const panels = map.querySelectorAll<HTMLElement>('[data-google-day-points]');
+    if (!controls) continue;
+    const buttons = controls.querySelectorAll<HTMLButtonElement>('[data-google-day-filter]');
+    let activeDay: number | null = null;
+    let selectDay: ((day: number | null) => void) | undefined;
+    const title = map.querySelector('h2')?.textContent?.trim();
+
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        const { googleSrc, googleDayFilter } = button.dataset;
+        if (!googleDayFilter || button.getAttribute('aria-pressed') === 'true') return;
+        for (const view of buttons) {
+          view.setAttribute('aria-pressed', String(view === button));
+        }
+        for (const panel of panels) {
+          panel.hidden = panel.dataset.googleDayPoints !== googleDayFilter;
+        }
+        const label = `${title} · ${button.textContent?.trim()}`;
+        if (frame && googleSrc) {
+          frame.title = label;
+          frame.src = googleSrc;
+        }
+        canvas?.setAttribute('aria-label', label);
+        activeDay = googleDayFilter === 'all' ? null : Number(googleDayFilter);
+        selectDay?.(activeDay);
+      });
+    }
+    controls.classList.remove('invisible');
+
+    const config = canvas?.dataset.googleMapCanvas;
+    const message = map.querySelector<HTMLElement>('[data-google-map-message]');
+    const loading = map.querySelector<HTMLElement>('[data-google-map-loading]');
+    const unavailable = map.querySelector<HTMLElement>('[data-google-map-unavailable]');
+    if (!canvas || !config || !message || !loading || !unavailable) continue;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry?.isIntersecting) return;
+        observer.disconnect();
+        loading.hidden = false;
+        const fail = () => {
+          window.clearTimeout(timeout);
+          canvas.dataset.googleMapState = 'error';
+          canvas.style.visibility = 'hidden';
+          message.hidden = false;
+          loading.hidden = true;
+          unavailable.hidden = false;
+        };
+        const timeout = window.setTimeout(fail, 20000);
+        const ready = () => {
+          if (canvas.dataset.googleMapState === 'error') return;
+          window.clearTimeout(timeout);
+          canvas.dataset.googleMapState = 'ready';
+          message.hidden = true;
+        };
+        const data = JSON.parse(config) as GoogleTourMapData;
+        drawGoogleTourMap(canvas, data, ready, fail)
+          .then((drawDay) => {
+            selectDay = drawDay;
+            selectDay(activeDay);
+          })
+          .catch(fail);
+      },
+      { rootMargin: '200px' },
+    );
+    observer.observe(canvas);
+  }
+</script>

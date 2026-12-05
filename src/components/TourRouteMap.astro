@@ -1,0 +1,442 @@
+---
+import Icon from './Icon.astro';
+import Picture from './Picture.astro';
+import type { TourMap, TourMapRoute } from '../data/tour-maps';
+import { localeTags, t, type Locale } from '../i18n';
+import { getDestination, type TourEntry } from '../lib/content';
+import { resolveTourMapStops } from '../lib/tour-map-stops';
+
+interface Props {
+  locale: Locale;
+  map: TourMap;
+  tour: TourEntry;
+}
+
+const { locale, map, tour } = Astro.props;
+const width = map.basemap.width / 2;
+const height = map.basemap.height / 2;
+const radians = Math.PI / 180;
+const mercator = (lat: number) => Math.asinh(Math.tan(lat * radians));
+const unitsPerRadian = width / ((map.east - map.west) * radians);
+const north = mercator(map.north);
+const project = ({ lat, lng }: { lat: number; lng: number }) => ({
+  x: (lng - map.west) * radians * unitsPerRadian,
+  y: (north - mercator(lat)) * unitsPerRadian,
+});
+const nf = new Intl.NumberFormat(localeTags[locale]);
+const midpoint = Math.atan(Math.sinh(north - height / (2 * unitsPerRadian)));
+const scale = (50 / (6378.137 * Math.cos(midpoint))) * unitsPerRadian;
+
+const stops = (await resolveTourMapStops(map, tour, locale)).map((stop) => {
+  const { dayLabel, coordinates } = stop;
+  const { x, y } = project(coordinates);
+  const [dx, dy] = stop.offset ?? [0, 0];
+  const markerWidth = Math.max(27, dayLabel.length * 10 + 12);
+  const side = stop.labelSide ?? 'right';
+  const positions = {
+    left: { x: -markerWidth / 2 - 7, y: 0, anchor: 'end' },
+    right: { x: markerWidth / 2 + 7, y: 0, anchor: 'start' },
+    above: { x: 0, y: -25, anchor: 'middle' },
+    below: { x: 0, y: 25, anchor: 'middle' },
+  } as const;
+  return { ...stop, x, y, dx, dy, markerWidth, label: positions[side] };
+});
+const lake = await getDestination(map.lakeLabel.destination, locale);
+const lakePosition = project(map.lakeLabel.coordinates);
+const traces = new Map<TourMapRoute['mode'], string>();
+for (const { day, mode, coordinates } of map.routes ?? []) {
+  if (coordinates.length < 2 || !tour.data.itinerary.some((entry) => entry.day === day)) {
+    throw new Error(`${tour.id}: invalid ${mode} route for day ${day}`);
+  }
+  const points = coordinates.map(([lat, lng]) => {
+    const { x, y } = project({ lat, lng });
+    return `${x.toFixed(2)} ${y.toFixed(2)}`;
+  });
+  traces.set(mode, `${traces.get(mode) ?? ''}M${points.join('L')}`);
+}
+const modeLabels = { road: 'tour.mapRoad', walk: 'tour.mapWalk' } as const;
+---
+
+<section aria-labelledby="route-map" class="route-map mb-10" data-tour-map>
+  <h2 id="route-map" class="text-2xl">
+    {t(locale, 'tour.mapTitle')}
+  </h2>
+  <figure class="mt-4">
+    <div class="relative">
+      <div class="horn border-rule bg-sunk relative overflow-hidden border" data-map-viewport>
+        <div data-map-raster aria-hidden="true">
+          <Picture
+            src={map.basemap}
+            alt=""
+            width={width}
+            widths={[400, 760, 1200, 1520]}
+            sizes="(min-width: 72rem) 744px, (min-width: 64rem) calc(100vw - 25.5rem), calc(100vw - 2rem)"
+            class="block h-auto w-full"
+            pictureClass="block origin-top-left"
+          />
+        </div>
+        <svg
+          class="absolute inset-0 h-full w-full"
+          viewBox={`0 0 ${width} ${height}`}
+          data-map-geometry
+          aria-hidden="true"
+          focusable="false"
+        >
+          {Array.from(traces, ([mode, d]) => (
+            <g class={`map-trace-${mode}`}>
+              <path class="map-trace-halo" d={d} vector-effect="non-scaling-stroke" />
+              <path class="map-trace" d={d} vector-effect="non-scaling-stroke" />
+            </g>
+          ))}
+          {lake && (
+            <g transform={`translate(${lakePosition.x} ${lakePosition.y})`} data-map-pin>
+              <text text-anchor="middle" class="map-lake">
+                {lake.data.name}
+              </text>
+            </g>
+          )}
+          {map.roadLabels?.map(({ ref, coordinates }) => {
+            const { x, y } = project(coordinates);
+            return (
+              <g transform={`translate(${x} ${y})`} class="map-road-label" data-map-pin>
+                <text y="-7" text-anchor="middle">
+                  {ref}
+                </text>
+              </g>
+            );
+          })}
+          {stops.map(({ kind, dayLabel, name, x, y, dx, dy, markerWidth, label }) => (
+            <g transform={`translate(${x} ${y})`} data-map-pin>
+              {(dx !== 0 || dy !== 0) && (
+                <g class="map-leader">
+                  <line x1="0" y1="0" x2={dx} y2={dy} />
+                  <circle r="2.5" />
+                </g>
+              )}
+              <g transform={`translate(${dx} ${dy})`} class={`map-${kind}`}>
+                <rect
+                  class="map-marker"
+                  x={-markerWidth / 2}
+                  y="-13.5"
+                  width={markerWidth}
+                  height="27"
+                  rx={kind === 'overnight' ? 2 : 13.5}
+                />
+                <text class="map-day" text-anchor="middle" y="0.34em">
+                  {dayLabel}
+                </text>
+                <text
+                  class="map-name"
+                  x={label.x}
+                  y={label.y}
+                  dy="0.34em"
+                  text-anchor={label.anchor}
+                >
+                  {name}
+                </text>
+              </g>
+            </g>
+          ))}
+        </svg>
+        <svg
+          class="pointer-events-none absolute inset-0 h-full w-full"
+          viewBox={`0 0 ${width} ${height}`}
+          aria-hidden="true"
+          focusable="false"
+        >
+          <g class="map-survey" transform={`translate(25 ${height - 25})`}>
+            <rect class="map-scale-ground" x="-7" y="-25" width="105" height="32" />
+            <path d={`M 0 -4 v 4 H ${scale} v -4`} data-map-scale={scale} fill="none" />
+            <text x="0" y="-10" data-map-scale-label={t(locale, 'units.km')}>
+              {nf.format(50)} {t(locale, 'units.km')}
+            </text>
+          </g>
+          <g class="map-survey" transform={`translate(${width - 30} 36)`}>
+            <text y="-12" text-anchor="middle">
+              {t(locale, 'tour.mapNorth')}
+            </text>
+            <path d="M 0 -5 L 6 13 L 0 9 L -6 13 Z" />
+          </g>
+        </svg>
+      </div>
+      <p class="sr-only" id="route-map-help" data-map-help hidden>
+        {t(locale, 'tour.mapHelp')}
+      </p>
+      <div
+        class="map-controls text-ink absolute right-2 bottom-2"
+        data-map-controls
+        role="group"
+        aria-label={t(locale, 'tour.mapControls')}
+        hidden
+      >
+        <button
+          type="button"
+          data-map-out
+          aria-label={t(locale, 'tour.mapZoomOut')}
+          aria-disabled="true"
+        >
+          <Icon name="minus" size={17} />
+        </button>
+        <button type="button" data-map-in aria-label={t(locale, 'tour.mapZoomIn')}>
+          <Icon name="plus" size={17} />
+        </button>
+        <button
+          type="button"
+          data-map-reset
+          aria-label={t(locale, 'tour.mapReset')}
+          aria-disabled="true"
+          class="px-2"
+        >
+          {t(locale, 'tour.mapResetShort')}
+        </button>
+      </div>
+    </div>
+    <figcaption class="mt-3">
+      <ul role="list" class="text-ink flex flex-wrap gap-x-4 gap-y-2 text-sm">
+        <li class="flex items-center gap-2">
+          <span class="map-key map-key-visit" aria-hidden="true"></span>
+          {t(locale, 'tour.mapVisit')}
+        </li>
+        <li class="flex items-center gap-2">
+          <span class="map-key map-key-overnight" aria-hidden="true"></span>
+          {t(locale, 'itinerary.overnight')}
+        </li>
+        {Array.from(traces.keys(), (mode) => (
+          <li class="flex items-center gap-2">
+            <span class:list={['map-key-line', `map-trace-${mode}`]} aria-hidden="true"></span>
+            {t(locale, modeLabels[mode])}
+          </li>
+        ))}
+      </ul>
+      <p class="text-ink-muted mt-2 text-sm">{t(locale, 'tour.mapNote')}</p>
+      {traces.size > 0 && (
+        <p class="text-ink-muted mt-1 text-sm">{t(locale, 'tour.mapRouteNote')}</p>
+      )}
+      <ul role="list" class="text-ink-faint mt-1 flex flex-wrap gap-x-3 text-xs">
+        {map.credits.map(({ name, href }) => (
+          <li>
+            <a href={href}>{name}</a>
+          </li>
+        ))}
+      </ul>
+    </figcaption>
+  </figure>
+
+  <details class="group border-rule mt-4 border-y">
+    <summary class="hover:bg-sunk flex cursor-pointer list-none items-center justify-between gap-2 px-2 py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden">
+      {t(locale, 'tour.mapStops')}
+      <Icon
+        name="chevron-down"
+        size={18}
+        class="shrink-0 transition-transform group-open:rotate-180"
+      />
+    </summary>
+    <ul role="list" class="gap-x-6 px-2 pb-3 sm:columns-2">
+      {stops.map(({ kind, name, days }) => (
+        <li class="border-rule flex break-inside-avoid items-start gap-2 border-t py-1 text-sm">
+          <span class:list={['map-key mt-2.5', `map-key-${kind}`]} aria-hidden="true"></span>
+          <span class="min-w-0 flex-1 py-1.5 break-words">
+            <span class="sr-only">
+              {t(locale, kind === 'overnight' ? 'itinerary.overnight' : 'tour.mapVisit')}{' '}
+            </span>
+            {name}
+          </span>
+          <div class="flex shrink-0">
+            {days.map(({ label, id }) => (
+              <a
+                href={`#${id}`}
+                aria-label={`${t(locale, 'itinerary.day')} ${label} · ${name}`}
+                class="text-ink inline-flex min-h-7 min-w-7 items-center justify-center px-1 font-mono"
+              >
+                {label}
+              </a>
+            ))}
+          </div>
+        </li>
+      ))}
+    </ul>
+  </details>
+</section>
+
+<script>
+  import { enhanceRouteMap } from '../lib/route-map-view';
+  document.querySelectorAll<HTMLElement>('[data-tour-map]').forEach(enhanceRouteMap);
+</script>
+
+<style>
+  .route-map {
+    container-type: inline-size;
+  }
+
+  .map-visit,
+  .map-key-visit {
+    --marker-fill: var(--color-canvas);
+    --marker-line: var(--color-primary);
+    --marker-ink: var(--color-primary);
+  }
+
+  .map-overnight,
+  .map-key-overnight {
+    --marker-fill: var(--color-secondary);
+    --marker-line: var(--color-canvas);
+    --marker-ink: var(--color-secondary-ink);
+  }
+
+  .map-trace-road {
+    --route-stroke: var(--color-secondary);
+  }
+
+  .map-trace-walk {
+    --route-stroke: var(--color-primary);
+    stroke-dasharray: 3 3;
+    border-top-style: dashed;
+  }
+
+  .map-trace,
+  .map-trace-halo {
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .map-trace {
+    stroke: var(--route-stroke);
+    stroke-width: 2px;
+  }
+
+  .map-trace-halo {
+    stroke: var(--color-canvas);
+    stroke-width: 4px;
+  }
+
+  .map-key-line {
+    width: 1.125rem;
+    border-top-width: 2px;
+    border-color: var(--route-stroke);
+  }
+
+  .map-controls:not([hidden]) {
+    display: flex;
+    border: 1px solid var(--color-rule-strong);
+    background: var(--color-canvas);
+  }
+
+  .map-controls button {
+    display: grid;
+    min-height: 2.5rem;
+    min-width: 2.5rem;
+    place-items: center;
+    font-size: var(--text-sm);
+    font-weight: 600;
+  }
+
+  .map-controls button + button {
+    border-left: 1px solid var(--color-rule-strong);
+  }
+
+  .map-controls button:hover {
+    background: var(--color-sunk);
+  }
+
+  .map-controls button[aria-disabled='true'] {
+    color: var(--color-ink-faint);
+  }
+
+  [data-map-ready] {
+    touch-action: pan-y;
+    user-select: none;
+  }
+
+  [data-map-zoomed] {
+    cursor: grab;
+    touch-action: none;
+  }
+
+  [data-map-zoomed]:active {
+    cursor: grabbing;
+  }
+
+  .map-marker {
+    fill: var(--marker-fill);
+    stroke: var(--marker-line);
+    stroke-width: 2;
+  }
+
+  .map-key {
+    width: 0.75rem;
+    height: 0.75rem;
+    flex: 0 0 0.75rem;
+    border: 1px solid var(--marker-line);
+    background: var(--marker-fill);
+  }
+
+  .map-key-visit {
+    border-radius: 50%;
+  }
+
+  .map-key-overnight {
+    border-color: var(--color-secondary);
+    border-radius: 1px;
+  }
+
+  .map-day {
+    fill: var(--marker-ink);
+    font: 600 19px var(--font-mono);
+  }
+
+  .map-name,
+  .map-lake,
+  .map-road-label text,
+  .map-survey text {
+    paint-order: stroke;
+    stroke: var(--color-canvas);
+    stroke-width: 3px;
+    stroke-linejoin: round;
+  }
+
+  .map-name {
+    fill: var(--color-ink);
+    font: 600 16px var(--font-body);
+  }
+
+  .map-lake {
+    fill: var(--color-cold);
+    font: italic 600 25px var(--font-display);
+  }
+
+  .map-survey {
+    fill: var(--color-ink);
+    font: 600 15px var(--font-mono);
+  }
+
+  .map-scale-ground {
+    fill: var(--color-canvas);
+    opacity: 0.9;
+  }
+
+  .map-road-label {
+    display: none;
+    fill: var(--color-secondary);
+    font: 600 19px var(--font-mono);
+  }
+
+  [data-map-detail] .map-road-label {
+    display: inline;
+  }
+
+  .map-survey path,
+  .map-leader {
+    stroke: var(--color-ink);
+    stroke-width: 1.5;
+  }
+
+  @container (width < 35rem) {
+    [data-map-viewport]:not([data-map-zoomed]) .map-visit .map-name {
+      display: none;
+    }
+
+    .map-name {
+      font-size: 20px;
+    }
+  }
+</style>

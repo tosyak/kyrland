@@ -2,6 +2,7 @@
 import Icon from './Icon.astro';
 import { t, localeTags, type Locale, type UIKey } from '../i18n';
 import type { TourEntry } from '../lib/content';
+import { itineraryDayId } from '../lib/tour';
 
 /**
  * The day-by-day itinerary.
@@ -19,16 +20,17 @@ import type { TourEntry } from '../lib/content';
 export interface Props {
   tour: TourEntry;
   locale: Locale;
+  linkable?: boolean;
   class?: string;
 }
 
-const { tour, locale, class: className } = Astro.props;
+const { tour, locale, linkable = false, class: className } = Astro.props;
 const nf = new Intl.NumberFormat(localeTags[locale]);
 const days = tour.data.itinerary;
 ---
 
 <div class:list={['border-rule divide-rule divide-y border-y', className]} data-itinerary>
-  {days.map((day) => (
+  {days.map((day, index) => (
     <details open class="group">
       <summary class="hover:bg-sunk flex cursor-pointer list-none items-baseline gap-4 px-2 py-4 transition-colors [&::-webkit-details-marker]:hidden">
         <span class="shrink-0 text-right">
@@ -50,7 +52,16 @@ const days = tour.data.itinerary;
       </summary>
 
       <div class="px-2 pb-5 pl-2 sm:pl-20">
-        <p class="text-ink-muted measure text-sm leading-relaxed">{day.description}</p>
+        <p
+          id={linkable ? itineraryDayId(index) : undefined}
+          tabindex={linkable ? -1 : undefined}
+          class:list={[
+            'text-ink-muted measure text-sm leading-relaxed',
+            linkable && 'scroll-mt-32',
+          ]}
+        >
+          {day.description}
+        </p>
 
         <dl class="border-rule mt-4 flex flex-wrap gap-x-6 gap-y-2 border-t pt-3">
           {day.overnight && (
@@ -139,10 +150,11 @@ const days = tour.data.itinerary;
   function collapse(): void {
     const narrow = window.matchMedia('(max-width: 63.999rem)').matches;
     if (!narrow) return;
+    const target = document.getElementById(window.location.hash.slice(1));
     for (const list of document.querySelectorAll('[data-itinerary]')) {
       const days = list.querySelectorAll<HTMLDetailsElement>('details');
       days.forEach((day, index) => {
-        if (index > 0) day.open = false;
+        if (index > 0 && !day.contains(target)) day.open = false;
       });
     }
   }

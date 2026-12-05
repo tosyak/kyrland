@@ -1,5 +1,5 @@
 ---
-import { isPublished } from '../../../../lib/publication.mjs';
+import { isPublished, translationKey } from '../../../../lib/publication.mjs';
 import { commercial } from '../../../../lib/commercial.mjs';
 import type { InferGetStaticPropsType } from 'astro';
 import { render } from 'astro:content';
@@ -10,6 +10,8 @@ import Picture from '../../../../components/Picture.astro';
 import TourFacts from '../../../../components/TourFacts.astro';
 import TourEnquiryCard from '../../../../components/TourEnquiryCard.astro';
 import TourStickyBar from '../../../../components/TourStickyBar.astro';
+import TourRouteMap from '../../../../components/TourRouteMap.astro';
+import GoogleTourRouteMap from '../../../../components/GoogleTourRouteMap.astro';
 import ItineraryAccordion from '../../../../components/ItineraryAccordion.astro';
 import ElevationProfile from '../../../../components/ElevationProfile.astro';
 import Accordion from '../../../../components/Accordion.astro';
@@ -33,6 +35,7 @@ import {
 } from '../../../../lib/content';
 import { elevationDays, heroAlt, heroImage, seasonWindow } from '../../../../lib/tour';
 import { touristTrip } from '../../../../lib/schema-org';
+import { tourMaps } from '../../../../data/tour-maps';
 
 /**
  * Tour detail page.
@@ -71,6 +74,19 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { locale, tour, available } = Astro.props;
 const d = tour.data;
+const tourKey = translationKey(d);
+const routeMap = tourMaps[tourKey];
+const googleMapId = import.meta.env.PUBLIC_CLASSIC_GOOGLE_MY_MAP_ID?.trim() ?? '';
+const googleDemoKey = import.meta.env.PUBLIC_CLASSIC_GOOGLE_MAPS_DEMO_KEY?.trim() ?? '';
+const googleComparison =
+  import.meta.env.DEV ||
+  (import.meta.env.PUBLIC_CLASSIC_GOOGLE_MAP_PREVIEW === 'true' &&
+    ['127.0.0.1', 'localhost', '[::1]'].includes(Astro.site?.hostname ?? ''));
+const showGoogleMap = googleComparison && locale === 'ru' && tourKey === 'classic-program';
+const googleApiPreview =
+  showGoogleMap && routeMap && googleDemoKey
+    ? { key: googleDemoKey, map: routeMap, tour }
+    : undefined;
 const nf = new Intl.NumberFormat(localeTags[locale]);
 
 const category = await getCategory(d.category, locale);
@@ -198,6 +214,19 @@ const viewProps: Record<string, string> = {
   {/* 4 — Two columns above 1024px; the card is sticky by CSS alone. */}
   <div class="mx-auto grid max-w-6xl gap-10 px-4 py-10 pb-28 lg:grid-cols-[minmax(0,1fr)_21rem] lg:items-start lg:pb-10">
     <div class="min-w-0">
+      {routeMap && !googleApiPreview && (
+        <TourRouteMap locale={locale} tour={tour} map={routeMap} />
+      )}
+
+      {showGoogleMap && (
+        <GoogleTourRouteMap
+          locale={locale}
+          myMapId={googleMapId}
+          overnightDays={d.itinerary.filter(({ overnight }) => overnight).map(({ day }) => day)}
+          apiPreview={googleApiPreview}
+        />
+      )}
+
       {/* 5 — Overview */}
       <section aria-labelledby="overview">
         <h2 id="overview" class="text-2xl">
@@ -246,7 +275,12 @@ const viewProps: Record<string, string> = {
             {t(locale, 'itinerary.label')}
           </h2>
           {profile && <ElevationProfile days={profile} locale={locale} class="mt-6" />}
-          <ItineraryAccordion tour={tour} locale={locale} class="mt-6" />
+          <ItineraryAccordion
+            tour={tour}
+            locale={locale}
+            linkable={Boolean(routeMap)}
+            class="mt-6"
+          />
         </section>
       )}
 

@@ -251,6 +251,36 @@ const ru: UIStrings = {
   // Tour detail page
   'tour.keyFacts': 'Ключевые факты',
   'tour.overview': 'Обзор',
+  'tour.mapTitle': 'Карта маршрута',
+  'tour.googleMapAllDays': 'Все дни',
+  'tour.googleMapDaysTitle': 'Маршрут по дням на Google Maps',
+  'tour.googleMapDaySelect': 'День программы',
+  'tour.googleMapType': 'Тип карты',
+  'tour.googleMapSatellite': 'Спутник',
+  'tour.googleMapTerrain': 'Рельеф',
+  'tour.googleMapLoading': 'Загружается Google Maps…',
+  'tour.googleMapUnavailable':
+    'Google Maps недоступна. Выберите день, чтобы посмотреть его остановки.',
+  'tour.googleMapJavaScript':
+    'Для просмотра Google Maps включите JavaScript. Программа по дням приведена ниже.',
+  'tour.googleMapDirectionsNote':
+    'Google Maps показывает ориентировочные автомобильные маршруты. Полный трек до плато Арабель и пешие тропы видны на карте OpenStreetMap выше.',
+  'tour.mapVisit': 'Точки посещения',
+  'tour.mapStops': 'Места и дни программы',
+  'tour.mapNote':
+    'Цифры обозначают дни программы. Метки ночёвок показывают город или район размещения.',
+  'tour.mapNorth': 'С',
+  'tour.mapRoad': 'На машине',
+  'tour.mapWalk': 'Пешком',
+  'tour.mapRouteNote':
+    'Линии показывают ориентировочный маршрут по дорогам и тропам. Маршрут конкретного выезда уточняет гид.',
+  'tour.mapControls': 'Управление картой',
+  'tour.mapZoomIn': 'Приблизить карту',
+  'tour.mapZoomOut': 'Отдалить карту',
+  'tour.mapReset': 'Показать весь маршрут',
+  'tour.mapResetShort': 'Весь маршрут',
+  'tour.mapHelp':
+    'Клавиши «плюс» и «минус» меняют масштаб, стрелки перемещают карту, а Home показывает весь маршрут.',
   'tour.departures': 'Даты выездов',
   'tour.nextDepartures': 'Ближайшие выезды',
   'tour.noDepartures':

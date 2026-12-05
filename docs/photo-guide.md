@@ -53,20 +53,64 @@ The earlier external registry remains at `src/data/destination-photos.json`.
 
 ## The short version
 
+### Homepage banner
+
+The homepage uses the selected third photograph, supplied `main_peak.jpg` from
+`/Users/tosyak/Documents/123/`. Its optimized master is
+`src/assets/home-heroes/kyrgyzland-glacier-valley.jpg`. The master retains the
+full panorama, applies EXIF orientation, converts to sRGB, and caps the width
+at 2400 px without upscaling (JPEG quality 88, MozJPEG, camera/GPS metadata
+omitted). The supplied originals are unchanged.
+
+The homepage's shared Picture wrapper generates AVIF/WebP/JPEG derivatives at
+640/960/1440/1920/2400 px, with eager loading and high fetch priority. The same
+selected photograph supplies the homepage's social preview. The comparison
+banners, their spacing and the two unused optimized masters have been removed.
+
 ### Tour category cards
 
-The supplied artwork in root `categories/` is used on the homepage and tour
-catalogue cards in every locale. Run `pnpm photos:prepare-categories` after
-replacing a source PNG. It preserves the originals and writes 1200 px JPEG
-masters to `src/assets/categories/`; only the masters are committed.
-`src/data/category-images.ts` maps category slugs to those assets (`bike_tours`
-is motorcycle touring, while `cycling` is bicycle touring). `CategoryCard.astro`
-uses the shared Picture wrapper for lazy AVIF/WebP/JPEG images at
-360/560/760/1200 px, with sizes matched to each grid. The artwork is decorative
-alongside each linked category name and is separate from tour and category
-hero photographs.
+The eight supplied category photographs are used on the homepage, tour catalogue
+and every other `CategoryCard` in all four locales. Keep originals in the
+gitignored `categories/photos/` directory and run `pnpm photos:prepare-categories`.
+An alternate source folder can be supplied with `--source=/absolute/path`.
+The command preserves the originals and writes sRGB JPEG masters, capped at
+1200 × 800 px without upscaling, to `src/assets/categories/`. Framing matches
+the cards' 3:2 ratio; the horse-riding, trekking and skiing crops favour the
+lower part of the frame to keep the riders and walkers visible. GPS and camera
+metadata are removed; any readable EXIF Artist/Copyright notices are retained.
+Only the masters and the inventory `src/data/category-photos.json` are committed.
+The inventory records source filenames/hashes, dimensions, sizes and crops.
 
-Tour cards also use this artwork as a fallback, selected by their `categorySlug`.
+Road and culture tours uses the updated `roadtrip.jpg` supplied in Downloads.
+Its master, `src/assets/categories/kyrgyzland-roadtrip-yurts-mountain-valley.jpg`,
+keeps the yurts and the mountain backdrop in a 3:2 frame. The previous archived
+source is retained in `categories/photos/previous/`.
+
+Trekking uses the updated `tracking.jpg` supplied in Downloads. Its master,
+`src/assets/categories/kyrgyzland-trekking-camp-glacier-valley.jpg`, uses the
+lower part of the frame to keep the walkers and tents visible below the glacier.
+The previous archived source is retained in `categories/photos/previous/`.
+
+Day trips and add-ons uses the supplied `eagle-hunting.jpg`, copied unchanged
+from Downloads to `categories/photos/`. Its explicit crop in the preparation
+script keeps the eagle's head and the handler's full hat in the horizontal
+card. Its master is `src/assets/categories/kyrgyzland-day-trips-eagle-hunting.jpg`;
+the inventory records that source-pixel crop as `sourceCrop`. When replacing a
+photograph, use a distinct asset filename and update the import: local Astro
+image responses allow year-long browser caching, so overwriting the same path
+can leave a reader seeing the previous image after an ordinary page reload.
+
+`src/data/category-images.ts` maps category slugs to these assets. The supplied
+`bike-tour.jpg` shows bicycles and belongs to `cycling`; the legacy motorcycle
+artwork is retained only for the currently unused `moto-tours` key.
+`CategoryCard.astro` uses the shared Picture wrapper for lazy AVIF/WebP/JPEG
+images at 180/280/360/560/760/1200 px, with sizes matched to each grid. Small
+homepage cards can load a small image instead of downloading a desktop-sized
+candidate. Explicit dimensions reserve space before decoding. Each photograph
+is decorative alongside its linked category name and is separate from tour
+and category hero photographs.
+
+Tour cards also use these category images as a fallback, selected by their `categorySlug`.
 A usable tour or category photograph passed as `image` takes precedence. Both
 card components share the same responsive derivatives, so browsers can reuse
 an image already loaded for that category.

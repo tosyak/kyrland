@@ -1,5 +1,5 @@
 ---
-import homeHero from '../../assets/home-mountain-lake.jpg';
+import homeHero from '../../assets/home-heroes/kyrgyzland-glacier-valley.jpg';
 import { usablePhoto } from '../../lib/photography';
 import type { InferGetStaticPropsType } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -67,7 +67,7 @@ const regionNames = new Intl.DisplayNames([tag], { type: 'region' });
   ogImage={homeHero}
   bare
 >
-  {/* 1 — A full-width landscape with the trip and contact links. */}
+  {/* 1 — The selected landscape with the trip and contact links. */}
   <section
     aria-labelledby="home-heading"
     class="home-hero bg-inverse-surface text-ink-inverse relative isolate overflow-hidden"

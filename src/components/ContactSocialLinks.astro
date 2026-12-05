@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import { messengerBrandStyles, socialButtonMotion } from '../lib/social-button-styles';
 import { t, type Locale } from '../i18n';
 import type { CompanyEntry } from '../lib/content';
 import { instagramProfile } from '../lib/enquiry';
@@ -27,14 +28,14 @@ const channels = [
     label: t(locale, 'enq.channelWhatsapp'),
     href: data?.whatsapp ? `https://wa.me/${data.whatsapp}?text=${message}` : undefined,
     event: 'enquiry_chat_opened',
-    style: 'background-color: #25d366; border-color: #128c7e;',
+    style: messengerBrandStyles.whatsapp,
   },
   {
     icon: 'telegram',
     label: t(locale, 'enq.channelTelegram'),
     href: data?.telegram ? `https://t.me/${data.telegram}?text=${message}` : undefined,
     event: 'enquiry_chat_opened',
-    style: 'background-color: #229ed9; border-color: #1877a3;',
+    style: messengerBrandStyles.telegram,
   },
   {
     icon: 'instagram',
@@ -67,7 +68,7 @@ const buttonClass = 'inline-flex size-[42px] items-center justify-center rounded
               variant === 'accent'
                 ? 'bg-accent text-accent-ink border-rule-strong'
                 : 'text-white',
-              'shadow-raised hover:shadow-overlay transition-[transform,box-shadow,filter] hover:-translate-x-px hover:-translate-y-px hover:brightness-95 active:translate-x-px active:translate-y-px active:shadow-none',
+              socialButtonMotion,
             ]}
             style={variant === 'brand' ? style : undefined}
           >

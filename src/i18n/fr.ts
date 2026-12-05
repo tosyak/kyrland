@@ -253,6 +253,36 @@ const fr: UIStrings = {
   // Tour detail page
   'tour.keyFacts': 'En bref',
   'tour.overview': 'Présentation',
+  'tour.mapTitle': 'Carte de l’itinéraire',
+  'tour.googleMapAllDays': 'Tous les jours',
+  'tour.googleMapDaysTitle': 'Itinéraire par jour sur Google Maps',
+  'tour.googleMapDaySelect': 'Jour du programme',
+  'tour.googleMapType': 'Type de carte',
+  'tour.googleMapSatellite': 'Satellite',
+  'tour.googleMapTerrain': 'Relief',
+  'tour.googleMapLoading': 'Chargement de Google Maps…',
+  'tour.googleMapUnavailable':
+    'Google Maps est indisponible. Choisissez un jour pour afficher ses arrêts.',
+  'tour.googleMapJavaScript':
+    'Activez JavaScript pour afficher Google Maps. Le programme se trouve ci-dessous.',
+  'tour.googleMapDirectionsNote':
+    'Google Maps affiche des itinéraires routiers indicatifs. La carte OpenStreetMap ci-dessus montre le trajet complet jusqu’au plateau d’Arabel et les sentiers.',
+  'tour.mapVisit': 'Arrêts et visites',
+  'tour.mapStops': 'Lieux et jours du programme',
+  'tour.mapNote':
+    'Les numéros indiquent les jours du programme. Les repères de nuitée indiquent la ville ou la zone d’hébergement.',
+  'tour.mapNorth': 'N',
+  'tour.mapRoad': 'En véhicule',
+  'tour.mapWalk': 'À pied',
+  'tour.mapRouteNote':
+    'Les tracés indiquent des itinéraires approximatifs sur les routes et sentiers cartographiés. Le guide confirme le parcours de chaque départ.',
+  'tour.mapControls': 'Commandes de la carte',
+  'tour.mapZoomIn': 'Agrandir la carte',
+  'tour.mapZoomOut': 'Réduire la carte',
+  'tour.mapReset': 'Afficher tout l’itinéraire',
+  'tour.mapResetShort': 'Tout l’itinéraire',
+  'tour.mapHelp':
+    'Utilisez plus et moins pour zoomer, les flèches pour déplacer la carte et la touche Début pour afficher tout l’itinéraire.',
   'tour.departures': 'Dates de départ',
   'tour.nextDepartures': 'Prochains départs',
   'tour.noDepartures':

@@ -180,6 +180,7 @@ const ru: UIStrings = {
   'elevation.label': 'Профиль высот',
   'elevation.dataTable': 'Данные о высотах',
   'price.from': 'От',
+  'price.estimateFrom': 'Ориентировочно от',
   'price.perPerson': 'с человека',
 
   // Archive, guides, itinerary and interface controls
@@ -266,14 +267,15 @@ const ru: UIStrings = {
   'tour.googleMapDirectionsNote':
     'Google Maps показывает ориентировочные автомобильные маршруты. Полный трек до плато Арабель и пешие тропы видны на карте OpenStreetMap выше.',
   'tour.mapVisit': 'Точки посещения',
+  'tour.mapSourceInfo': 'Об источнике данных OpenStreetMap',
+  'tour.mapSourceClose': 'Закрыть',
+  'tour.mapSourceExplanation':
+    'OpenStreetMap — открытая карта, которую дополняют волонтёры. По её данным о дорогах и тропах нанесены линии маршрута. Данные доступны по лицензии ODbL.',
   'tour.mapStops': 'Места и дни программы',
-  'tour.mapNote':
-    'Цифры обозначают дни программы. Метки ночёвок показывают город или район размещения.',
   'tour.mapNorth': 'С',
   'tour.mapRoad': 'На машине',
+  'tour.mapBike': 'На велосипеде',
   'tour.mapWalk': 'Пешком',
-  'tour.mapRouteNote':
-    'Линии показывают ориентировочный маршрут по дорогам и тропам. Маршрут конкретного выезда уточняет гид.',
   'tour.mapControls': 'Управление картой',
   'tour.mapZoomIn': 'Приблизить карту',
   'tour.mapZoomOut': 'Отдалить карту',
@@ -290,6 +292,7 @@ const ru: UIStrings = {
   'tour.guides': 'Ваши гиды',
   'tour.related': 'Похожие туры',
   'tour.priceTiers': 'Цена с человека по размеру группы',
+  'tour.priceGroupUnavailable': 'Размер группы недоступен',
   'tour.person': 'чел.',
   'tour.people': 'чел.',
   'tour.route': 'Маршрут',

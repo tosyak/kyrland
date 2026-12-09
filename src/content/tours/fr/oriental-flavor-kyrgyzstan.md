@@ -147,17 +147,26 @@ equipment:
 - Chapeau de soleil ou écharpe
 - Bonnet polaire chaud ou cagoule légère
 - Chaussures de trekking/randonnée avec lacets de rechange
-currency: USD
-priceProvisional: true
+currency: EUR
+priceFrom: 1190
+priceIndicative: true
 priceNote: >-
-  Le prix par personne diminue fortement à mesure que le groupe s'agrandit, car le véhicule et le guide
-  coûtent le même prix, que deux personnes voyagent ou dix. Ce qui fait bouger les choses : le niveau
-  auquel se situe la taille finale de votre groupe, un supplément unique si vous souhaitez votre propre
-  chambre, que vous rejoigniez un départ programmé ou que vous réserviez la visite en privé, la catégorie
-  d'hôtel à Bichkek et les frais d'entrée au parc national.
-  Les tarifs de la saison 2026 doivent être vérifiés ; les montants enregistrés restent
-  inchangés, car aucun calcul complet portant sur les mêmes prestations ne confirme les
-  tarifs pour 1, 2, 4, 8 et 12 personnes.
+  Prix indicatifs 2027 en euros par personne. Le prix le plus bas s’applique à un groupe de 8
+  personnes. Le prix indicatif comprend une estimation du vol Och–Bichkek. Le supplément pour
+  une chambre individuelle est facturé séparément. Nous confirmons le prix total selon vos dates
+  et les prestations retenues.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 4550 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 2620 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 1970 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 1650 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 1500 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 1370 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 1270 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 1190 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 1140 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 1090 }
+priceProvisional: false
 departures:
 - startDate: '2026-04-09'
   endDate: '2026-04-18'
@@ -180,6 +189,7 @@ departures:
 destinations: [ala-archa, arslanbob, osh, sary-chelek]
 places: [osh, jalal-abad, bishkek, ala-archa, sary-chelek, arslanbob]
 guides: [mikhail]
+order: 4
 draft: false
 sourceUrl: https://kyrgyzland.com/en/tours/oriental-flavor-kyrgyzstan
 seo:

@@ -208,13 +208,26 @@ itinerary:
   - 'Entfernungen und Fahrzeit: 30-40 Min.'
 places: [bishkek, tamga, song-kul, naryn, tash-rabat, kel-suu, kazarman, arslanbob, sary-chelek]
 featured: false
-order: 0
+order: 2
 draft: false
+currency: EUR
+priceFrom: 2440
+priceIndicative: true
 priceNote: >-
-  Die Preise für die Saison 2026 müssen geprüft werden; gespeicherte Beträge bleiben
-  unverändert, da keine vollständige, leistungsgleiche Berechnung alle Stufen für Gruppen
-  mit 1, 2, 4, 8 und 12 Personen bestätigt.
-priceProvisional: true
+  Richtpreise für 2027 in Euro pro Person. Der günstigste Preis gilt für eine Gruppe von 6
+  Personen. Der Richtpreis beinhaltet Geländewagen und die Grenzgebietsgenehmigung. Wir
+  bestätigen den Gesamtpreis für Ihre Reisedaten und Leistungen.
+priceTiers:
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 3750 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 2820 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 3170 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 2730 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 2440 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 2220 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 2470 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 2310 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 2170 }
+priceProvisional: false
 departuresVerified: false
 seo:
   title: 'Kirgisische Seen: 16-tägige Reise'

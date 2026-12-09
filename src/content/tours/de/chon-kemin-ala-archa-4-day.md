@@ -68,13 +68,29 @@ excluded:
 - Krankenversicherung.
 places: [bishkek, ala-archa, chon-kemin]
 featured: false
-order: 0
+order: 1
 draft: false
+currency: EUR
+priceFrom: 410
+priceIndicative: true
 priceNote: >-
-  Die Preise für die Saison 2026 müssen geprüft werden; gespeicherte Beträge bleiben
-  unverändert, da keine vollständige, leistungsgleiche Berechnung alle Stufen für Gruppen
-  mit 1, 2, 4, 8 und 12 Personen bestätigt.
-priceProvisional: true
+  Richtpreise für 2027 in Euro pro Person. Der günstigste Preis gilt für eine Gruppe von 8
+  Personen. Einzelzimmerzuschläge werden separat berechnet. Wir bestätigen den Gesamtpreis für
+  Ihre Reisedaten und Leistungen.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 1510 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 870 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 660 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 550 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 510 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 470 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 430 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 410 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 390 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 370 }
+  - { minPeople: 11, maxPeople: 11, pricePerPerson: 440 }
+  - { minPeople: 12, maxPeople: 12, pricePerPerson: 420 }
+priceProvisional: false
 departuresVerified: false
 seo:
   title: 'Chon-Kemin und Ala-Archa: 4 Tage'

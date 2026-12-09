@@ -154,13 +154,24 @@ excluded:
 - Krankenversicherung.
 places: [bishkek, ala-archa, arslanbob, osh, sary-chelek]
 featured: false
-order: 0
+order: -1
 draft: false
+currency: EUR
+priceFrom: 1250
+priceIndicative: true
 priceNote: >-
-  Die Preise für die Saison 2026 müssen geprüft werden; gespeicherte Beträge bleiben
-  unverändert, da keine vollständige, leistungsgleiche Berechnung alle Stufen für Gruppen
-  mit 1, 2, 4, 8 und 12 Personen bestätigt.
-priceProvisional: true
+  Richtpreise für 2027 in Euro pro Person. Der günstigste Preis gilt für eine Gruppe von 4
+  Personen. Der Richtpreis enthält einen geschätzten Betrag für den Flug von Osch nach Bischkek.
+  Einzelzimmerzuschläge werden separat berechnet. Wir bestätigen den Gesamtpreis für Ihre
+  Reisedaten und Leistungen.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 3460 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 1980 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 1490 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 1250 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 1690 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 1490 }
+priceProvisional: false
 departuresVerified: false
 seo:
   title: 'Der orientalische Geschmack Kirgisistans: 8 Tage'

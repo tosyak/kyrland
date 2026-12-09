@@ -60,3 +60,11 @@ verification flags. No additional programme was approved by the translation.
 On 25 November 2026, `winter-4x4-issyk-kul-and-chon-kemin` was removed in all four
 locales. This later deletion does not change the historical scope of the approval
 record above.
+
+## 8 December 2026
+
+The user asked to display the reviewed 12-day mountain bike programme
+`kegety-kel-suu-tosor-mtb-12-day` in the site catalogue. This authorizes publication
+of the four prepared EN, RU, DE and FR records. The conflicting Kel-Suu camp
+elevation is omitted from the programme. June access over Tosor remains subject
+to confirmation for the chosen dates. Prices and scheduled departures are pending.

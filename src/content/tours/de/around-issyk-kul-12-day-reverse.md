@@ -167,13 +167,38 @@ itinerary:
   - 'Entfernungen und Fahrzeit: 30 km, 30-40 Minuten Fahrt.'
 places: [bishkek, chon-kemin, cholpon-ata, karakol, jeti-oguz, tamga]
 featured: false
-order: 0
+order: 6
 draft: false
+currency: EUR
+priceFrom: 1300
+priceIndicative: true
 priceNote: >-
-  Die Preise für die Saison 2026 müssen geprüft werden; gespeicherte Beträge bleiben
-  unverändert, da keine vollständige, leistungsgleiche Berechnung alle Stufen für Gruppen
-  mit 1, 2, 4, 8 und 12 Personen bestätigt.
-priceProvisional: true
+  Richtpreise für 2027 in Euro pro Person. Der günstigste Preis gilt für eine Gruppe von 8
+  Personen. Für den Kochkurs und die Vorführung der Adlerjagd berechnen wir den Preis separat.
+  Einzelzimmerzuschläge werden separat berechnet. Wir bestätigen den Gesamtpreis für Ihre
+  Reisedaten und Leistungen.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 4420 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 2620 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 2020 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 1720 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 1580 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 1460 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 1370 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 1300 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 1250 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 1200 }
+  - { minPeople: 11, maxPeople: 11, pricePerPerson: 1350 }
+  - { minPeople: 12, maxPeople: 12, pricePerPerson: 1310 }
+  - { minPeople: 13, maxPeople: 13, pricePerPerson: 1270 }
+  - { minPeople: 14, maxPeople: 14, pricePerPerson: 1240 }
+  - { minPeople: 15, maxPeople: 15, pricePerPerson: 1210 }
+  - { minPeople: 16, maxPeople: 16, pricePerPerson: 1190 }
+  - { minPeople: 17, maxPeople: 17, pricePerPerson: 1170 }
+  - { minPeople: 18, maxPeople: 18, pricePerPerson: 1150 }
+  - { minPeople: 19, maxPeople: 19, pricePerPerson: 1130 }
+  - { minPeople: 20, maxPeople: 20, pricePerPerson: 1110 }
+priceProvisional: false
 departuresVerified: false
 seo:
   title: 'Rund um Issyk-Kul und Chon-Kemin: 12-tägige umgekehrte Route'

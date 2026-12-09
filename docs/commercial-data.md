@@ -23,7 +23,8 @@ Open Graph and exports. It does not decide editorial publication:
 | Source data                                                    | Public result                                                                      |
 | -------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
 | `priceProvisional: true` or omitted, or missing price          | Localized “Price on request”; no numeric price, tier, price note or sort attribute |
-| `priceProvisional: false` and a finite nonnegative `priceFrom` | Owner-approved price set, valid tiers and price note can display even on a draft |
+| `priceProvisional: false` and a finite nonnegative `priceFrom` | Owner-approved price set, valid tiers and price note can display even on a draft   |
+| `priceIndicative: true` with an approved amount                | The estimate is labelled across the site and exports. The trip emits no Offer      |
 | `departuresVerified: false` or omitted                         | No departure dates or availability; invite discussion of preferred dates           |
 | `departuresVerified: true`                                     | Upcoming dates/statuses can display; monetary amounts still require price approval |
 | Verified price on a published tour                             | Offer may be emitted; availability only from verified upcoming departures          |
@@ -37,8 +38,14 @@ labelled as indicative in `priceNote`. If only part is approved, keep the group
 unapproved until the remainder is corrected. Approval applies separately to each
 language record.
 
-Tour price tiers are exact per-person prices for groups of **1, 2, 4, 8, or 12**.
-Do not infer a price for an unlisted group size from a nearby tier.
+Tour price tiers are exact per-person prices. The public table and feed show
+amounts for **1, 2, 4, 6, 8 and 12** people. The table is always visible and
+shows “Price on request” for a missing amount or marks the size unavailable
+when it falls outside the declared group limits. Keep programmes without an
+approved tier schedule on the regular pricing display. Road trips may retain
+additional calculated tiers in the source record. Their from-price is the
+lowest amount among the public tiers. Quote only the rate for the exact group
+size listed.
 
 On 5 November 2026, the owner approved the stored base prices, five group-size
 prices, price notes and any departure-specific price amounts for display. The
@@ -54,6 +61,12 @@ than supplier-confirmed 2027 quotes. Their localized `priceNote` explains this
 basis and says final prices depend on confirmed services and current supplier
 rates. Recalculate against current supplier costs before replacing them with
 2027 prices. Departure dates and availability remain unapproved and hidden.
+
+On 8 December 2026, the owner approved display of the 2027 road-trip prices.
+The workbook in `outputs/road-culture-2027/` supplies the euro prices by
+group size. The Heart of Kyrgyzstan keeps its previously published rate
+schedule. The other programmes use `priceIndicative: true` and identify
+services still to be priced in their localized notes.
 
 Upcoming means start date on or after **today’s UTC calendar date**. Today's
 departures remain for the entire UTC day; past departures are excluded. Date

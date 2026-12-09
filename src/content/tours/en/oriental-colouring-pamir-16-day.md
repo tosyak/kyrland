@@ -232,12 +232,22 @@ excluded:
 - Medical insurance.
 places: [bishkek, arslanbob, osh, sary-chelek]
 featured: false
-order: 0
+order: 3
 draft: false
+currency: EUR
+priceFrom: 2310
+priceIndicative: true
 priceNote: >-
-  2026 season pricing requires verification; stored prices remain unchanged because no
-  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
-priceProvisional: true
+  Indicative 2027 prices in euros per person. The lowest rate is for a group of 4. The estimate
+  includes a budget for the Osh–Bishkek flight. We quote the Pamiri costume demonstration
+  separately. We confirm the total for your dates and services.
+priceTiers:
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 3590 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 2730 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 2310 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 3080 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 2730 }
+priceProvisional: false
 departuresVerified: false
 seo:
   title: 'Southern Kyrgyzstan and the Pamir-Alay: 16 Days'

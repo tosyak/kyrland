@@ -117,17 +117,28 @@ equipment:
 - Bonnet polaire chaud ou cagoule légère
 - Chaussures de trekking/randonnée avec lacets de rechange
 - Chaussures pour le camp ou sandales
-currency: USD
-priceProvisional: true
+currency: EUR
+priceFrom: 950
+priceIndicative: true
 priceNote: >-
-  Le prix par personne diminue fortement à mesure que le groupe s'agrandit, car le véhicule et le guide
-  coûtent le même prix, que deux personnes voyagent ou dix. Ce qui fait bouger les choses : le niveau
-  auquel se situe la taille finale de votre groupe, un supplément unique si vous souhaitez votre propre
-  chambre, que vous rejoigniez un départ programmé ou que vous réserviez la visite en privé, la catégorie
-  d'hôtel à Bichkek et les frais d'entrée au parc national.
-  Les tarifs de la saison 2026 doivent être vérifiés ; les montants enregistrés restent
-  inchangés, car aucun calcul complet portant sur les mêmes prestations ne confirme les
-  tarifs pour 1, 2, 4, 8 et 12 personnes.
+  Prix indicatifs 2027 en euros par personne. Le prix le plus bas s’applique à un groupe de 8
+  personnes. Les visites payantes et les ateliers font l’objet d’un devis séparé. Le supplément
+  pour une chambre individuelle est facturé séparément. Nous confirmons le prix total selon vos
+  dates et les prestations retenues.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 3540 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 2050 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 1550 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 1300 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 1190 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 1080 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 1010 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 950 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 910 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 870 }
+  - { minPeople: 11, maxPeople: 11, pricePerPerson: 1010 }
+  - { minPeople: 12, maxPeople: 12, pricePerPerson: 970 }
+priceProvisional: false
 departures:
 - startDate: '2026-04-06'
   endDate: '2026-04-14'
@@ -150,7 +161,7 @@ departures:
 destinations: [arabel, barskoon, burana, issyk-kul, jeti-oguz, karakol, tamga]
 places: [issyk-kul, bishkek, tamga, barskoon, arabel, jeti-oguz, karakol]
 guides: [mikhail]
-draft: false
+draft: true
 sourceUrl: >-
   https://kyrgyzland.com/en/tours/snowy-mountains-and-golden-sands-issyk-kul-lake
 seo:

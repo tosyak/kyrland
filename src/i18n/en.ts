@@ -217,6 +217,7 @@ const en = {
   'elevation.label': 'Elevation profile',
   'elevation.dataTable': 'Elevation data',
   'price.from': 'From',
+  'price.estimateFrom': 'Est. from',
   'price.perPerson': 'per person',
 
   // Archive, guides, itinerary and interface controls
@@ -301,14 +302,15 @@ const en = {
   'tour.googleMapDirectionsNote':
     'Google Maps shows approximate driving routes. The OpenStreetMap above shows the full track to the Arabel Plateau and the walking trails.',
   'tour.mapVisit': 'Stops and sights',
+  'tour.mapSourceInfo': 'About the OpenStreetMap data source',
+  'tour.mapSourceClose': 'Close',
+  'tour.mapSourceExplanation':
+    'OpenStreetMap is an open map maintained by volunteers. Its road and trail data is used to draw the route lines. The data is available under the ODbL licence.',
   'tour.mapStops': 'Places and itinerary days',
-  'tour.mapNote':
-    'Numbers show itinerary days. Overnight markers indicate the town or area of the stay.',
   'tour.mapNorth': 'N',
   'tour.mapRoad': 'By vehicle',
+  'tour.mapBike': 'By bike',
   'tour.mapWalk': 'On foot',
-  'tour.mapRouteNote':
-    'The lines show indicative routes along mapped roads and paths. The guide confirms the route for each departure.',
   'tour.mapControls': 'Map controls',
   'tour.mapZoomIn': 'Zoom in',
   'tour.mapZoomOut': 'Zoom out',
@@ -325,6 +327,7 @@ const en = {
   'tour.guides': 'Your guides',
   'tour.related': 'Related tours',
   'tour.priceTiers': 'Price per person by group size',
+  'tour.priceGroupUnavailable': 'Group size unavailable',
   'tour.person': 'person',
   'tour.people': 'people',
   'tour.route': 'Route',

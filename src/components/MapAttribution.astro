@@ -1,0 +1,66 @@
+---
+import { openStreetMapCredit } from '../data/tour-maps';
+import { t, type Locale } from '../i18n';
+import Icon from './Icon.astro';
+
+interface Props {
+  locale: Locale;
+  id: string;
+}
+
+const { locale, id } = Astro.props;
+const titleId = `${id}-title`;
+---
+
+<li class="flex items-center gap-1">
+  <a href={openStreetMapCredit.href} class="whitespace-nowrap">
+    {openStreetMapCredit.name}
+  </a>
+  <button
+    type="button"
+    class="map-source-button border-rule hover:bg-sunk size-7 place-items-center rounded-full border font-serif text-sm font-semibold"
+    aria-label={t(locale, 'tour.mapSourceInfo')}
+    popovertarget={id}
+  >
+    <span aria-hidden="true">i</span>
+  </button>
+  <div
+    id={id}
+    popover="auto"
+    role="dialog"
+    aria-labelledby={titleId}
+    class="bg-surface text-ink shadow-overlay border-rule-strong fixed inset-0 m-auto h-fit max-h-[calc(100dvh-2rem)] w-72 max-w-[calc(100vw-2rem)] overflow-auto border p-3"
+  >
+    <div class="flex items-center justify-between gap-2">
+      <strong id={titleId}>OpenStreetMap</strong>
+      <button
+        type="button"
+        class="hover:bg-sunk grid size-7 place-items-center"
+        aria-label={t(locale, 'tour.mapSourceClose')}
+        popovertarget={id}
+        popovertargetaction="hide"
+        autofocus
+      >
+        <Icon name="close" size={16} />
+      </button>
+    </div>
+    <p class="text-ink-muted mt-1 text-sm">{t(locale, 'tour.mapSourceExplanation')}</p>
+  </div>
+</li>
+
+<style>
+  .map-source-button,
+  [popover] {
+    display: none;
+  }
+
+  @supports selector(:popover-open) {
+    .map-source-button {
+      display: inline-grid;
+    }
+
+    [popover]:popover-open {
+      display: block;
+    }
+  }
+</style>

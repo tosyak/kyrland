@@ -171,15 +171,45 @@ equipment:
   - Sun hat or scarf
   - Warm fleece hat or light balaclava
   - Hiking boots with spare laces
-currency: USD
-priceProvisional: true
+currency: EUR
+priceFrom: 980
+priceIndicative: true
 priceNote: >-
-  Per-person price falls sharply as the group grows, because the vehicle and the guide cost the
-  same whether two people travel or ten. What moves it: which tier your final group size lands
-  in, a single supplement if you want your own room, whether you join a scheduled departure or
-  book the tour privately, hotel category in Bishkek, and national park entry fees.
-  2026 season pricing requires verification; stored prices remain unchanged because no
-  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
+  Indicative 2027 prices in euros per person. The lowest rate is for a group of 12. We quote the
+  local transport supplement for Altyn Arashan separately. Single-room supplements are quoted
+  separately. We confirm the total for your dates and services.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 4170 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 2420 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 1840 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 1550 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 1410 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 1290 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 1200 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 1130 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 1080 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 1040 }
+  - { minPeople: 11, maxPeople: 11, pricePerPerson: 1010 }
+  - { minPeople: 12, maxPeople: 12, pricePerPerson: 980 }
+  - { minPeople: 13, maxPeople: 13, pricePerPerson: 1130 }
+  - { minPeople: 14, maxPeople: 14, pricePerPerson: 1100 }
+  - { minPeople: 15, maxPeople: 15, pricePerPerson: 1070 }
+  - { minPeople: 16, maxPeople: 16, pricePerPerson: 1040 }
+  - { minPeople: 17, maxPeople: 17, pricePerPerson: 1020 }
+  - { minPeople: 18, maxPeople: 18, pricePerPerson: 1000 }
+  - { minPeople: 19, maxPeople: 19, pricePerPerson: 990 }
+  - { minPeople: 20, maxPeople: 20, pricePerPerson: 970 }
+  - { minPeople: 21, maxPeople: 21, pricePerPerson: 1130 }
+  - { minPeople: 22, maxPeople: 22, pricePerPerson: 1110 }
+  - { minPeople: 23, maxPeople: 23, pricePerPerson: 1090 }
+  - { minPeople: 24, maxPeople: 24, pricePerPerson: 1070 }
+  - { minPeople: 25, maxPeople: 25, pricePerPerson: 1060 }
+  - { minPeople: 26, maxPeople: 26, pricePerPerson: 1040 }
+  - { minPeople: 27, maxPeople: 27, pricePerPerson: 1030 }
+  - { minPeople: 28, maxPeople: 28, pricePerPerson: 1020 }
+  - { minPeople: 29, maxPeople: 29, pricePerPerson: 1010 }
+  - { minPeople: 30, maxPeople: 30, pricePerPerson: 1000 }
+priceProvisional: false
 departures:
   - startDate: 2026-06-06
     endDate: 2026-06-15

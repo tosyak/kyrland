@@ -182,6 +182,7 @@ const fr: UIStrings = {
   'elevation.label': 'Profil altimétrique',
   'elevation.dataTable': 'Données d’altitude',
   'price.from': 'Dès',
+  'price.estimateFrom': 'Dès env.',
   'price.perPerson': 'par personne',
 
   // Archive, guides, itinerary and interface controls
@@ -268,14 +269,15 @@ const fr: UIStrings = {
   'tour.googleMapDirectionsNote':
     'Google Maps affiche des itinéraires routiers indicatifs. La carte OpenStreetMap ci-dessus montre le trajet complet jusqu’au plateau d’Arabel et les sentiers.',
   'tour.mapVisit': 'Arrêts et visites',
+  'tour.mapSourceInfo': 'À propos de la source de données OpenStreetMap',
+  'tour.mapSourceClose': 'Fermer',
+  'tour.mapSourceExplanation':
+    'OpenStreetMap est une carte ouverte entretenue par des bénévoles. Ses données sur les routes et les sentiers servent à tracer les itinéraires. Elles sont disponibles sous licence ODbL.',
   'tour.mapStops': 'Lieux et jours du programme',
-  'tour.mapNote':
-    'Les numéros indiquent les jours du programme. Les repères de nuitée indiquent la ville ou la zone d’hébergement.',
   'tour.mapNorth': 'N',
   'tour.mapRoad': 'En véhicule',
+  'tour.mapBike': 'À VTT',
   'tour.mapWalk': 'À pied',
-  'tour.mapRouteNote':
-    'Les tracés indiquent des itinéraires approximatifs sur les routes et sentiers cartographiés. Le guide confirme le parcours de chaque départ.',
   'tour.mapControls': 'Commandes de la carte',
   'tour.mapZoomIn': 'Agrandir la carte',
   'tour.mapZoomOut': 'Réduire la carte',
@@ -292,6 +294,7 @@ const fr: UIStrings = {
   'tour.guides': 'Vos guides',
   'tour.related': 'Voyages similaires',
   'tour.priceTiers': 'Prix par personne selon la taille du groupe',
+  'tour.priceGroupUnavailable': 'Taille de groupe indisponible',
   'tour.person': 'pers.',
   'tour.people': 'pers.',
   'tour.route': 'Itinéraire',

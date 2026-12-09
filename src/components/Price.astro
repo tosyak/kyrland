@@ -17,6 +17,7 @@ export interface Props {
   currency?: string;
   /** Show the "From" qualifier. */
   from?: boolean;
+  indicative?: boolean;
   /** Show the "per person" suffix. */
   perPerson?: boolean;
   size?: 'sm' | 'md' | 'lg';
@@ -28,6 +29,7 @@ const {
   locale,
   currency = 'EUR',
   from = true,
+  indicative = false,
   perPerson = false,
   size = 'md',
   class: className,
@@ -47,7 +49,11 @@ const sizes = {
 ---
 
 <p class:list={['flex flex-wrap items-baseline gap-1', className]}>
-  {from && <span class="caps text-ink-faint">{t(locale, 'price.from')}</span>}
+  {from && (
+    <span class="caps text-ink-faint">
+      {t(locale, indicative ? 'price.estimateFrom' : 'price.from')}
+    </span>
+  )}
   <span class:list={['font-mono font-semibold text-accent-text', sizes[size]]}>
     {formatted}
   </span>

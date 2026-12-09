@@ -1,6 +1,6 @@
 ---
 import { isPublished } from '../lib/publication.mjs';
-import { commercial } from '../lib/commercial.mjs';
+import { commercial, TOUR_PRICE_GROUP_SIZES } from '../lib/commercial.mjs';
 import Price from './Price.astro';
 import Button from './Button.astro';
 import ChatButtons from './ChatButtons.astro';
@@ -34,6 +34,13 @@ const { tour, locale, class: className, headingId = 'enquiry-heading' } = Astro.
 const company = await getCompany();
 const d = tour.data;
 const { price, tiers, departures } = commercial(d);
+const pricesByGroup = new Map(tiers.map((tier) => [tier.minPeople, tier.pricePerPerson]));
+const tierRows = TOUR_PRICE_GROUP_SIZES.map((size) => ({
+  size,
+  amount: pricesByGroup.get(size),
+  supported: size >= (d.groupSizeMin ?? 1) && size <= (d.groupSizeMax ?? Infinity),
+}));
+const tiersLabel = t(locale, 'tour.priceTiers');
 const money = new Intl.NumberFormat(localeTags[locale], {
   style: 'currency',
   currency: d.currency,
@@ -50,7 +57,14 @@ const money = new Intl.NumberFormat(localeTags[locale], {
   </h2>
 
   {price !== undefined ? (
-    <Price amount={price} locale={locale} currency={d.currency} size="lg" perPerson />
+    <Price
+      amount={price}
+      locale={locale}
+      currency={d.currency}
+      indicative={d.priceIndicative}
+      size="lg"
+      perPerson
+    />
   ) : (
     <p class="text-ink-muted text-sm">{t(locale, 'price.onRequest')}</p>
   )}
@@ -62,30 +76,34 @@ const money = new Intl.NumberFormat(localeTags[locale], {
   )}
 
   {tiers.length > 0 && (
-    <div class="mt-4">
-      <p class="caps text-ink-faint mb-2">{t(locale, 'tour.priceTiers')}</p>
-      <table class="w-full border-collapse text-sm">
-        <tbody>
-          {tiers.map((tier) => (
-            <tr class="border-rule border-b last:border-b-0">
-              <th scope="row" class="py-1 pr-3 text-left font-normal">
-                <span class="font-mono tabular-nums">
-                  {tier.minPeople === tier.maxPeople
-                    ? tier.minPeople
-                    : `${tier.minPeople}–${tier.maxPeople}`}
-                </span>{' '}
-                <span class="text-ink-faint">
-                  {t(locale, tier.minPeople === 1 ? 'tour.person' : 'tour.people')}
+    <table class="mt-4 w-full border-collapse text-sm">
+      <caption class="caps text-ink-faint mb-2 text-left">{tiersLabel}</caption>
+      <tbody>
+        {tierRows.map(({ size, amount, supported }) => (
+          <tr class="border-rule border-b last:border-b-0">
+            <th scope="row" class="py-1 pr-3 text-left font-normal">
+              <span class="font-mono tabular-nums">{size}</span>{' '}
+              <span class="text-ink-faint">
+                {t(locale, size === 1 ? 'tour.person' : 'tour.people')}
+              </span>
+            </th>
+            <td class="py-1 text-right">
+              {amount !== undefined ? (
+                <span class="font-mono tabular-nums font-semibold">{money.format(amount)}</span>
+              ) : (
+                <span class="text-ink-muted text-xs">
+                  {t(locale, supported ? 'price.onRequest' : 'tour.priceGroupUnavailable')}
                 </span>
-              </th>
-              <td class="py-1 text-right font-mono tabular-nums font-semibold">
-                {money.format(tier.pricePerPerson)}
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+              )}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  )}
+
+  {price !== undefined && d.priceNote && (
+    <p class="text-ink-faint mt-2 text-xs leading-relaxed whitespace-pre-line">{d.priceNote}</p>
   )}
 
   {departures.length > 0 && (
@@ -115,9 +133,5 @@ const money = new Intl.NumberFormat(localeTags[locale], {
       iconsOnly
       class="border-rule mt-5 border-t pt-5"
     />
-  )}
-
-  {price !== undefined && d.priceNote && (
-    <p class="text-ink-faint mt-3 text-xs leading-relaxed">{d.priceNote}</p>
   )}
 </aside>

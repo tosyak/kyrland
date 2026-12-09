@@ -197,12 +197,25 @@ itinerary:
   - 'Distances and travel time: 30-40 min.'
 places: [bishkek, tamga, song-kul, naryn, tash-rabat, kel-suu, kazarman, arslanbob, sary-chelek]
 featured: false
-order: 0
+order: 2
 draft: false
+currency: EUR
+priceFrom: 2440
+priceIndicative: true
 priceNote: >-
-  2026 season pricing requires verification; stored prices remain unchanged because no
-  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
-priceProvisional: true
+  Indicative 2027 prices in euros per person. The lowest rate is for a group of 6. The estimate
+  includes 4×4 transport and a border permit. We confirm the total for your dates and services.
+priceTiers:
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 3750 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 2820 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 3170 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 2730 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 2440 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 2220 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 2470 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 2310 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 2170 }
+priceProvisional: false
 departuresVerified: false
 seo:
   title: 'Kyrgyzstan Lakes: 16-Day Journey'

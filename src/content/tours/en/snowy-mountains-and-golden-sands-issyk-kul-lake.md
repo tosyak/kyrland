@@ -122,15 +122,27 @@ equipment:
   - Warm fleece hat or light balaclava
   - Trekking/Hiking boots with spare laces
   - Footwear for around camp or sandals
-currency: USD
-priceProvisional: true
+currency: EUR
+priceFrom: 950
+priceIndicative: true
 priceNote: >-
-  Per-person price falls sharply as the group grows, because the vehicle and the guide cost the
-  same whether two people travel or ten. What moves it: which tier your final group size lands
-  in, a single supplement if you want your own room, whether you join a scheduled departure or
-  book the tour privately, hotel category in Bishkek, and national park entry fees.
-  2026 season pricing requires verification; stored prices remain unchanged because no
-  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
+  Indicative 2027 prices in euros per person. The lowest rate is for a group of 8. We quote
+  paid visits and workshops separately. Single-room supplements are quoted separately. We
+  confirm the total for your dates and services.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 3540 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 2050 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 1550 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 1300 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 1190 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 1080 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 1010 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 950 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 910 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 870 }
+  - { minPeople: 11, maxPeople: 11, pricePerPerson: 1010 }
+  - { minPeople: 12, maxPeople: 12, pricePerPerson: 970 }
+priceProvisional: false
 departures:
   - startDate: 2026-04-06
     endDate: 2026-04-14
@@ -153,7 +165,7 @@ departures:
 destinations: [arabel, barskoon, burana, issyk-kul, jeti-oguz, karakol, tamga]
 places: [issyk-kul, bishkek, tamga, barskoon, arabel, jeti-oguz, karakol]
 guides: [mikhail]
-draft: false
+draft: true
 sourceUrl: https://kyrgyzland.com/en/tours/snowy-mountains-and-golden-sands-issyk-kul-lake
 seo:
   title: Snowy Mountains and Golden Sands of Issyk-Kul

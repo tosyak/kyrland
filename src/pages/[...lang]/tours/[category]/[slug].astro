@@ -11,9 +11,9 @@ import TourFacts from '../../../../components/TourFacts.astro';
 import TourEnquiryCard from '../../../../components/TourEnquiryCard.astro';
 import TourStickyBar from '../../../../components/TourStickyBar.astro';
 import TourRouteMap from '../../../../components/TourRouteMap.astro';
+import { getTourProgrammeMap } from '../../../../lib/road-culture-map';
 import GoogleTourRouteMap from '../../../../components/GoogleTourRouteMap.astro';
 import ItineraryAccordion from '../../../../components/ItineraryAccordion.astro';
-import ElevationProfile from '../../../../components/ElevationProfile.astro';
 import Accordion from '../../../../components/Accordion.astro';
 import AccordionItem from '../../../../components/AccordionItem.astro';
 import TourCard from '../../../../components/TourCard.astro';
@@ -33,7 +33,7 @@ import {
   getRelatedTours,
   getReviews,
 } from '../../../../lib/content';
-import { elevationDays, heroAlt, heroImage, seasonWindow } from '../../../../lib/tour';
+import { heroAlt, heroImage, seasonWindow } from '../../../../lib/tour';
 import { touristTrip } from '../../../../lib/schema-org';
 import { tourMaps } from '../../../../data/tour-maps';
 
@@ -82,9 +82,15 @@ const googleComparison =
   import.meta.env.DEV ||
   (import.meta.env.PUBLIC_CLASSIC_GOOGLE_MAP_PREVIEW === 'true' &&
     ['127.0.0.1', 'localhost', '[::1]'].includes(Astro.site?.hostname ?? ''));
-const showGoogleMap = googleComparison && locale === 'ru' && tourKey === 'classic-program';
-const googleApiPreview =
-  showGoogleMap && routeMap && googleDemoKey
+const showClassicGoogleMap =
+  googleComparison && locale === 'ru' && tourKey === 'classic-program';
+const programmeMap =
+  googleComparison && googleDemoKey
+    ? await getTourProgrammeMap(tourKey, tour, locale)
+    : undefined;
+const googleApiPreview = programmeMap
+  ? { key: googleDemoKey, programme: programmeMap }
+  : showClassicGoogleMap && routeMap && googleDemoKey
     ? { key: googleDemoKey, map: routeMap, tour }
     : undefined;
 const nf = new Intl.NumberFormat(localeTags[locale]);
@@ -92,12 +98,16 @@ const nf = new Intl.NumberFormat(localeTags[locale]);
 const category = await getCategory(d.category, locale);
 const { Content } = await render(tour);
 
-const profile = elevationDays(d.itinerary);
 const image = heroImage(tour, category);
 const alt = heroAlt(tour);
 
 const reviews = await getReviews(d.slug);
-const related = await getRelatedTours(tour, locale, { limit: 3 });
+const related = await Promise.all(
+  (await getRelatedTours(tour, locale, { limit: 3 })).map(async (other) => ({
+    other,
+    category: await getCategory(other.data.category, locale),
+  })),
+);
 
 /* Destination pages exist per locale; a tour in a locale without them simply
    shows no places rather than linking into a 404. */
@@ -132,8 +142,8 @@ const regionNames = new Intl.DisplayNames([localeTags[locale]], { type: 'region'
  *
  * `price_band` is honest about the publish gate rather than convenient: while a
  * tour is unpriced there is no band, and reporting one would put a number in a
- * dashboard that exists nowhere else on the site. Bands are per person at the
- * largest group size, matching what the card shows.
+ * dashboard that exists nowhere else on the site. Bands use the from-price per
+ * person, matching what the card shows.
  */
 const priceBand = (): string => {
   const price = commercial(d).price;
@@ -218,7 +228,7 @@ const viewProps: Record<string, string> = {
         <TourRouteMap locale={locale} tour={tour} map={routeMap} />
       )}
 
-      {showGoogleMap && (
+      {(showClassicGoogleMap || googleApiPreview) && (
         <GoogleTourRouteMap
           locale={locale}
           myMapId={googleMapId}
@@ -268,13 +278,12 @@ const viewProps: Record<string, string> = {
 
       <ShyrdakRule variant="ornament" class="my-10" />
 
-      {/* 6 — Elevation profile, then the day-by-day accordion */}
+      {/* 6 — Day-by-day itinerary */}
       {d.itinerary.length > 0 && (
         <section aria-labelledby="itinerary">
           <h2 id="itinerary" class="text-2xl">
             {t(locale, 'itinerary.label')}
           </h2>
-          {profile && <ElevationProfile days={profile} locale={locale} class="mt-6" />}
           <ItineraryAccordion
             tour={tour}
             locale={locale}
@@ -433,41 +442,6 @@ const viewProps: Record<string, string> = {
         headingId="mobile-enquiry-heading"
         class="mt-12 lg:hidden"
       />
-
-      {/* 12 — Related: shared destinations rank above shared category */}
-      {related.length > 0 && (
-        <section aria-labelledby="related" class="mt-12">
-          <h2 id="related" class="text-2xl mb-4">
-            {t(locale, 'tour.related')}
-          </h2>
-          <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {related.map((other) => (
-              <li class="contents">
-                <TourCard
-                  locale={locale}
-                  categorySlug={other.data.category}
-                  href={localizePath(
-                    `/tours/${other.data.category}/${other.data.slug}/`,
-                    locale,
-                  )}
-                  title={other.data.title}
-                  summary={other.data.summary}
-                  category={category?.data.name ?? other.data.category}
-                  days={other.data.durationDays}
-                  maxAltitudeM={other.data.maxElevationM}
-                  priceFrom={other.data.priceFrom}
-                  currency={other.data.currency}
-                  season={seasonWindow(other.data.seasonMonths, localeTags[locale])}
-                  groupMax={other.data.groupSizeMax}
-                  places={other.data.places}
-                  image={heroImage(other, category)}
-                  provisional={other.data.priceProvisional}
-                />
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
     </div>
 
     <TourEnquiryCard
@@ -476,6 +450,39 @@ const viewProps: Record<string, string> = {
       headingId="desktop-enquiry-heading"
       class="hidden lg:sticky lg:top-28 lg:block"
     />
+
+    {/* 12 — Related: shared destinations rank above shared category */}
+    {related.length > 0 && (
+      <section aria-labelledby="related" class="col-span-full mt-2">
+        <h2 id="related" class="text-2xl mb-4">
+          {t(locale, 'tour.related')}
+        </h2>
+        <ul role="list" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {related.map(({ other, category: otherCategory }) => (
+            <li class="contents">
+              <TourCard
+                locale={locale}
+                categorySlug={other.data.category}
+                href={localizePath(`/tours/${other.data.category}/${other.data.slug}/`, locale)}
+                title={other.data.title}
+                summary={other.data.summary}
+                category={otherCategory?.data.name ?? other.data.category}
+                days={other.data.durationDays}
+                maxAltitudeM={other.data.maxElevationM}
+                priceFrom={other.data.priceFrom}
+                currency={other.data.currency}
+                indicative={other.data.priceIndicative}
+                season={seasonWindow(other.data.seasonMonths, localeTags[locale])}
+                groupMax={other.data.groupSizeMax}
+                places={other.data.places}
+                image={heroImage(other, otherCategory)}
+                provisional={other.data.priceProvisional}
+              />
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
   </div>
 
   {isPublished(d) && <TourStickyBar tour={tour} locale={locale} />}

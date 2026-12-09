@@ -37,6 +37,7 @@ export interface Props {
   maxAltitudeM?: number;
   priceFrom?: number;
   currency?: string;
+  indicative?: boolean;
   /** Compact season window, e.g. "Jun – Sep". */
   season?: string;
   groupMax?: number;
@@ -60,6 +61,7 @@ const {
   maxAltitudeM,
   priceFrom,
   currency = 'USD',
+  indicative = false,
   season,
   groupMax,
   places = [],
@@ -162,7 +164,13 @@ const more = Math.max(0, places.length - shown.length);
 
     {price !== undefined ? (
       <div class="mt-1">
-        <Price amount={price} locale={locale} currency={currency} perPerson />
+        <Price
+          amount={price}
+          locale={locale}
+          currency={currency}
+          indicative={indicative}
+          perPerson
+        />
       </div>
     ) : (
       <p class="text-ink-faint mt-1 text-xs">{t(locale, 'price.onRequest')}</p>

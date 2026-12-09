@@ -55,7 +55,9 @@ const startEnd =
 
     {price !== undefined ? (
       <div class="flex flex-col gap-1">
-        <dt class="caps text-ink-faint">{t(locale, 'price.from')}</dt>
+        <dt class="caps text-ink-faint">
+          {t(locale, d.priceIndicative ? 'price.estimateFrom' : 'price.from')}
+        </dt>
         <dd class="m-0">
           <Price
             amount={price}

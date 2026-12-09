@@ -90,11 +90,26 @@ places: [bishkek, ala-archa]
 featured: false
 order: 0
 draft: false
+currency: EUR
+priceFrom: 520
+priceIndicative: true
 priceNote: >-
-  Les tarifs de la saison 2026 doivent être vérifiés ; les montants enregistrés restent
-  inchangés, car aucun calcul complet portant sur les mêmes prestations ne confirme les
-  tarifs pour 1, 2, 4, 8 et 12 personnes.
-priceProvisional: true
+  Prix indicatifs 2027 en euros par personne. Le prix le plus bas s’applique à un groupe de 8
+  personnes. Le cours de cuisine fait l’objet d’un devis séparé. Le supplément pour une chambre
+  individuelle est facturé séparément. Nous confirmons le prix total selon vos dates et les
+  prestations retenues.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 1750 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 1040 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 800 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 680 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 640 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 590 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 550 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 520 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 500 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 480 }
+priceProvisional: false
 departuresVerified: false
 seo:
   title: 'Bichkek, Ala-Archa et Issyk-Kul : 4 jours'

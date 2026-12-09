@@ -149,15 +149,25 @@ equipment:
   - Sun hat or scarf
   - Warm fleece hat or light balaclava
   - Trekking/Hiking boots with spare laces
-currency: USD
-priceProvisional: true
+currency: EUR
+priceFrom: 1190
+priceIndicative: true
 priceNote: >-
-  Per-person price falls sharply as the group grows, because the vehicle and the guide cost the
-  same whether two people travel or ten. What moves it: which tier your final group size lands
-  in, a single supplement if you want your own room, whether you join a scheduled departure or
-  book the tour privately, hotel category in Bishkek, and national park entry fees.
-  2026 season pricing requires verification; stored prices remain unchanged because no
-  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
+  Indicative 2027 prices in euros per person. The lowest rate is for a group of 8. The estimate
+  includes a budget for the Osh–Bishkek flight. Single-room supplements are quoted separately.
+  We confirm the total for your dates and services.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 4550 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 2620 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 1970 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 1650 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 1500 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 1370 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 1270 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 1190 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 1140 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 1090 }
+priceProvisional: false
 departures:
   - startDate: 2026-04-09
     endDate: 2026-04-18
@@ -180,6 +190,7 @@ departures:
 destinations: [ala-archa, arslanbob, osh, sary-chelek]
 places: [osh, jalal-abad, bishkek, ala-archa, sary-chelek, arslanbob]
 guides: [mikhail]
+order: 4
 draft: false
 sourceUrl: https://kyrgyzland.com/en/tours/oriental-flavor-kyrgyzstan
 seo:

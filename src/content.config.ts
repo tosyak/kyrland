@@ -25,6 +25,7 @@ import {
   slugSchema,
   yearSchema,
 } from './content/_schemas';
+import { isPublicPriceTier, TOUR_PRICE_GROUP_SIZES } from './lib/commercial.mjs';
 
 /**
  * Content collections.
@@ -48,8 +49,6 @@ const localizedId = ({ data }: { data: Record<string, unknown> }) =>
   `${String(data.locale)}/${String(data.slug)}`;
 
 const flatId = ({ data }: { data: Record<string, unknown> }) => String(data.slug);
-
-const TOUR_PRICE_GROUP_SIZES = [1, 2, 4, 8, 12] as const;
 
 /* ------------------------------------------------------------------ tours */
 
@@ -87,6 +86,8 @@ const tours = defineCollection({
         /* Pricing verification is separate from editorial permission. */
         priceFrom: z.number().nonnegative().optional(),
         currency: z.enum(['EUR', 'USD', 'KGS']).default('EUR'),
+        /** An approved estimate rather than an offer at this amount. */
+        priceIndicative: z.boolean().default(false),
         priceNote: z.string().min(1).optional(),
         priceTiers: z
           .array(
@@ -99,25 +100,7 @@ const tours = defineCollection({
               .refine((tier) => tier.minPeople === tier.maxPeople, {
                 message: 'price tiers must use one exact group size',
                 path: ['maxPeople'],
-              })
-              .refine(
-                (tier) => TOUR_PRICE_GROUP_SIZES.some((size) => size === tier.minPeople),
-                {
-                  message: 'group size must be 1, 2, 4, 8, or 12 people',
-                  path: ['minPeople'],
-                },
-              ),
-          )
-          .refine(
-            (tiers) =>
-              tiers.length === 0 ||
-              (tiers.length === TOUR_PRICE_GROUP_SIZES.length &&
-                TOUR_PRICE_GROUP_SIZES.every(
-                  (size, index) => tiers[index]?.minPeople === size,
-                )),
-            {
-              message: 'price tiers must list 1, 2, 4, 8, and 12 people in that order',
-            },
+              }),
           )
           .default([]),
 
@@ -233,6 +216,56 @@ const tours = defineCollection({
       })
       /* Cross-field rules. Each is a mistake we would otherwise only notice by
          reading the rendered page. */
+      .refine(
+        (tour) =>
+          tour.category === 'roadtrip' ||
+          tour.priceTiers.every(
+            (tier, index) =>
+              isPublicPriceTier(tier) &&
+              tier.minPeople > (tour.priceTiers[index - 1]?.minPeople ?? 0),
+          ),
+        {
+          message: `price tiers must use supported group sizes (${TOUR_PRICE_GROUP_SIZES.join(', ')}) in ascending order`,
+          path: ['priceTiers'],
+        },
+      )
+      .refine(
+        (tour) =>
+          tour.category !== 'roadtrip' ||
+          tour.priceTiers.every(
+            (tier, index) =>
+              tier.minPeople > (tour.priceTiers[index - 1]?.minPeople ?? 0) &&
+              tier.minPeople >= (tour.groupSizeMin ?? 1) &&
+              (tour.groupSizeMax === undefined || tier.maxPeople <= tour.groupSizeMax),
+          ),
+        {
+          message:
+            'road trip tiers must use distinct sizes in ascending order within the group limits',
+          path: ['priceTiers'],
+        },
+      )
+      .refine(
+        ({ category, priceTiers, priceFrom }) => {
+          if (category !== 'roadtrip' || priceTiers.length === 0) return true;
+          const publicPrices = priceTiers
+            .filter(isPublicPriceTier)
+            .map((tier) => tier.pricePerPerson);
+          return publicPrices.length > 0 && priceFrom === Math.min(...publicPrices);
+        },
+        {
+          message: 'the road trip from-price must match the lowest public tier',
+          path: ['priceFrom'],
+        },
+      )
+      .refine(
+        (tour) =>
+          !tour.priceIndicative ||
+          (tour.priceFrom !== undefined && tour.priceNote !== undefined),
+        {
+          message: 'indicative prices require an amount and a price note',
+          path: ['priceNote'],
+        },
+      )
       .refine(
         (tour) =>
           tour.groupSizeMin === undefined ||

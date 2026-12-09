@@ -214,13 +214,26 @@ itinerary:
   - 'Distances et temps de trajet : 30-40 min.'
 places: [bishkek, tamga, song-kul, naryn, tash-rabat, kel-suu, kazarman, arslanbob, sary-chelek]
 featured: false
-order: 0
+order: 2
 draft: false
+currency: EUR
+priceFrom: 2440
+priceIndicative: true
 priceNote: >-
-  Les tarifs de la saison 2026 doivent être vérifiés ; les montants enregistrés restent
-  inchangés, car aucun calcul complet portant sur les mêmes prestations ne confirme les
-  tarifs pour 1, 2, 4, 8 et 12 personnes.
-priceProvisional: true
+  Prix indicatifs 2027 en euros par personne. Le prix le plus bas s’applique à un groupe de 6
+  personnes. Le prix indicatif comprend le transport en 4×4 et le permis de zone frontalière.
+  Nous confirmons le prix total selon vos dates et les prestations retenues.
+priceTiers:
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 3750 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 2820 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 3170 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 2730 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 2440 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 2220 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 2470 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 2310 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 2170 }
+priceProvisional: false
 departuresVerified: false
 seo:
   title: 'Lacs du Kirghizistan : voyage de 16 jours'

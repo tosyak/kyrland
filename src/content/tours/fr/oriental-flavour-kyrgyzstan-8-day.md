@@ -157,13 +157,24 @@ excluded:
 - Assurance médicale.
 places: [bishkek, ala-archa, arslanbob, osh, sary-chelek]
 featured: false
-order: 0
+order: -1
 draft: false
+currency: EUR
+priceFrom: 1250
+priceIndicative: true
 priceNote: >-
-  Les tarifs de la saison 2026 doivent être vérifiés ; les montants enregistrés restent
-  inchangés, car aucun calcul complet portant sur les mêmes prestations ne confirme les
-  tarifs pour 1, 2, 4, 8 et 12 personnes.
-priceProvisional: true
+  Prix indicatifs 2027 en euros par personne. Le prix le plus bas s’applique à un groupe de 4
+  personnes. Le prix indicatif comprend une estimation du vol Och–Bichkek. Le supplément pour
+  une chambre individuelle est facturé séparément. Nous confirmons le prix total selon vos dates
+  et les prestations retenues.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 3460 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 1980 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 1490 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 1250 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 1690 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 1490 }
+priceProvisional: false
 departuresVerified: false
 seo:
   title: 'La saveur orientale du Kirghizistan : 8 jours'

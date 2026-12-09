@@ -142,16 +142,36 @@ equipment:
 - Warme Fleecemütze oder leichte Sturmhaube
 - Trekking-/Wanderstiefel mit Ersatzschnürsenkeln
 - Schuhe für die Umgebung des Camps
-currency: USD
-priceProvisional: true
+currency: EUR
+priceFrom: 1090
+priceIndicative: true
 priceNote: >-
-  Der Preis pro Person sinkt mit zunehmender Gruppengröße stark, da das Fahrzeug und der Reiseleiter gleich
-  viel kosten, egal ob zu zweit oder zu zehnt. Was es bewegt: Welche Stufe erreicht Ihre endgültige Gruppengröße,
-  ein Einzelzimmerzuschlag, wenn Sie ein eigenes Zimmer wünschen, ob Sie an einer geplanten Abreise teilnehmen
-  oder die Tour privat buchen, Hotelkategorie in Bischkek und Eintrittsgebühren für Nationalparks.
-  Die Preise für die Saison 2026 müssen geprüft werden; gespeicherte Beträge bleiben
-  unverändert, da keine vollständige, leistungsgleiche Berechnung alle Stufen für Gruppen
-  mit 1, 2, 4, 8 und 12 Personen bestätigt.
+  Richtpreise für 2027 in Euro pro Person. Der günstigste Preis gilt für eine Gruppe von 8
+  Personen. Der Richtpreis berücksichtigt Jurtenübernachtungen am Song-Kul. Koch,
+  Campingausrüstung und Gepäcktransport berechnen wir separat. Einzelzimmerzuschläge werden
+  separat berechnet. Wir bestätigen den Gesamtpreis für Ihre Reisedaten und Leistungen.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 4070 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 2350 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 1780 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 1490 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 1370 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 1240 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 1160 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 1090 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 1040 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 1000 }
+  - { minPeople: 11, maxPeople: 11, pricePerPerson: 1170 }
+  - { minPeople: 12, maxPeople: 12, pricePerPerson: 1120 }
+  - { minPeople: 13, maxPeople: 13, pricePerPerson: 1090 }
+  - { minPeople: 14, maxPeople: 14, pricePerPerson: 1050 }
+  - { minPeople: 15, maxPeople: 15, pricePerPerson: 1030 }
+  - { minPeople: 16, maxPeople: 16, pricePerPerson: 1000 }
+  - { minPeople: 17, maxPeople: 17, pricePerPerson: 980 }
+  - { minPeople: 18, maxPeople: 18, pricePerPerson: 960 }
+  - { minPeople: 19, maxPeople: 19, pricePerPerson: 940 }
+  - { minPeople: 20, maxPeople: 20, pricePerPerson: 930 }
+priceProvisional: false
 departures:
 - startDate: '2026-06-08'
   endDate: '2026-06-17'
@@ -174,6 +194,7 @@ departures:
 destinations: [barskoon, burana, issyk-kul, jeti-oguz, karakol, skazka, song-kul, tamga]
 places: [issyk-kul, naryn, bishkek, karakol, jeti-oguz, tamga, barskoon, skazka, kochkor, song-kul]
 guides: [mikhail]
+order: -2
 draft: false
 sourceUrl: https://kyrgyzland.com/en/tours/kyrgyzstan-country-tien-shan
 seo:

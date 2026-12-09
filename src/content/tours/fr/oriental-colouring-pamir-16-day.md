@@ -252,13 +252,23 @@ excluded:
 - Assurance médicale.
 places: [bishkek, arslanbob, osh, sary-chelek]
 featured: false
-order: 0
+order: 3
 draft: false
+currency: EUR
+priceFrom: 2310
+priceIndicative: true
 priceNote: >-
-  Les tarifs de la saison 2026 doivent être vérifiés ; les montants enregistrés restent
-  inchangés, car aucun calcul complet portant sur les mêmes prestations ne confirme les
-  tarifs pour 1, 2, 4, 8 et 12 personnes.
-priceProvisional: true
+  Prix indicatifs 2027 en euros par personne. Le prix le plus bas s’applique à un groupe de 4
+  personnes. Le prix indicatif comprend une estimation du vol Och–Bichkek. La présentation de
+  costumes du Pamir fait l’objet d’un devis séparé. Nous confirmons le prix total selon vos
+  dates et les prestations retenues.
+priceTiers:
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 3590 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 2730 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 2310 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 3080 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 2730 }
+priceProvisional: false
 departuresVerified: false
 seo:
   title: 'Sud du Kirghizistan et Pamir-Alay : 16 jours'

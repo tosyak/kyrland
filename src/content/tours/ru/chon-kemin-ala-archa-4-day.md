@@ -1,11 +1,11 @@
 ---
 slug: chon-kemin-ala-archa-4-day
 locale: ru
-title: 'Чон-Кемин и Ала-Арча: 4 дня'
+title: Чон-Кемин и Ала-Арча — 4 дня
 category: roadtrip
 summary: >-
-  Четырехдневный живописный и культурный маршрут из Бишкека через национальный парк Ала-Арча, Чон Кемин.
-  Маршрут сочетает в себе региональные пейзажи с культурными посещениями.
+  Четыре дня из Бишкека к горным тропам Ала-Арчи и Чон-Кемина. По пути — долина Иссык-Ата и
+  башня Бурана, минарет древнего Баласагуна.
 durationDays: 4
 seasonMonths: [5, 6, 7, 8, 9]
 activities: [cultural-visit, photography, horse-riding, trekking]
@@ -61,20 +61,36 @@ included:
 excluded:
 - Доплата за одноместное размещение в отелях.
 - Алкогольные напитки и пакетированные соки.
-- Трансферы и экскурсии, не упомянутые в программе. program.
-- Медицинские Insurance.
+- Трансферы и экскурсии вне программы.
+- Медицинская страховка.
 places: [bishkek, ala-archa, chon-kemin]
 featured: false
-order: 0
+order: 1
 draft: false
+currency: EUR
+priceFrom: 410
+priceIndicative: true
 priceNote: >-
-  Цены на сезон 2026 года требуют проверки; сохранённые цены не изменены, поскольку полный
-  расчёт с соответствующим составом услуг не подтверждает все тарифы для групп из 1, 2, 4,
-  8 и 12 человек.
-priceProvisional: true
+  Ориентировочные цены на 2027 год в евро за человека. Минимальная цена действует для группы из
+  8 человек. Доплата за одноместный номер рассчитывается отдельно. Итоговую стоимость
+  подтвердим с учётом дат и состава услуг.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 1510 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 870 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 660 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 550 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 510 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 470 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 430 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 410 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 390 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 370 }
+  - { minPeople: 11, maxPeople: 11, pricePerPerson: 440 }
+  - { minPeople: 12, maxPeople: 12, pricePerPerson: 420 }
+priceProvisional: false
 departuresVerified: false
 seo:
-  title: 'Чон-Кемин и Ала-Арча: 4 дня'
+  title: Чон-Кемин и Ала-Арча — 4 дня
   description: >-
-    Четырехдневный живописный и культурный маршрут из Бишкека через национальный парк Ала-Арча, Чон Кемин.
+    Четырёхдневная поездка в Ала-Арчу и Чон-Кемин с остановками в Иссык-Ате и у башни Бурана.
 ---

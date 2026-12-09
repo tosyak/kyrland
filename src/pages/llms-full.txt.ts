@@ -196,6 +196,7 @@ export const GET: APIRoute = async ({ site }) => {
   push('# Programmes', '');
   for (const tour of tours) {
     const d = tour.data;
+    const { price } = commercial(d);
     push(
       `## ${d.title}`,
       '',
@@ -205,13 +206,14 @@ export const GET: APIRoute = async ({ site }) => {
         `${d.maxElevationM ? ` Maximum elevation: ${d.maxElevationM} m.` : ''}` +
         `${d.difficulty ? ` Difficulty: ${d.difficulty} of 5.` : ''}` +
         `${d.seasonMonths.length > 0 ? ` Runs in months ${d.seasonMonths.join('/')}.` : ''}` +
-        (commercial(d).price !== undefined
-          ? ` Price from: ${d.currency} ${commercial(d).price}.`
+        (price !== undefined
+          ? ` ${d.priceIndicative ? 'Indicative price from' : 'Price from'}: ${d.currency} ${price}.`
           : ' Price: on request.'),
       '',
       d.summary,
       '',
     );
+    if (price !== undefined && d.priceIndicative && d.priceNote) push(d.priceNote, '');
     if (d.itinerary.length > 0) {
       push('Itinerary:', '');
       for (const day of d.itinerary) {

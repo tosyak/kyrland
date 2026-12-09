@@ -220,6 +220,9 @@ priceTiers:
   - minPeople: 4
     maxPeople: 4
     pricePerPerson: 760
+  - minPeople: 6
+    maxPeople: 6
+    pricePerPerson: 745
   - minPeople: 8
     maxPeople: 8
     pricePerPerson: 720
@@ -227,13 +230,21 @@ priceTiers:
     maxPeople: 12
     pricePerPerson: 690
 
-groupSizeMin: 4
+groupSizeMin: 1
 groupSizeMax: 12
 ```
 
-Each price tier is a per-person amount for exactly 1, 2, 4, 8, or 12 people;
-repeat `minPeople` and `maxPeople` with that same value. `groupSizeMax` must not
-be below `groupSizeMin`.
+Each price tier is a per-person amount for an exact group size. Repeat
+`minPeople` and `maxPeople` with that same value. Enter the available rates
+for 1, 2, 4, 6, 8 and 12 people in ascending order. The public table marks
+missing rates “Price on request” and labels sizes outside the group limits as
+unavailable. Road trips may retain additional sizes in the source record and
+use the lowest public tier as `priceFrom`. `groupSizeMax` must be at least
+`groupSizeMin`.
+
+Set `priceIndicative: true` for approved estimates and explain the basis in
+`priceNote`. The price appears with an estimate label and without an Offer
+in structured data.
 
 **Editorial permission is the publication gate.** Set `draft: false` only after
 review and explicit approval. A route can be published without `priceFrom` or

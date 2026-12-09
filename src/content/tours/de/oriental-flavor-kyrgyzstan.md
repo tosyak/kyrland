@@ -144,16 +144,26 @@ equipment:
 - Sonnenhut oder Schal
 - Warme Fleecemütze oder leichte Sturmhaube
 - Trekking-/Wanderstiefel mit Ersatzschnürsenkeln
-currency: USD
-priceProvisional: true
+currency: EUR
+priceFrom: 1190
+priceIndicative: true
 priceNote: >-
-  Der Preis pro Person sinkt mit zunehmender Gruppengröße stark, da das Fahrzeug und der Reiseleiter gleich
-  viel kosten, egal ob zu zweit oder zu zehnt. Was es bewegt: Welche Stufe erreicht Ihre endgültige Gruppengröße,
-  ein Einzelzimmerzuschlag, wenn Sie ein eigenes Zimmer wünschen, ob Sie an einer geplanten Abreise teilnehmen
-  oder die Tour privat buchen, Hotelkategorie in Bischkek und Eintrittsgebühren für Nationalparks.
-  Die Preise für die Saison 2026 müssen geprüft werden; gespeicherte Beträge bleiben
-  unverändert, da keine vollständige, leistungsgleiche Berechnung alle Stufen für Gruppen
-  mit 1, 2, 4, 8 und 12 Personen bestätigt.
+  Richtpreise für 2027 in Euro pro Person. Der günstigste Preis gilt für eine Gruppe von 8
+  Personen. Der Richtpreis enthält einen geschätzten Betrag für den Flug von Osch nach Bischkek.
+  Einzelzimmerzuschläge werden separat berechnet. Wir bestätigen den Gesamtpreis für Ihre
+  Reisedaten und Leistungen.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 4550 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 2620 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 1970 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 1650 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 1500 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 1370 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 1270 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 1190 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 1140 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 1090 }
+priceProvisional: false
 departures:
 - startDate: '2026-04-09'
   endDate: '2026-04-18'
@@ -176,6 +186,7 @@ departures:
 destinations: [ala-archa, arslanbob, osh, sary-chelek]
 places: [osh, jalal-abad, bishkek, ala-archa, sary-chelek, arslanbob]
 guides: [mikhail]
+order: 4
 draft: false
 sourceUrl: https://kyrgyzland.com/en/tours/oriental-flavor-kyrgyzstan
 seo:

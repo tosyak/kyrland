@@ -47,13 +47,14 @@ export const GET: APIRoute = async ({ site }) => {
     /* Read this before reading the tours. */
     notice: {
       pricing:
-        'Only explicitly verified prices are published. Otherwise ask for a quote for your dates and group size. Departure dates and availability require separate confirmation.',
+        'Published prices are either confirmed rates or approved estimates. Use the price note for the basis and ask for a quote for your dates and group size. Departure dates and availability require separate confirmation.',
       language: 'Tour content exists in English and Russian. This feed is English.',
     },
     count: tours.length,
     tours: tours.map((tour) => {
       const d = tour.data;
       const { price, tiers, departures } = commercial(d);
+      const fromTier = tiers.findLast((tier) => tier.pricePerPerson === price);
 
       return {
         id: d.slug,
@@ -72,7 +73,8 @@ export const GET: APIRoute = async ({ site }) => {
                 status: 'published',
                 from: price,
                 currency: d.currency,
-                basis: 'per person, at 12 people',
+                basis: fromTier ? `per person, at ${fromTier.maxPeople} people` : 'per person',
+                ...(d.priceIndicative ? { indicative: true } : {}),
                 tiers: tiers.map((tier) => ({
                   minPeople: tier.minPeople,
                   maxPeople: tier.maxPeople,

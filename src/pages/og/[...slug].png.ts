@@ -46,7 +46,7 @@ export async function getStaticPaths() {
         seasonWindow(d.seasonMonths, tag),
         /* Verification is independent of editorial draft status. */
         price !== undefined
-          ? `${t(locale, 'price.from')} ${d.currency} ${new Intl.NumberFormat(tag).format(price)}`
+          ? `${t(locale, d.priceIndicative ? 'price.estimateFrom' : 'price.from')} ${d.currency} ${new Intl.NumberFormat(tag).format(price)}`
           : undefined,
       ].filter(Boolean) as string[];
 

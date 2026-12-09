@@ -169,13 +169,38 @@ itinerary:
   - 'Distances et temps de trajet : 30km, 30-40 minutes de route.'
 places: [bishkek, chon-kemin, cholpon-ata, karakol, jeti-oguz, tamga]
 featured: false
-order: 0
+order: 6
 draft: false
+currency: EUR
+priceFrom: 1300
+priceIndicative: true
 priceNote: >-
-  Les tarifs de la saison 2026 doivent être vérifiés ; les montants enregistrés restent
-  inchangés, car aucun calcul complet portant sur les mêmes prestations ne confirme les
-  tarifs pour 1, 2, 4, 8 et 12 personnes.
-priceProvisional: true
+  Prix indicatifs 2027 en euros par personne. Le prix le plus bas s’applique à un groupe de 8
+  personnes. Le cours de cuisine et la démonstration de chasse à l’aigle font l’objet d’un devis
+  séparé. Le supplément pour une chambre individuelle est facturé séparément. Nous confirmons le
+  prix total selon vos dates et les prestations retenues.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 4420 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 2620 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 2020 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 1720 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 1580 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 1460 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 1370 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 1300 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 1250 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 1200 }
+  - { minPeople: 11, maxPeople: 11, pricePerPerson: 1350 }
+  - { minPeople: 12, maxPeople: 12, pricePerPerson: 1310 }
+  - { minPeople: 13, maxPeople: 13, pricePerPerson: 1270 }
+  - { minPeople: 14, maxPeople: 14, pricePerPerson: 1240 }
+  - { minPeople: 15, maxPeople: 15, pricePerPerson: 1210 }
+  - { minPeople: 16, maxPeople: 16, pricePerPerson: 1190 }
+  - { minPeople: 17, maxPeople: 17, pricePerPerson: 1170 }
+  - { minPeople: 18, maxPeople: 18, pricePerPerson: 1150 }
+  - { minPeople: 19, maxPeople: 19, pricePerPerson: 1130 }
+  - { minPeople: 20, maxPeople: 20, pricePerPerson: 1110 }
+priceProvisional: false
 departuresVerified: false
 seo:
   title: 'Issyk-Kul et Chon-Kemin : circuit inverse en 12 jours'

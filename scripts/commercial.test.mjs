@@ -12,7 +12,7 @@ const departure = (day, priceFrom = 450) => ({
 });
 const data = {
   priceFrom: 450,
-  priceTiers: [{ minPeople: 2, maxPeople: 4, pricePerPerson: 450 }],
+  priceTiers: [{ minPeople: 2, maxPeople: 2, pricePerPerson: 450 }],
   departures: [departure('2026-09-23'), departure('2026-09-21'), departure('2026-09-22')],
 };
 
@@ -35,6 +35,29 @@ test('explicitly verified prices and tiers display independently of draft state'
     assert.deepEqual(result.tiers, data.priceTiers);
     assert.deepEqual(result.departures, []);
   }
+});
+
+test('public prices include exact standard group sizes and leave other source tiers intact', () => {
+  const source = {
+    priceFrom: 980,
+    priceProvisional: false,
+    priceTiers: [
+      { minPeople: 1, maxPeople: 1, pricePerPerson: 1760 },
+      { minPeople: 4, maxPeople: 5, pricePerPerson: 1300 },
+      { minPeople: 6, maxPeople: 6, pricePerPerson: 1080 },
+      { minPeople: 12, maxPeople: 12, pricePerPerson: 980 },
+      { minPeople: 20, maxPeople: 20, pricePerPerson: 900 },
+    ],
+  };
+  const copy = structuredClone(source);
+  const result = commercial(source, now);
+  assert.equal(result.price, 980);
+  assert.deepEqual(result.tiers, [
+    source.priceTiers[0],
+    source.priceTiers[2],
+    source.priceTiers[3],
+  ]);
+  assert.deepEqual(source, copy);
 });
 
 test('missing and invalid prices stay unknown; an explicitly verified zero remains zero', () => {
@@ -150,6 +173,13 @@ test('Offers require publication and verified prices; empty schedules invent no 
   assert.equal(offer.price, 450);
   assert.equal(offer.availability, undefined);
   assert.equal(offer.validThrough, undefined);
+  assert.equal(
+    touristTrip(
+      { data: { ...tripData, draft: false, priceProvisional: false, priceIndicative: true } },
+      tripOptions,
+    ).offers,
+    undefined,
+  );
   const future = { ...departure('2100-01-01'), status: 'limited' };
   const available = touristTrip(
     {
@@ -173,6 +203,7 @@ test('TravelAgency omits unapproved founders and resolves approved Person IDs', 
     founders: [],
     sameAs: [],
     address: [],
+    additionalPhones: [],
     openingHours: [],
     replyLanguages: [],
   };

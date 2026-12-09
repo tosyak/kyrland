@@ -182,6 +182,7 @@ const de: UIStrings = {
   'elevation.label': 'Höhenprofil',
   'elevation.dataTable': 'Höhendaten',
   'price.from': 'Ab',
+  'price.estimateFrom': 'Richtpreis ab',
   'price.perPerson': 'pro Person',
 
   // Archive, guides, itinerary and interface controls
@@ -268,14 +269,15 @@ const de: UIStrings = {
   'tour.googleMapDirectionsNote':
     'Google Maps zeigt ungefähre Fahrtrouten. Die OpenStreetMap oben zeigt die vollständige Strecke zum Arabel-Plateau und die Wanderwege.',
   'tour.mapVisit': 'Stopps und Sehenswürdigkeiten',
+  'tour.mapSourceInfo': 'Über die Datenquelle OpenStreetMap',
+  'tour.mapSourceClose': 'Schließen',
+  'tour.mapSourceExplanation':
+    'OpenStreetMap ist eine offene Karte, die von Freiwilligen gepflegt wird. Ihre Straßen- und Wegedaten bilden die Grundlage für die Routenlinien. Die Daten stehen unter der ODbL-Lizenz.',
   'tour.mapStops': 'Orte und Reisetage',
-  'tour.mapNote':
-    'Die Zahlen stehen für die Reisetage. Übernachtungsmarkierungen zeigen den Ort oder die Umgebung der Unterkunft.',
   'tour.mapNorth': 'N',
   'tour.mapRoad': 'Mit dem Fahrzeug',
+  'tour.mapBike': 'Mit dem Rad',
   'tour.mapWalk': 'Zu Fuß',
-  'tour.mapRouteNote':
-    'Die Linien zeigen ungefähre Routen auf kartierten Straßen und Wegen. Die Reiseleitung bestätigt die Route für den jeweiligen Termin.',
   'tour.mapControls': 'Kartensteuerung',
   'tour.mapZoomIn': 'Karte vergrößern',
   'tour.mapZoomOut': 'Karte verkleinern',
@@ -292,6 +294,7 @@ const de: UIStrings = {
   'tour.guides': 'Ihre Guides',
   'tour.related': 'Ähnliche Reisen',
   'tour.priceTiers': 'Preis pro Person nach Gruppengröße',
+  'tour.priceGroupUnavailable': 'Gruppengröße nicht verfügbar',
   'tour.person': 'Pers.',
   'tour.people': 'Pers.',
   'tour.route': 'Route',

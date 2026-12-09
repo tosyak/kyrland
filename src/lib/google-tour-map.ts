@@ -1,16 +1,16 @@
 import { importLibrary, setOptions } from '@googlemaps/js-api-loader';
-import type { TourMapRoute } from '../data/tour-maps';
+import type { ProgrammeMapRoute } from './road-culture-map';
 
 export interface GoogleTourMapData {
   key: string;
   language: string;
   layers: { label: string; satellite: string; terrain: string };
-  routes: readonly TourMapRoute[];
+  routes: readonly ProgrammeMapRoute[];
   stops: {
     title: string;
     dayLabel: string;
     days: number[];
-    kind: 'visit' | 'overnight';
+    overnightDays: number[];
     coordinates: google.maps.LatLngLiteral;
   }[];
 }
@@ -18,6 +18,7 @@ export interface GoogleTourMapData {
 export async function drawGoogleTourMap(
   canvas: HTMLElement,
   data: GoogleTourMapData,
+  credits: HTMLElement,
   onTilesLoaded: () => void,
   onError: () => void,
 ) {
@@ -53,6 +54,8 @@ export async function drawGoogleTourMap(
     layerControl.append(button);
   }
   map.controls[google.maps.ControlPosition.TOP_LEFT]?.push(layerControl);
+  map.controls[google.maps.ControlPosition.BLOCK_END_INLINE_START]?.push(credits);
+  credits.hidden = false;
 
   const listener = map.addListener('tilesloaded', () => {
     listener.remove();
@@ -61,28 +64,27 @@ export async function drawGoogleTourMap(
 
   const routes = data.routes.map(({ day, mode, coordinates }) => {
     const path = coordinates.map(([lat, lng]) => ({ lat, lng }));
+    const cycling = mode === 'bike';
     const line = new Polyline({
       path,
       strokeWeight: 4,
-      strokeColor: mode === 'road' ? '#204286' : '#92211b',
-      strokeOpacity: mode === 'road' ? 1 : 0,
+      strokeColor: { road: '#204286', walk: '#92211b', bike: '#19744f' }[mode],
+      strokeOpacity: mode === 'walk' ? 0 : 1,
       icons:
         mode === 'walk'
           ? [{ icon: { path: 'M 0,-1 0,1', strokeOpacity: 1, scale: 2 }, repeat: '9px' }]
           : undefined,
-      zIndex: mode === 'walk' ? 2 : 1,
+      zIndex: cycling ? 4 : mode === 'walk' ? 2 : 1,
     });
-    return { day, path, line };
+    const lines = cycling
+      ? [new Polyline({ path, strokeColor: '#fffcf2', strokeWeight: 7, zIndex: 3 }), line]
+      : [line];
+    return { day, path, lines };
   });
 
   const info = new InfoWindow();
   const stops = data.stops.map((stop) => {
     const label = document.createElement('span');
-    label.className =
-      'inline-flex min-h-6 items-center justify-center px-1.5 text-xs font-semibold ' +
-      (stop.kind === 'overnight'
-        ? 'bg-accent text-accent-ink min-w-7 rounded-sm'
-        : 'border-accent text-ink min-w-6 rounded-full border-2 bg-white');
     label.textContent = stop.dayLabel;
     label.setAttribute('aria-hidden', 'true');
 
@@ -91,14 +93,13 @@ export async function drawGoogleTourMap(
       title: stop.title,
       gmpClickable: true,
       anchorTop: '-50%',
-      zIndex: stop.kind === 'overnight' ? 2 : 1,
     });
     marker.append(label);
     marker.addEventListener('gmp-click', () => {
       info.setOptions({ ariaLabel: stop.title, content: document.createTextNode(stop.title) });
       info.open({ map, anchor: marker });
     });
-    return { ...stop, marker };
+    return { ...stop, marker, label };
   });
 
   return (day: number | null) => {
@@ -106,13 +107,22 @@ export async function drawGoogleTourMap(
     const bounds = new LatLngBounds();
     for (const route of routes) {
       const visible = day === null || route.day === day;
-      route.line.setMap(visible ? map : null);
+      for (const line of route.lines) line.setMap(visible ? map : null);
       if (visible) route.path.forEach((point) => bounds.extend(point));
     }
     for (const stop of stops) {
       const visible = day === null || stop.days.includes(day);
       stop.marker.map = visible ? map : null;
-      if (visible) bounds.extend(stop.coordinates);
+      if (!visible) continue;
+      const overnight =
+        day === null ? stop.overnightDays.length > 0 : stop.overnightDays.includes(day);
+      stop.label.className =
+        'inline-flex min-h-6 items-center justify-center px-1.5 text-xs font-semibold ' +
+        (overnight
+          ? 'bg-accent text-accent-ink min-w-7 rounded-sm'
+          : 'border-accent text-ink min-w-6 rounded-full border-2 bg-white');
+      stop.marker.zIndex = overnight ? 2 : 1;
+      bounds.extend(stop.coordinates);
     }
     if (bounds.isEmpty()) return;
     if (bounds.getNorthEast().equals(bounds.getSouthWest())) {

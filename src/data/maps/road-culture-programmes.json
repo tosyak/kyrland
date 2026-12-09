@@ -1,0 +1,1667 @@
+{
+  "points": {
+    "ak-sai-falls": {
+      "names": {
+        "en": "Ak-Sai Waterfall",
+        "ru": "Водопад Ак-Сай",
+        "de": "Ak-Sai-Wasserfall",
+        "fr": "Cascade d’Ak-Saï"
+      },
+      "coordinates": {
+        "lat": 42.546307,
+        "lng": 74.517329
+      }
+    },
+    "ala-archa": {
+      "destination": "ala-archa",
+      "coordinates": {
+        "lat": 42.5626,
+        "lng": 74.4827
+      }
+    },
+    "ala-bel": {
+      "names": {
+        "en": "Ala-Bel Pass",
+        "ru": "Перевал Ала-Бель",
+        "de": "Ala-Bel-Pass",
+        "fr": "Col d’Ala-Bel"
+      },
+      "coordinates": {
+        "lat": 42.24548,
+        "lng": 73.05266
+      }
+    },
+    "ala-too-square": {
+      "names": {
+        "en": "Ala-Too Square",
+        "ru": "Площадь Ала-Тоо",
+        "de": "Ala-Too-Platz",
+        "fr": "Place Ala-Too"
+      },
+      "coordinates": {
+        "lat": 42.87502,
+        "lng": 74.60355
+      }
+    },
+    "almaluu": {
+      "names": {
+        "en": "Almaluu Ethno Village",
+        "ru": "Этнодеревня «Алмалуу»",
+        "de": "Ethnodorf Almaluu",
+        "fr": "Village ethnographique Almaluu"
+      },
+      "coordinates": {
+        "lat": 42.16414,
+        "lng": 77.0277
+      }
+    },
+    "arabel": {
+      "destination": "arabel",
+      "coordinates": {
+        "lat": 41.82401,
+        "lng": 77.6937
+      }
+    },
+    "arkit": {
+      "names": {
+        "en": "Arkit",
+        "ru": "Аркыт",
+        "de": "Arkit",
+        "fr": "Arkit"
+      },
+      "coordinates": {
+        "lat": 41.80355,
+        "lng": 71.95837
+      }
+    },
+    "arslanbob": {
+      "destination": "arslanbob",
+      "coordinates": {
+        "lat": 41.33985,
+        "lng": 72.93036
+      }
+    },
+    "arslanbob-big-falls": {
+      "names": {
+        "en": "Arslanbob Big Waterfall",
+        "ru": "Большой водопад Арсланбоба",
+        "de": "Großer Wasserfall von Arslanbob",
+        "fr": "Grande cascade d’Arslanbob"
+      },
+      "coordinates": {
+        "lat": 41.38036,
+        "lng": 72.9362
+      }
+    },
+    "arslanbob-small-falls": {
+      "names": {
+        "en": "Arslanbob Small Waterfall",
+        "ru": "Малый водопад Арсланбоба",
+        "de": "Kleiner Wasserfall von Arslanbob",
+        "fr": "Petite cascade d’Arslanbob"
+      },
+      "coordinates": {
+        "lat": 41.34578,
+        "lng": 72.93736
+      }
+    },
+    "arslanbob-trailhead": {
+      "names": {
+        "en": "Arslanbob Big Waterfall trailhead",
+        "ru": "Начало тропы к Большому водопаду",
+        "de": "Wegbeginn zum Großen Wasserfall",
+        "fr": "Départ du sentier de la Grande cascade"
+      },
+      "coordinates": {
+        "lat": 41.37513,
+        "lng": 72.93539
+      }
+    },
+    "arslanbob-view": {
+      "names": {
+        "en": "Arslanbob viewpoint",
+        "ru": "Смотровая Арсланбоба",
+        "de": "Aussichtspunkt Arslanbob",
+        "fr": "Belvédère d’Arslanbob"
+      },
+      "coordinates": {
+        "lat": 41.34001,
+        "lng": 72.94137
+      }
+    },
+    "at-bashy": {
+      "names": {
+        "en": "At-Bashy",
+        "ru": "Ат-Башы",
+        "de": "At-Baschy",
+        "fr": "At-Bachy"
+      },
+      "coordinates": {
+        "lat": 41.16934,
+        "lng": 75.80878
+      }
+    },
+    "barskoon": {
+      "destination": "barskoon",
+      "coordinates": {
+        "lat": 42.01038,
+        "lng": 77.61321
+      }
+    },
+    "barskoon-falls": {
+      "names": {
+        "en": "Barskoon Waterfalls",
+        "ru": "Водопады Барскоона",
+        "de": "Barskoon-Wasserfälle",
+        "fr": "Cascades de Barskoon"
+      },
+      "coordinates": {
+        "lat": 42.00588,
+        "lng": 77.60904
+      }
+    },
+    "bishkek": {
+      "destination": "bishkek",
+      "coordinates": {
+        "lat": 42.8746,
+        "lng": 74.5698
+      }
+    },
+    "bokonbayevo": {
+      "destination": "bokonbayevo",
+      "coordinates": {
+        "lat": 42.1167,
+        "lng": 76.9833
+      }
+    },
+    "boom": {
+      "names": {
+        "en": "Boom Gorge",
+        "ru": "Боомское ущелье",
+        "de": "Boom-Schlucht",
+        "fr": "Gorges de Boom"
+      },
+      "coordinates": {
+        "lat": 42.676,
+        "lng": 75.89268
+      }
+    },
+    "bosogo": {
+      "names": {
+        "en": "Bosogo Canyon",
+        "ru": "Каньон Босого",
+        "de": "Bosogo-Schlucht",
+        "fr": "Canyon de Bosogo"
+      },
+      "coordinates": {
+        "lat": 41.24806,
+        "lng": 76.38292
+      }
+    },
+    "burana": {
+      "destination": "burana",
+      "coordinates": {
+        "lat": 42.7469,
+        "lng": 75.2486
+      }
+    },
+    "chatyr-kul": {
+      "names": {
+        "en": "Chatyr-Kul, eastern shore",
+        "ru": "Чатыр-Куль, восточный берег",
+        "de": "Chatyr-Kul, Ostufer",
+        "fr": "Chatyr-Kul, rive est"
+      },
+      "coordinates": {
+        "lat": 40.6117,
+        "lng": 75.3833
+      }
+    },
+    "chatyr-kul-approach": {
+      "names": {
+        "en": "Road approach to Chatyr-Kul",
+        "ru": "Подъезд к Чатыр-Кулю",
+        "de": "Straßenzufahrt zum Chatyr-Kul",
+        "fr": "Accès routier au Chatyr-Kul"
+      },
+      "coordinates": {
+        "lat": 40.60854,
+        "lng": 75.41229
+      }
+    },
+    "chiyirchyk": {
+      "names": {
+        "en": "Chiyirchyk Pass",
+        "ru": "Перевал Чыйырчык",
+        "de": "Chiyirchyk-Pass",
+        "fr": "Col de Chiyirchyk"
+      },
+      "coordinates": {
+        "lat": 40.24543,
+        "lng": 73.31901
+      }
+    },
+    "cholpon-ata": {
+      "destination": "cholpon-ata",
+      "coordinates": {
+        "lat": 42.6497,
+        "lng": 77.0817
+      }
+    },
+    "cholpon-petroglyphs": {
+      "names": {
+        "en": "Cholpon-Ata Petroglyphs",
+        "ru": "Петроглифы Чолпон-Аты",
+        "de": "Felszeichnungen von Tscholpon-Ata",
+        "fr": "Pétroglyphes de Tcholpon-Ata"
+      },
+      "coordinates": {
+        "lat": 42.6583,
+        "lng": 77.05563
+      }
+    },
+    "chon-ak-suu": {
+      "names": {
+        "en": "Chon-Ak-Suu Gorge",
+        "ru": "Ущелье Чон-Ак-Суу",
+        "de": "Chon-Ak-Suu-Schlucht",
+        "fr": "Gorges de Chon-Ak-Suu"
+      },
+      "coordinates": {
+        "lat": 42.7722,
+        "lng": 77.4728
+      }
+    },
+    "chon-kemin": {
+      "destination": "chon-kemin",
+      "coordinates": {
+        "lat": 42.73291,
+        "lng": 76.12254
+      }
+    },
+    "chychkan-gorge": {
+      "destination": "chychkan-gorge",
+      "coordinates": {
+        "lat": 42.13922,
+        "lng": 72.814293
+      }
+    },
+    "djuukuchak": {
+      "names": {
+        "en": "Djuukuchak Gorge",
+        "ru": "Ущелье Джуукучак",
+        "de": "Djuukuchak-Schlucht",
+        "fr": "Gorges de Djoukoutchak"
+      },
+      "coordinates": {
+        "lat": 42.17611,
+        "lng": 78.01634
+      }
+    },
+    "dungan-mosque": {
+      "names": {
+        "en": "Dungan Mosque",
+        "ru": "Дунганская мечеть",
+        "de": "Dunganische Moschee",
+        "fr": "Mosquée doungane"
+      },
+      "coordinates": {
+        "lat": 42.4988,
+        "lng": 78.39234
+      }
+    },
+    "gulcha": {
+      "names": {
+        "en": "Gulcha",
+        "ru": "Гульча",
+        "de": "Gultscha",
+        "fr": "Goultcha"
+      },
+      "coordinates": {
+        "lat": 40.31182,
+        "lng": 73.44383
+      }
+    },
+    "issyk-ata": {
+      "names": {
+        "en": "Issyk-Ata Valley",
+        "ru": "Ущелье Иссык-Ата",
+        "de": "Issyk-Ata-Tal",
+        "fr": "Vallée d’Issyk-Ata"
+      },
+      "coordinates": {
+        "lat": 42.59881,
+        "lng": 74.90716
+      }
+    },
+    "jalal-abad": {
+      "names": {
+        "en": "Jalal-Abad",
+        "ru": "Джалал-Абад",
+        "de": "Dschalal-Abad",
+        "fr": "Djalal-Abad"
+      },
+      "coordinates": {
+        "lat": 40.93465,
+        "lng": 73.00142
+      }
+    },
+    "jangy-talap": {
+      "names": {
+        "en": "Jangy-Talap",
+        "ru": "Жаны-Талап",
+        "de": "Dschangy-Talap",
+        "fr": "Jangy-Talap"
+      },
+      "coordinates": {
+        "lat": 41.45767,
+        "lng": 75.01938
+      }
+    },
+    "jeti-oguz": {
+      "destination": "jeti-oguz",
+      "coordinates": {
+        "lat": 42.3347,
+        "lng": 78.241
+      }
+    },
+    "jeti-resort": {
+      "names": {
+        "en": "Jeti-Oguz resort",
+        "ru": "Курорт Джеты-Огуз",
+        "de": "Kurort Dschety-Ögüs",
+        "fr": "Station de Jeti-Oguz"
+      },
+      "coordinates": {
+        "lat": 42.33056,
+        "lng": 78.23972
+      }
+    },
+    "kalmak-ashuu": {
+      "names": {
+        "en": "Kalmak-Ashuu Pass",
+        "ru": "Перевал Калмак-Ашуу",
+        "de": "Kalmak-Aschuu-Pass",
+        "fr": "Col de Kalmak-Ashuu"
+      },
+      "coordinates": {
+        "lat": 41.91424,
+        "lng": 75.42244
+      }
+    },
+    "karakol": {
+      "destination": "karakol",
+      "coordinates": {
+        "lat": 42.4907,
+        "lng": 78.3956
+      }
+    },
+    "karakol-church": {
+      "names": {
+        "en": "Holy Trinity Cathedral",
+        "ru": "Свято-Троицкий собор",
+        "de": "Dreifaltigkeitskathedrale",
+        "fr": "Cathédrale de la Sainte-Trinité"
+      },
+      "coordinates": {
+        "lat": 42.48788,
+        "lng": 78.39515
+      }
+    },
+    "kazarman": {
+      "destination": "kazarman",
+      "coordinates": {
+        "lat": 41.4034,
+        "lng": 74.02016
+      }
+    },
+    "kel-suu": {
+      "destination": "kel-suu",
+      "coordinates": {
+        "lat": 40.70217,
+        "lng": 76.38999
+      }
+    },
+    "kel-suu-camp": {
+      "names": {
+        "en": "Kel-Suu yurt camp area",
+        "ru": "Район юрточных лагерей у Кель-Суу",
+        "de": "Jurtencamp-Gebiet bei Köl-Suu",
+        "fr": "Secteur des camps de yourtes près de Kel-Suu"
+      },
+      "coordinates": {
+        "lat": 40.75092,
+        "lng": 76.39957
+      }
+    },
+    "kichi-kyzyl-suu": {
+      "names": {
+        "en": "Kichi Kyzyl-Suu approach",
+        "ru": "Подъезд к ущелью Кичи-Кызыл-Суу",
+        "de": "Zufahrt zur Kichi-Kysyl-Suu-Schlucht",
+        "fr": "Accès aux gorges de Kichi-Kyzyl-Suu"
+      },
+      "coordinates": {
+        "lat": 42.23072,
+        "lng": 78.15182
+      }
+    },
+    "kochkor": {
+      "destination": "kochkor",
+      "coordinates": {
+        "lat": 42.2132,
+        "lng": 75.7541
+      }
+    },
+    "kok-jaiyk": {
+      "names": {
+        "en": "Kok-Jaiyk Valley",
+        "ru": "Долина Кок-Жайык",
+        "de": "Kok-Jaiyk-Tal",
+        "fr": "Vallée de Kok-Jaïyk"
+      },
+      "coordinates": {
+        "lat": 42.29576,
+        "lng": 78.2704
+      }
+    },
+    "konorchek-canyons": {
+      "destination": "konorchek-canyons",
+      "coordinates": {
+        "lat": 42.59449,
+        "lng": 75.78378
+      }
+    },
+    "konorchek-trailhead": {
+      "names": {
+        "en": "Konorchek trailhead",
+        "ru": "Начало тропы в Конорчек",
+        "de": "Wegbeginn Konortschek",
+        "fr": "Départ du sentier de Konorchek"
+      },
+      "coordinates": {
+        "lat": 42.59876,
+        "lng": 75.81402
+      }
+    },
+    "kozho-kelen": {
+      "destination": "kozho-kelen",
+      "coordinates": {
+        "lat": 39.96965,
+        "lng": 72.96572
+      }
+    },
+    "kyrgyz-ata": {
+      "names": {
+        "en": "Kyrgyz-Ata National Park",
+        "ru": "Национальный парк Кыргыз-Ата",
+        "de": "Nationalpark Kyrgyz-Ata",
+        "fr": "Parc national Kyrgyz-Ata"
+      },
+      "coordinates": {
+        "lat": 40.06628,
+        "lng": 72.60646
+      }
+    },
+    "lenin-base-camp": {
+      "names": {
+        "en": "Lenin Peak Base Camp area",
+        "ru": "Район базового лагеря пика Ленина",
+        "de": "Basislagergebiet am Pik Lenin",
+        "fr": "Secteur du camp de base du pic Lénine"
+      },
+      "coordinates": {
+        "lat": 39.48045,
+        "lng": 72.91323
+      }
+    },
+    "maiden-braids": {
+      "names": {
+        "en": "Maiden Braids Waterfall",
+        "ru": "Водопад «Девичьи косы»",
+        "de": "Wasserfall Mädchenzöpfe",
+        "fr": "Cascade des Tresses de la jeune fille"
+      },
+      "coordinates": {
+        "lat": 42.2997,
+        "lng": 78.25226
+      }
+    },
+    "manas": {
+      "names": {
+        "en": "Manas Airport",
+        "ru": "Аэропорт «Манас»",
+        "de": "Flughafen Manas",
+        "fr": "Aéroport de Manas"
+      },
+      "coordinates": {
+        "lat": 43.05308,
+        "lng": 74.47077
+      }
+    },
+    "moldo-ashuu": {
+      "names": {
+        "en": "Moldo-Ashuu Pass",
+        "ru": "Перевал Молдо-Ашуу",
+        "de": "Moldo-Aschuu-Pass",
+        "fr": "Col de Moldo-Ashuu"
+      },
+      "coordinates": {
+        "lat": 41.66863,
+        "lng": 75.03657
+      }
+    },
+    "murdash-gorge": {
+      "destination": "murdash-gorge",
+      "coordinates": {
+        "lat": 40.15512,
+        "lng": 73.46314
+      }
+    },
+    "naryn": {
+      "names": {
+        "en": "Naryn",
+        "ru": "Нарын",
+        "de": "Naryn",
+        "fr": "Naryn"
+      },
+      "coordinates": {
+        "lat": 41.4286,
+        "lng": 75.99763
+      }
+    },
+    "nookat": {
+      "names": {
+        "en": "Nookat",
+        "ru": "Ноокат",
+        "de": "Nookat",
+        "fr": "Nookat"
+      },
+      "coordinates": {
+        "lat": 40.26571,
+        "lng": 72.6178
+      }
+    },
+    "oak-park": {
+      "names": {
+        "en": "Oak Park",
+        "ru": "Дубовый парк",
+        "de": "Eichenpark",
+        "fr": "Parc des Chênes"
+      },
+      "coordinates": {
+        "lat": 42.87728,
+        "lng": 74.60739
+      }
+    },
+    "orto-tokoy": {
+      "names": {
+        "en": "Orto-Tokoy Reservoir",
+        "ru": "Орто-Токойское водохранилище",
+        "de": "Orto-Tokoy-Stausee",
+        "fr": "Réservoir d’Orto-Tokoï"
+      },
+      "coordinates": {
+        "lat": 42.31846,
+        "lng": 75.89258
+      }
+    },
+    "osh": {
+      "destination": "osh",
+      "coordinates": {
+        "lat": 40.5283,
+        "lng": 72.7985
+      }
+    },
+    "osh-airport": {
+      "names": {
+        "en": "Osh Airport",
+        "ru": "Аэропорт Ош",
+        "de": "Flughafen Osch",
+        "fr": "Aéroport d’Och"
+      },
+      "coordinates": {
+        "lat": 40.60715,
+        "lng": 72.7892
+      }
+    },
+    "osh-bazaar": {
+      "names": {
+        "en": "Osh Bazaar",
+        "ru": "Ошский базар",
+        "de": "Osch-Basar",
+        "fr": "Bazar d’Och"
+      },
+      "coordinates": {
+        "lat": 42.87445,
+        "lng": 74.56716
+      }
+    },
+    "osh-jayma-market": {
+      "names": {
+        "en": "Jayma Bazaar, Osh",
+        "ru": "Рынок Жайма, Ош",
+        "de": "Dschajma-Basar, Osch",
+        "fr": "Bazar Jayma, Och"
+      },
+      "coordinates": {
+        "lat": 40.53802,
+        "lng": 72.7977
+      }
+    },
+    "papan": {
+      "names": {
+        "en": "Papan Reservoir",
+        "ru": "Папанское водохранилище",
+        "de": "Papan-Stausee",
+        "fr": "Réservoir de Papan"
+      },
+      "coordinates": {
+        "lat": 40.35576,
+        "lng": 72.85769
+      }
+    },
+    "przhevalsky-museum": {
+      "names": {
+        "en": "Przhevalsky Memorial",
+        "ru": "Мемориал Пржевальского",
+        "de": "Prschewalski-Gedenkstätte",
+        "fr": "Mémorial de Prjevalski"
+      },
+      "coordinates": {
+        "lat": 42.57428,
+        "lng": 78.31759
+      }
+    },
+    "sary-chelek": {
+      "destination": "sary-chelek",
+      "coordinates": {
+        "lat": 41.83849,
+        "lng": 71.95462
+      }
+    },
+    "sary-mogol": {
+      "names": {
+        "en": "Sary-Mogol",
+        "ru": "Сары-Могол",
+        "de": "Sary-Mogol",
+        "fr": "Sary-Mogol"
+      },
+      "coordinates": {
+        "lat": 39.67625,
+        "lng": 72.88462
+      }
+    },
+    "semenov-gorge": {
+      "destination": "semenov-gorge",
+      "coordinates": {
+        "lat": 42.80835,
+        "lng": 77.5321
+      }
+    },
+    "skazka": {
+      "destination": "skazka",
+      "coordinates": {
+        "lat": 42.15665,
+        "lng": 77.35402
+      }
+    },
+    "skazka-view": {
+      "names": {
+        "en": "Fairy Tale Canyon viewpoint",
+        "ru": "Смотровая площадка каньона «Сказка»",
+        "de": "Aussichtspunkt im Skazka-Canyon",
+        "fr": "Belvédère du canyon Skazka"
+      },
+      "coordinates": {
+        "lat": 42.15397,
+        "lng": 77.35732
+      }
+    },
+    "song-kul": {
+      "destination": "song-kul",
+      "coordinates": {
+        "lat": 41.88359,
+        "lng": 75.3444
+      }
+    },
+    "sulaiman-museum": {
+      "names": {
+        "en": "Sulaiman-Too Museum",
+        "ru": "Музей Сулайман-Тоо",
+        "de": "Museum Sulaiman-Too",
+        "fr": "Musée de Soulaïman-Too"
+      },
+      "coordinates": {
+        "lat": 40.52866,
+        "lng": 72.78373
+      }
+    },
+    "sulaiman-too": {
+      "names": {
+        "en": "Sulaiman-Too",
+        "ru": "Сулайман-Тоо",
+        "de": "Sulaiman-Too",
+        "fr": "Soulaïman-Too"
+      },
+      "coordinates": {
+        "lat": 40.53077,
+        "lng": 72.78977
+      }
+    },
+    "taldyk": {
+      "names": {
+        "en": "Taldyk Pass",
+        "ru": "Перевал Талдык",
+        "de": "Taldyk-Pass",
+        "fr": "Col de Taldyk"
+      },
+      "coordinates": {
+        "lat": 39.76839,
+        "lng": 73.16999
+      }
+    },
+    "tamga": {
+      "destination": "tamga",
+      "coordinates": {
+        "lat": 42.14584,
+        "lng": 77.55957
+      }
+    },
+    "tamga-tash": {
+      "names": {
+        "en": "Tamga-Tash",
+        "ru": "Тамга-Таш",
+        "de": "Tamga-Tasch",
+        "fr": "Tamga-Tach"
+      },
+      "coordinates": {
+        "lat": 42.11317,
+        "lng": 77.52173
+      }
+    },
+    "tash-kumyr": {
+      "names": {
+        "en": "Tash-Kumyr",
+        "ru": "Таш-Кумыр",
+        "de": "Tasch-Kumyr",
+        "fr": "Tach-Koumyr"
+      },
+      "coordinates": {
+        "lat": 41.34533,
+        "lng": 72.22154
+      }
+    },
+    "tash-rabat": {
+      "destination": "tash-rabat",
+      "coordinates": {
+        "lat": 40.82206,
+        "lng": 75.28861
+      }
+    },
+    "toktogul": {
+      "names": {
+        "en": "Toktogul, reservoir area",
+        "ru": "Район Токтогульского водохранилища",
+        "de": "Toktogul, Stauseegebiet",
+        "fr": "Secteur du réservoir de Toktogul"
+      },
+      "coordinates": {
+        "lat": 41.87523,
+        "lng": 72.92945
+      }
+    },
+    "too-ashuu": {
+      "names": {
+        "en": "Too-Ashuu Pass",
+        "ru": "Перевал Тоо-Ашуу",
+        "de": "Too-Aschuu-Pass",
+        "fr": "Col de Too-Ashuu"
+      },
+      "coordinates": {
+        "lat": 42.31717,
+        "lng": 73.81663
+      }
+    },
+    "tulpar-kul": {
+      "names": {
+        "en": "Tulpar-Kul, lakeshore",
+        "ru": "Берег озера Тулпар-Куль",
+        "de": "Ufer des Tulpar-Kul",
+        "fr": "Rive du lac Toulpar-Koul"
+      },
+      "coordinates": {
+        "lat": 39.50157,
+        "lng": 72.92902
+      }
+    },
+    "uzgen": {
+      "names": {
+        "en": "Uzgen architectural complex",
+        "ru": "Узгенский архитектурный комплекс",
+        "de": "Architekturkomplex von Ösgön",
+        "fr": "Ensemble architectural d’Ouzgen"
+      },
+      "coordinates": {
+        "lat": 40.76693,
+        "lng": 73.29894
+      }
+    }
+  },
+  "programmes": {
+    "around-issyk-kul-12-day-reverse": [
+      {
+        "points": ["manas", "bishkek", "osh-bazaar", "ala-too-square", "oak-park", "bishkek"],
+        "lines": ["road:manas:bishkek", "walk:ala-too-square:oak-park"],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek", "ala-archa", "ak-sai-falls", "ala-archa", "bishkek"],
+        "lines": [
+          "road:bishkek:ala-archa",
+          "walk:ala-archa:ak-sai-falls",
+          "road:ala-archa:bishkek"
+        ],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek", "burana", "boom", "bokonbayevo", "almaluu"],
+        "lines": [
+          "road:bishkek:burana",
+          "road:burana:boom",
+          "road:boom:bokonbayevo",
+          "road:bokonbayevo:almaluu"
+        ],
+        "overnight": "almaluu"
+      },
+      {
+        "points": ["almaluu", "skazka", "skazka-view", "skazka", "tamga"],
+        "lines": ["road:almaluu:skazka", "walk:skazka:skazka-view", "road:skazka:tamga"],
+        "overnight": "tamga"
+      },
+      {
+        "points": ["tamga", "barskoon", "barskoon-falls", "barskoon", "arabel", "tamga"],
+        "lines": [
+          "road:tamga:barskoon",
+          "walk:barskoon:barskoon-falls",
+          "road:barskoon:arabel",
+          "road:arabel:tamga"
+        ],
+        "overnight": "tamga"
+      },
+      {
+        "points": [
+          "tamga",
+          "jeti-oguz",
+          "jeti-resort",
+          "kok-jaiyk",
+          "maiden-braids",
+          "kok-jaiyk",
+          "karakol"
+        ],
+        "lines": [
+          "road:tamga:jeti-oguz",
+          "road:jeti-oguz:jeti-resort",
+          "road:jeti-resort:kok-jaiyk",
+          "walk:kok-jaiyk:maiden-braids",
+          "road:kok-jaiyk:karakol"
+        ],
+        "overnight": "karakol"
+      },
+      {
+        "points": [
+          "karakol",
+          "przhevalsky-museum",
+          "karakol-church",
+          "dungan-mosque",
+          "karakol"
+        ],
+        "lines": ["road:karakol:przhevalsky-museum", "walk:karakol-church:dungan-mosque"],
+        "overnight": "karakol"
+      },
+      {
+        "points": [
+          "karakol",
+          "chon-ak-suu",
+          "cholpon-ata",
+          "cholpon-petroglyphs",
+          "cholpon-ata"
+        ],
+        "lines": [
+          "road:karakol:chon-ak-suu",
+          "road:chon-ak-suu:cholpon-ata",
+          "road:cholpon-ata:cholpon-petroglyphs"
+        ],
+        "overnight": "cholpon-ata"
+      },
+      {
+        "points": ["cholpon-ata", "chon-kemin"],
+        "lines": ["road:cholpon-ata:chon-kemin"],
+        "overnight": "chon-kemin"
+      },
+      {
+        "points": ["chon-kemin", "bishkek"],
+        "lines": ["road:chon-kemin:bishkek"],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek"],
+        "lines": [],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek", "manas"],
+        "lines": ["road:bishkek:manas"]
+      }
+    ],
+    "bishkek-issyk-kul-4-day": [
+      {
+        "points": ["manas", "bishkek", "osh-bazaar", "ala-too-square", "oak-park", "bishkek"],
+        "lines": ["road:manas:bishkek", "walk:ala-too-square:oak-park"],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek", "ala-archa", "ak-sai-falls", "ala-archa", "bishkek"],
+        "lines": [
+          "road:bishkek:ala-archa",
+          "walk:ala-archa:ak-sai-falls",
+          "road:ala-archa:bishkek"
+        ],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek", "burana", "boom", "bokonbayevo", "almaluu"],
+        "lines": [
+          "road:bishkek:burana",
+          "road:burana:boom",
+          "road:boom:bokonbayevo",
+          "road:bokonbayevo:almaluu"
+        ],
+        "overnight": "almaluu"
+      },
+      {
+        "points": ["almaluu", "skazka", "skazka-view", "skazka", "bishkek"],
+        "lines": ["road:almaluu:skazka", "walk:skazka:skazka-view", "road:skazka:bishkek"],
+        "overnight": "bishkek"
+      }
+    ],
+    "chon-kemin-ala-archa-4-day": [
+      {
+        "points": ["osh-bazaar", "ala-too-square", "oak-park", "bishkek", "ala-archa"],
+        "lines": ["walk:ala-too-square:oak-park", "road:bishkek:ala-archa"]
+      },
+      {
+        "points": ["bishkek", "issyk-ata", "burana", "chon-kemin"],
+        "lines": ["road:bishkek:issyk-ata", "road:issyk-ata:burana", "road:burana:chon-kemin"],
+        "overnight": "chon-kemin"
+      },
+      {
+        "points": ["chon-kemin"],
+        "lines": [],
+        "overnight": "chon-kemin"
+      },
+      {
+        "points": ["chon-kemin", "bishkek"],
+        "lines": ["road:chon-kemin:bishkek"]
+      }
+    ],
+    "heart-of-kyrgyzstan-issyk-kul-ring": [
+      {
+        "points": ["manas", "bishkek", "osh-bazaar", "ala-too-square", "oak-park", "bishkek"],
+        "lines": ["road:manas:bishkek", "walk:ala-too-square:oak-park"],
+        "overnight": "bishkek"
+      },
+      {
+        "points": [
+          "bishkek",
+          "burana",
+          "boom",
+          "konorchek-trailhead",
+          "konorchek-canyons",
+          "konorchek-trailhead",
+          "cholpon-ata"
+        ],
+        "lines": [
+          "road:bishkek:burana",
+          "road:burana:boom",
+          "road:boom:konorchek-trailhead",
+          "walk:konorchek-trailhead:konorchek-canyons",
+          "road:konorchek-trailhead:cholpon-ata"
+        ],
+        "overnight": "cholpon-ata"
+      },
+      {
+        "points": [
+          "cholpon-ata",
+          "cholpon-petroglyphs",
+          "chon-ak-suu",
+          "semenov-gorge",
+          "karakol",
+          "karakol-church",
+          "dungan-mosque",
+          "karakol"
+        ],
+        "lines": [
+          "road:cholpon-ata:cholpon-petroglyphs",
+          "road:cholpon-petroglyphs:chon-ak-suu",
+          "road:chon-ak-suu:semenov-gorge",
+          "road:semenov-gorge:karakol",
+          "walk:karakol-church:dungan-mosque"
+        ],
+        "overnight": "karakol"
+      },
+      {
+        "points": [
+          "karakol",
+          "jeti-oguz",
+          "kok-jaiyk",
+          "maiden-braids",
+          "kok-jaiyk",
+          "jeti-oguz"
+        ],
+        "lines": [
+          "road:karakol:jeti-oguz",
+          "road:jeti-oguz:kok-jaiyk",
+          "walk:kok-jaiyk:maiden-braids"
+        ],
+        "overnight": "jeti-oguz"
+      },
+      {
+        "points": ["jeti-oguz", "barskoon", "barskoon-falls", "barskoon", "arabel", "tamga"],
+        "lines": [
+          "road:jeti-oguz:barskoon",
+          "walk:barskoon:barskoon-falls",
+          "road:barskoon:arabel",
+          "road:arabel:tamga"
+        ],
+        "overnight": "tamga"
+      },
+      {
+        "points": ["tamga", "skazka", "skazka-view", "skazka", "bokonbayevo"],
+        "lines": ["road:tamga:skazka", "walk:skazka:skazka-view", "road:skazka:bokonbayevo"],
+        "overnight": "bokonbayevo"
+      },
+      {
+        "points": ["bokonbayevo", "bishkek"],
+        "lines": ["road:bokonbayevo:bishkek"],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek", "manas"],
+        "lines": ["road:bishkek:manas"]
+      }
+    ],
+    "kyrgyzstan-country-tien-shan": [
+      {
+        "points": ["manas", "bishkek", "osh-bazaar", "ala-too-square", "oak-park", "bishkek"],
+        "lines": ["road:manas:bishkek", "walk:ala-too-square:oak-park"],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek", "cholpon-petroglyphs", "karakol"],
+        "lines": ["road:bishkek:cholpon-petroglyphs", "road:cholpon-petroglyphs:karakol"],
+        "overnight": "karakol"
+      },
+      {
+        "points": [
+          "karakol",
+          "przhevalsky-museum",
+          "karakol-church",
+          "dungan-mosque",
+          "karakol"
+        ],
+        "lines": ["road:karakol:przhevalsky-museum", "walk:karakol-church:dungan-mosque"],
+        "overnight": "karakol"
+      },
+      {
+        "points": ["karakol", "jeti-oguz", "kok-jaiyk", "tamga"],
+        "lines": ["road:karakol:jeti-oguz", "road:jeti-oguz:kok-jaiyk", "road:kok-jaiyk:tamga"],
+        "overnight": "tamga"
+      },
+      {
+        "points": [
+          "tamga",
+          "barskoon",
+          "barskoon-falls",
+          "barskoon",
+          "tamga",
+          "skazka",
+          "skazka-view",
+          "skazka",
+          "tamga"
+        ],
+        "lines": [
+          "road:tamga:barskoon",
+          "walk:barskoon:barskoon-falls",
+          "road:barskoon:tamga",
+          "road:tamga:skazka",
+          "walk:skazka:skazka-view",
+          "road:skazka:tamga"
+        ],
+        "overnight": "tamga"
+      },
+      {
+        "points": ["tamga", "bokonbayevo", "kochkor"],
+        "lines": ["road:tamga:bokonbayevo", "road:bokonbayevo:kochkor"],
+        "overnight": "kochkor"
+      },
+      {
+        "points": ["kochkor", "kalmak-ashuu", "song-kul"],
+        "lines": ["road:kochkor:kalmak-ashuu", "road:kalmak-ashuu:song-kul"],
+        "overnight": "song-kul"
+      },
+      {
+        "points": ["song-kul"],
+        "lines": [],
+        "overnight": "song-kul"
+      },
+      {
+        "points": ["song-kul", "kalmak-ashuu", "kochkor", "burana", "bishkek"],
+        "lines": [
+          "road:song-kul:kalmak-ashuu",
+          "road:kalmak-ashuu:kochkor",
+          "road:kochkor:burana",
+          "road:burana:bishkek"
+        ],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek", "manas"],
+        "lines": ["road:bishkek:manas"]
+      }
+    ],
+    "kyrgyzstan-lakes-16-day": [
+      {
+        "points": ["manas", "bishkek", "burana", "boom", "tamga"],
+        "lines": [
+          "road:manas:bishkek",
+          "road:bishkek:burana",
+          "road:burana:boom",
+          "road:boom:tamga"
+        ],
+        "overnight": "tamga"
+      },
+      {
+        "points": ["tamga", "barskoon", "barskoon-falls", "barskoon", "arabel", "tamga"],
+        "lines": [
+          "road:tamga:barskoon",
+          "walk:barskoon:barskoon-falls",
+          "road:barskoon:arabel",
+          "road:arabel:tamga"
+        ],
+        "overnight": "tamga"
+      },
+      {
+        "points": ["tamga", "orto-tokoy", "kochkor", "kalmak-ashuu", "song-kul"],
+        "lines": [
+          "road:tamga:orto-tokoy",
+          "road:orto-tokoy:kochkor",
+          "road:kochkor:kalmak-ashuu",
+          "road:kalmak-ashuu:song-kul"
+        ],
+        "overnight": "song-kul"
+      },
+      {
+        "points": ["song-kul", "moldo-ashuu", "naryn"],
+        "lines": ["road:song-kul:moldo-ashuu", "road:moldo-ashuu:naryn"],
+        "overnight": "naryn"
+      },
+      {
+        "points": ["naryn", "at-bashy", "bosogo", "kel-suu-camp"],
+        "lines": ["road:naryn:at-bashy", "road:at-bashy:bosogo", "road:bosogo:kel-suu-camp"],
+        "overnight": "kel-suu-camp"
+      },
+      {
+        "points": ["kel-suu-camp", "kel-suu", "kel-suu-camp"],
+        "lines": ["walk:kel-suu-camp:kel-suu"],
+        "overnight": "kel-suu-camp"
+      },
+      {
+        "points": ["kel-suu-camp", "bosogo", "at-bashy", "tash-rabat"],
+        "lines": [
+          "road:kel-suu-camp:bosogo",
+          "road:bosogo:at-bashy",
+          "road:at-bashy:tash-rabat"
+        ],
+        "overnight": "tash-rabat"
+      },
+      {
+        "points": [
+          "tash-rabat",
+          "chatyr-kul-approach",
+          "chatyr-kul",
+          "chatyr-kul-approach",
+          "tash-rabat"
+        ],
+        "lines": ["road:tash-rabat:chatyr-kul-approach", "road:chatyr-kul-approach:tash-rabat"],
+        "overnight": "tash-rabat"
+      },
+      {
+        "points": ["tash-rabat", "naryn", "jangy-talap", "kazarman"],
+        "lines": [
+          "road:tash-rabat:naryn",
+          "road:naryn:jangy-talap",
+          "road:jangy-talap:kazarman"
+        ],
+        "overnight": "kazarman"
+      },
+      {
+        "points": ["kazarman", "jalal-abad", "arslanbob"],
+        "lines": ["road:kazarman:jalal-abad", "road:jalal-abad:arslanbob"],
+        "overnight": "arslanbob"
+      },
+      {
+        "points": [
+          "arslanbob",
+          "arslanbob-small-falls",
+          "arslanbob-view",
+          "arslanbob",
+          "arslanbob-trailhead",
+          "arslanbob-big-falls",
+          "arslanbob"
+        ],
+        "lines": [
+          "walk:arslanbob:arslanbob-small-falls",
+          "walk:arslanbob-small-falls:arslanbob-view",
+          "walk:arslanbob-view:arslanbob",
+          "road:arslanbob:arslanbob-trailhead",
+          "walk:arslanbob-trailhead:arslanbob-big-falls"
+        ],
+        "overnight": "arslanbob"
+      },
+      {
+        "points": ["arslanbob", "tash-kumyr", "arkit"],
+        "lines": ["road:arslanbob:tash-kumyr", "road:tash-kumyr:arkit"],
+        "overnight": "arkit"
+      },
+      {
+        "points": ["arkit", "sary-chelek", "arkit"],
+        "lines": ["road:arkit:sary-chelek", "road:sary-chelek:arkit"],
+        "overnight": "arkit"
+      },
+      {
+        "points": ["arkit", "tash-kumyr", "toktogul", "chychkan-gorge"],
+        "lines": [
+          "road:arkit:tash-kumyr",
+          "road:tash-kumyr:toktogul",
+          "road:toktogul:chychkan-gorge"
+        ],
+        "overnight": "chychkan-gorge"
+      },
+      {
+        "points": ["chychkan-gorge", "ala-bel", "too-ashuu", "bishkek"],
+        "lines": [
+          "road:chychkan-gorge:ala-bel",
+          "road:ala-bel:too-ashuu",
+          "road:too-ashuu:bishkek"
+        ],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek", "manas"],
+        "lines": ["road:bishkek:manas"]
+      }
+    ],
+    "oriental-colouring-pamir-16-day": [
+      {
+        "points": ["manas", "bishkek", "ala-archa", "ak-sai-falls", "ala-archa", "bishkek"],
+        "lines": [
+          "road:manas:bishkek",
+          "road:bishkek:ala-archa",
+          "walk:ala-archa:ak-sai-falls",
+          "road:ala-archa:bishkek"
+        ],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek", "too-ashuu", "ala-bel", "chychkan-gorge"],
+        "lines": [
+          "road:bishkek:too-ashuu",
+          "road:too-ashuu:ala-bel",
+          "road:ala-bel:chychkan-gorge"
+        ],
+        "overnight": "chychkan-gorge"
+      },
+      {
+        "points": ["chychkan-gorge", "toktogul", "tash-kumyr", "arkit"],
+        "lines": [
+          "road:chychkan-gorge:toktogul",
+          "road:toktogul:tash-kumyr",
+          "road:tash-kumyr:arkit"
+        ],
+        "overnight": "arkit"
+      },
+      {
+        "points": ["arkit", "sary-chelek", "arkit"],
+        "lines": ["road:arkit:sary-chelek", "road:sary-chelek:arkit"],
+        "overnight": "arkit"
+      },
+      {
+        "points": ["arkit", "tash-kumyr", "arslanbob"],
+        "lines": ["road:arkit:tash-kumyr", "road:tash-kumyr:arslanbob"],
+        "overnight": "arslanbob"
+      },
+      {
+        "points": [
+          "arslanbob",
+          "arslanbob-small-falls",
+          "arslanbob-view",
+          "arslanbob",
+          "arslanbob-trailhead",
+          "arslanbob-big-falls",
+          "arslanbob"
+        ],
+        "lines": [
+          "walk:arslanbob:arslanbob-small-falls",
+          "walk:arslanbob-small-falls:arslanbob-view",
+          "walk:arslanbob-view:arslanbob",
+          "road:arslanbob:arslanbob-trailhead",
+          "walk:arslanbob-trailhead:arslanbob-big-falls"
+        ],
+        "overnight": "arslanbob"
+      },
+      {
+        "points": ["arslanbob", "uzgen", "osh"],
+        "lines": ["road:arslanbob:uzgen", "road:uzgen:osh"],
+        "overnight": "osh"
+      },
+      {
+        "points": ["sulaiman-museum", "sulaiman-too", "osh-jayma-market", "osh"],
+        "lines": ["walk:sulaiman-museum:sulaiman-too", "walk:sulaiman-too:osh-jayma-market"],
+        "overnight": "osh"
+      },
+      {
+        "points": ["osh", "papan", "kozho-kelen"],
+        "lines": ["road:osh:papan", "road:papan:kozho-kelen"],
+        "overnight": "kozho-kelen"
+      },
+      {
+        "points": ["kozho-kelen", "nookat", "kyrgyz-ata"],
+        "lines": ["road:kozho-kelen:nookat", "road:nookat:kyrgyz-ata"],
+        "overnight": "kyrgyz-ata"
+      },
+      {
+        "points": ["kyrgyz-ata", "osh", "chiyirchyk", "taldyk", "sary-mogol"],
+        "lines": [
+          "road:kyrgyz-ata:osh",
+          "road:osh:chiyirchyk",
+          "road:chiyirchyk:taldyk",
+          "road:taldyk:sary-mogol"
+        ],
+        "overnight": "sary-mogol"
+      },
+      {
+        "points": ["sary-mogol", "tulpar-kul", "sary-mogol"],
+        "lines": ["road:sary-mogol:tulpar-kul", "road:tulpar-kul:sary-mogol"],
+        "overnight": "sary-mogol"
+      },
+      {
+        "points": ["sary-mogol", "lenin-base-camp", "sary-mogol"],
+        "lines": ["road:sary-mogol:lenin-base-camp", "road:lenin-base-camp:sary-mogol"],
+        "overnight": "sary-mogol"
+      },
+      {
+        "points": ["sary-mogol", "taldyk", "gulcha", "murdash-gorge", "chiyirchyk", "osh"],
+        "lines": [
+          "road:sary-mogol:taldyk",
+          "road:taldyk:gulcha",
+          "road:gulcha:murdash-gorge",
+          "road:murdash-gorge:chiyirchyk",
+          "road:chiyirchyk:osh"
+        ]
+      },
+      {
+        "points": ["osh", "osh-airport", "manas", "bishkek"],
+        "lines": ["road:osh:osh-airport", "road:manas:bishkek"],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek", "manas"],
+        "lines": ["road:bishkek:manas"]
+      }
+    ],
+    "oriental-flavor-kyrgyzstan": [
+      {
+        "points": ["manas", "bishkek", "ala-archa", "ak-sai-falls", "ala-archa", "bishkek"],
+        "lines": [
+          "road:manas:bishkek",
+          "road:bishkek:ala-archa",
+          "walk:ala-archa:ak-sai-falls",
+          "road:ala-archa:bishkek"
+        ],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek", "too-ashuu", "ala-bel", "chychkan-gorge"],
+        "lines": [
+          "road:bishkek:too-ashuu",
+          "road:too-ashuu:ala-bel",
+          "road:ala-bel:chychkan-gorge"
+        ],
+        "overnight": "chychkan-gorge"
+      },
+      {
+        "points": ["chychkan-gorge", "toktogul", "tash-kumyr", "arkit"],
+        "lines": [
+          "road:chychkan-gorge:toktogul",
+          "road:toktogul:tash-kumyr",
+          "road:tash-kumyr:arkit"
+        ],
+        "overnight": "arkit"
+      },
+      {
+        "points": ["arkit", "sary-chelek", "arkit"],
+        "lines": ["walk:arkit:sary-chelek"],
+        "overnight": "arkit"
+      },
+      {
+        "points": ["arkit", "tash-kumyr", "arslanbob"],
+        "lines": ["road:arkit:tash-kumyr", "road:tash-kumyr:arslanbob"],
+        "overnight": "arslanbob"
+      },
+      {
+        "points": [
+          "arslanbob",
+          "arslanbob-small-falls",
+          "arslanbob-view",
+          "arslanbob",
+          "arslanbob-trailhead",
+          "arslanbob-big-falls",
+          "arslanbob"
+        ],
+        "lines": [
+          "walk:arslanbob:arslanbob-small-falls",
+          "walk:arslanbob-small-falls:arslanbob-view",
+          "walk:arslanbob-view:arslanbob",
+          "road:arslanbob:arslanbob-trailhead",
+          "walk:arslanbob-trailhead:arslanbob-big-falls"
+        ],
+        "overnight": "arslanbob"
+      },
+      {
+        "points": ["arslanbob", "uzgen", "osh"],
+        "lines": ["road:arslanbob:uzgen", "road:uzgen:osh"],
+        "overnight": "osh"
+      },
+      {
+        "points": ["sulaiman-museum", "sulaiman-too", "osh-jayma-market", "osh"],
+        "lines": ["walk:sulaiman-museum:sulaiman-too", "walk:sulaiman-too:osh-jayma-market"],
+        "overnight": "osh"
+      },
+      {
+        "points": [
+          "osh",
+          "osh-airport",
+          "manas",
+          "bishkek",
+          "osh-bazaar",
+          "ala-too-square",
+          "oak-park",
+          "bishkek"
+        ],
+        "lines": ["road:osh:osh-airport", "road:manas:bishkek", "walk:ala-too-square:oak-park"],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek", "manas"],
+        "lines": ["road:bishkek:manas"]
+      }
+    ],
+    "oriental-flavour-kyrgyzstan-8-day": [
+      {
+        "points": ["manas", "too-ashuu", "ala-bel", "chychkan-gorge"],
+        "lines": [
+          "road:manas:too-ashuu",
+          "road:too-ashuu:ala-bel",
+          "road:ala-bel:chychkan-gorge"
+        ],
+        "overnight": "chychkan-gorge"
+      },
+      {
+        "points": ["chychkan-gorge", "toktogul", "tash-kumyr", "arkit"],
+        "lines": [
+          "road:chychkan-gorge:toktogul",
+          "road:toktogul:tash-kumyr",
+          "road:tash-kumyr:arkit"
+        ],
+        "overnight": "arkit"
+      },
+      {
+        "points": ["arkit", "sary-chelek", "arkit"],
+        "lines": ["road:arkit:sary-chelek", "road:sary-chelek:arkit"],
+        "overnight": "arkit"
+      },
+      {
+        "points": ["arkit", "tash-kumyr", "arslanbob"],
+        "lines": ["road:arkit:tash-kumyr", "road:tash-kumyr:arslanbob"],
+        "overnight": "arslanbob"
+      },
+      {
+        "points": [
+          "arslanbob",
+          "arslanbob-small-falls",
+          "arslanbob-view",
+          "arslanbob",
+          "arslanbob-trailhead",
+          "arslanbob-big-falls",
+          "arslanbob"
+        ],
+        "lines": [
+          "walk:arslanbob:arslanbob-small-falls",
+          "walk:arslanbob-small-falls:arslanbob-view",
+          "walk:arslanbob-view:arslanbob",
+          "road:arslanbob:arslanbob-trailhead",
+          "walk:arslanbob-trailhead:arslanbob-big-falls"
+        ],
+        "overnight": "arslanbob"
+      },
+      {
+        "points": ["arslanbob", "uzgen", "osh", "sulaiman-museum", "sulaiman-too", "osh"],
+        "lines": [
+          "road:arslanbob:uzgen",
+          "road:uzgen:osh",
+          "walk:sulaiman-museum:sulaiman-too"
+        ],
+        "overnight": "osh"
+      },
+      {
+        "points": [
+          "osh",
+          "osh-airport",
+          "manas",
+          "bishkek",
+          "osh-bazaar",
+          "ala-too-square",
+          "oak-park",
+          "bishkek"
+        ],
+        "lines": ["road:osh:osh-airport", "road:manas:bishkek", "walk:ala-too-square:oak-park"],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek", "manas"],
+        "lines": ["road:bishkek:manas"]
+      }
+    ],
+    "snowy-mountains-and-golden-sands-issyk-kul-lake": [
+      {
+        "points": ["manas", "bishkek", "osh-bazaar", "ala-too-square", "oak-park", "bishkek"],
+        "lines": ["road:manas:bishkek", "walk:ala-too-square:oak-park"],
+        "overnight": "bishkek"
+      },
+      {
+        "points": [
+          "bishkek",
+          "boom",
+          "konorchek-trailhead",
+          "konorchek-canyons",
+          "konorchek-trailhead",
+          "tamga"
+        ],
+        "lines": [
+          "road:bishkek:boom",
+          "road:boom:konorchek-trailhead",
+          "walk:konorchek-trailhead:konorchek-canyons",
+          "road:konorchek-trailhead:tamga"
+        ],
+        "overnight": "tamga"
+      },
+      {
+        "points": ["tamga", "tamga-tash", "tamga"],
+        "lines": ["walk:tamga:tamga-tash"],
+        "overnight": "tamga"
+      },
+      {
+        "points": ["tamga", "barskoon", "barskoon-falls", "barskoon", "arabel", "tamga"],
+        "lines": [
+          "road:tamga:barskoon",
+          "walk:barskoon:barskoon-falls",
+          "road:barskoon:arabel",
+          "road:arabel:tamga"
+        ],
+        "overnight": "tamga"
+      },
+      {
+        "points": ["tamga", "jeti-oguz", "kok-jaiyk", "maiden-braids", "kok-jaiyk", "karakol"],
+        "lines": [
+          "road:tamga:jeti-oguz",
+          "road:jeti-oguz:kok-jaiyk",
+          "walk:kok-jaiyk:maiden-braids",
+          "road:kok-jaiyk:karakol"
+        ],
+        "overnight": "karakol"
+      },
+      {
+        "points": [
+          "karakol",
+          "przhevalsky-museum",
+          "karakol-church",
+          "dungan-mosque",
+          "karakol"
+        ],
+        "lines": ["road:karakol:przhevalsky-museum", "walk:karakol-church:dungan-mosque"],
+        "overnight": "karakol"
+      },
+      {
+        "points": ["karakol", "kichi-kyzyl-suu", "djuukuchak", "tamga"],
+        "lines": ["road:karakol:kichi-kyzyl-suu", "road:djuukuchak:tamga"],
+        "overnight": "tamga"
+      },
+      {
+        "points": ["tamga", "skazka", "skazka-view", "skazka", "boom", "burana", "bishkek"],
+        "lines": [
+          "road:tamga:skazka",
+          "walk:skazka:skazka-view",
+          "road:skazka:boom",
+          "road:boom:burana",
+          "road:burana:bishkek"
+        ],
+        "overnight": "bishkek"
+      },
+      {
+        "points": ["bishkek", "manas"],
+        "lines": ["road:bishkek:manas"]
+      }
+    ]
+  }
+}

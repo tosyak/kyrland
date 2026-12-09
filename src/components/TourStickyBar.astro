@@ -36,7 +36,9 @@ const money = new Intl.NumberFormat(localeTags[locale], {
     <p class="min-w-0">
       {price !== undefined ? (
         <>
-          <span class="caps text-ink-faint block leading-none">{t(locale, 'price.from')}</span>
+          <span class="caps text-ink-faint block leading-none">
+            {t(locale, d.priceIndicative ? 'price.estimateFrom' : 'price.from')}
+          </span>
           <span class="text-accent-text font-mono text-lg font-semibold tabular-nums">
             {money.format(price)}
           </span>

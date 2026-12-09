@@ -35,6 +35,11 @@ export interface TourMap {
   roadLabels?: readonly { ref: string; coordinates: Coordinates }[];
 }
 
+export const openStreetMapCredit = {
+  name: '© OpenStreetMap · ODbL',
+  href: 'https://www.openstreetmap.org/copyright',
+};
+
 /** Shared by all translations of the programme. Visit days follow the itinerary. */
 export const tourMaps: Readonly<Partial<Record<string, TourMap>>> = {
   'classic-program': {
@@ -62,7 +67,7 @@ export const tourMaps: Readonly<Partial<Record<string, TourMap>>> = {
         name: 'Natural Earth',
         href: 'https://www.naturalearthdata.com/downloads/10m-physical-vectors/',
       },
-      { name: '© OpenStreetMap', href: 'https://www.openstreetmap.org/copyright' },
+      openStreetMapCredit,
     ],
     stops: [
       {

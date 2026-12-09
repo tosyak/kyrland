@@ -557,7 +557,7 @@ export function touristTrip(
 
   const { price, departures } = commercial(d);
   // Verification and publication are independent; draft pages still cannot make Offers.
-  const onSale = isPublished(d) && price !== undefined;
+  const onSale = isPublished(d) && price !== undefined && !d.priceIndicative;
   const anyOpen = departures.some(
     (departure) => departure.status === 'open' || departure.status === 'limited',
   );

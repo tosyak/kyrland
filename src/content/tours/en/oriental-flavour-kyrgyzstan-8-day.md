@@ -146,12 +146,23 @@ excluded:
 - Medical insurance.
 places: [bishkek, ala-archa, arslanbob, osh, sary-chelek]
 featured: false
-order: 0
+order: -1
 draft: false
+currency: EUR
+priceFrom: 1250
+priceIndicative: true
 priceNote: >-
-  2026 season pricing requires verification; stored prices remain unchanged because no
-  complete, scope-matched calculation confirms every 1-, 2-, 4-, 8- and 12-person tier.
-priceProvisional: true
+  Indicative 2027 prices in euros per person. The lowest rate is for a group of 4. The estimate
+  includes a budget for the Osh–Bishkek flight. Single-room supplements are quoted separately.
+  We confirm the total for your dates and services.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 3460 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 1980 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 1490 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 1250 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 1690 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 1490 }
+priceProvisional: false
 departuresVerified: false
 seo:
   title: 'The Oriental Flavour of Kyrgyzstan: 8 Days'

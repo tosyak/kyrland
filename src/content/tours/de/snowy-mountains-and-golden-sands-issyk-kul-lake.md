@@ -114,16 +114,27 @@ equipment:
 - Warme Fleecemütze oder leichte Sturmhaube
 - Trekking-/Wanderstiefel mit Ersatzschnürsenkeln
 - Schuhe für das Camp oder Sandalen
-currency: USD
-priceProvisional: true
+currency: EUR
+priceFrom: 950
+priceIndicative: true
 priceNote: >-
-  Der Preis pro Person sinkt mit zunehmender Gruppengröße stark, da das Fahrzeug und der Reiseleiter gleich
-  viel kosten, egal ob zu zweit oder zu zehnt. Was es bewegt: Welche Stufe erreicht Ihre endgültige Gruppengröße,
-  ein Einzelzimmerzuschlag, wenn Sie ein eigenes Zimmer wünschen, ob Sie an einer geplanten Abreise teilnehmen
-  oder die Tour privat buchen, Hotelkategorie in Bischkek und Eintrittsgebühren für Nationalparks.
-  Die Preise für die Saison 2026 müssen geprüft werden; gespeicherte Beträge bleiben
-  unverändert, da keine vollständige, leistungsgleiche Berechnung alle Stufen für Gruppen
-  mit 1, 2, 4, 8 und 12 Personen bestätigt.
+  Richtpreise für 2027 in Euro pro Person. Der günstigste Preis gilt für eine Gruppe von 8
+  Personen. Eintritte und Workshops berechnen wir separat. Einzelzimmerzuschläge werden separat
+  berechnet. Wir bestätigen den Gesamtpreis für Ihre Reisedaten und Leistungen.
+priceTiers:
+  - { minPeople: 1, maxPeople: 1, pricePerPerson: 3540 }
+  - { minPeople: 2, maxPeople: 2, pricePerPerson: 2050 }
+  - { minPeople: 3, maxPeople: 3, pricePerPerson: 1550 }
+  - { minPeople: 4, maxPeople: 4, pricePerPerson: 1300 }
+  - { minPeople: 5, maxPeople: 5, pricePerPerson: 1190 }
+  - { minPeople: 6, maxPeople: 6, pricePerPerson: 1080 }
+  - { minPeople: 7, maxPeople: 7, pricePerPerson: 1010 }
+  - { minPeople: 8, maxPeople: 8, pricePerPerson: 950 }
+  - { minPeople: 9, maxPeople: 9, pricePerPerson: 910 }
+  - { minPeople: 10, maxPeople: 10, pricePerPerson: 870 }
+  - { minPeople: 11, maxPeople: 11, pricePerPerson: 1010 }
+  - { minPeople: 12, maxPeople: 12, pricePerPerson: 970 }
+priceProvisional: false
 departures:
 - startDate: '2026-04-06'
   endDate: '2026-04-14'
@@ -146,7 +157,7 @@ departures:
 destinations: [arabel, barskoon, burana, issyk-kul, jeti-oguz, karakol, tamga]
 places: [issyk-kul, bishkek, tamga, barskoon, arabel, jeti-oguz, karakol]
 guides: [mikhail]
-draft: false
+draft: true
 sourceUrl: >-
   https://kyrgyzland.com/en/tours/snowy-mountains-and-golden-sands-issyk-kul-lake
 seo:
